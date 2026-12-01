@@ -27,6 +27,19 @@
       ]
     },
     {
+      "id": "iracema_esportes_angry_birds_arena_23334_m3u8",
+      "type": "tv",
+      "name": "Angry Birds",
+      "poster": "https://1.bp.blogspot.com/-H7TFyuVZr8A/XsRSUZ8lN6I/AAAAAAAAF6k/CjIXwxxdbm0-lcWbx6gTGwViK1Sb-GOqQCK4BGAYYCw/s1600/Angry%2BBirds.png",
+      "background": "https://1.bp.blogspot.com/-H7TFyuVZr8A/XsRSUZ8lN6I/AAAAAAAAF6k/CjIXwxxdbm0-lcWbx6gTGwViK1Sb-GOqQCK4BGAYYCw/s1600/Angry%2BBirds.png",
+      "logo": "https://1.bp.blogspot.com/-H7TFyuVZr8A/XsRSUZ8lN6I/AAAAAAAAF6k/CjIXwxxdbm0-lcWbx6gTGwViK1Sb-GOqQCK4BGAYYCw/s1600/Angry%2BBirds.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Arena Sport ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
       "id": "iracema_esportes_appletv_01_arena_289300_m3u8",
       "type": "tv",
       "name": "APPLETV+ 01",
@@ -141,45 +154,6 @@
       "description": "FUTUFC TV Arena Sport ao vivo",
       "genres": [
         "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_canal_goat_arena_292880_m3u8",
-      "type": "tv",
-      "name": "CANAL GOAT",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEgzks6MklnUHEU_C8rN4PSxuTNNF-eieLBODK6nxieg9heSyEOwHzkMXrSQSlN08t6d4EFXbX9OfxKayFQ_6Qq1Yg7SS0VdhOwp_ol8UNXwExgfctEHhwjjKAlocYKeyYg2cm8kUU4uStkK78VW8tDmisDQwM2cD-zYm79lX5QV3TAQN2aocszAs0wue3w",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEgzks6MklnUHEU_C8rN4PSxuTNNF-eieLBODK6nxieg9heSyEOwHzkMXrSQSlN08t6d4EFXbX9OfxKayFQ_6Qq1Yg7SS0VdhOwp_ol8UNXwExgfctEHhwjjKAlocYKeyYg2cm8kUU4uStkK78VW8tDmisDQwM2cD-zYm79lX5QV3TAQN2aocszAs0wue3w",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEgzks6MklnUHEU_C8rN4PSxuTNNF-eieLBODK6nxieg9heSyEOwHzkMXrSQSlN08t6d4EFXbX9OfxKayFQ_6Qq1Yg7SS0VdhOwp_ol8UNXwExgfctEHhwjjKAlocYKeyYg2cm8kUU4uStkK78VW8tDmisDQwM2cD-zYm79lX5QV3TAQN2aocszAs0wue3w",
-      "posterShape": "square",
-      "description": "FUTUFC TV Arena Sport ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_canal_goat_02_arena_314736_m3u8",
-      "type": "tv",
-      "name": "Canal GOAT 02",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEgzks6MklnUHEU_C8rN4PSxuTNNF-eieLBODK6nxieg9heSyEOwHzkMXrSQSlN08t6d4EFXbX9OfxKayFQ_6Qq1Yg7SS0VdhOwp_ol8UNXwExgfctEHhwjjKAlocYKeyYg2cm8kUU4uStkK78VW8tDmisDQwM2cD-zYm79lX5QV3TAQN2aocszAs0wue3w",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEgzks6MklnUHEU_C8rN4PSxuTNNF-eieLBODK6nxieg9heSyEOwHzkMXrSQSlN08t6d4EFXbX9OfxKayFQ_6Qq1Yg7SS0VdhOwp_ol8UNXwExgfctEHhwjjKAlocYKeyYg2cm8kUU4uStkK78VW8tDmisDQwM2cD-zYm79lX5QV3TAQN2aocszAs0wue3w",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEgzks6MklnUHEU_C8rN4PSxuTNNF-eieLBODK6nxieg9heSyEOwHzkMXrSQSlN08t6d4EFXbX9OfxKayFQ_6Qq1Yg7SS0VdhOwp_ol8UNXwExgfctEHhwjjKAlocYKeyYg2cm8kUU4uStkK78VW8tDmisDQwM2cD-zYm79lX5QV3TAQN2aocszAs0wue3w",
-      "posterShape": "square",
-      "description": "FUTUFC TV Arena Sport ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_canal_goat_03_arena_314737_m3u8",
-      "type": "tv",
-      "name": "Canal GOAT 03",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEgzks6MklnUHEU_C8rN4PSxuTNNF-eieLBODK6nxieg9heSyEOwHzkMXrSQSlN08t6d4EFXbX9OfxKayFQ_6Qq1Yg7SS0VdhOwp_ol8UNXwExgfctEHhwjjKAlocYKeyYg2cm8kUU4uStkK78VW8tDmisDQwM2cD-zYm79lX5QV3TAQN2aocszAs0wue3w",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEgzks6MklnUHEU_C8rN4PSxuTNNF-eieLBODK6nxieg9heSyEOwHzkMXrSQSlN08t6d4EFXbX9OfxKayFQ_6Qq1Yg7SS0VdhOwp_ol8UNXwExgfctEHhwjjKAlocYKeyYg2cm8kUU4uStkK78VW8tDmisDQwM2cD-zYm79lX5QV3TAQN2aocszAs0wue3w",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEgzks6MklnUHEU_C8rN4PSxuTNNF-eieLBODK6nxieg9heSyEOwHzkMXrSQSlN08t6d4EFXbX9OfxKayFQ_6Qq1Yg7SS0VdhOwp_ol8UNXwExgfctEHhwjjKAlocYKeyYg2cm8kUU4uStkK78VW8tDmisDQwM2cD-zYm79lX5QV3TAQN2aocszAs0wue3w",
-      "posterShape": "square",
-      "description": "FUTUFC TV Arena Sport ao vivo",
-      "genres": [
-        "Canais Esportivos"
       ]
     },
     {
@@ -1366,19 +1340,6 @@
       ]
     },
     {
-      "id": "iracema_esportes_radio_trans_mundial_rtm_arena_312974_m3u8",
-      "type": "tv",
-      "name": "Rádio Trans Mundial - RTM",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEjL2nCaI3JNycWY_HTFxvTarX82CgJCgbZ7-mqGo6KmkDOLJjLgoE8ttmMUwvyFQckNKtyG_IGHqCmnTyzeyGs2TM12lksShwdIxJnsfxiSvKDpbevxkC1tuh1vdawuqyZP-YLXbWprFy2y7yX-jKAQN0nF9LIIDMOXKqWSbq5ojBV-BUozVs1Rs5c8CxA",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEjL2nCaI3JNycWY_HTFxvTarX82CgJCgbZ7-mqGo6KmkDOLJjLgoE8ttmMUwvyFQckNKtyG_IGHqCmnTyzeyGs2TM12lksShwdIxJnsfxiSvKDpbevxkC1tuh1vdawuqyZP-YLXbWprFy2y7yX-jKAQN0nF9LIIDMOXKqWSbq5ojBV-BUozVs1Rs5c8CxA",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEjL2nCaI3JNycWY_HTFxvTarX82CgJCgbZ7-mqGo6KmkDOLJjLgoE8ttmMUwvyFQckNKtyG_IGHqCmnTyzeyGs2TM12lksShwdIxJnsfxiSvKDpbevxkC1tuh1vdawuqyZP-YLXbWprFy2y7yX-jKAQN0nF9LIIDMOXKqWSbq5ojBV-BUozVs1Rs5c8CxA",
-      "posterShape": "square",
-      "description": "FUTUFC TV Arena Sport ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
       "id": "iracema_esportes_serie_d_01_arena_231958_m3u8",
       "type": "tv",
       "name": "SERIE D 01",
@@ -1561,6 +1522,19 @@
       ]
     },
     {
+      "id": "iracema_esportes_thunderbirds_arena_93725_m3u8",
+      "type": "tv",
+      "name": "THUNDERBIRDS",
+      "poster": "https://lh3.googleusercontent.com/-JAeiXmQcpkw/YIMpGPcQ6iI/AAAAAAAAKTo/UthKXS1GTiUhyCIojMfIc5jjtZDgcgoggCLcBGAsYHQ/Thunderbirds.png",
+      "background": "https://lh3.googleusercontent.com/-JAeiXmQcpkw/YIMpGPcQ6iI/AAAAAAAAKTo/UthKXS1GTiUhyCIojMfIc5jjtZDgcgoggCLcBGAsYHQ/Thunderbirds.png",
+      "logo": "https://lh3.googleusercontent.com/-JAeiXmQcpkw/YIMpGPcQ6iI/AAAAAAAAKTo/UthKXS1GTiUhyCIojMfIc5jjtZDgcgoggCLcBGAsYHQ/Thunderbirds.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Arena Sport ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
       "id": "iracema_esportes_tnt_arena_88434_m3u8",
       "type": "tv",
       "name": "TNT",
@@ -1730,19 +1704,6 @@
       ]
     },
     {
-      "id": "iracema_esportes_canal_uol_arena_371155_m3u8",
-      "type": "tv",
-      "name": "CANAL UOL",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEgHByFiZP_u9c8nZOcS7zhEm3ZJA1eeoJOxKfGesxChFr1VI7VxFL_A-DH-M4fh1U9r8Qj8_sAaEpyFD5Af4PIg-pVFtlL49uD_0M9sWlwixLefE3Eb-vtxjR2YfK5tIDRV64Pw_7iB2lhaDFwpmnp_ujtp8lDXO85e7KA3WiSMrR8yROSCWQNYo3cjTCo",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEgHByFiZP_u9c8nZOcS7zhEm3ZJA1eeoJOxKfGesxChFr1VI7VxFL_A-DH-M4fh1U9r8Qj8_sAaEpyFD5Af4PIg-pVFtlL49uD_0M9sWlwixLefE3Eb-vtxjR2YfK5tIDRV64Pw_7iB2lhaDFwpmnp_ujtp8lDXO85e7KA3WiSMrR8yROSCWQNYo3cjTCo",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEgHByFiZP_u9c8nZOcS7zhEm3ZJA1eeoJOxKfGesxChFr1VI7VxFL_A-DH-M4fh1U9r8Qj8_sAaEpyFD5Af4PIg-pVFtlL49uD_0M9sWlwixLefE3Eb-vtxjR2YfK5tIDRV64Pw_7iB2lhaDFwpmnp_ujtp8lDXO85e7KA3WiSMrR8yROSCWQNYo3cjTCo",
-      "posterShape": "square",
-      "description": "FUTUFC TV Arena Sport ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
       "id": "iracema_esportes_sportv_4_arena_356398_m3u8",
       "type": "tv",
       "name": "SPORTV 4",
@@ -1832,32 +1793,6 @@
       "description": "FUTUFC TV Arena Sport ao vivo",
       "genres": [
         "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_xxx_brazzers_europe_arena_71403_m3u8",
-      "type": "tv",
-      "name": "XXX BRAZZERS EUROPE",
-      "poster": "https://1.bp.blogspot.com/-yD8JbgzvUSU/XzQajuHx2_I/AAAAAAAAG6g/5RJsVK1N_7QJ_RM9xutvo2SPAK77jd0CACLcBGAsYHQ/s1600/neon-square-png-5.png",
-      "background": "https://1.bp.blogspot.com/-yD8JbgzvUSU/XzQajuHx2_I/AAAAAAAAG6g/5RJsVK1N_7QJ_RM9xutvo2SPAK77jd0CACLcBGAsYHQ/s1600/neon-square-png-5.png",
-      "logo": "https://1.bp.blogspot.com/-yD8JbgzvUSU/XzQajuHx2_I/AAAAAAAAG6g/5RJsVK1N_7QJ_RM9xutvo2SPAK77jd0CACLcBGAsYHQ/s1600/neon-square-png-5.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Arena Sport ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_emmanuelle_arena_23316_m3u8",
-      "type": "tv",
-      "name": "Emmanuelle",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhG-ookn9gUANnkh75iD-i_ZD50pF-F-N3EdCuS1CEJMTSE9VufOxhSL48llrwyZ5rJncQbf7nmyMBAeGZgPLgV_w5SVAdiCKfnHAC7L6GLz-nmO55Cp9LVP3naMDY-JHWLpAx4VBIuGUvX2JfHrHz0TBPq93-ka_HRFquOnRIoIxQjLPHPumffLvcYc0Y",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhG-ookn9gUANnkh75iD-i_ZD50pF-F-N3EdCuS1CEJMTSE9VufOxhSL48llrwyZ5rJncQbf7nmyMBAeGZgPLgV_w5SVAdiCKfnHAC7L6GLz-nmO55Cp9LVP3naMDY-JHWLpAx4VBIuGUvX2JfHrHz0TBPq93-ka_HRFquOnRIoIxQjLPHPumffLvcYc0Y",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhG-ookn9gUANnkh75iD-i_ZD50pF-F-N3EdCuS1CEJMTSE9VufOxhSL48llrwyZ5rJncQbf7nmyMBAeGZgPLgV_w5SVAdiCKfnHAC7L6GLz-nmO55Cp9LVP3naMDY-JHWLpAx4VBIuGUvX2JfHrHz0TBPq93-ka_HRFquOnRIoIxQjLPHPumffLvcYc0Y",
-      "posterShape": "square",
-      "description": "FUTUFC TV Arena Sport ao vivo",
-      "genres": [
-        "UFC / Lutas"
       ]
     }
   ]

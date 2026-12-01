@@ -20,7 +20,7 @@
       "posterShape": "square",
       "description": "FUTUFC TV Combate & PPV ao vivo",
       "genres": [
-        "Futebol / PPV"
+        "UFC / Lutas"
       ]
     },
     {
@@ -1057,16 +1057,6 @@
       ]
     },
     {
-      "id": "iracema_esportes_canal_goat_ppv_218845_m3u8",
-      "type": "tv",
-      "name": "Canal Goat",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
       "id": "iracema_esportes_ufc_24h_ppv_223831_m3u8",
       "type": "tv",
       "name": "UFC 24H",
@@ -1074,16 +1064,6 @@
       "description": "FUTUFC TV Combate & PPV ao vivo",
       "genres": [
         "UFC / Lutas"
-      ]
-    },
-    {
-      "id": "iracema_esportes_canal_goat_2_ppv_242172_m3u8",
-      "type": "tv",
-      "name": "Canal Goat 2",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV ao vivo",
-      "genres": [
-        "Futebol / PPV"
       ]
     },
     {
@@ -1234,6 +1214,19 @@
       ]
     },
     {
+      "id": "iracema_esportes_angry_birds_a_ilha_misteriosa_ppv_306839_m3u8",
+      "type": "tv",
+      "name": "Angry Birds A Ilha Misteriosa",
+      "poster": "http://24horas.cc:80/images/0cc8bad7b92c11ca96cadc011aea8058.jpg",
+      "background": "http://24horas.cc:80/images/0cc8bad7b92c11ca96cadc011aea8058.jpg",
+      "logo": "http://24horas.cc:80/images/0cc8bad7b92c11ca96cadc011aea8058.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
       "id": "iracema_esportes_futebol_de_rua_ppv_306847_m3u8",
       "type": "tv",
       "name": "Futebol de Rua",
@@ -1257,9 +1250,9 @@
       ]
     },
     {
-      "id": "iracema_esportes_lecce_x_atalanta_ppv_317686_m3u8",
+      "id": "iracema_esportes_stuttgart_x_dynamo_dresden_ppv_317686_m3u8",
       "type": "tv",
-      "name": "Lecce x Atalanta",
+      "name": "Stuttgart x Dynamo Dresden",
       "poster": "http://vaiagora.vip/static/logos/canais/jogos.png",
       "background": "http://vaiagora.vip/static/logos/canais/jogos.png",
       "logo": "http://vaiagora.vip/static/logos/canais/jogos.png",
@@ -1270,9 +1263,9 @@
       ]
     },
     {
-      "id": "iracema_esportes_besiktas_x_galatasaray_ppv_317687_m3u8",
+      "id": "iracema_esportes_bayern_de_munique_x_hertha_berlin_ppv_317687_m3u8",
       "type": "tv",
-      "name": "Besiktas x Galatasaray",
+      "name": "Bayern de Munique x Hertha Berlin",
       "poster": "http://vaiagora.vip/static/logos/canais/jogos.png",
       "background": "http://vaiagora.vip/static/logos/canais/jogos.png",
       "logo": "http://vaiagora.vip/static/logos/canais/jogos.png",
@@ -1283,9 +1276,9 @@
       ]
     },
     {
-      "id": "iracema_esportes_cagliari_x_milan_ppv_317688_m3u8",
+      "id": "iracema_esportes_coventry_city_x_ipswich_town_ppv_317688_m3u8",
       "type": "tv",
-      "name": "Cagliari x Milan",
+      "name": "Coventry City x Ipswich Town",
       "poster": "http://vaiagora.vip/static/logos/canais/jogos.png",
       "background": "http://vaiagora.vip/static/logos/canais/jogos.png",
       "logo": "http://vaiagora.vip/static/logos/canais/jogos.png",
@@ -1296,9 +1289,9 @@
       ]
     },
     {
-      "id": "iracema_esportes_benfica_x_famalicao_ppv_317689_m3u8",
+      "id": "iracema_esportes_internazionale_x_genoa_ppv_317689_m3u8",
       "type": "tv",
-      "name": "Benfica x Famalicão",
+      "name": "Internazionale x Genoa",
       "poster": "http://vaiagora.vip/static/logos/canais/jogos.png",
       "background": "http://vaiagora.vip/static/logos/canais/jogos.png",
       "logo": "http://vaiagora.vip/static/logos/canais/jogos.png",
