@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "BT Sport (M3U)",
+      "url": "https://github.com/iptv-org/iptv/blob/master/streams/uk.m3u"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "BT Sport (RTMP)",
+      "url": "https://57068da1deb21.streamlock.net/bwr/bwr/playlist.m3u8"
+    }
+  ]
+}

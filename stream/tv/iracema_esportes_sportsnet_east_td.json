@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Sportsnet East (M3U)",
+      "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Sportsnet East (RTMP)",
+      "url": "https://epg.pw/stream/b6b92f839830c390d9993d50373c9c129f5ca5df860a215269e5e4c611fffea8.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Sportsnet East (HLS)",
+      "url": "http://rogerslive-i.akamaihd.net/hls/live/202799/event/index.m3u8?sd=10&rebase=on"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_comercio_tv_td",
+    "type": "tv",
+    "name": "Comercio TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

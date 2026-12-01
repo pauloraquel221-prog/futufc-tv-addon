@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_oepm_tv_td",
+    "type": "tv",
+    "name": "OEPM TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

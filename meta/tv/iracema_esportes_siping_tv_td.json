@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_siping_tv_td",
+    "type": "tv",
+    "name": "Siping TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

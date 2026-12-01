@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_tv_cultura_td",
+    "type": "tv",
+    "name": "TV Cultura",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

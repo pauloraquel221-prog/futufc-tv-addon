@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Nova Sport 1 (M3U)",
+      "url": "http://cdntv.online/low/9mlxywika2/55.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Nova Sport 1 (HLS)",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8"
+    }
+  ]
+}

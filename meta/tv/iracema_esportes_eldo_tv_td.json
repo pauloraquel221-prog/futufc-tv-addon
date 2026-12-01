@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_eldo_tv_td",
+    "type": "tv",
+    "name": "eldo.TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

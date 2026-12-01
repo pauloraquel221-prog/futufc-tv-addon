@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DAZN 3 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-ID/metro_globe_network_f4005397.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DAZN 3 (RTMP)",
+      "url": "http://61.221.215.25:8800/hls/1/index.m3u8"
+    }
+  ]
+}

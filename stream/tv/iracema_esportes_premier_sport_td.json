@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Premier Sport (M3U8)",
+      "url": "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_f5ac22b0566511f0805217b960326aaa/rewind-1800.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Premier Sport (M3U)",
+      "url": "https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Premier Sport (RTMP)",
+      "url": "https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Premier Sport (HLS)",
+      "url": "https://stream.kdlc.click/hls/0/stream.m3u8"
+    }
+  ]
+}

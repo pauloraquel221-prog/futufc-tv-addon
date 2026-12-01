@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_rpp_tv_td",
+    "type": "tv",
+    "name": "RPP TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_estrellatv_td",
+    "type": "tv",
+    "name": "EstrellaTV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_global_tv_td",
+    "type": "tv",
+    "name": "Global TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

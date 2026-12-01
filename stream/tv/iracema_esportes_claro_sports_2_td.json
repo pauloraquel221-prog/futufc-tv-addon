@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Claro Sports 2 (M3U8)",
+      "url": "http://181.78.49.113:9999/play/a06h/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Claro Sports 2 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-MXD/l1_f3237f2e.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Claro Sports 2 (RTMP)",
+      "url": "https://rtmp.info/sanjosetv/envivo/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Claro Sports 2 (HLS)",
+      "url": "https://stitcher.pluto.tv/stitch/hls/channel/6320d2755e54db000783fd87/master.m3u8?deviceType=web&servertSideAds=false&deviceMake=safari&deviceVersion=1&deviceId=spencer&appVersion=1&deviceDNT=0&deviceModel=web&sid=5c994790-62bc-11ef-843f-be5cd951c95a"
+    }
+  ]
+}

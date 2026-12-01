@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fight_tv_td",
+    "type": "tv",
+    "name": "Fight TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

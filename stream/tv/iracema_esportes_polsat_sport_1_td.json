@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Polsat Sport 1 (M3U)",
+      "url": "https://tvpi.travny.workers.dev/tvphistoria.m3u"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Polsat Sport 1 (RTMP)",
+      "url": "https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Polsat Sport 1 (M3U8)",
+      "url": "http://4.team.ga:80/ch932/mono.m3u8?token=ajonas.dBuBTtgm2TiHPzOguiYYW4xhEF1CwgGKWMpZCblIwmhAM6h6-3ixJg5_3vSCBKyd"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Match! Strana (M3U)",
+      "url": "http://185.23.80.23:8080/2x2/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Match! Strana (HLS)",
+      "url": "https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8"
+    }
+  ]
+}

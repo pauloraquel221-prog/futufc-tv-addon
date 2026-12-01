@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ITV (M3U)",
+      "url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ITV (RTMP)",
+      "url": "http://de1se01.v2beat.live/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ITV (HLS)",
+      "url": "http://hls.nntv.cn/nnlive/NNTV_METRO_A.m3u8"
+    }
+  ]
+}

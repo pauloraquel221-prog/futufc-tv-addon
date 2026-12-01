@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (M3U8)",
+      "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (M3U)",
+      "url": "http://23.111.184.195:8140/radio.mp3.m3u?n=525fe15b31f160553eac"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (HLS)",
+      "url": "http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d128000.norewind.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports+ (M3U8)",
+      "url": "http://198.204.228.26/live/qhws.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports+ (HLS)",
+      "url": "https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8"
+    }
+  ]
+}

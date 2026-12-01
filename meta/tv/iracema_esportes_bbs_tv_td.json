@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_bbs_tv_td",
+    "type": "tv",
+    "name": "BBS TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

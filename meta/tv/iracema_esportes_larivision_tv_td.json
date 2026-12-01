@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_larivision_tv_td",
+    "type": "tv",
+    "name": "Larivision TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

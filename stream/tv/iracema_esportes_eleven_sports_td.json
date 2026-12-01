@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Eleven Sports (M3U8)",
+      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Eleven Sports (M3U)",
+      "url": "https://gist.githubusercontent.com/xykt-fix/e01ce187bbad74d0a0c5a86e0fc1b885/raw/eb00491161b819c2321733e929a27aeb2972b416/cbeeb-stream.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Eleven Sports (HLS)",
+      "url": "https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8"
+    }
+  ]
+}

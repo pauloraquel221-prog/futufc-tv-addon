@@ -1,0 +1,39 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "UFC",
+      "url": "https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "UFC (1080p)",
+      "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "UFC (720p)",
+      "url": "https://jmp2.uk/plu-66ed3eb27358ce000830df49.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "UFC (M3U8)",
+      "url": "https://d9ssxzmclhfo4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t7en7ol3kq3sp/f881b29a-280a-4416-be20-40db0fcc0f07/3.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "UFC (M3U)",
+      "url": "https://github.com/iprtl/m3u/raw/live/Freetv.m3u"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "UFC (RTMP)",
+      "url": "http://rt-news.secure.footprint.net:80/1103_2500Kb.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "UFC (HLS)",
+      "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8"
+    }
+  ]
+}

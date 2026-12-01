@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_tv_metropole_td",
+    "type": "tv",
+    "name": "TV Metropole",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

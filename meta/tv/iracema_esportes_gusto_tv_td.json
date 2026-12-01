@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_gusto_tv_td",
+    "type": "tv",
+    "name": "Gusto TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

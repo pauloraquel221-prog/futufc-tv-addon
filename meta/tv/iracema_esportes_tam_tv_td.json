@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_tam_tv_td",
+    "type": "tv",
+    "name": "TAM TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

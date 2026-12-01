@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Eleven Sports 3 (M3U8)",
+      "url": "http://92.114.85.87:8018/play/a00h/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Eleven Sports 3 (RTMP)",
+      "url": "https://stream.elseis.do/canal6/live_1080.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Eleven Sports 3 (HLS)",
+      "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8"
+    }
+  ]
+}

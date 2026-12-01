@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "SportsMax 2 (M3U8)",
+      "url": "https://sportsgrid-plex.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "SportsMax 2 (RTMP)",
+      "url": "http://183.234.143.5:85/tsfile/live/1059_1.m3u8?key=txiptv&playlive=0&authid=0"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "SportsMax 2 (HLS)",
+      "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
+    }
+  ]
+}

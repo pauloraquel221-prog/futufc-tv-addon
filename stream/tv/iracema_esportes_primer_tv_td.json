@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Primer TV (1080p)",
+      "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8"
+    }
+  ]
+}

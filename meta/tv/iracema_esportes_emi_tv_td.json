@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_emi_tv_td",
+    "type": "tv",
+    "name": "EMI TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

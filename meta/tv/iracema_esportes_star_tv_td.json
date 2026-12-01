@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_star_tv_td",
+    "type": "tv",
+    "name": "Star TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_cosmos_tv_td",
+    "type": "tv",
+    "name": "Cosmos Tv",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

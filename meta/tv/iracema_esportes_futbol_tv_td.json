@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_futbol_tv_td",
+    "type": "tv",
+    "name": "Futbol TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

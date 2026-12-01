@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_pixl_tv_td",
+    "type": "tv",
+    "name": "PixL TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

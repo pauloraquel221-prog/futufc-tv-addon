@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "UFC Fight Pass (M3U8)",
+      "url": "https://isaocorp.cloudecast.com/astraltv/index.fmp4.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "UFC Fight Pass (RTMP)",
+      "url": "http://61.221.215.25:8800/hls/9/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "UFC Fight Pass (HLS)",
+      "url": "http://38.226.49.253:8000/play/a042/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "UFC Fight Pass (M3U)",
+      "url": "http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/318bc7e5-16cc-40fe-8ec2-67fd5bace1db.m3u"
+    }
+  ]
+}

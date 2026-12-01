@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Sport 2 (M3U)",
+      "url": "https://live-aburayhan1107.telewebion.ir/ek/faratar/live/108050p/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Sport 2",
+      "url": "http://88.212.7.14/live/sport2_hun/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Sport 2 (1080p)",
+      "url": "http://stream.mcquack.net/392/index.m3u8"
+    }
+  ]
+}

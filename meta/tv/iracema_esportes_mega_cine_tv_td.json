@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mega_cine_tv_td",
+    "type": "tv",
+    "name": "Mega Cine TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

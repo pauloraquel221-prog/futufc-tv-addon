@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TNT Sports 1",
+      "url": "https://papacito.cfd/m3u/uk434344/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoidWs0MzQzNDQiLCJpYXQiOjE3OTI5NjMwNjUsImV4cCI6MTc5Mjk5MTg2NSwiaXAiOiIxMDQuMjIuMTE1LjI0In0.Iyf5IS_EgaEspM9_nP5LHjrq59Sj173PqUvfMwhMSgY"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TNT Sports 1 (M3U8)",
+      "url": "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TNT Sports 1 (M3U)",
+      "url": "https://varun-iptv.netlify.app/m3u/discoverybengali.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TNT Sports 1 (HLS)",
+      "url": "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8"
+    }
+  ]
+}

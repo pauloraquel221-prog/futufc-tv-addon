@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_qwest_tv_td",
+    "type": "tv",
+    "name": "Qwest TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

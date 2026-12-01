@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_exa_tv_td",
+    "type": "tv",
+    "name": "Exa TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

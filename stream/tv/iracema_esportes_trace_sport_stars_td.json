@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Trace Sport Stars (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/TraceSport/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Trace Sport Stars (Australia) (1080p)",
+      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+    }
+  ]
+}

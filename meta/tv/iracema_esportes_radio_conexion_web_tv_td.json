@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_radio_conexion_web_tv_td",
+    "type": "tv",
+    "name": "Radio Conexion Web TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_eclipse_tv_td",
+    "type": "tv",
+    "name": "Eclipse TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

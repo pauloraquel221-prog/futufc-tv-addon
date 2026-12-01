@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_rede_tv_mais_td",
+    "type": "tv",
+    "name": "Rede TV! Mais",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

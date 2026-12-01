@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Match! Boets (M3U8)",
+      "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Match! Boets (M3U)",
+      "url": "https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Match! Boets (HLS)",
+      "url": "https://api.alpaca.t62a.com/hls/9110/stream0.m3u8"
+    }
+  ]
+}

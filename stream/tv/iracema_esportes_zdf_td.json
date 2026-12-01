@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U8)",
+      "url": "https://derste247livede.akamaized.net/hls/live/658317/daserste_de/master_640p_1028.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U)",
+      "url": "https://kiefte.eu/iptv/arte_fr.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (HLS)",
+      "url": "https://zdf-hls-06.akamaized.net/hls/live/2016301/none/high/master.m3u8"
+    }
+  ]
+}

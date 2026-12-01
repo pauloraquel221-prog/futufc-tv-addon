@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_classique_tv_td",
+    "type": "tv",
+    "name": "Classique TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_cadena_tv_td",
+    "type": "tv",
+    "name": "Cadena TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

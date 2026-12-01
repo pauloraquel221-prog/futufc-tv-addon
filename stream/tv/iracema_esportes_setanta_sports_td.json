@@ -1,0 +1,44 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Setanta Sports (M3U8)",
+      "url": "https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Setanta Sports (M3U)",
+      "url": "https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Setanta Sports (RTMP)",
+      "url": "http://myott.tv/stream/E9LYLBWT7X/234.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Setanta Sports (HLS)",
+      "url": "https://video.rionitv.com/hls/live/rioni.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Setanta Sports+ (M3U8)",
+      "url": "http://85.117.61.84/setanta2/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Setanta Sports+ (M3U)",
+      "url": "https://stream.sstv.ge/live/sstv/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Setanta Sports+ (RTMP)",
+      "url": "https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Setanta Sports+ (HLS)",
+      "url": "http://hz1.teleport.cc:80/HLS/SD.m3u8"
+    }
+  ]
+}

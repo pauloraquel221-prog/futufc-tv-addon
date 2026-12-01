@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_oplot_tv_td",
+    "type": "tv",
+    "name": "Oplot TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_nat_tv_td",
+    "type": "tv",
+    "name": "NAT TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

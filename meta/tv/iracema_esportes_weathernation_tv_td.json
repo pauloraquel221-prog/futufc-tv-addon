@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_weathernation_tv_td",
+    "type": "tv",
+    "name": "WeatherNation TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

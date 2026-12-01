@@ -1,0 +1,34 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Tigo Sports (M3U8)",
+      "url": "https://viewhn.com/canal30/live/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Tigo Sports (M3U)",
+      "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Tigo Sports (RTMP)",
+      "url": "https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Tigo Sports (HLS)",
+      "url": "https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Tigo Sports (1080p)",
+      "url": "http://168.196.127.137:6001/play/a0ay/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Tigo Sports",
+      "url": "http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_demais_tv_td",
+    "type": "tv",
+    "name": "Demais TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

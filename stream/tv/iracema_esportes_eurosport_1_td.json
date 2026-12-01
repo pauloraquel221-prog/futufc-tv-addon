@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Eurosport 1",
+      "url": "http://45.134.141.161:2200/ARG/Eurosport_1_HD/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Eurosport 1 (M3U8)",
+      "url": "http://vod.splay.uz/live_splay/original/Eurosport2HD/tracks-v1a1/mono.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Eurosport 1 (M3U)",
+      "url": "http://myott.top/stream/DT6QU63K5VX/176.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Eurosport 1 (RTMP)",
+      "url": "http://185.57.68.33:8091/232/tracks-v1a1/index.m3u8?cur=tva.org.ua&key=3i277"
+    }
+  ]
+}

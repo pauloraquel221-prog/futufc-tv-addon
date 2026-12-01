@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN",
+      "url": "http://181.78.12.119:16123/play/ch16/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN (1080p)",
+      "url": "http://181.78.197.59:8000/play/a07z/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN (M3U8)",
+      "url": "http://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/217/stream.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN (432p)",
+      "url": "http://tvsen7.aynascope.net/espn/index.m3u8"
+    }
+  ]
+}

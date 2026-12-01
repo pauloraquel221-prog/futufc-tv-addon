@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_zoomer_tv_td",
+    "type": "tv",
+    "name": "Zoomer TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

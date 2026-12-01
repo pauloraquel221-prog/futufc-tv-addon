@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_primitivos_tv_td",
+    "type": "tv",
+    "name": "Primitivos TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

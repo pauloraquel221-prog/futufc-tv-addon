@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TV Liptov (1080p)",
+      "url": "http://95.105.255.137:1935/tvturiec/tvliptov.stream/playlist.m3u8"
+    }
+  ]
+}

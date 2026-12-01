@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Arena Sport (M3U8)",
+      "url": "https://s7.iptv-24.net/1422/tracks-v1a1/mono.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Arena Sport (M3U)",
+      "url": "http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Arena Sport (HLS)",
+      "url": "https://rgelive.akamaized.net/hls/live/2043151/radiolive/playlist.m3u8"
+    }
+  ]
+}

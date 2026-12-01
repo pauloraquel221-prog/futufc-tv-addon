@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "iracema_esportes_radio_bruno_tv_td",
+    "type": "tv",
+    "name": "Radio Bruno TV",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}
