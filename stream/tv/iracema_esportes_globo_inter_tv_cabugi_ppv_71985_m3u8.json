@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Combate & PPV [FHD]",
+      "title": "Globo Inter TV Cabugi FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71985.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [HD]",
+      "title": "Globo Inter TV Cabugi HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71986.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [SD]",
+      "title": "Globo Inter TV Cabugi SD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/131186.m3u8"
+    }
+  ]
+}

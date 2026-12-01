@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Arena Sport [LIVE]",
+      "title": "UFC FIGHT PASS",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/253998.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Arena Sport [FHD]",
+      "title": "UFC FIGHT PASS FHD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/256226.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Arena Sport [HD]",
+      "title": "UFC FIGHT PASS HD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/355201.m3u8"
+    }
+  ]
+}

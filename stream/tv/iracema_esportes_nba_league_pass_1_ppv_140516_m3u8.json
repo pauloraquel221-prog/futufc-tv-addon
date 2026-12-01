@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Combate & PPV [FHD]",
+      "title": "NBA League Pass 1 FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/140516.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [HD]",
+      "title": "NBA League Pass 1 HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/140517.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [SD]",
+      "title": "NBA League Pass 1 SD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/140518.m3u8"
+    }
+  ]
+}

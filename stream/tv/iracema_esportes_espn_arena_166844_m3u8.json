@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Arena Sport [H265]",
+      "title": "ESPN H265",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/166844.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Arena Sport [HD]",
+      "title": "ESPN HD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/71334.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Arena Sport [SD]",
+      "title": "ESPN SD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/71194.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Arena Sport [FHD]",
+      "title": "ESPN FHD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/423880.m3u8"
+    }
+  ]
+}

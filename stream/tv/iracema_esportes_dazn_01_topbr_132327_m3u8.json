@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Top BR [FHD]",
+      "title": "DAZN 01 [FHD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132327.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Top BR [HD]",
+      "title": "DAZN 01 [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132326.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Top BR [SD]",
+      "title": "DAZN 01 [SD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132325.m3u8"
+    }
+  ]
+}

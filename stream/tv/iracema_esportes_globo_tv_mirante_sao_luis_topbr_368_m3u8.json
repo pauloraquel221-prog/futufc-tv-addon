@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Top BR [FHD]",
+      "title": "GLOBO TV MIRANTE SAO LUIS [FHD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/368.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Top BR [HD]",
+      "title": "GLOBO TV MIRANTE SAO LUIS [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/403.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Top BR [SD]",
+      "title": "GLOBO TV MIRANTE SAO LUIS [SD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/440.m3u8"
+    }
+  ]
+}

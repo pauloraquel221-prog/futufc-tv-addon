@@ -19,6 +19,26 @@
       "type": "tv",
       "id": "iracema_esportes_tv",
       "name": "FUTUFC Canais"
+    },
+    {
+      "type": "tv",
+      "id": "iracema_esportes_tv_top_br",
+      "name": "FUTUFC TV Top BR"
+    },
+    {
+      "type": "tv",
+      "id": "iracema_esportes_tv_arena_sport",
+      "name": "FUTUFC TV Arena Sport"
+    },
+    {
+      "type": "tv",
+      "id": "iracema_esportes_tv_combate_ppv",
+      "name": "FUTUFC TV Combate & PPV"
+    },
+    {
+      "type": "tv",
+      "id": "iracema_esportes_tv_ultra_4k",
+      "name": "FUTUFC TV Ultra 4K"
     }
   ]
 }

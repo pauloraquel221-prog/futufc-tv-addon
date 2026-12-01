@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Combate & PPV [4K]",
+      "title": "TNT Series 4K",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72382.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [FHD]",
+      "title": "TNT Series FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72380.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [FHD]",
+      "title": "TNT Series FHD [H265]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72381.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [HD]",
+      "title": "TNT Series HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72383.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [SD]",
+      "title": "TNT Series SD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72384.m3u8"
+    }
+  ]
+}

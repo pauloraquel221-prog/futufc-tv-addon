@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Combate & PPV [FHD]",
+      "title": "Globo Rede Bahia TV Santa Cruz FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/306782.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [HD]",
+      "title": "Globo Rede Bahia TV Santa Cruz HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/306783.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [SD]",
+      "title": "Globo Rede Bahia TV Santa Cruz SD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/306784.m3u8"
+    }
+  ]
+}

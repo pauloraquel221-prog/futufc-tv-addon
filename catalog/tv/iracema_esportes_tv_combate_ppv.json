@@ -1,0 +1,1404 @@
+{
+  "metas": [
+    {
+      "id": "iracema_esportes_band_sports_ppv_103525_m3u8",
+      "type": "tv",
+      "name": "Band Sports",
+      "poster": "http://vaiagora.vip/static/logos/canais/bandsports.png",
+      "background": "http://vaiagora.vip/static/logos/canais/bandsports.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/bandsports.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_bjj_stars_ppv_159276_m3u8",
+      "type": "tv",
+      "name": "BJJ STARS",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_brasileirao_serie_c_1_ppv_157407_m3u8",
+      "type": "tv",
+      "name": "Brasileirao Serie C 1",
+      "poster": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "background": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "logo": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_brasileirao_serie_c_2_ppv_157410_m3u8",
+      "type": "tv",
+      "name": "Brasileirao Serie C 2",
+      "poster": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "background": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "logo": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_brasileirao_serie_c_3_ppv_157413_m3u8",
+      "type": "tv",
+      "name": "Brasileirao Serie C 3",
+      "poster": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "background": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "logo": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_combate_ppv_71844_m3u8",
+      "type": "tv",
+      "name": "Combate",
+      "poster": "http://vaiagora.vip/static/logos/canais/combate.png",
+      "background": "http://vaiagora.vip/static/logos/canais/combate.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/combate.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "UFC / Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_copa_do_brasil_1_ppv_150498_m3u8",
+      "type": "tv",
+      "name": "Copa do Brasil 1",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_copa_do_brasil_2_ppv_150501_m3u8",
+      "type": "tv",
+      "name": "Copa do Brasil 2",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_dazn_1_ppv_184550_m3u8",
+      "type": "tv",
+      "name": "DAZN 1",
+      "poster": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "background": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_dazn_2_ppv_184553_m3u8",
+      "type": "tv",
+      "name": "DAZN 2",
+      "poster": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "background": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_espn_2_ppv_71921_m3u8",
+      "type": "tv",
+      "name": "ESPN 2",
+      "poster": "http://vaiagora.vip/static/logos/canais/espn2.png",
+      "background": "http://vaiagora.vip/static/logos/canais/espn2.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/espn2.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_espn_3_ppv_103504_m3u8",
+      "type": "tv",
+      "name": "ESPN 3",
+      "poster": "http://vaiagora.vip/static/logos/canais/espn.png",
+      "background": "http://vaiagora.vip/static/logos/canais/espn.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/espn.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_espn_4_ppv_71959_m3u8",
+      "type": "tv",
+      "name": "ESPN 4",
+      "poster": "http://vaiagora.vip/static/logos/canais/foxsports1.png",
+      "background": "http://vaiagora.vip/static/logos/canais/foxsports1.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/foxsports1.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_espn_ppv_90640_m3u8",
+      "type": "tv",
+      "name": "ESPN",
+      "poster": "http://vaiagora.vip/static/logos/canais/espnbrasil.png",
+      "background": "http://vaiagora.vip/static/logos/canais/espnbrasil.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/espnbrasil.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_espn_6_ppv_103505_m3u8",
+      "type": "tv",
+      "name": "ESPN 6",
+      "poster": "http://vaiagora.vip/static/logos/canais/espnextra.png",
+      "background": "http://vaiagora.vip/static/logos/canais/espnextra.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/espnextra.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_caze_tv_ppv_76671_m3u8",
+      "type": "tv",
+      "name": "Caze TV",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_eurochannel_ppv_104910_m3u8",
+      "type": "tv",
+      "name": "Eurochannel",
+      "poster": "http://gstaticontent.com/images/e319732e23a51cafb209d07c7a26c615.jpg",
+      "background": "http://gstaticontent.com/images/e319732e23a51cafb209d07c7a26c615.jpg",
+      "logo": "http://gstaticontent.com/images/e319732e23a51cafb209d07c7a26c615.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_formula_1_tv_ppv_71947_m3u8",
+      "type": "tv",
+      "name": "Formula 1 TV",
+      "poster": "https://imgur.com/a/jyyyawL",
+      "background": "https://imgur.com/a/jyyyawL",
+      "logo": "https://imgur.com/a/jyyyawL",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_espn_5_ppv_71954_m3u8",
+      "type": "tv",
+      "name": "ESPN 5",
+      "poster": "http://vaiagora.vip/static/logos/canais/foxsports2.png",
+      "background": "http://vaiagora.vip/static/logos/canais/foxsports2.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/foxsports2.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_copa_do_brasil_3_ppv_142040_m3u8",
+      "type": "tv",
+      "name": "Copa do Brasil 3",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_futura_ppv_103499_m3u8",
+      "type": "tv",
+      "name": "Futura",
+      "poster": "http://vaiagora.vip/static/logos/canais/futura.png",
+      "background": "http://vaiagora.vip/static/logos/canais/futura.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/futura.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_inter_tv_cabugi_ppv_71985_m3u8",
+      "type": "tv",
+      "name": "Globo Inter TV Cabugi",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_nordeste_ppv_72001_m3u8",
+      "type": "tv",
+      "name": "Globo Nordeste",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_rede_bahia_ppv_131213_m3u8",
+      "type": "tv",
+      "name": "Globo Rede Bahia",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_anhanguera_ppv_131124_m3u8",
+      "type": "tv",
+      "name": "Globo TV Anhanguera",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_asa_branca_ppv_102554_m3u8",
+      "type": "tv",
+      "name": "Globo TV Asa Branca",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_cabo_branco_ppv_131146_m3u8",
+      "type": "tv",
+      "name": "Globo TV Cabo Branco",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_clube_teresina_ppv_131105_m3u8",
+      "type": "tv",
+      "name": "Globo TV Clube Teresina",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_gazeta_alagoas_ppv_131158_m3u8",
+      "type": "tv",
+      "name": "Globo TV Gazeta Alagoas",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_mirante_cocais_ppv_133050_m3u8",
+      "type": "tv",
+      "name": "Globo TV Mirante Cocais",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_mirante_sao_luis_ppv_131103_m3u8",
+      "type": "tv",
+      "name": "Globo TV Mirante Sao Luis",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_sergipe_ppv_131156_m3u8",
+      "type": "tv",
+      "name": "Globo TV Sergipe",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_subae_ppv_133068_m3u8",
+      "type": "tv",
+      "name": "Globo TV Subae",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_sudoeste_ppv_72092_m3u8",
+      "type": "tv",
+      "name": "Globo TV Sudoeste",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_verdes_mares_ppv_131161_m3u8",
+      "type": "tv",
+      "name": "Globo TV Verdes Mares",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_liga_futsal_1_ppv_73006_m3u8",
+      "type": "tv",
+      "name": "Liga Futsal 1",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_liga_futsal_2_ppv_155742_m3u8",
+      "type": "tv",
+      "name": "Liga Futsal 2",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_liga_futsal_3_ppv_156663_m3u8",
+      "type": "tv",
+      "name": "Liga Futsal 3",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_liga_futsal_4_ppv_156666_m3u8",
+      "type": "tv",
+      "name": "Liga Futsal 4",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_music_box_brazil_ppv_103487_m3u8",
+      "type": "tv",
+      "name": "Music Box Brazil",
+      "poster": "http://vaiagora.vip/static/logos/canais/musicboxbrazil.png",
+      "background": "http://vaiagora.vip/static/logos/canais/musicboxbrazil.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/musicboxbrazil.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "UFC / Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_1_ppv_140516_m3u8",
+      "type": "tv",
+      "name": "NBA League Pass 1",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_2_ppv_140519_m3u8",
+      "type": "tv",
+      "name": "NBA League Pass 2",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_3_ppv_140522_m3u8",
+      "type": "tv",
+      "name": "NBA League Pass 3",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_4_ppv_140525_m3u8",
+      "type": "tv",
+      "name": "NBA League Pass 4",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_5_ppv_141487_m3u8",
+      "type": "tv",
+      "name": "NBA League Pass 5",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_6_ppv_141490_m3u8",
+      "type": "tv",
+      "name": "NBA League Pass 6",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_sportynet_1_ppv_184572_m3u8",
+      "type": "tv",
+      "name": "SportyNet 1",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_sportynet_2_ppv_184577_m3u8",
+      "type": "tv",
+      "name": "SportyNet 2",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_sportynet_3_ppv_184582_m3u8",
+      "type": "tv",
+      "name": "SportyNet 3",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_sportynet_4_ppv_184584_m3u8",
+      "type": "tv",
+      "name": "SportyNet 4",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_sportynet_ppv_184587_m3u8",
+      "type": "tv",
+      "name": "SportyNet",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_onefootball_1_ppv_185800_m3u8",
+      "type": "tv",
+      "name": "OneFootball 1",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_paramount_1_ppv_103524_m3u8",
+      "type": "tv",
+      "name": "Paramount + 1",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_paramount_2_ppv_103523_m3u8",
+      "type": "tv",
+      "name": "Paramount + 2",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_paramount_3_ppv_103522_m3u8",
+      "type": "tv",
+      "name": "Paramount + 3",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_paramount_4_ppv_103521_m3u8",
+      "type": "tv",
+      "name": "Paramount + 4",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_paramount_channel_ppv_90634_m3u8",
+      "type": "tv",
+      "name": "Paramount Channel",
+      "poster": "http://vaiagora.vip/static/logos/canais/paramount.png",
+      "background": "http://vaiagora.vip/static/logos/canais/paramount.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/paramount.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_premiere_2_ppv_103482_m3u8",
+      "type": "tv",
+      "name": "Premiere 2",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_premiere_3_ppv_103481_m3u8",
+      "type": "tv",
+      "name": "Premiere 3",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_premiere_4_ppv_103480_m3u8",
+      "type": "tv",
+      "name": "Premiere 4",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_premiere_5_ppv_103479_m3u8",
+      "type": "tv",
+      "name": "Premiere 5",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_premiere_6_ppv_103478_m3u8",
+      "type": "tv",
+      "name": "Premiere 6",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_premiere_7_ppv_103477_m3u8",
+      "type": "tv",
+      "name": "Premiere 7",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_premiere_8_ppv_180162_m3u8",
+      "type": "tv",
+      "name": "Premiere 8",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_premiere_clubes_ppv_72264_m3u8",
+      "type": "tv",
+      "name": "Premiere Clubes",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_prime_box_brazil_ppv_103476_m3u8",
+      "type": "tv",
+      "name": "Prime Box Brazil",
+      "poster": "http://vaiagora.vip/static/logos/canais/primeboxbrazil.png",
+      "background": "http://vaiagora.vip/static/logos/canais/primeboxbrazil.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/primeboxbrazil.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "UFC / Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_sportv_2_ppv_103472_m3u8",
+      "type": "tv",
+      "name": "SporTV 2",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_sportv_3_ppv_72325_m3u8",
+      "type": "tv",
+      "name": "SporTV 3",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_sportv_ppv_131188_m3u8",
+      "type": "tv",
+      "name": "SporTV",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_sportv3_ppv_103471_m3u8",
+      "type": "tv",
+      "name": "SporTV3",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_tnt_novelas_ppv_103466_m3u8",
+      "type": "tv",
+      "name": "TNT Novelas",
+      "poster": "http://vaiagora.vip/static/logos/canais/tbs.png",
+      "background": "http://vaiagora.vip/static/logos/canais/tbs.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/tbs.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_tnt_ppv_72377_m3u8",
+      "type": "tv",
+      "name": "TNT",
+      "poster": "http://vaiagora.vip/static/logos/canais/tnt.png",
+      "background": "http://vaiagora.vip/static/logos/canais/tnt.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/tnt.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_tnt_ppv_72375_m3u8",
+      "type": "tv",
+      "name": "TNT",
+      "poster": "http://vaiagora.vip/static/logos/canais/tnt.png",
+      "background": "http://vaiagora.vip/static/logos/canais/tnt.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/tnt.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_tnt_ppv_90674_m3u8",
+      "type": "tv",
+      "name": "TNT",
+      "poster": "http://vaiagora.vip/static/logos/canais/tnt.png",
+      "background": "http://vaiagora.vip/static/logos/canais/tnt.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/tnt.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_tnt_series_ppv_72382_m3u8",
+      "type": "tv",
+      "name": "TNT Series",
+      "poster": "http://vaiagora.vip/static/logos/canais/tntseries.png",
+      "background": "http://vaiagora.vip/static/logos/canais/tntseries.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/tntseries.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_tnt_series_ppv_90671_m3u8",
+      "type": "tv",
+      "name": "TNT Series",
+      "poster": "http://vaiagora.vip/static/logos/canais/tntseries.png",
+      "background": "http://vaiagora.vip/static/logos/canais/tntseries.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/tntseries.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_travel_box_brazil_ppv_103452_m3u8",
+      "type": "tv",
+      "name": "Travel Box Brazil",
+      "poster": "http://vaiagora.vip/static/logos/canais/travelboxbrazil.png",
+      "background": "http://vaiagora.vip/static/logos/canais/travelboxbrazil.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/travelboxbrazil.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "UFC / Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_ufc_fight_pass_ppv_184046_m3u8",
+      "type": "tv",
+      "name": "UFC Fight Pass",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "UFC / Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_bleach_arrankar_a_luta_feroz_ppv_138760_m3u8",
+      "type": "tv",
+      "name": "Bleach - Arrankar A Luta Feroz",
+      "poster": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+      "background": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+      "logo": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "UFC / Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_dragon_ball_super_trunks_do_futuro_ppv_135487_m3u8",
+      "type": "tv",
+      "name": "Dragon Ball Super - Trunks do Futuro",
+      "poster": "http://24horas.cc:80/images/626e71bf1e9d0b71d194c9359413ced6.jpg",
+      "background": "http://24horas.cc:80/images/626e71bf1e9d0b71d194c9359413ced6.jpg",
+      "logo": "http://24horas.cc:80/images/626e71bf1e9d0b71d194c9359413ced6.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_formula_1_dirigir_para_viver_ppv_152015_m3u8",
+      "type": "tv",
+      "name": "Formula 1 Dirigir Para Viver",
+      "poster": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/nS7zz9clFz4WfXCvffMEbDLFIvC.jpg",
+      "background": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/nS7zz9clFz4WfXCvffMEbDLFIvC.jpg",
+      "logo": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/nS7zz9clFz4WfXCvffMEbDLFIvC.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_steven_universo_futuro_ppv_137082_m3u8",
+      "type": "tv",
+      "name": "Steven Universo Futuro",
+      "poster": "http://24horas.cc:80/images/38ffa52836c85139efb44a7b9095e705.jpg",
+      "background": "http://24horas.cc:80/images/38ffa52836c85139efb44a7b9095e705.jpg",
+      "logo": "http://24horas.cc:80/images/38ffa52836c85139efb44a7b9095e705.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_furacao_live_ppv_192079_m3u8",
+      "type": "tv",
+      "name": "Furacao Live",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_copa_do_brasil_4_ppv_193253_m3u8",
+      "type": "tv",
+      "name": "Copa do Brasil 4",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_canal_goat_ppv_218845_m3u8",
+      "type": "tv",
+      "name": "Canal Goat",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_ufc_24h_ppv_223831_m3u8",
+      "type": "tv",
+      "name": "UFC 24H",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "UFC / Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_canal_goat_2_ppv_242172_m3u8",
+      "type": "tv",
+      "name": "Canal Goat 2",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_fcf_tv_1_ppv_247977_m3u8",
+      "type": "tv",
+      "name": "FCF TV 1",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_fcf_tv_2_ppv_247979_m3u8",
+      "type": "tv",
+      "name": "FCF TV 2",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_street_fighter_ii_victory_ppv_254759_m3u8",
+      "type": "tv",
+      "name": "Street Fighter II Victory",
+      "poster": "http://24horas.cc:80/images/611af159afd78bdca20d965c8ca9400b.jpg",
+      "background": "http://24horas.cc:80/images/611af159afd78bdca20d965c8ca9400b.jpg",
+      "logo": "http://24horas.cc:80/images/611af159afd78bdca20d965c8ca9400b.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "UFC / Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_dra_emma_uma_questao_de_pele_ppv_254760_m3u8",
+      "type": "tv",
+      "name": "Dra. Emma Uma Questao de Pele",
+      "poster": "http://24horas.cc:80/images/6437af1eaba38bf3b18f63b3695eaebc.jpg",
+      "background": "http://24horas.cc:80/images/6437af1eaba38bf3b18f63b3695eaebc.jpg",
+      "logo": "http://24horas.cc:80/images/6437af1eaba38bf3b18f63b3695eaebc.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "UFC / Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_sportv_4_ppv_276089_m3u8",
+      "type": "tv",
+      "name": "SporTV 4",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_mr_olympia_tv_ppv_289535_m3u8",
+      "type": "tv",
+      "name": "Mr. Olympia TV",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_rede_bahia_tv_oeste_ppv_306610_m3u8",
+      "type": "tv",
+      "name": "Globo Rede Bahia TV Oeste",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_grande_rio_ppv_306767_m3u8",
+      "type": "tv",
+      "name": "Globo TV Grande Rio",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_mirante_imperatriz_ppv_306776_m3u8",
+      "type": "tv",
+      "name": "Globo TV Mirante Imperatriz",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_paraiba_ppv_306779_m3u8",
+      "type": "tv",
+      "name": "Globo TV Paraiba",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_rede_bahia_tv_santa_cruz_ppv_306782_m3u8",
+      "type": "tv",
+      "name": "Globo Rede Bahia TV Santa Cruz",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_sao_francisco_ppv_306785_m3u8",
+      "type": "tv",
+      "name": "Globo TV Sao Francisco",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_futebol_de_rua_ppv_306847_m3u8",
+      "type": "tv",
+      "name": "Futebol de Rua",
+      "poster": "http://24horas.cc:80/images/9ddd1c9d9c63b8fda8b5abc8b979832b.jpg",
+      "background": "http://24horas.cc:80/images/9ddd1c9d9c63b8fda8b5abc8b979832b.jpg",
+      "logo": "http://24horas.cc:80/images/9ddd1c9d9c63b8fda8b5abc8b979832b.jpg",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_brasileirao_serie_a_ppv_317063_m3u8",
+      "type": "tv",
+      "name": "Brasileirao Serie A",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_lecce_x_atalanta_ppv_317686_m3u8",
+      "type": "tv",
+      "name": "Lecce x Atalanta",
+      "poster": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "background": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_besiktas_x_galatasaray_ppv_317687_m3u8",
+      "type": "tv",
+      "name": "Besiktas x Galatasaray",
+      "poster": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "background": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_cagliari_x_milan_ppv_317688_m3u8",
+      "type": "tv",
+      "name": "Cagliari x Milan",
+      "poster": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "background": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_benfica_x_famalicao_ppv_317689_m3u8",
+      "type": "tv",
+      "name": "Benfica x Famalicão",
+      "poster": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "background": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_informacoes_em_breve_ppv_317690_m3u8",
+      "type": "tv",
+      "name": "Informações em Breve",
+      "poster": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "background": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/jogos.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_x_sports_ppv_340449_m3u8",
+      "type": "tv",
+      "name": "X Sports",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_recordtv_paulista_ppv_350063_m3u8",
+      "type": "tv",
+      "name": "RecordTV Paulista",
+      "poster": "http://vaiagora.vip/static/logos/canais/record.png",
+      "background": "http://vaiagora.vip/static/logos/canais/record.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/record.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_tv_verdes_mares_cariri_ppv_350075_m3u8",
+      "type": "tv",
+      "name": "Globo TV Verdes Mares Cariri",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_inter_tv_costa_branca_ppv_350087_m3u8",
+      "type": "tv",
+      "name": "Globo Inter TV Costa Branca",
+      "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_conan_o_menino_do_futuro_ppv_371452_m3u8",
+      "type": "tv",
+      "name": "Conan: O Menino do Futuro",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_caze_tv_2_ppv_384463_m3u8",
+      "type": "tv",
+      "name": "Caze TV 2",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_barretos_2026_ppv_393722_m3u8",
+      "type": "tv",
+      "name": "Barretos 2026",
+      "posterShape": "square",
+      "description": "FUTUFC TV Combate & PPV ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    }
+  ]
+}

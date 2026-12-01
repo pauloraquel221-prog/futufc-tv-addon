@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Top BR [LIVE]",
+      "title": "FORMULA 1 TV",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/319468.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Top BR [FHD]",
+      "title": "Fórmula 1 TV [FHD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/116348.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Top BR [HD]",
+      "title": "Fórmula 1 TV [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/116346.m3u8"
+    }
+  ]
+}

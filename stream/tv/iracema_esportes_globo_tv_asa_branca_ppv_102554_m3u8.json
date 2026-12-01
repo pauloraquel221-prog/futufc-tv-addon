@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Combate & PPV [FHD]",
+      "title": "Globo TV Asa Branca FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/102554.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [HD]",
+      "title": "Globo TV Asa Branca HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/102555.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [SD]",
+      "title": "Globo TV Asa Branca SD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/131180.m3u8"
+    }
+  ]
+}

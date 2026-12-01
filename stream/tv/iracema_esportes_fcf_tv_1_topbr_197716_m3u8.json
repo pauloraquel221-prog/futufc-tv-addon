@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Top BR [FHD]",
+      "title": "FCF TV 1 [FHD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/197716.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Top BR [HD]",
+      "title": "FCF TV 1 [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/197713.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Top BR [SD]",
+      "title": "FCF TV 1 [SD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/197712.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Arena Sport [FHD]",
+      "title": "SPORTV 3 FHD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/71122.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Arena Sport [H265]",
+      "title": "SPORTV 3 H265",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/88459.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Arena Sport [HD]",
+      "title": "SPORTV 3 HD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/164284.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Arena Sport [SD]",
+      "title": "SPORTV 3 SD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/71265.m3u8"
+    }
+  ]
+}

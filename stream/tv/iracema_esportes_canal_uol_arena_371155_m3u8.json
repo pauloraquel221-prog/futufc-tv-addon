@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Arena Sport [FHD]",
+      "title": "CANAL UOL FHD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/371155.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Arena Sport [HD]",
+      "title": "CANAL UOL HD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/371156.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Arena Sport [SD]",
+      "title": "CANAL UOL SD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/371157.m3u8"
+    }
+  ]
+}
