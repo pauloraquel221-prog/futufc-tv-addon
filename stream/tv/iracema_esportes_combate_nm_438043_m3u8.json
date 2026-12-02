@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC Canais [SD]",
+      "title": "COMBATE SD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/438043.m3u8"
+    },
+    {
+      "name": "FUTUFC Canais [HD]",
+      "title": "COMBATE HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/438041.m3u8"
+    },
+    {
+      "name": "FUTUFC Canais [FHD]",
+      "title": "COMBATE FHD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/438039.m3u8"
+    },
+    {
+      "name": "FUTUFC Canais [UHD]",
+      "title": "COMBATE UHD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/809181.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC Canais [SD]",
+      "title": "GLOBO PB - PARAIBA SD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235528.m3u8"
+    },
+    {
+      "name": "FUTUFC Canais [HD]",
+      "title": "GLOBO PB - PARAIBA HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235529.m3u8"
+    },
+    {
+      "name": "FUTUFC Canais [FHD]",
+      "title": "GLOBO PB - PARAIBA FHD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235530.m3u8"
+    }
+  ]
+}

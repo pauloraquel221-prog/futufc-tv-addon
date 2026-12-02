@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC Canais [HD]",
+      "title": "MAX 9 HD¹",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1740929.m3u8"
+    },
+    {
+      "name": "FUTUFC Canais [HD]",
+      "title": "MAX 9 HD³",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1773407.m3u8"
+    },
+    {
+      "name": "FUTUFC Canais [HD]",
+      "title": "MAX 9 HD⁴",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1773425.m3u8"
+    }
+  ]
+}

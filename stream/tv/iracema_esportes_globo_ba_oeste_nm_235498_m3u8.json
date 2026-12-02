@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC Canais [SD]",
+      "title": "GLOBO BA - OESTE SD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235498.m3u8"
+    },
+    {
+      "name": "FUTUFC Canais [HD]",
+      "title": "GLOBO BA - OESTE HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235499.m3u8"
+    },
+    {
+      "name": "FUTUFC Canais [FHD]",
+      "title": "GLOBO BA - OESTE FHD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235500.m3u8"
+    }
+  ]
+}

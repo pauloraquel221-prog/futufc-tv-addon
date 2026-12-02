@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC Canais [SD]",
+      "title": "GLOBO BA - SANTA CRUZ SD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235501.m3u8"
+    },
+    {
+      "name": "FUTUFC Canais [HD]",
+      "title": "GLOBO BA - SANTA CRUZ HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235502.m3u8"
+    },
+    {
+      "name": "FUTUFC Canais [FHD]",
+      "title": "GLOBO BA - SANTA CRUZ FHD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235503.m3u8"
+    }
+  ]
+}

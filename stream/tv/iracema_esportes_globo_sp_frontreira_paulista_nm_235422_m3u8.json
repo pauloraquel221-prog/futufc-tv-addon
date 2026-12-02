@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC Canais [HD]",
+      "title": "GLOBO SP - FRONTREIRA PAULISTA HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235422.m3u8"
+    },
+    {
+      "name": "FUTUFC Canais [FHD]",
+      "title": "GLOBO SP - FRONTREIRA PAULISTA FHD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235423.m3u8"
+    }
+  ]
+}
