@@ -1,0 +1,74 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U8)",
+      "url": "https://derste247livede.akamaized.net/hls/live/658317/daserste_de/master_640p_1028.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U8)",
+      "url": "https://sportschau-event.ard-mcdn.de/sportschau/event13-ma/hls/de/master1080p5000.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U8)",
+      "url": "https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U8)",
+      "url": "https://s6.hopslan.com/tele5X/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U8)",
+      "url": "https://s6.hopslan.com/tlcX/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U8)",
+      "url": "https://s6.hopslan.com/voxz/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U8)",
+      "url": "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U8)",
+      "url": "https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U8)",
+      "url": "https://s6.hopslan.com/zdfX1/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U)",
+      "url": "https://kiefte.eu/iptv/arte_fr.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U)",
+      "url": "https://kiefte.eu/iptv/arte_de.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U)",
+      "url": "https://kiefte.eu/iptv/tv5monde_info.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (M3U)",
+      "url": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv.m3u"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ZDF (HLS)",
+      "url": "https://zdf-hls-06.akamaized.net/hls/live/2016301/none/high/master.m3u8"
+    }
+  ]
+}

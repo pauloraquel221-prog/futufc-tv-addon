@@ -1,0 +1,49 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "GolTV (M3U8)",
+      "url": "https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "GolTV (M3U8)",
+      "url": "https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "GolTV (M3U8)",
+      "url": "https://cdn4.skygo.mn/live/disk1/Khugjim/HLSv3-FTA/Khugjim.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "GolTV (M3U8)",
+      "url": "http://23.237.104.106:8080/USA_GOLTV/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "GolTV (M3U8)",
+      "url": "https://ztnr.rtve.es/ztnr/3987218.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "GolTV (M3U8)",
+      "url": "https://ztnr.rtve.es/ztnr/5468585.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "GolTV (M3U)",
+      "url": "https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "GolTV (M3U)",
+      "url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "GolTV (RTMP)",
+      "url": "http://play1-qk.nmtv.cn/live/1769652109096027.m3u8"
+    }
+  ]
+}

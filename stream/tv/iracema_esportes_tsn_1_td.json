@@ -1,0 +1,49 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TSN 1 (M3U8)",
+      "url": "https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TSN 1 (M3U8)",
+      "url": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhjOjE3OTU2ODE4MDU1MzI6Y2RubGl2ZXR2LnR2OjUyNTNlYTMyODlhODc4ZWEuMGNjNDc4ZDVmY2Y0NDcwZWFmOGVjMzEyMTg3N2ZhMTcyNzMxM2JjYTY0ODg4ZjFiYmJiZDJiNzFhNTNlMGMzNQ"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TSN 1 (M3U)",
+      "url": "https://mbsradio-hls.leanstream.co/mbsradio/CKWMFM.stream_aac/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TSN 1 (M3U)",
+      "url": "https://madrid-cope-flucast.flumotion.com/cope/madrid.mp3.m3u"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TSN 1 (M3U)",
+      "url": "https://wimbledonmedia-a.akamaihd.net/2019/radio/court1.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TSN 1 (HLS)",
+      "url": "https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TSN 1 (HLS)",
+      "url": "https://mmg-hls.streamguys1.com/AsempaFM-mp3/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TSN 1 (HLS)",
+      "url": "https://bein-xtra-xumo.amagi.tv/hls/amagi_hls_data_beinAAAAA-bein-xtra-xumoA/CDN/master.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TSN 1 (HLS)",
+      "url": "https://streams.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/anyaott5_sofast/2516e6dc-178a-4ad5-9b52-a90c8895968f_0_HLS/manifest.m3u8?channel_name=chronotv"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports (M3U8)",
+      "url": "http://181.79.87.130:8000/play/a0ca/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports (M3U)",
+      "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports (M3U)",
+      "url": "http://170.83.49.66:8083/BANDSPORTSHD/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports (RTMP)",
+      "url": "http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports (HLS)",
+      "url": "https://raw.githubusercontent.com/MachineSystems/archived_m3u8/main/america_hls.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports+ (M3U8)",
+      "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports+ (M3U8)",
+      "url": "https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw_csid=desktop_web&imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&imafw__fw_us_privacy=1YNY&attmas=not_determined&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2FjeTDC610T-OSPdiWhcl0Pg%2Fmaster.m3u8&height=1080&ip_addr=181.215.195.227&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920&app_version=0.0.0"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports+ (M3U8)",
+      "url": "https://master.tucableip.com/univalletv/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports+ (HLS)",
+      "url": "http://45.173.198.59:8080/hls/nginx3.m3u8?tla="
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports (RTMP)",
+      "url": "https://raw.githubusercontent.com/iprtl/m3u/live/Freetv.m3u"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports+ (M3U)",
+      "url": "https://streaming-live.rtp.pt/liverepeater/rtpmadeira.smil/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSPORTS",
+      "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3483"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports (1080p)",
+      "url": "http://38.187.7.252:8000/play/a03d/index.m3u8"
+    }
+  ]
+}

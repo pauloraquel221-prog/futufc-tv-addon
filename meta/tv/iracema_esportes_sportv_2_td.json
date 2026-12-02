@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_sportv_2_td",
+    "type": "tv",
+    "name": "SporTV 2",
+    "poster": "https://i.imgur.com/pBiUnb2.png",
+    "background": "https://i.imgur.com/pBiUnb2.png",
+    "logo": "https://i.imgur.com/pBiUnb2.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

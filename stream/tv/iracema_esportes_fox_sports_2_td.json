@@ -1,0 +1,34 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 2 (M3U8)",
+      "url": "http://190.61.101.11:7050/play/a0a9/index.m3u8?hls"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 2 (M3U8)",
+      "url": "http://190.61.101.11:7050/play/a08u/index.m3u8?hls"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 2 (M3U)",
+      "url": "http://45.134.141.161:2200/ARG/Net_TV/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 2 (RTMP)",
+      "url": "https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 2 (HLS)",
+      "url": "https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 2 (United States) (720p)",
+      "url": "https://tvsen7.aynascope.net/foxsports2/index.m3u8"
+    }
+  ]
+}

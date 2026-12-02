@@ -1,0 +1,84 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://live-fi.tvkaista.net/tapahtumatv-eveo/live.m3u8?src=freetv"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://vod.tv7.fi/tv7-fi/_definst_/smil:tv7-fi.smil/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://vod.tv7.fi/tv7-se/_definst_/smil:tv7-se.smil/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/56340779a738201b4ccfeac9/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=56340779a738201b4ccfeac9&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=725&terminate=false&userId="
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://jmp2.uk/plu-61781a52a3638a00078fa57e.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://jmp2.uk/plu-6728d30cdaad7f000881d979.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://jmp2.uk/plu-64eca23c9c1e390008524ae6.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://stv2.boliviaplay.com.bo/hls/stream.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://master.tucableip.com/ascontenido/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://jmp2.uk/plu-68f0f642a25ba0aab3e64e66.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://jmp2.uk/plu-61c185e36faf920007f04b6e.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U8)",
+      "url": "https://jmp2.uk/plu-645cb7857cb4b1000859c57c.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U)",
+      "url": "https://jmp2.uk/plu-65c340383a116800078c8454.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (M3U)",
+      "url": "https://jmp2.uk/plu-66290c12801af8000850c1a9.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Viaplay (HLS)",
+      "url": "https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8"
+    }
+  ]
+}

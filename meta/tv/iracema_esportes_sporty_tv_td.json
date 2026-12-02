@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_sporty_tv_td",
+    "type": "tv",
+    "name": "Sporty TV",
+    "poster": "https://i.imgur.com/Wz5bQKx.jpeg",
+    "background": "https://i.imgur.com/Wz5bQKx.jpeg",
+    "logo": "https://i.imgur.com/Wz5bQKx.jpeg",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Combate & PPV [FHD]",
+      "title": "Globo TV Sao Francisco FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/306785.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [HD]",
+      "title": "Globo TV Sao Francisco HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/306786.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [SD]",
+      "title": "Globo TV Sao Francisco SD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/306787.m3u8"
+    }
+  ]
+}

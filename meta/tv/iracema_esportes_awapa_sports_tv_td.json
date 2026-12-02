@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_awapa_sports_tv_td",
+    "type": "tv",
+    "name": "Awapa Sports TV",
+    "poster": "https://i.imgur.com/MNw5cJH.jpg",
+    "background": "https://i.imgur.com/MNw5cJH.jpg",
+    "logo": "https://i.imgur.com/MNw5cJH.jpg",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

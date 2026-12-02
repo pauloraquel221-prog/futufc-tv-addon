@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_right_now_tv_td",
+    "type": "tv",
+    "name": "Right Now TV",
+    "poster": "https://i.imgur.com/u8zXUOg.png",
+    "background": "https://i.imgur.com/u8zXUOg.png",
+    "logo": "https://i.imgur.com/u8zXUOg.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

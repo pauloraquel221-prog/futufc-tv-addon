@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_varzesh_tv_td",
+    "type": "tv",
+    "name": "Varzesh TV",
+    "poster": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png",
+    "background": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

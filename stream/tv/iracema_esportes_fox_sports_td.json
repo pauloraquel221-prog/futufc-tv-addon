@@ -1,0 +1,334 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "FOX Sports (1080p)",
+      "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (720p)",
+      "url": "https://live-manifest.production-public.tubi.io/live/6035c7fd-efff-4ec7-93dc-aa0c7a58ba47/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://45.5.117.57:8200/play/a058/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://181.114.57.246:4000/play/eGhTK4fJJR5p5M3N/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://181.114.57.246:4000/play/7mZEEEBQpQGypd9c/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (RTMP)",
+      "url": "https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (RTMP)",
+      "url": "https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (HLS)",
+      "url": "http://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (720p)",
+      "url": "https://futbol9865.ultratv13.workers.dev/deportivo111/78.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (1080p)",
+      "url": "http://138.59.227.20:8000/play/a085/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://pili-live-hdl.qhmywl.com/dsdtv/3b88f91a420e6cd59cd034ccf2a05c10.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://pili-live-hdl.qhmywl.com/dsdtv/b3d2208824d1ca27dad3068e376ab557.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://pili-live-hdl.qhmywl.com/dsdtv/b00b46e382e81efd9902a848c9b89101.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://pili-live-hdl.qhmywl.com/dsdtv/94283c6401f80334d9acd488b649830b.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://pili-live-hdl.qhmywl.com/dsdtv/1a4ff6880b679dd340e42a9b61fe2d9f.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://pili-live-hdl.qhmywl.com/dsdtv/a1d2d2be053776bb01c1aac37ac2dee4.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "https://stream1.freetv.fun/jsports-1-1.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "https://stream1.freetv.fun/jsports-2-2.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://fl2.moveonjoy.com/MLB_NETWORK/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://fl2.moveonjoy.com/FOX_Sports_1/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://170.yfvodcdn.com:19980/live/nbaTV2/hls.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://41.205.93.154/ESPN/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://38.96.178.201:80/live/ESPNHD/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "https://stream1.freetv.fun/swerve-sports-1.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "https://stream1.freetv.fun/band-sports-3.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://ejemplo-stream.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://d029dcec.kazmazpaz.ru/iptv/D6F3GPB9FFSHNY/15231/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://d029dcec.kazmazpaz.ru/iptv/D6F3GPB9FFSHNY/15232/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://d029dcec.kazmazpaz.ru/iptv/D6F3GPB9FFSHNY/7322/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://d029dcec.kazmazpaz.ru/iptv/D6F3GPB9FFSHNY/19139/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://d029dcec.kazmazpaz.ru/iptv/D6F3GPB9FFSHNY/19140/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "http://d029dcec.kazmazpaz.ru/iptv/D6F3GPB9FFSHNY/19141/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "https://cvtv.cvalley.net/hls/TBSHD/TBSHD.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "https://cvtv.cvalley.net/hls/TNTHD/TNTHD.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "https://cvtv.cvalley.net/hls/USAHD/USAHD.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "https://cvtv.cvalley.net/hls/FS1/FS1.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "https://cvtv.cvalley.net/hls/FoxNewsHD/FoxNewsHD.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "https://cvtv.cvalley.net/hls/KCTVCBS/KCTVCBS.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U8)",
+      "url": "https://cvtv.cvalley.net/hls/KMBCABC/KMBCABC.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://180.97.247.27:8088/liveplay-kk.rtxapp.com/live/program/live/cctv4k/15000000/mnf.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "https://jfk01-10gbe.fscdn.fun/foxsports2/tracks-v1a1/mono.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "https://waw01-1gbe.fscdn.fun/espn/tracks-v1a1/mono.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://172.31.31.100:8001/play/a00u/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://172.31.31.100:8001/play/a03s/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://172.31.31.100:8001/play/a049/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://172.31.31.100:8001/play/a00a/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "https://tvsw5-hls.secdn.net/tvsw5-chorigin/play/prod-8ce1fcb47fa7474d84640eb766f0ef38/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://reg-instrumentation-jordan-literally.trycloudflare.com/app/live.php?id=144&e=.m3u"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://100automoto.tv:1935/bgtv1/autotv/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://111.20.33.93/TVOD/88888893/224/3221226223/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://116.199.5.51:8114/00000000/index.m3u8?&Fsv_ctype=LIVES&Fsv_otype=1&FvSeid=5abd1660af1babb4&Fsv_filetype=1&Fsv_ctype=LIVES&Fsv_cid=0&Fsv_chan_hls_se_idx=0&Fsv_rate_id=0&Fsv_SV_PARAM1=0&Fsv_ShiftEnable=0&Fsv_ShiftTsp=0&Provider_id=&Pcontent_id=&Fsv_CMSID=&Fsv_otype=1"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://topwin-tv.my.id/2/master.m3u8?id=foxsport1"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://ilg.club/streamlink.m3u8?channel_id=71f197de056e499a85265c03b44bdab1&bitrate=800"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://ilg.club/streamlink.m3u8?channel_id=2f18d4ba25224edaa8bb9aac94b00d4f&bitrate=800"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://pili-live-hdl.qhmywl.com:80/dsdtv/a726b0d8db38a23435c5c3ba95507d3e.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://pili-live-hdl.qhmywl.com:80/dsdtv/1a4ff6880b679dd340e42a9b61fe2d9f.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://fnurtmp-f.akamaihd.net/i/FNRADIO_1@92141/master.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (RTMP)",
+      "url": "https://fox-foxsoul-samsungus.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://213.163.65.9:8081/live/foxsportk/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (HLS)",
+      "url": "http://vevoplaylist-live.hls.adaptive.level3.net/vevo/ch3/04/prog_index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (HLS)",
+      "url": "http://vod.cdn.iutpcdn.com/LIVE/H01/CANAL520/PROFILE03.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (HLS)",
+      "url": "http://vod.cdn.iutpcdn.com/LIVE/H01/CANAL522/PROFILE03.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (HLS)",
+      "url": "http://ooyalahd2-f.akamaihd.net/i/crtv01_delivery@329705/index_1164_av-b.m3u8?"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (HLS)",
+      "url": "http://ftve7300-i.akamaihd.net/hls/live/216996/fs2/4028k/prog.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports (HLS)",
+      "url": "http://ftve7300-i.akamaihd.net/hls/live/216995/fs1/4028k/prog.m3u8"
+    }
+  ]
+}

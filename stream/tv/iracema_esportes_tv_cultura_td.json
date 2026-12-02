@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TV Cultura (720p)",
+      "url": "http://45.162.64.114/TV_CULTURA/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TV Cultura (720p)",
+      "url": "http://170.83.16.50/CULTURA/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TV Cultura (720p)",
+      "url": "http://186.219.52.187/cultura/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TV Cultura",
+      "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
+    }
+  ]
+}

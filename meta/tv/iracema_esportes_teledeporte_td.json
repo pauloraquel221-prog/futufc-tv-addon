@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_teledeporte_td",
+    "type": "tv",
+    "name": "Teledeporte",
+    "poster": "https://i.ibb.co/0jxLdjnY/TDP.png",
+    "background": "https://i.ibb.co/0jxLdjnY/TDP.png",
+    "logo": "https://i.ibb.co/0jxLdjnY/TDP.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

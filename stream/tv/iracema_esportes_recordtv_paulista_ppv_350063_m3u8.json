@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Combate & PPV [FHD]",
+      "title": "RecordTV Paulista FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/350063.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [HD]",
+      "title": "RecordTV Paulista HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/350064.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [SD]",
+      "title": "RecordTV Paulista SD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/350065.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fb_tv_td",
+    "type": "tv",
+    "name": "FB TV",
+    "poster": "https://i.imgur.com/qBVqtYd.png",
+    "background": "https://i.imgur.com/qBVqtYd.png",
+    "logo": "https://i.imgur.com/qBVqtYd.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

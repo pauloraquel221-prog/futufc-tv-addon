@@ -1,0 +1,84 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (M3U8)",
+      "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (M3U8)",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (M3U)",
+      "url": "http://23.111.184.195:8140/radio.mp3.m3u?n=525fe15b31f160553eac"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (M3U)",
+      "url": "http://playerservices.streamtheworld.com/m3u/FMDOSAAC.m3u?n=b2546e3d13914981b04c"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (M3U)",
+      "url": "https://unlimited4-us.dps.live/agricultura/gotardis/audio/now/livestream1.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (M3U)",
+      "url": "http://playerservices.streamtheworld.com/m3u/KXJZ.m3u?n=2894c4aa8749921fb3e3"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (HLS)",
+      "url": "http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d128000.norewind.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (HLS)",
+      "url": "https://jireh-1-hls-audio-us-isp.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/hztear/playlist/manifest/gotardisz/audio/now/livestream1.m3u8?dpssid=b26897717986ad4e5702714b&sid=ba5t1l1xb216607591176ad4e5702714a&ndvc=1"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (HLS)",
+      "url": "https://redirector.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/hztear/playlist/manifest/gotardisz/audio/now/livestream1.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports (HLS)",
+      "url": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports+ (M3U8)",
+      "url": "http://198.204.228.26/live/qhws.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports+ (M3U8)",
+      "url": "http://198.204.228.26/live/nxws.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports+ (M3U8)",
+      "url": "http://198.204.228.26/live/xzws.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports+ (M3U8)",
+      "url": "https://mdstrm.com/live-stream-playlist/5d4b0fec848918070128c8cb.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports+ (M3U8)",
+      "url": "https://snhls-i.akamaihd.net/hls/live/249774/internal_live/master.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DirecTV Sports+ (HLS)",
+      "url": "https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8"
+    }
+  ]
+}

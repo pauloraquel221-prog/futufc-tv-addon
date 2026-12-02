@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TV Combate & PPV [FHD]",
+      "title": "Globo TV Clube Teresina FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/131105.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [HD]",
+      "title": "Globo TV Clube Teresina HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72053.m3u8"
+    },
+    {
+      "name": "FUTUFC TV Combate & PPV [SD]",
+      "title": "Globo TV Clube Teresina SD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/131196.m3u8"
+    }
+  ]
+}

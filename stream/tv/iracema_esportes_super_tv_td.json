@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Super TV (720p)",
+      "url": "https://59d7d6f47d7fc.streamlock.net/supertv/supertv/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Super TV (720p)",
+      "url": "http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Super TV (576p)",
+      "url": "http://iptv.supertv.ro:8000/play/a001/index.m3u8"
+    }
+  ]
+}

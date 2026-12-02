@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TV Mulhouse (1080p)",
+      "url": "http://194.163.157.137:8080/hls/radiomulhouse.m3u8"
+    }
+  ]
+}

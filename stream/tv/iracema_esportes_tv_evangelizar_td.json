@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TV Evangelizar (720p)",
+      "url": "http://45.162.64.114/EVANGELIZAR/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TV Evangelizar (720p)",
+      "url": "http://170.83.16.50/TV_EVANGELIZAR/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TV Evangelizar (720p)",
+      "url": "http://186.219.52.187/tv_evangelizar/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "TV Evangelizar (720p)",
+      "url": "http://170.83.49.66:8083/EVANGELIZARHD/index.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_pluto_tv_e_sports_td",
+    "type": "tv",
+    "name": "Pluto TV E-Sports",
+    "poster": "https://images.pluto.tv/channels/5ff3934600d4c7000733ff49/colorLogoPNG.png",
+    "background": "https://images.pluto.tv/channels/5ff3934600d4c7000733ff49/colorLogoPNG.png",
+    "logo": "https://images.pluto.tv/channels/5ff3934600d4c7000733ff49/colorLogoPNG.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

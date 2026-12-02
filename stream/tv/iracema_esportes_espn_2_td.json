@@ -1,0 +1,84 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 2 (M3U8)",
+      "url": "http://190.108.93.180:8000/play/a03l/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 2 (M3U8)",
+      "url": "http://190.108.93.180:8000/play/a03e/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 2 (M3U8)",
+      "url": "http://190.108.93.180:8000/play/a032/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 2 (M3U)",
+      "url": "http://45.134.141.161:80/ARG/A24/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 2 (M3U)",
+      "url": "http://45.5.117.57:8200/play/a032/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 2 (HLS)",
+      "url": "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/TVSN-MSL4/master.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 2",
+      "url": "http://45.173.231.22:8000/play/a08a/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [HD]",
+      "title": "ESPN 2 (United States) HD (720p)",
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Espn 2",
+      "url": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/espn2"
+    },
+    {
+      "name": "FUTUFC TD [FHD]",
+      "title": "ESPN 2 FHD",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/6932"
+    },
+    {
+      "name": "FUTUFC TD [FHD]",
+      "title": "ESPN 2 FHD²",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/26161"
+    },
+    {
+      "name": "FUTUFC TD [HD]",
+      "title": "ESPN 2 HD",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/6587"
+    },
+    {
+      "name": "FUTUFC TD [HD]",
+      "title": "ESPN 2 HD²",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/6591"
+    },
+    {
+      "name": "FUTUFC TD [SD]",
+      "title": "ESPN 2 SD",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/6590"
+    },
+    {
+      "name": "FUTUFC TD [SD]",
+      "title": "ESPN 2 SD²",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/10826"
+    },
+    {
+      "name": "FUTUFC TD [H265]",
+      "title": "ESPN 2 H265/HEVC",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/34881"
+    }
+  ]
+}

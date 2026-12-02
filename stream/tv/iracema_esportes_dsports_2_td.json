@@ -1,0 +1,114 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U8)",
+      "url": "http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U)",
+      "url": "http://45.185.163.75:8000/play/a016/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U)",
+      "url": "https://v1.tustreaming.cl/margamargatv/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U)",
+      "url": "https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U)",
+      "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U)",
+      "url": "https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U)",
+      "url": "http://190.14.10.19:16000/play/a02d/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U)",
+      "url": "http://181.78.14.26:4000/play/a073/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U)",
+      "url": "http://38.134.250.110:8000/play/a00x/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U)",
+      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U)",
+      "url": "https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (HLS)",
+      "url": "https://wescottcc.piksel.tech/hls/live/2041478/adp/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (HLS)",
+      "url": "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (HLS)",
+      "url": "https://stream1.sersat.com/hls/garagetv.m3u8?wowzasessionid=@iprtlk"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U8)",
+      "url": "http://45.186.254.75:8000/play/a0en/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U)",
+      "url": "https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (M3U)",
+      "url": "http://m3u.tvcluboficial.com/free/ReachBot/Kip/1178.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (RTMP)",
+      "url": "https://www.rtmpcdn.com/live/0806611d-4553-4ea8-8c84-b2f54a41e239.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (RTMP)",
+      "url": "https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (RTMP)",
+      "url": "https://rtmp.radiobozsike.com/hls/stream1.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSPORTS 2",
+      "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3484"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DSports 2 (1080p)",
+      "url": "http://187.102.208.209:8000/play/a0bq/index.m3u8"
+    }
+  ]
+}

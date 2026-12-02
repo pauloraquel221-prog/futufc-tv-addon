@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_billiard_tv_td",
+    "type": "tv",
+    "name": "Billiard TV",
+    "poster": "https://i.imgur.com/BZijfKh.png",
+    "background": "https://i.imgur.com/BZijfKh.png",
+    "logo": "https://i.imgur.com/BZijfKh.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

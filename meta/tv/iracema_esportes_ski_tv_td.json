@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_ski_tv_td",
+    "type": "tv",
+    "name": "SKI TV",
+    "poster": "https://i.imgur.com/S6qgwLG.png",
+    "background": "https://i.imgur.com/S6qgwLG.png",
+    "logo": "https://i.imgur.com/S6qgwLG.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

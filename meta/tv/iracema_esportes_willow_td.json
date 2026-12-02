@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_willow_td",
+    "type": "tv",
+    "name": "Willow",
+    "poster": "https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png",
+    "background": "https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png",
+    "logo": "https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

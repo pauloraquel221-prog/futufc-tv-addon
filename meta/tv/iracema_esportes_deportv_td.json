@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_deportv_td",
+    "type": "tv",
+    "name": "DeporTV",
+    "poster": "https://i.imgur.com/THk9ARS.png",
+    "background": "https://i.imgur.com/THk9ARS.png",
+    "logo": "https://i.imgur.com/THk9ARS.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_barca_tv_td",
+    "type": "tv",
+    "name": "Barca TV",
+    "poster": "https://i.imgur.com/d8x7c8i.png",
+    "background": "https://i.imgur.com/d8x7c8i.png",
+    "logo": "https://i.imgur.com/d8x7c8i.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

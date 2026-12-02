@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_eleven_sports_td",
+    "type": "tv",
+    "name": "Eleven Sports",
+    "poster": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "UFC / Lutas"
+    ]
+  }
+}

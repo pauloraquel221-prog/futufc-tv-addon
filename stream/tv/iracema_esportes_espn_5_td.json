@@ -1,0 +1,129 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (M3U8)",
+      "url": "http://168.196.127.137:6001/play/a06j/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (M3U8)",
+      "url": "http://45.186.106.207:8000/play/a08z/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (M3U8)",
+      "url": "http://181.78.49.113:9999/play/a07f/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (M3U)",
+      "url": "http://181.78.12.119:16123/play/ch90/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (M3U)",
+      "url": "http://181.78.12.119:16123/play/ch19/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (M3U)",
+      "url": "http://45.70.168.162:12339/play/a00f/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (M3U)",
+      "url": "http://45.70.168.162:12339/play/a00m/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (M3U)",
+      "url": "http://45.70.168.162:12339/play/a00e/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (M3U)",
+      "url": "http://45.70.168.162:8443/play/a00m/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (M3U)",
+      "url": "http://45.70.168.162:64333/play/a00m/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (RTMP)",
+      "url": "https://iptv-org.github.io/iptv/countries/ve.m3u"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (RTMP)",
+      "url": "http://rtmp.info:8081/iqtv/envivo/playlist.m3u8?PlaylistM3UCL"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (HLS)",
+      "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc6us/master.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (HLS)",
+      "url": "https://livestream.perucast.com/hls/stream.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (HLS)",
+      "url": "http://181.114.57.246:4000/play/tKvLD8GZp9nGM8JC/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ESPN 5 (HLS)",
+      "url": "http://181.114.57.246:4000/play/zMbqBSS3gramuTPy/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [HD]",
+      "title": "ESPN 5 HD",
+      "url": "http://181.78.0.107:8006/play/a03p/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Espn 5",
+      "url": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/espn5"
+    },
+    {
+      "name": "FUTUFC TD [FHD]",
+      "title": "ESPN 5 FHD",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/10363"
+    },
+    {
+      "name": "FUTUFC TD [FHD]",
+      "title": "ESPN 5 FHD²",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/16851"
+    },
+    {
+      "name": "FUTUFC TD [HD]",
+      "title": "ESPN 5 HD",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/6575"
+    },
+    {
+      "name": "FUTUFC TD [HD]",
+      "title": "ESPN 5 HD²",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/10807"
+    },
+    {
+      "name": "FUTUFC TD [SD]",
+      "title": "ESPN 5 SD",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/6574"
+    },
+    {
+      "name": "FUTUFC TD [SD]",
+      "title": "ESPN 5 SD²",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/10808"
+    },
+    {
+      "name": "FUTUFC TD [UHD]",
+      "title": "ESPN 5 UHD 4K",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/40785"
+    }
+  ]
+}

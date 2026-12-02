@@ -1,0 +1,34 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ITV4 (M3U)",
+      "url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ITV4 (HLS)",
+      "url": "https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ITV4 (HLS)",
+      "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_FUTBALL2SD/variant.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ITV4 (HLS)",
+      "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_FUTBALL1SD/variant.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ITV4 (HLS)",
+      "url": "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd08&isp=6"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "ITV4 (HLS)",
+      "url": "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs24&isp=6"
+    }
+  ]
+}

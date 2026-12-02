@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fuel_tv_us_td",
+    "type": "tv",
+    "name": "FUEL TV US",
+    "poster": "https://i.imgur.com/I8mviBy.png",
+    "background": "https://i.imgur.com/I8mviBy.png",
+    "logo": "https://i.imgur.com/I8mviBy.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}

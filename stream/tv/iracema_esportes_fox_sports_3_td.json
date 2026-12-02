@@ -1,0 +1,79 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (M3U8)",
+      "url": "http://181.78.49.113:9999/play/a006/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (M3U8)",
+      "url": "http://181.78.49.113:9999/play/a073/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (M3U)",
+      "url": "https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (M3U)",
+      "url": "https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (HLS)",
+      "url": "https://liveproduseast.global.ssl.fastly.net/us/Channel-USTV-AWS-virginia-1/Source-USTV-1000-1_live.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (HLS)",
+      "url": "http://hzcdn.vood.top:80/hls/309458_.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (HLS)",
+      "url": "http://edge3.adnstream.com:81/hls/intereconomia.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (HLS)",
+      "url": "https://livecdn.fptplay.net/world/afchd_hls.smil/chunklist_b2500000.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (HLS)",
+      "url": "https://delivery.cdn.rcs.net.ar/mnp/fox_sport_hls/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (HLS)",
+      "url": "https://delivery.cdn.rcs.net.ar/mnp/fox_sport2_hls/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (HLS)",
+      "url": "https://delivery.cdn.rcs.net.ar/mnp/fox_sport3_hls/playlist.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (HLS)",
+      "url": "http://tstv.lcdn.claro.net.co/Content/hls_clear/Live/Channel(FOX_SPORTS2_HD)/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (HLS)",
+      "url": "http://tstv.lcdn.claro.net.co/Content/hls_clear/Live/Channel(FOX_SPORTS3_HD)/Stream(01)/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (HLS)",
+      "url": "http://tstv.lcdn.claro.net.co/Content/hls_clear/Live/Channel(DISNEY_JR)/Stream(01)/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Fox Sports 3 (HLS)",
+      "url": "http://wpc.c1a9.edgecastcdn.net/hls-live/20C1A9/cnn/ls_satlink/b_828.m3u8"
+    }
+  ]
+}

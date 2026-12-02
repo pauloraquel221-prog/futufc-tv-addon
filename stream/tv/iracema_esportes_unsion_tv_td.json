@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "Unsion TV (1080p)",
+      "url": "http://provedores.unsion.tv:8081/srt/1/playlist.m3u8"
+    }
+  ]
+}

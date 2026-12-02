@@ -1,0 +1,39 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DAZN 3 (M3U8)",
+      "url": "http://23.237.104.106:8080/DAZN_3/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DAZN 3 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-ID/metro_globe_network_f4005397.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DAZN 3 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-ID/sphere_by_lionsgate_8d6be540.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DAZN 3 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-ID/tnt_sports_62abcc37.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DAZN 3 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-ID/dazn_3_6c928214.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DAZN 3 (RTMP)",
+      "url": "http://61.221.215.25:8800/hls/1/index.m3u8"
+    },
+    {
+      "name": "FUTUFC TD [LIVE]",
+      "title": "DAZN 3",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/37002"
+    }
+  ]
+}

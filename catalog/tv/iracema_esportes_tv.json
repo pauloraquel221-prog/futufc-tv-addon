@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "iracema_esportes_top_ufc24_ufc_24h",
+      "type": "tv",
+      "name": "UFC 24H",
+      "poster": "http://lgfp.one/OOK7",
+      "background": "http://lgfp.one/OOK7",
+      "logo": "http://lgfp.one/OOK7",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "UFC / Lutas"
+      ]
+    },
+    {
       "id": "iracema_esportes_combate_nm_231453_m3u8",
       "type": "tv",
       "name": "COMBATE",
@@ -11,136 +24,6 @@
       "description": "FUTUFC Canais ao vivo",
       "genres": [
         "UFC / Lutas"
-      ]
-    },
-    {
-      "id": "iracema_esportes_combate_nm_438043_m3u8",
-      "type": "tv",
-      "name": "COMBATE",
-      "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "UFC / Lutas"
-      ]
-    },
-    {
-      "id": "iracema_esportes_premiere_clubes_nm_231467_m3u8",
-      "type": "tv",
-      "name": "PREMIERE CLUBES",
-      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_premiere_5_nm_236270_m3u8",
-      "type": "tv",
-      "name": "PREMIERE 5",
-      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_premiere_2_nm_236252_m3u8",
-      "type": "tv",
-      "name": "PREMIERE 2",
-      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_premiere_3_nm_236258_m3u8",
-      "type": "tv",
-      "name": "PREMIERE 3",
-      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_premiere_4_nm_236264_m3u8",
-      "type": "tv",
-      "name": "PREMIERE 4",
-      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_premiere_6_nm_236276_m3u8",
-      "type": "tv",
-      "name": "PREMIERE 6",
-      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_premiere_7_nm_236282_m3u8",
-      "type": "tv",
-      "name": "PREMIERE 7",
-      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_premiere_8_nm_1741636_m3u8",
-      "type": "tv",
-      "name": "PREMIERE 8",
-      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_premiere_clubes_nm_236246_m3u8",
-      "type": "tv",
-      "name": "PREMIERE CLUBES",
-      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
       ]
     },
     {
@@ -157,90 +40,25 @@
       ]
     },
     {
-      "id": "iracema_esportes_espn_1_nm_437922_m3u8",
+      "id": "iracema_esportes_premiere_clubes_nm_231467_m3u8",
       "type": "tv",
-      "name": "ESPN 1",
-      "poster": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+      "name": "PREMIERE CLUBES",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
-        "Canais Esportivos"
+        "Futebol / PPV"
       ]
     },
     {
-      "id": "iracema_esportes_espn_2_nm_437928_m3u8",
+      "id": "iracema_esportes_xsports_nm_828935_m3u8",
       "type": "tv",
-      "name": "ESPN 2",
-      "poster": "https://img.onetv.plus/icones_channels/ESPN_2_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/ESPN_2_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/ESPN_2_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_espn_3_nm_437934_m3u8",
-      "type": "tv",
-      "name": "ESPN 3",
-      "poster": "https://img.onetv.plus/icones_channels/ESPN_3_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/ESPN_3_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/ESPN_3_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_espn_4_nm_437940_m3u8",
-      "type": "tv",
-      "name": "ESPN 4",
-      "poster": "https://img.onetv.plus/icones_channels/ESPN_4_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/ESPN_4_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/ESPN_4_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_espn_5_nm_437946_m3u8",
-      "type": "tv",
-      "name": "ESPN 5",
-      "poster": "https://img.onetv.plus/icones_channels/ESPN_5_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/ESPN_5_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/ESPN_5_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_espn_6_nm_437952_m3u8",
-      "type": "tv",
-      "name": "ESPN 6",
-      "poster": "https://img.onetv.plus/icones_channels/ESPN_6_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/ESPN_6_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/ESPN_6_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_sportynet_02_nm_1774569_m3u8",
-      "type": "tv",
-      "name": "SPORTYNET 02 ¹",
-      "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+      "name": "XSPORTS",
+      "poster": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
+      "background": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
+      "logo": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
@@ -251,58 +69,6 @@
       "id": "iracema_esportes_sportynet_01_nm_1774565_m3u8",
       "type": "tv",
       "name": "SPORTYNET 01 ¹",
-      "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_sportynet_03_nm_1774573_m3u8",
-      "type": "tv",
-      "name": "SPORTYNET 03 ¹",
-      "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_sportynet_04_nm_1774577_m3u8",
-      "type": "tv",
-      "name": "SPORTYNET 04 ¹",
-      "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_sportynet_05_nm_1774580_m3u8",
-      "type": "tv",
-      "name": "SPORTYNET 05 ¹",
-      "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_sportynet_06_nm_1774581_m3u8",
-      "type": "tv",
-      "name": "SPORTYNET 06 ¹",
       "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
       "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
       "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
@@ -326,51 +92,12 @@
       ]
     },
     {
-      "id": "iracema_esportes_sportv_1_nm_236288_m3u8",
+      "id": "iracema_esportes_ge_tv_nm_1608808_m3u8",
       "type": "tv",
-      "name": "SPORTV 1",
-      "poster": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_sportv_2_nm_236294_m3u8",
-      "type": "tv",
-      "name": "SPORTV 2",
-      "poster": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_sportv_3_nm_236300_m3u8",
-      "type": "tv",
-      "name": "SPORTV 3",
-      "poster": "https://img.onetv.plus/icones_channels/SporTV3_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/SporTV3_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/SporTV3_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_xsports_nm_828935_m3u8",
-      "type": "tv",
-      "name": "XSPORTS",
-      "poster": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
-      "background": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
-      "logo": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
+      "name": "GE TV",
+      "poster": "https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png",
+      "background": "https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png",
+      "logo": "https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
@@ -388,6 +115,32 @@
       "description": "FUTUFC Canais ao vivo",
       "genres": [
         "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_top_pfl_pfl_mma",
+      "type": "tv",
+      "name": "PFL MMA",
+      "poster": "http://lgfp.one/WHK0",
+      "background": "http://lgfp.one/WHK0",
+      "logo": "http://lgfp.one/WHK0",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "UFC / Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_fight_network_nm_2341287_m3u8",
+      "type": "tv",
+      "name": "Fight Network",
+      "poster": "http://top-logos.xyz/pt/fightnetwork.png",
+      "background": "http://top-logos.xyz/pt/fightnetwork.png",
+      "logo": "http://top-logos.xyz/pt/fightnetwork.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "UFC / Lutas"
       ]
     },
     {
@@ -410,19 +163,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/unP8o1JDa6xFJ3W16CRcYVbBknn.png",
       "background": "https://image.tmdb.org/t/p/w500/unP8o1JDa6xFJ3W16CRcYVbBknn.png",
       "logo": "https://image.tmdb.org/t/p/w500/unP8o1JDa6xFJ3W16CRcYVbBknn.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "UFC / Lutas"
-      ]
-    },
-    {
-      "id": "iracema_esportes_fight_network_nm_2341287_m3u8",
-      "type": "tv",
-      "name": "Fight Network",
-      "poster": "http://top-logos.xyz/pt/fightnetwork.png",
-      "background": "http://top-logos.xyz/pt/fightnetwork.png",
-      "logo": "http://top-logos.xyz/pt/fightnetwork.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
@@ -482,9 +222,9 @@
       ]
     },
     {
-      "id": "iracema_esportes_nba_league_pass_01_nm_1774582_m3u8",
+      "id": "iracema_esportes_nba_league_pass_09_nm_1774614_m3u8",
       "type": "tv",
-      "name": "NBA LEAGUE PASS 01 ¹",
+      "name": "NBA LEAGUE PASS 09 ¹",
       "poster": "https://img.onetv.plus/icones_channels/NBA.png",
       "background": "https://img.onetv.plus/icones_channels/NBA.png",
       "logo": "https://img.onetv.plus/icones_channels/NBA.png",
@@ -495,9 +235,22 @@
       ]
     },
     {
-      "id": "iracema_esportes_caze_tv_7_nm_1773461_m3u8",
+      "id": "iracema_esportes_eleven_sports_4_nm_233159_m3u8",
       "type": "tv",
-      "name": "CAZE TV 7 ¹",
+      "name": "ELEVEN SPORTS 4",
+      "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png",
+      "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png",
+      "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_caze_tv_8_nm_1773462_m3u8",
+      "type": "tv",
+      "name": "CAZE TV 8 ¹",
       "poster": "http://32q0d.xyz/images/caze.png",
       "background": "http://32q0d.xyz/images/caze.png",
       "logo": "http://32q0d.xyz/images/caze.png",
@@ -508,74 +261,9 @@
       ]
     },
     {
-      "id": "iracema_esportes_max_11_nm_1740931_m3u8",
+      "id": "iracema_esportes_paramount_04_nm_1774543_m3u8",
       "type": "tv",
-      "name": "MAX 11 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_eleven_sports_3_nm_233158_m3u8",
-      "type": "tv",
-      "name": "ELEVEN SPORTS 3",
-      "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png",
-      "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png",
-      "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_apple_tv_nm_1605474_m3u8",
-      "type": "tv",
-      "name": "APPLE TV",
-      "poster": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
-      "background": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
-      "logo": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_onefootball_02_nm_234509_m3u8",
-      "type": "tv",
-      "name": "ONEFOOTBALL 02 ²",
-      "poster": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
-      "background": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
-      "logo": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_sport_tv_02_nm_2341264_m3u8",
-      "type": "tv",
-      "name": "Sport TV 02",
-      "poster": "http://top-logos.xyz/pt/sportv2.png",
-      "background": "http://top-logos.xyz/pt/sportv2.png",
-      "logo": "http://top-logos.xyz/pt/sportv2.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_paramount_03_nm_1774539_m3u8",
-      "type": "tv",
-      "name": "PARAMOUNT+ 03 ¹",
+      "name": "PARAMOUNT+ 04 ¹",
       "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
       "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
       "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
@@ -586,12 +274,12 @@
       ]
     },
     {
-      "id": "iracema_esportes_tnt_nm_231474_m3u8",
+      "id": "iracema_esportes_eleven_sports_6_nm_233163_m3u8",
       "type": "tv",
-      "name": "TNT",
-      "poster": "https://img.onetv.plus/icones_channels/TNT_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/TNT_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/TNT_HD.png",
+      "name": "ELEVEN SPORTS 6",
+      "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
+      "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
+      "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
@@ -599,181 +287,12 @@
       ]
     },
     {
-      "id": "iracema_esportes_red_bull_tv_nm_2341294_m3u8",
+      "id": "iracema_esportes_dazn_05_nm_2341283_m3u8",
       "type": "tv",
-      "name": "Red Bull TV",
-      "poster": "http://top-logos.xyz/pt/redbulltv.png",
-      "background": "http://top-logos.xyz/pt/redbulltv.png",
-      "logo": "http://top-logos.xyz/pt/redbulltv.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_max_18_nm_1740938_m3u8",
-      "type": "tv",
-      "name": "MAX 18 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_dazn_02_nm_2341280_m3u8",
-      "type": "tv",
-      "name": "Dazn 02",
-      "poster": "http://top-logos.xyz/pt/eleven5.png",
-      "background": "http://top-logos.xyz/pt/eleven5.png",
-      "logo": "http://top-logos.xyz/pt/eleven5.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_globo_sp_frontrira_paulista_nm_235421_m3u8",
-      "type": "tv",
-      "name": "GLOBO SP - FRONTRIRA PAULISTA",
-      "poster": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_golf_channel_nm_1767708_m3u8",
-      "type": "tv",
-      "name": "GOLF CHANNEL",
-      "poster": "https://yt3.googleusercontent.com/zHz7-c46LKuIHqerXf7sABPcAR2DxVHkZLg4G2uH4b1OH7O6P13hLNHbFWNYLgxEuoZhWogq7g=s160-c-k-c0x00ffffff-no-rj",
-      "background": "https://yt3.googleusercontent.com/zHz7-c46LKuIHqerXf7sABPcAR2DxVHkZLg4G2uH4b1OH7O6P13hLNHbFWNYLgxEuoZhWogq7g=s160-c-k-c0x00ffffff-no-rj",
-      "logo": "https://yt3.googleusercontent.com/zHz7-c46LKuIHqerXf7sABPcAR2DxVHkZLg4G2uH4b1OH7O6P13hLNHbFWNYLgxEuoZhWogq7g=s160-c-k-c0x00ffffff-no-rj",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_globo_sp_frontreira_paulista_nm_235422_m3u8",
-      "type": "tv",
-      "name": "GLOBO SP - FRONTREIRA PAULISTA",
-      "poster": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_sporting_tv_nm_2341295_m3u8",
-      "type": "tv",
-      "name": "Sporting TV",
-      "poster": "http://top-logos.xyz/pt/sportingtv.png",
-      "background": "http://top-logos.xyz/pt/sportingtv.png",
-      "logo": "http://top-logos.xyz/pt/sportingtv.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_globo_ba_santa_cruz_nm_235501_m3u8",
-      "type": "tv",
-      "name": "GLOBO BA - SANTA CRUZ",
-      "poster": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_globo_ba_oeste_nm_235498_m3u8",
-      "type": "tv",
-      "name": "GLOBO BA - OESTE",
-      "poster": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_band_nordeste_nm_2335105_m3u8",
-      "type": "tv",
-      "name": "BAND NORDESTE",
-      "poster": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "background": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "logo": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_band_paulista_nm_2335106_m3u8",
-      "type": "tv",
-      "name": "BAND PAULISTA",
-      "poster": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "background": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "logo": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Futebol / PPV"
-      ]
-    },
-    {
-      "id": "iracema_esportes_bola_tv_nm_2341273_m3u8",
-      "type": "tv",
-      "name": "Bola TV",
-      "poster": "http://top-logos.xyz/pt/abolatv.png",
-      "background": "http://top-logos.xyz/pt/abolatv.png",
-      "logo": "http://top-logos.xyz/pt/abolatv.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_btv_nm_2341274_m3u8",
-      "type": "tv",
-      "name": "Btv",
-      "poster": "https://i.imgur.com/LKgrMqx.png",
-      "background": "https://i.imgur.com/LKgrMqx.png",
-      "logo": "https://i.imgur.com/LKgrMqx.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_btv_multicameras_nm_2341276_m3u8",
-      "type": "tv",
-      "name": "Btv Multicâmeras",
-      "poster": "https://i.imgur.com/Cn7dt9w.png",
-      "background": "https://i.imgur.com/Cn7dt9w.png",
-      "logo": "https://i.imgur.com/Cn7dt9w.png",
+      "name": "Dazn 05",
+      "poster": "http://top-logos.xyz/pt/eleven1.png",
+      "background": "http://top-logos.xyz/pt/eleven1.png",
+      "logo": "http://top-logos.xyz/pt/eleven1.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
@@ -859,25 +378,12 @@
       ]
     },
     {
-      "id": "iracema_esportes_caze_tv_8_nm_1773462_m3u8",
+      "id": "iracema_esportes_caze_tv_7_nm_1773461_m3u8",
       "type": "tv",
-      "name": "CAZE TV 8 ¹",
+      "name": "CAZE TV 7 ¹",
       "poster": "http://32q0d.xyz/images/caze.png",
       "background": "http://32q0d.xyz/images/caze.png",
       "logo": "http://32q0d.xyz/images/caze.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_cnbc_europe_nm_2341194_m3u8",
-      "type": "tv",
-      "name": "Cnbc Europe",
-      "poster": "http://top-logos.xyz/pt/cnbc.png",
-      "background": "http://top-logos.xyz/pt/cnbc.png",
-      "logo": "http://top-logos.xyz/pt/cnbc.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
@@ -904,6 +410,19 @@
       "poster": "https://img.onetv.plus/icones_channels/DAZN.png",
       "background": "https://img.onetv.plus/icones_channels/DAZN.png",
       "logo": "https://img.onetv.plus/icones_channels/DAZN.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_dazn_02_nm_2341280_m3u8",
+      "type": "tv",
+      "name": "Dazn 02",
+      "poster": "http://top-logos.xyz/pt/eleven5.png",
+      "background": "http://top-logos.xyz/pt/eleven5.png",
+      "logo": "http://top-logos.xyz/pt/eleven5.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
@@ -976,19 +495,6 @@
       ]
     },
     {
-      "id": "iracema_esportes_dazn_05_nm_2341283_m3u8",
-      "type": "tv",
-      "name": "Dazn 05",
-      "poster": "http://top-logos.xyz/pt/eleven1.png",
-      "background": "http://top-logos.xyz/pt/eleven1.png",
-      "logo": "http://top-logos.xyz/pt/eleven1.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
       "id": "iracema_esportes_dazn_05_nm_234505_m3u8",
       "type": "tv",
       "name": "DAZN 05",
@@ -1028,12 +534,12 @@
       ]
     },
     {
-      "id": "iracema_esportes_eleven_sports_4_nm_233159_m3u8",
+      "id": "iracema_esportes_eleven_sports_3_nm_233158_m3u8",
       "type": "tv",
-      "name": "ELEVEN SPORTS 4",
-      "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png",
-      "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png",
-      "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png",
+      "name": "ELEVEN SPORTS 3",
+      "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png",
+      "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png",
+      "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
@@ -1047,32 +553,6 @@
       "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png",
       "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png",
       "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_eleven_sports_6_nm_233163_m3u8",
-      "type": "tv",
-      "name": "ELEVEN SPORTS 6",
-      "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
-      "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
-      "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_euro_news_nm_2341198_m3u8",
-      "type": "tv",
-      "name": "Euro News",
-      "poster": "http://top-logos.xyz/pt/euronews.png",
-      "background": "http://top-logos.xyz/pt/euronews.png",
-      "logo": "http://top-logos.xyz/pt/euronews.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
@@ -1132,12 +612,532 @@
       ]
     },
     {
-      "id": "iracema_esportes_ge_tv_nm_1608808_m3u8",
+      "id": "iracema_esportes_nba_league_pass_01_nm_1774582_m3u8",
       "type": "tv",
-      "name": "GE TV",
-      "poster": "https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png",
-      "background": "https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png",
-      "logo": "https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png",
+      "name": "NBA LEAGUE PASS 01 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_02_nm_1774586_m3u8",
+      "type": "tv",
+      "name": "NBA LEAGUE PASS 02 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_03_nm_1774590_m3u8",
+      "type": "tv",
+      "name": "NBA LEAGUE PASS 03 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_04_nm_1774594_m3u8",
+      "type": "tv",
+      "name": "NBA LEAGUE PASS 04 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_05_nm_1774598_m3u8",
+      "type": "tv",
+      "name": "NBA LEAGUE PASS 05 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_06_nm_1774602_m3u8",
+      "type": "tv",
+      "name": "NBA LEAGUE PASS 06 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_07_nm_1774606_m3u8",
+      "type": "tv",
+      "name": "NBA LEAGUE PASS 07 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_08_nm_1774610_m3u8",
+      "type": "tv",
+      "name": "NBA LEAGUE PASS 08 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_10_nm_1774618_m3u8",
+      "type": "tv",
+      "name": "NBA LEAGUE PASS 10 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_11_nm_1774622_m3u8",
+      "type": "tv",
+      "name": "NBA LEAGUE PASS 11 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_12_nm_1774625_m3u8",
+      "type": "tv",
+      "name": "NBA LEAGUE PASS 12 ³",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_league_pass_13_nm_1774627_m3u8",
+      "type": "tv",
+      "name": "NBA LEAGUE PASS 13 ⁴",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_sport_1_nm_1770181_m3u8",
+      "type": "tv",
+      "name": "NBA SPORT 1",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_sport_2_nm_1770182_m3u8",
+      "type": "tv",
+      "name": "NBA SPORT 2",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_tv_1_nm_1770183_m3u8",
+      "type": "tv",
+      "name": "NBA TV 1",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nba_tv_2_nm_1770184_m3u8",
+      "type": "tv",
+      "name": "NBA TV 2",
+      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+      "background": "https://img.onetv.plus/icones_channels/NBA.png",
+      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_nfl_tv_nm_829095_m3u8",
+      "type": "tv",
+      "name": "NFL TV",
+      "poster": "https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png",
+      "background": "https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png",
+      "logo": "https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_paramount_01_nm_1774531_m3u8",
+      "type": "tv",
+      "name": "PARAMOUNT+ 01 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_paramount_02_nm_1774535_m3u8",
+      "type": "tv",
+      "name": "PARAMOUNT+ 02 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_paramount_03_nm_1774539_m3u8",
+      "type": "tv",
+      "name": "PARAMOUNT+ 03 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_paramount_05_nm_1774547_m3u8",
+      "type": "tv",
+      "name": "PARAMOUNT+ 05 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_paramount_06_nm_1774548_m3u8",
+      "type": "tv",
+      "name": "PARAMOUNT+ 06 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_record_rj_campos_dos_goytacazes_nm_235904_m3u8",
+      "type": "tv",
+      "name": "RECORD RJ- CAMPOS DOS GOYTACAZES",
+      "poster": "https://img.onetv.plus/icones_channels/Record_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/Record_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/Record_HD.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_max_15_nm_1740935_m3u8",
+      "type": "tv",
+      "name": "MAX 15 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_sport_tv_01_nm_2341262_m3u8",
+      "type": "tv",
+      "name": "Sport TV 01",
+      "poster": "http://top-logos.xyz/pt/sportv1.png",
+      "background": "http://top-logos.xyz/pt/sportv1.png",
+      "logo": "http://top-logos.xyz/pt/sportv1.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_max_10_nm_1740930_m3u8",
+      "type": "tv",
+      "name": "MAX 10 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_onefootball_04_nm_234511_m3u8",
+      "type": "tv",
+      "name": "ONEFOOTBALL 04 ²",
+      "poster": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
+      "background": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
+      "logo": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_btv_nm_2341274_m3u8",
+      "type": "tv",
+      "name": "Btv",
+      "poster": "https://i.imgur.com/LKgrMqx.png",
+      "background": "https://i.imgur.com/LKgrMqx.png",
+      "logo": "https://i.imgur.com/LKgrMqx.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_tnt_nm_231474_m3u8",
+      "type": "tv",
+      "name": "TNT",
+      "poster": "https://img.onetv.plus/icones_channels/TNT_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/TNT_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/TNT_HD.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_sp_frontrira_paulista_nm_235421_m3u8",
+      "type": "tv",
+      "name": "GLOBO SP - FRONTRIRA PAULISTA",
+      "poster": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_golf_channel_nm_1767708_m3u8",
+      "type": "tv",
+      "name": "GOLF CHANNEL",
+      "poster": "https://yt3.googleusercontent.com/zHz7-c46LKuIHqerXf7sABPcAR2DxVHkZLg4G2uH4b1OH7O6P13hLNHbFWNYLgxEuoZhWogq7g=s160-c-k-c0x00ffffff-no-rj",
+      "background": "https://yt3.googleusercontent.com/zHz7-c46LKuIHqerXf7sABPcAR2DxVHkZLg4G2uH4b1OH7O6P13hLNHbFWNYLgxEuoZhWogq7g=s160-c-k-c0x00ffffff-no-rj",
+      "logo": "https://yt3.googleusercontent.com/zHz7-c46LKuIHqerXf7sABPcAR2DxVHkZLg4G2uH4b1OH7O6P13hLNHbFWNYLgxEuoZhWogq7g=s160-c-k-c0x00ffffff-no-rj",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_sp_frontreira_paulista_nm_235422_m3u8",
+      "type": "tv",
+      "name": "GLOBO SP - FRONTREIRA PAULISTA",
+      "poster": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_ba_santa_cruz_nm_235501_m3u8",
+      "type": "tv",
+      "name": "GLOBO BA - SANTA CRUZ",
+      "poster": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_globo_ba_oeste_nm_235498_m3u8",
+      "type": "tv",
+      "name": "GLOBO BA - OESTE",
+      "poster": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_apple_tv_nm_1605474_m3u8",
+      "type": "tv",
+      "name": "APPLE TV",
+      "poster": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
+      "background": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
+      "logo": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_band_nordeste_nm_2335105_m3u8",
+      "type": "tv",
+      "name": "BAND NORDESTE",
+      "poster": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
+      "background": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
+      "logo": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_band_paulista_nm_2335106_m3u8",
+      "type": "tv",
+      "name": "BAND PAULISTA",
+      "poster": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
+      "background": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
+      "logo": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_bola_tv_nm_2341273_m3u8",
+      "type": "tv",
+      "name": "Bola TV",
+      "poster": "http://top-logos.xyz/pt/abolatv.png",
+      "background": "http://top-logos.xyz/pt/abolatv.png",
+      "logo": "http://top-logos.xyz/pt/abolatv.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_btv_multicameras_nm_2341276_m3u8",
+      "type": "tv",
+      "name": "Btv Multicâmeras",
+      "poster": "https://i.imgur.com/Cn7dt9w.png",
+      "background": "https://i.imgur.com/Cn7dt9w.png",
+      "logo": "https://i.imgur.com/Cn7dt9w.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_cnbc_europe_nm_2341194_m3u8",
+      "type": "tv",
+      "name": "Cnbc Europe",
+      "poster": "http://top-logos.xyz/pt/cnbc.png",
+      "background": "http://top-logos.xyz/pt/cnbc.png",
+      "logo": "http://top-logos.xyz/pt/cnbc.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_euro_news_nm_2341198_m3u8",
+      "type": "tv",
+      "name": "Euro News",
+      "poster": "http://top-logos.xyz/pt/euronews.png",
+      "background": "http://top-logos.xyz/pt/euronews.png",
+      "logo": "http://top-logos.xyz/pt/euronews.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
@@ -1301,6 +1301,19 @@
       ]
     },
     {
+      "id": "iracema_esportes_liga_da_justica_nm_2342428_m3u8",
+      "type": "tv",
+      "name": "Liga da Justica",
+      "poster": "https://image.tmdb.org/t/p/w500/zJMIKC0gDVh8MLhYZhLkFsRrZa4.png",
+      "background": "https://image.tmdb.org/t/p/w500/zJMIKC0gDVh8MLhYZhLkFsRrZa4.png",
+      "logo": "https://image.tmdb.org/t/p/w500/zJMIKC0gDVh8MLhYZhLkFsRrZa4.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
       "id": "iracema_esportes_max_1_nm_1740921_m3u8",
       "type": "tv",
       "name": "MAX 1 ¹",
@@ -1314,9 +1327,9 @@
       ]
     },
     {
-      "id": "iracema_esportes_max_10_nm_1740930_m3u8",
+      "id": "iracema_esportes_max_11_nm_1740931_m3u8",
       "type": "tv",
-      "name": "MAX 10 ¹",
+      "name": "MAX 11 ¹",
       "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
       "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
       "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
@@ -1366,19 +1379,6 @@
       ]
     },
     {
-      "id": "iracema_esportes_max_15_nm_1740935_m3u8",
-      "type": "tv",
-      "name": "MAX 15 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
       "id": "iracema_esportes_max_16_nm_1740936_m3u8",
       "type": "tv",
       "name": "MAX 16 ¹",
@@ -1395,6 +1395,19 @@
       "id": "iracema_esportes_max_17_nm_1740937_m3u8",
       "type": "tv",
       "name": "MAX 17 ¹",
+      "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_max_18_nm_1740938_m3u8",
+      "type": "tv",
+      "name": "MAX 18 ¹",
       "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
       "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
       "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
@@ -1535,227 +1548,6 @@
       ]
     },
     {
-      "id": "iracema_esportes_nba_league_pass_02_nm_1774586_m3u8",
-      "type": "tv",
-      "name": "NBA LEAGUE PASS 02 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_league_pass_03_nm_1774590_m3u8",
-      "type": "tv",
-      "name": "NBA LEAGUE PASS 03 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_league_pass_04_nm_1774594_m3u8",
-      "type": "tv",
-      "name": "NBA LEAGUE PASS 04 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_league_pass_05_nm_1774598_m3u8",
-      "type": "tv",
-      "name": "NBA LEAGUE PASS 05 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_league_pass_06_nm_1774602_m3u8",
-      "type": "tv",
-      "name": "NBA LEAGUE PASS 06 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_league_pass_07_nm_1774606_m3u8",
-      "type": "tv",
-      "name": "NBA LEAGUE PASS 07 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_league_pass_08_nm_1774610_m3u8",
-      "type": "tv",
-      "name": "NBA LEAGUE PASS 08 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_league_pass_09_nm_1774614_m3u8",
-      "type": "tv",
-      "name": "NBA LEAGUE PASS 09 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_league_pass_10_nm_1774618_m3u8",
-      "type": "tv",
-      "name": "NBA LEAGUE PASS 10 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_league_pass_11_nm_1774622_m3u8",
-      "type": "tv",
-      "name": "NBA LEAGUE PASS 11 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_league_pass_12_nm_1774625_m3u8",
-      "type": "tv",
-      "name": "NBA LEAGUE PASS 12 ³",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_league_pass_13_nm_1774627_m3u8",
-      "type": "tv",
-      "name": "NBA LEAGUE PASS 13 ⁴",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_sport_1_nm_1770181_m3u8",
-      "type": "tv",
-      "name": "NBA SPORT 1",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_sport_2_nm_1770182_m3u8",
-      "type": "tv",
-      "name": "NBA SPORT 2",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_tv_1_nm_1770183_m3u8",
-      "type": "tv",
-      "name": "NBA TV 1",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nba_tv_2_nm_1770184_m3u8",
-      "type": "tv",
-      "name": "NBA TV 2",
-      "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-      "background": "https://img.onetv.plus/icones_channels/NBA.png",
-      "logo": "https://img.onetv.plus/icones_channels/NBA.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_nfl_tv_nm_829095_m3u8",
-      "type": "tv",
-      "name": "NFL TV",
-      "poster": "https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png",
-      "background": "https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png",
-      "logo": "https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
       "id": "iracema_esportes_nsports_nm_1772685_m3u8",
       "type": "tv",
       "name": "NSPORTS",
@@ -1782,90 +1574,25 @@
       ]
     },
     {
+      "id": "iracema_esportes_onefootball_02_nm_234509_m3u8",
+      "type": "tv",
+      "name": "ONEFOOTBALL 02 ²",
+      "poster": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
+      "background": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
+      "logo": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
       "id": "iracema_esportes_onefootball_03_nm_234510_m3u8",
       "type": "tv",
       "name": "ONEFOOTBALL 03 ²",
       "poster": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
       "background": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
       "logo": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_onefootball_04_nm_234511_m3u8",
-      "type": "tv",
-      "name": "ONEFOOTBALL 04 ²",
-      "poster": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
-      "background": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
-      "logo": "https://m.media-amazon.com/images/I/31B1Ty+1SzL.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_paramount_01_nm_1774531_m3u8",
-      "type": "tv",
-      "name": "PARAMOUNT+ 01 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_paramount_02_nm_1774535_m3u8",
-      "type": "tv",
-      "name": "PARAMOUNT+ 02 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_paramount_04_nm_1774543_m3u8",
-      "type": "tv",
-      "name": "PARAMOUNT+ 04 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_paramount_05_nm_1774547_m3u8",
-      "type": "tv",
-      "name": "PARAMOUNT+ 05 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_paramount_06_nm_1774548_m3u8",
-      "type": "tv",
-      "name": "PARAMOUNT+ 06 ¹",
-      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
-      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
@@ -1912,19 +1639,6 @@
       ]
     },
     {
-      "id": "iracema_esportes_record_rj_campos_dos_goytacazes_nm_235904_m3u8",
-      "type": "tv",
-      "name": "RECORD RJ- CAMPOS DOS GOYTACAZES",
-      "poster": "https://img.onetv.plus/icones_channels/Record_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/Record_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/Record_HD.png",
-      "posterShape": "square",
-      "description": "FUTUFC Canais ao vivo",
-      "genres": [
-        "Canais Esportivos"
-      ]
-    },
-    {
       "id": "iracema_esportes_record_sp_paulista_nm_235926_m3u8",
       "type": "tv",
       "name": "RECORD SP - PAULISTA",
@@ -1935,6 +1649,19 @@
       "description": "FUTUFC Canais ao vivo",
       "genres": [
         "Futebol / PPV"
+      ]
+    },
+    {
+      "id": "iracema_esportes_red_bull_tv_nm_2341294_m3u8",
+      "type": "tv",
+      "name": "Red Bull TV",
+      "poster": "http://top-logos.xyz/pt/redbulltv.png",
+      "background": "http://top-logos.xyz/pt/redbulltv.png",
+      "logo": "http://top-logos.xyz/pt/redbulltv.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
       ]
     },
     {
@@ -1964,12 +1691,12 @@
       ]
     },
     {
-      "id": "iracema_esportes_sport_tv_01_nm_2341262_m3u8",
+      "id": "iracema_esportes_sport_tv_02_nm_2341264_m3u8",
       "type": "tv",
-      "name": "Sport TV 01",
-      "poster": "http://top-logos.xyz/pt/sportv1.png",
-      "background": "http://top-logos.xyz/pt/sportv1.png",
-      "logo": "http://top-logos.xyz/pt/sportv1.png",
+      "name": "Sport TV 02",
+      "poster": "http://top-logos.xyz/pt/sportv2.png",
+      "background": "http://top-logos.xyz/pt/sportv2.png",
+      "logo": "http://top-logos.xyz/pt/sportv2.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [
@@ -2022,6 +1749,19 @@
       "poster": "http://top-logos.xyz/pt/sportv6.png",
       "background": "http://top-logos.xyz/pt/sportv6.png",
       "logo": "http://top-logos.xyz/pt/sportv6.png",
+      "posterShape": "square",
+      "description": "FUTUFC Canais ao vivo",
+      "genres": [
+        "Canais Esportivos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_sporting_tv_nm_2341295_m3u8",
+      "type": "tv",
+      "name": "Sporting TV",
+      "poster": "http://top-logos.xyz/pt/sportingtv.png",
+      "background": "http://top-logos.xyz/pt/sportingtv.png",
+      "logo": "http://top-logos.xyz/pt/sportingtv.png",
       "posterShape": "square",
       "description": "FUTUFC Canais ao vivo",
       "genres": [

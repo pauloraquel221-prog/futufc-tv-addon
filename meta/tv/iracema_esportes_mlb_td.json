@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mlb_td",
+    "type": "tv",
+    "name": "MLB",
+    "poster": "https://i.imgur.com/ym3su2J.png",
+    "background": "https://i.imgur.com/ym3su2J.png",
+    "logo": "https://i.imgur.com/ym3su2J.png",
+    "posterShape": "square",
+    "description": "FUTUFC TD ao vivo",
+    "genres": [
+      "Canais Esportivos"
+    ]
+  }
+}
