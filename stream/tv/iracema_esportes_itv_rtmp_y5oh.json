@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV (RTMP)",
+      "url": "http://61.221.215.25:8800/hls/43/index.m3u8"
+    }
+  ]
+}

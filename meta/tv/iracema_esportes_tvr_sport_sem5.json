@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_tvr_sport_sem5",
+    "type": "tv",
+    "name": "TVR Sport",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ESPN 7 (HLS)",
+      "url": "https://envivo.cncity.live/hls/envivo.m3u8"
+    }
+  ]
+}

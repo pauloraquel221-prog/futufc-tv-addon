@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "DAZN 1 (M3U)",
+      "url": "http://191.97.49.82:8001/play/a00m/index.m3u8"
+    }
+  ]
+}

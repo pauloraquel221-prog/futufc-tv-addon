@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Nova Sport (RTMP)",
+      "url": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u"
+    }
+  ]
+}

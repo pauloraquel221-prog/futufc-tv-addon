@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_combate_uhd_uzdr",
+    "type": "tv",
+    "name": "COMBATE UHD",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_combate_uhd.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_combate_uhd.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_combate_uhd.svg",
+    "posterShape": "square",
+    "description": "Lutas do Dia • FUTUFC Canais",
+    "genres": [
+      "Lutas do Dia"
+    ]
+  }
+}

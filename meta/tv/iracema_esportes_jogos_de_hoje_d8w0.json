@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_jogos_de_hoje_d8w0",
+    "type": "tv",
+    "name": "Jogos de Hoje",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_jogos_de_hoje.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_jogos_de_hoje.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_jogos_de_hoje.svg",
+    "posterShape": "square",
+    "description": "Jogos do Dia • FUTUFC Canais",
+    "genres": [
+      "Jogos do Dia"
+    ]
+  }
+}

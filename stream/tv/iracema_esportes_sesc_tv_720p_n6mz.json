@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "SESC TV (720p)",
+      "url": "http://186.219.52.187/sesc_tv/index.m3u8"
+    }
+  ]
+}

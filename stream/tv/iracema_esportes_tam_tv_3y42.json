@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TAM TV",
+      "url": "https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_ufc_paramount_1_hd_k46g",
+    "type": "tv",
+    "name": "UFC PARAMOUNT+ 1 HD",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_ufc_paramount_1_hd.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_ufc_paramount_1_hd.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_ufc_paramount_1_hd.svg",
+    "posterShape": "square",
+    "description": "Lutas do Dia • FUTUFC Canais",
+    "genres": [
+      "Lutas do Dia"
+    ]
+  }
+}

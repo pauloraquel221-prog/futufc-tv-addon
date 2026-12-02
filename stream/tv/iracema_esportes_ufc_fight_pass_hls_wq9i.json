@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "UFC Fight Pass (HLS)",
+      "url": "http://38.226.49.253:8000/play/a042/index.m3u8"
+    }
+  ]
+}

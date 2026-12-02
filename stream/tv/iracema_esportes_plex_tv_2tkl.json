@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "PLEX TV",
+      "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8"
+    }
+  ]
+}

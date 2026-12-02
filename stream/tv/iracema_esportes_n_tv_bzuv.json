@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "n-tv",
+      "url": "https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8"
+    }
+  ]
+}

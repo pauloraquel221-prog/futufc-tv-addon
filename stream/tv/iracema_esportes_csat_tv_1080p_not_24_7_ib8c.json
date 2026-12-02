@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "CSat TV (1080p) [Not 24/7]",
+      "url": "http://media.smc-host.com:1935/csat.tv/smil:csat.smil/playlist.m3u8"
+    }
+  ]
+}

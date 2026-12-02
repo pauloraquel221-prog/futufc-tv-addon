@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_combate_fhd_h265_yxj7",
+    "type": "tv",
+    "name": "COMBATE [FHD][H265]",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_combate_fhd_h265.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_combate_fhd_h265.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_combate_fhd_h265.svg",
+    "posterShape": "square",
+    "description": "Lutas do Dia • FUTUFC Canais",
+    "genres": [
+      "Lutas do Dia"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_granada_at_almeria_em2z",
+    "type": "tv",
+    "name": "Granada at Almería",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_granada_at_almeria.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_granada_at_almeria.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_granada_at_almeria.svg",
+    "posterShape": "square",
+    "description": "Jogos do Dia • FUTUFC Canais",
+    "genres": [
+      "Jogos do Dia"
+    ]
+  }
+}

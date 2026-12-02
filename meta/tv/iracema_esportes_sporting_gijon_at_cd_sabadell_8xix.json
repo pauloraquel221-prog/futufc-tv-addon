@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_sporting_gijon_at_cd_sabadell_8xix",
+    "type": "tv",
+    "name": "Sporting Gijón at CD Sabadell",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_sporting_gijon_at_cd_sabadell.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_sporting_gijon_at_cd_sabadell.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_sporting_gijon_at_cd_sabadell.svg",
+    "posterShape": "square",
+    "description": "Jogos do Dia • FUTUFC Canais",
+    "genres": [
+      "Jogos do Dia"
+    ]
+  }
+}

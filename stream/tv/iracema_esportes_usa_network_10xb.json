@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "USA Network",
+      "url": "http://177.234.218.66:8084/play/a084/index.m3u8"
+    }
+  ]
+}

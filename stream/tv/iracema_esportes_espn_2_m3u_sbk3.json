@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ESPN 2 (M3U)",
+      "url": "http://45.5.117.57:8200/play/a032/index.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TSN 1 (HLS)",
+      "url": "https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8"
+    }
+  ]
+}

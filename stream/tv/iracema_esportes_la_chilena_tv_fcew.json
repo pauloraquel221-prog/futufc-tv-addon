@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "La Chilena TV",
+      "url": "https://vdochile.com:3134/stream/play.m3u8"
+    }
+  ]
+}

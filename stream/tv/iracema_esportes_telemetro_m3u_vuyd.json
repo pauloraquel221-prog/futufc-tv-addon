@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Telemetro (M3U)",
+      "url": "https://www.streaming507.net:19360/videotropiq/videotropiq.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_leeds_united_at_manchester_city_6vk5",
+    "type": "tv",
+    "name": "Leeds United at Manchester City",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_leeds_united_at_manchester_city.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_leeds_united_at_manchester_city.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_leeds_united_at_manchester_city.svg",
+    "posterShape": "square",
+    "description": "Jogos do Dia • FUTUFC Canais",
+    "genres": [
+      "Jogos do Dia"
+    ]
+  }
+}

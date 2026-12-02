@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Win Sports+ (M3U)",
+      "url": "http://190.60.37.154:45000/play/a05a/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Win Sports+ (M3U)",
+      "url": "http://190.60.37.154:45000/play/a00q/index.m3u8"
+    }
+  ]
+}

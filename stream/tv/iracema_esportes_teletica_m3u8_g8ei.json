@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Teletica (M3U8)",
+      "url": "https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=TDTCh4nnelsES"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Teletica (M3U8)",
+      "url": "https://cl-2.backend.energeek.cl/bkp/egretro/mobile/index.m3u8?token=TDTCh4nnelsES"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Teletica (M3U8)",
+      "url": "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Teletica (M3U8)",
+      "url": "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=TDTCh4nnelsES"
+    }
+  ]
+}

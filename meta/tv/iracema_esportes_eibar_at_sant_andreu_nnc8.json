@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_eibar_at_sant_andreu_nnc8",
+    "type": "tv",
+    "name": "Eibar at Sant Andreu",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_eibar_at_sant_andreu.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_eibar_at_sant_andreu.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_eibar_at_sant_andreu.svg",
+    "posterShape": "square",
+    "description": "Jogos do Dia • FUTUFC Canais",
+    "genres": [
+      "Jogos do Dia"
+    ]
+  }
+}

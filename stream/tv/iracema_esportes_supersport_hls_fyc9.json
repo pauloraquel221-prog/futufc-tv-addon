@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "SuperSport (HLS)",
+      "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV68.m3u8"
+    }
+  ]
+}

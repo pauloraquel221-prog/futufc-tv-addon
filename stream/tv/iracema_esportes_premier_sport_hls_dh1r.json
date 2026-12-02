@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Premier Sport (HLS)",
+      "url": "http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8"
+    }
+  ]
+}

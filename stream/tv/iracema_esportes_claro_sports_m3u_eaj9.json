@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Claro Sports (M3U)",
+      "url": "http://181.78.12.119:16123/play/ch47/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Claro Sports (M3U)",
+      "url": "https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/98.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Claro Sports (M3U)",
+      "url": "https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/103.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Claro Sports (M3U)",
+      "url": "https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/462.m3u8"
+    }
+  ]
+}

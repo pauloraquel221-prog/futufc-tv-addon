@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "DirecTV Sports (M3U)",
+      "url": "http://23.111.184.195:8140/radio.mp3.m3u?n=525fe15b31f160553eac"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "DirecTV Sports (M3U)",
+      "url": "http://playerservices.streamtheworld.com/m3u/FMDOSAAC.m3u?n=b2546e3d13914981b04c"
+    }
+  ]
+}

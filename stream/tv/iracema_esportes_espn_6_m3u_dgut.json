@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ESPN 6 (M3U)",
+      "url": "https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ESPN 6 (M3U)",
+      "url": "https://stream.zeno.fm/0c2setohoirtv.m3u"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ESPN 6 (M3U)",
+      "url": "http://181.78.12.119:16123/play/ch21/index.m3u8"
+    }
+  ]
+}

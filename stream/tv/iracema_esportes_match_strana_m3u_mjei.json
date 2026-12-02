@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Match! Strana (M3U)",
+      "url": "http://185.23.80.23:8080/2x2/index.m3u8"
+    }
+  ]
+}

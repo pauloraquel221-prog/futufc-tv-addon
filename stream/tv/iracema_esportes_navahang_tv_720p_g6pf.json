@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Navahang TV (720p)",
+      "url": "https://hls.navahang.live/hls/stream.m3u8"
+    }
+  ]
+}

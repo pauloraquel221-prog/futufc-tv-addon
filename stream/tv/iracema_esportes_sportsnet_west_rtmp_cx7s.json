@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sportsnet West (RTMP)",
+      "url": "http://217.11.177.56/streams/media/o2tv_720x576/index.m3u8"
+    }
+  ]
+}

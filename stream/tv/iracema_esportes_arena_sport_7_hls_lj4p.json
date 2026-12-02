@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Arena Sport 7 (HLS)",
+      "url": "http://89.201.163.244:8080/hls/hdmi.m3u8"
+    }
+  ]
+}

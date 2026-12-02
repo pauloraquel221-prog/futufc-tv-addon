@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Pronems TV (1080p) [Not 24/7]",
+      "url": "https://fox.hostlagarto.com:8081/pronemstv/playlist.m3u8"
+    }
+  ]
+}

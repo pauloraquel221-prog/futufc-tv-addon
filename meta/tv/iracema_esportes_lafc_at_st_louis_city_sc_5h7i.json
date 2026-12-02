@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_lafc_at_st_louis_city_sc_5h7i",
+    "type": "tv",
+    "name": "LAFC at St. Louis CITY SC",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_lafc_at_st_louis_city_sc.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_lafc_at_st_louis_city_sc.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas/evento_lafc_at_st_louis_city_sc.svg",
+    "posterShape": "square",
+    "description": "Jogos do Dia • FUTUFC Canais",
+    "genres": [
+      "Jogos do Dia"
+    ]
+  }
+}

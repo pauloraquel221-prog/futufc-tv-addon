@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TELEMUNDO 2",
+      "url": "http://190.60.46.156:8089/TELEMUNDO/mono.m3u8"
+    }
+  ]
+}
