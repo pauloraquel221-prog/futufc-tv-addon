@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Telefe (480p)",
+      "url": "http://201.190.41.246:8822/play/a036/index.m3u8"
+    }
+  ]
+}

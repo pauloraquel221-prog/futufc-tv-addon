@@ -1,7 +1,7 @@
 {
   "streams": [
     {
-      "name": "ENV-NOVOMUNDO • HD [AO VIVO]",
+      "name": "ENV-NOVOMUNDO [AO VIVO]",
       "title": "Fight Network HD",
       "url": "http://novomundo.live:80/live/41625496/52949419/2341287.m3u8"
     },
@@ -9,6 +9,11 @@
       "name": "ONEPLAYFASTPRO • HD [AO VIVO]",
       "title": "FIGHT NETWORK [HD]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/316232.m3u8"
+    },
+    {
+      "name": "4KPLAY [AO VIVO]",
+      "title": "FIGHT NETWORK [HD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/316232.m3u8"
     }
   ]
 }

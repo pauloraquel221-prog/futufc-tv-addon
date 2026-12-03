@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "UFC (M3U)",
+      "url": "https://github.com/iprtl/m3u/raw/live/Freetv.m3u"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "UFC (M3U)",
+      "url": "http://31.220.41.111/LiveEdgeTesting/UnivisionTDNLA/chunklist_w1325476343.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "UFC (M3U)",
+      "url": "http://31.220.41.111/LiveEdgeTesting/_definst_/TDNMXLA/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "UFC (M3U)",
+      "url": "http://66.90.93.26:1935/live/canal086.stream/chunklist_w600485621.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "UFC (M3U)",
+      "url": "http://31.220.41.111/LiveEdgeTesting/_definst_/UFCNetworkLA/playlist.m3u8"
+    }
+  ]
+}

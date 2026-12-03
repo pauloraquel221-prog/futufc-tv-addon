@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_santa_monica_city_tv_20_santa_monica_ca_360p_not_esportes",
+    "type": "tv",
+    "name": "Santa Monica City TV 20 (Santa Monica CA) (360p) [Not 24/7]",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "FUTUFC • Esportes ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

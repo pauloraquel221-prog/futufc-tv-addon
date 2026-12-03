@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Yemen Today TV (480p)",
+      "url": "https://video.yementdy.tv/hls/yementoday.m3u8"
+    }
+  ]
+}

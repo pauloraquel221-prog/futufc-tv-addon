@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "Match! Arena (HLS)",
-      "url": "https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8"
-    }
-  ]
-}

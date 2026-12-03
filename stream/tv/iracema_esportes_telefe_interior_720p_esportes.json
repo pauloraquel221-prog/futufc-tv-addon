@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Telefe Interior (720p)",
+      "url": "http://200.91.32.158:8080/telefehdvalle/index.m3u8"
+    }
+  ]
+}

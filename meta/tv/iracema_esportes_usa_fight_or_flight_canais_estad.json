@@ -3,11 +3,11 @@
     "id": "iracema_esportes_usa_fight_or_flight_canais_estad",
     "type": "tv",
     "name": "[USA] Fight or Flight",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/512px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/512px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/512px-UFC_Logo.svg.png",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais | Estados Unidos"
     ]

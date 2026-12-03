@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ESPN 2",
+      "url": "http://45.173.231.22:8000/play/a08a/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Espn 2",
+      "url": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/espn2"
+    }
+  ]
+}

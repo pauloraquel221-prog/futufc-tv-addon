@@ -3,11 +3,11 @@
     "id": "iracema_esportes_combate_4k_canais_4k",
     "type": "tv",
     "name": "COMBATE 4K",
-    "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_combate.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_combate.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_combate.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "CANAIS 4K"
     ]

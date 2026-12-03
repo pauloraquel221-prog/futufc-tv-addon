@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TVA Sports 1 (RTMP)",
+      "url": "https://rada-rtmp.adamant.net/hls/rada.m3u8"
+    }
+  ]
+}

@@ -3,11 +3,11 @@
     "id": "iracema_esportes_usa_mlb_detroit_tigers_canais_estad",
     "type": "tv",
     "name": "[USA] MLB DETROIT TIGERS",
-    "poster": "http://lgfp.one/WEY5",
-    "background": "http://lgfp.one/WEY5",
-    "logo": "http://lgfp.one/WEY5",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais | Estados Unidos"
     ]

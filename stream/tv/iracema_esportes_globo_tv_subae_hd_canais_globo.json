@@ -1,7 +1,7 @@
 {
   "streams": [
     {
-      "name": "ONEPLAYFASTPRO • HD [AO VIVO]",
+      "name": "ONEPLAYFASTPRO [AO VIVO]",
       "title": "Globo TV Subae [HD]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/355533.m3u8"
     },
@@ -9,6 +9,11 @@
       "name": "4kplay [AO VIVO]",
       "title": "Globo TV Subae [HD]",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/355533.m3u8"
+    },
+    {
+      "name": "VAIAGORA [AO VIVO]",
+      "title": "Globo TV Subae HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/133068.m3u8"
     }
   ]
 }

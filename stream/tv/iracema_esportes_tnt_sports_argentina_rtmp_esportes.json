@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TNT Sports Argentina (RTMP)",
+      "url": "http://200.115.120.1:8000/play/ca040/index.m3u8"
+    }
+  ]
+}

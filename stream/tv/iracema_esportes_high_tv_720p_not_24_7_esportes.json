@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "High TV (720p) [Not 24/7]",
+      "url": "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8"
+    }
+  ]
+}

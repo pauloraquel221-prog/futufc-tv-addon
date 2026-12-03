@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "EsTuTele (720p)",
+      "url": "https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8"
+    }
+  ]
+}

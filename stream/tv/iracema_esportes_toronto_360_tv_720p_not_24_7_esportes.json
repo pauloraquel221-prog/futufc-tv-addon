@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Toronto 360 TV (720p) [Not 24/7]",
+      "url": "http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8"
+    }
+  ]
+}

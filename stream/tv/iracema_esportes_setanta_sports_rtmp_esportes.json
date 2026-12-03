@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Setanta Sports+ (RTMP)",
+      "url": "https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Setanta Sports (RTMP)",
+      "url": "http://myott.tv/stream/E9LYLBWT7X/234.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Setanta Sports+ (RTMP)",
+      "url": "https://radiocret.net:8082/hls/tvcret.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Setanta Sports+ (RTMP)",
+      "url": "https://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8"
+    }
+  ]
+}

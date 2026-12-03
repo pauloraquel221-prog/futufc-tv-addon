@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "RMC Sport (HLS)",
+      "url": "https://wdrhf.akamaized.net/hls/live/2028169/wdrevent/192/seglist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "RMC Sport (HLS)",
+      "url": "https://27943.live.streamtheworld.com/RTE_1_INTAACLC/HLS/playlist.m3u8?tdsdk=rte"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "RMC Sport (HLS)",
+      "url": "https://29347.live.streamtheworld.com/RTE_1_INTAACLC/HLS/playlist.m3u8?tdsdk=rte"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "RMC Sport (HLS)",
+      "url": "https://liveaudio.rte.ie/hls-radio/radio1/chunklist.m3u8"
+    }
+  ]
+}

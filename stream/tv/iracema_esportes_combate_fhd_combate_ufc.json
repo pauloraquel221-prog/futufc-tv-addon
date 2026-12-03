@@ -1,7 +1,7 @@
 {
   "streams": [
     {
-      "name": "ENV-NOVOMUNDO • FHD [AO VIVO]",
+      "name": "ENV-NOVOMUNDO [AO VIVO]",
       "title": "COMBATE FHD",
       "url": "http://novomundo.live:80/live/41625496/52949419/438039.m3u8"
     },
@@ -14,6 +14,16 @@
       "name": "4kplay [AO VIVO]",
       "title": "COMBATE [FHD]",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/249.m3u8"
+    },
+    {
+      "name": "VAIAGORA [AO VIVO]",
+      "title": "Combate FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71842.m3u8"
+    },
+    {
+      "name": "AFG154 [AO VIVO]",
+      "title": "COMBATE FHD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/71119.m3u8"
     }
   ]
 }

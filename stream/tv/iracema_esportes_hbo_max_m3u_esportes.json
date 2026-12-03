@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "HBO Max (M3U)",
+      "url": "http://archive.org/download/ns_20210520/FRIEND.m3u"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "HBO Max (M3U)",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "HBO Max (M3U)",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/MALDOSAS.m3u"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "HBO Max (M3U)",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/OS.ORIGINAIS.m3u"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "HBO Max (M3U)",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/A.CASA.DO.DRAGAO.m3u"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Zed TV",
+      "url": "https://zedhls.wns.live/hls/stream.m3u8"
+    }
+  ]
+}

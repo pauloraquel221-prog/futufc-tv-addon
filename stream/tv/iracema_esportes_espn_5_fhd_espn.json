@@ -1,7 +1,7 @@
 {
   "streams": [
     {
-      "name": "ENV-NOVOMUNDO • FHD [AO VIVO]",
+      "name": "ENV-NOVOMUNDO [AO VIVO]",
       "title": "ESPN 5 FHD",
       "url": "http://novomundo.live:80/live/41625496/52949419/437942.m3u8"
     },
@@ -14,6 +14,16 @@
       "name": "4kplay [AO VIVO]",
       "title": "ESPN 5 [FHD]",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/330701.m3u8"
+    },
+    {
+      "name": "VAIAGORA [AO VIVO]",
+      "title": "ESPN 5 FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71952.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ESPN 5 FHD",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/10363"
     }
   ]
 }

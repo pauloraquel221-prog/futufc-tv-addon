@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Choluteca TV (1080p)",
+      "url": "https://s.emisoras.tv:8081/cholutecatv/index.m3u8"
+    }
+  ]
+}

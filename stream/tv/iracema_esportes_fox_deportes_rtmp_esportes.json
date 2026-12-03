@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Deportes (RTMP)",
+      "url": "https://apollo.production-public.tubi.io/live/fox-sports-espanol.m3u8"
+    }
+  ]
+}

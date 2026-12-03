@@ -3,11 +3,11 @@
     "id": "iracema_esportes_globo_tv_clube_teresina_fhd_canais_globo",
     "type": "tv",
     "name": "GLOBO TV CLUBE TERESINA [FHD]",
-    "poster": "http://lgfp.one/ARV",
-    "background": "http://lgfp.one/ARV",
-    "logo": "http://lgfp.one/ARV",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais | Globo Nordeste"
     ]

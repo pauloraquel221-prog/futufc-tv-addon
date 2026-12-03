@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports (RTMP)",
+      "url": "https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports (RTMP)",
+      "url": "https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://ilg.club/streamlink.m3u8?channel_id=71f197de056e499a85265c03b44bdab1&bitrate=800"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://ilg.club/streamlink.m3u8?channel_id=2f18d4ba25224edaa8bb9aac94b00d4f&bitrate=800"
+    }
+  ]
+}

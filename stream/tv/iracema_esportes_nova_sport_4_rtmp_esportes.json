@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Nova Sport 4 (RTMP)",
+      "url": "http://de.online24.pm/play/1125/0E5BF0B5A9755BD/video.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Nova Sport 4 (RTMP)",
+      "url": "http://de.online24.pm/play/1126/0E5BF0B5A9755BD/video.m3u8"
+    }
+  ]
+}

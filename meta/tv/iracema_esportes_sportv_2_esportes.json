@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_sportv_2_esportes",
+    "type": "tv",
+    "name": "Sportv 2",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_sportv.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_sportv.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_sportv.svg",
+    "posterShape": "square",
+    "description": "FUTUFC • Esportes ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_like_geck0_chrome_102_0_0_0_safari_537_37_group__esportes",
+    "type": "tv",
+    "name": "like Geck0) Chrome/102.0.0.0 Safari/537.37\" group-title=\"Sports\",Tigo Sports+ (1280p)",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "FUTUFC • Esportes ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

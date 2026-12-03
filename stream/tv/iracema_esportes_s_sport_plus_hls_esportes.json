@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "S Sport Plus (HLS)",
+      "url": "https://anthology-live.duckdns.org/live/ssportplus1.m3u8?username=anthology&password=falsisdevwashere"
+    }
+  ]
+}

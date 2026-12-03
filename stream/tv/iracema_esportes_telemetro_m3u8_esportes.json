@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Telemetro (M3U8)",
+      "url": "https://www.streaming507.net:19360/videoradiohogar/videoradiohogar.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Telemetro (M3U8)",
+      "url": "http://181.78.121.15:8000/play/a001/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Telemetro (M3U8)",
+      "url": "https://vcp8.myplaytv.com:1936/superq/superq/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Telemetro (M3U8)",
+      "url": "https://streamunoapp.com:3366/live/telemetrolive.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Telemetro (M3U8)",
+      "url": "https://mdstrm.com/audio/654a5c9f40fd924d7ba3cd41/live.m3u8?_=1742584558819u0026dnt=trueu0026player=6652918b0895f378e25e2728u0026uid=bd4OLrAP9gIxbw92y28cJBSUgVhCxWFYu0026sid=XbHbf3SdW8OPynroe95JSyz2nfB3iN5Cu0026pid=coEcFUo064cTG0feq0zr1KKM5touhYMQu0026an=tvn-pass-app-webu0026at=web-appu0026av=v1.0.18u0026sc=0u0026ref=tvn-especiales-editorial-comercial.s3.us-east-2.amazonaws.comu0026res=1536x864"
+    }
+  ]
+}

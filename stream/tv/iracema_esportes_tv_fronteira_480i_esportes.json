@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TV Fronteira (480i)",
+      "url": "https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8"
+    }
+  ]
+}

@@ -3,11 +3,11 @@
     "id": "iracema_esportes_music_box_brasil_fhd_h265_canais_art_m",
     "type": "tv",
     "name": "MUSIC BOX BRASIL [FHD][H265]",
-    "poster": "http://lgfp.one/VAP",
-    "background": "http://lgfp.one/VAP",
-    "logo": "http://lgfp.one/VAP",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais | Art & Music"
     ]

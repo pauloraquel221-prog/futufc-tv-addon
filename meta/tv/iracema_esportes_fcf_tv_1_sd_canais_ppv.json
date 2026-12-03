@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fcf_tv_1_sd_canais_ppv",
+    "type": "tv",
+    "name": "FCF TV 1 SD",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "FUTUFC • Esportes ao vivo",
+    "genres": [
+      "Canais | PPV"
+    ]
+  }
+}

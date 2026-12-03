@@ -3,11 +3,11 @@
     "id": "iracema_esportes_uk_setanta_sports_canais_reino",
     "type": "tv",
     "name": "[UK] Setanta Sports",
-    "poster": "http://lgfp.one/WWI2",
-    "background": "http://lgfp.one/WWI2",
-    "logo": "http://lgfp.one/WWI2",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais | Reino Unido"
     ]

@@ -3,11 +3,11 @@
     "id": "iracema_esportes_fr_trace_sport_stars_canais_franc",
     "type": "tv",
     "name": "[FR] TRACE Sport Stars",
-    "poster": "http://lgfp.one/WVG5",
-    "background": "http://lgfp.one/WVG5",
-    "logo": "http://lgfp.one/WVG5",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais | França"
     ]

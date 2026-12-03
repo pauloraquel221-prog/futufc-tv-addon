@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="44" fill="#140507"/>
+  <rect x="26" y="26" width="460" height="460" rx="34" fill="none" stroke="#ff2a3c" stroke-opacity="0.45" stroke-width="4"/>
+  <rect x="70" y="176" width="372" height="160" rx="22" fill="#ff2a3c" fill-opacity="0.14"/>
+  <text x="256" y="272" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="40" font-weight="bold">UFC 24H</text>
+  <text x="256" y="420" text-anchor="middle" fill="#ff2a3c" font-family="Arial, sans-serif" font-size="20" font-weight="bold">FUTUFC • ESPORTES</text>
+</svg>

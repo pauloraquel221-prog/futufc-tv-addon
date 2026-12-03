@@ -3,11 +3,11 @@
     "id": "iracema_esportes_sportynet_05_hd_sportynet",
     "type": "tv",
     "name": "SPORTYNET 05 HD",
-    "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "SPORTYNET"
     ]

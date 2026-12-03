@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Match4 (1080p)",
+      "url": "http://141.94.193.53:80/Match4_HD/index.m3u8"
+    }
+  ]
+}

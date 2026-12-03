@@ -1,7 +1,7 @@
 {
   "streams": [
     {
-      "name": "ONEPLAYFASTPRO • FHD [AO VIVO]",
+      "name": "ONEPLAYFASTPRO [AO VIVO]",
       "title": "ESPN EXTRA [FHD]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/248.m3u8"
     },
@@ -9,6 +9,11 @@
       "name": "4kplay [AO VIVO]",
       "title": "ESPN EXTRA [FHD]",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/248.m3u8"
+    },
+    {
+      "name": "AFG154 [AO VIVO]",
+      "title": "ESPN Extra FHD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/168742.m3u8"
     }
   ]
 }

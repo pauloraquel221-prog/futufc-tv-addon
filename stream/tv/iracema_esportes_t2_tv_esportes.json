@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "T2 TV",
+      "url": "https://t2hls.wns.live/hls/stream.m3u8"
+    }
+  ]
+}

@@ -3,11 +3,11 @@
     "id": "iracema_esportes_it_rds_social_tv_canais_itali",
     "type": "tv",
     "name": "[IT] RDS Social TV",
-    "poster": "http://lgfp.one/WXH8",
-    "background": "http://lgfp.one/WXH8",
-    "logo": "http://lgfp.one/WXH8",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais | Italia"
     ]

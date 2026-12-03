@@ -3,11 +3,11 @@
     "id": "iracema_esportes_usa_air_force_elite_thunderbirds_canais_estad",
     "type": "tv",
     "name": "[USA] Air Force Elite: Thunderbirds",
-    "poster": "http://lgfp.one/WKG9",
-    "background": "http://lgfp.one/WKG9",
-    "logo": "http://lgfp.one/WKG9",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais | Estados Unidos"
     ]

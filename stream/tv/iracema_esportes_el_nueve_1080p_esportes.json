@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "El Nueve (1080p)",
+      "url": "http://15.204.246.24:8080/elnueveHD/index.m3u8"
+    }
+  ]
+}

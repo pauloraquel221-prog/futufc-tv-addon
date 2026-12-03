@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ESPN 3 (Brazil) (1080p)",
+      "url": "http://190.83.2.182:8090/ESPN3/index.m3u8"
+    }
+  ]
+}

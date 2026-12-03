@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "CromTV (1080p) [Not 24/7]",
+      "url": "https://fox.hostlagarto.com:8081/cromtv/tracks-v1a1/mono.m3u8"
+    }
+  ]
+}

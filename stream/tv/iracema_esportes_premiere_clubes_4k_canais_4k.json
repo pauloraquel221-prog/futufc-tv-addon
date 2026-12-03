@@ -1,7 +1,7 @@
 {
   "streams": [
     {
-      "name": "ENV-NOVOMUNDO • 4K [AO VIVO]",
+      "name": "ENV-NOVOMUNDO [AO VIVO]",
       "title": "PREMIERE CLUBES 4K",
       "url": "http://novomundo.live:80/live/41625496/52949419/231467.m3u8"
     },
@@ -19,6 +19,11 @@
       "name": "ONEPLAYFASTPRO • 4K [AO VIVO]",
       "title": "Premiere Clubes [4K]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/300477.m3u8"
+    },
+    {
+      "name": "VAIAGORA [AO VIVO]",
+      "title": "Premiere Clubes 4K",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72264.m3u8"
     }
   ]
 }

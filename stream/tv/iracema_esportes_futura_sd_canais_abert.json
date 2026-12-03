@@ -1,7 +1,7 @@
 {
   "streams": [
     {
-      "name": "ONEPLAYFASTPRO • SD [AO VIVO]",
+      "name": "ONEPLAYFASTPRO [AO VIVO]",
       "title": "FUTURA [SD]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/66.m3u8"
     },
@@ -9,6 +9,16 @@
       "name": "4kplay [AO VIVO]",
       "title": "FUTURA [SD]",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/66.m3u8"
+    },
+    {
+      "name": "VAIAGORA [AO VIVO]",
+      "title": "Futura SD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71965.m3u8"
+    },
+    {
+      "name": "AFG154 [AO VIVO]",
+      "title": "FUTURA SD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/71202.m3u8"
     }
   ]
 }

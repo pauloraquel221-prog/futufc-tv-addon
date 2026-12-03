@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Claro Sports 1 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-MXD/tv_diputados_5ae3a608.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Claro Sports 1 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-MXD/tvr_74cf6e51.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Claro Sports 1 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-MXD/claro_sports_1_92382b44.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Claro Sports 1 (M3U)",
+      "url": "http://201.207.54.159:8000/play/a065/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Claro Sports 1 (M3U)",
+      "url": "http://201.207.54.159:8000/play/a057/index.m3u8"
+    }
+  ]
+}

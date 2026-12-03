@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Arena Sport (M3U)",
+      "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Arena Sport (M3U)",
+      "url": "http://88.212.15.50/live/via_tv/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Arena Sport (M3U)",
+      "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Arena Sport (M3U)",
+      "url": "https://5ca49f2417d90.streamlock.net/live/turzovka/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Arena Sport (M3U)",
+      "url": "http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8"
+    }
+  ]
+}

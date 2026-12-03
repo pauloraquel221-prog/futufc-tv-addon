@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sheffield Live TV (360p) [Not 24/7]",
+      "url": "http://tv.sheffieldlive.org/hls/main.m3u8"
+    }
+  ]
+}

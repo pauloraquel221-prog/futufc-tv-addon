@@ -1,7 +1,7 @@
 {
   "streams": [
     {
-      "name": "ENV-NOVOMUNDO • FHD [AO VIVO]",
+      "name": "ENV-NOVOMUNDO [AO VIVO]",
       "title": "PREMIERE CLUBES FHD",
       "url": "http://novomundo.live:80/live/41625496/52949419/236242.m3u8"
     },
@@ -14,6 +14,16 @@
       "name": "ONEPLAYFASTPRO • FHD [AO VIVO]",
       "title": "PREMIERE CLUBES [FHD]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/524.m3u8"
+    },
+    {
+      "name": "VAIAGORA [AO VIVO]",
+      "title": "Premiere Clubes FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72262.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Premiere Clubes FHD",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/6938"
     }
   ]
 }

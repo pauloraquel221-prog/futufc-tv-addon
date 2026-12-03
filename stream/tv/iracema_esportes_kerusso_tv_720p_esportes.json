@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Kerusso TV (720p)",
+      "url": "https://s.emisoras.tv:8081/kerussotv/index.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "WeatherNation TV (720p)",
+      "url": "https://a-cdn.klowdtv.com/live3/weathernation_720p/playlist.m3u8"
+    }
+  ]
+}

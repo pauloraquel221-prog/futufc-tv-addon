@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports 1 (M3U)",
+      "url": "https://raw.githubusercontent.com/srhady/bingstream/refs/heads/main/playlist.m3u"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports 1 (M3U)",
+      "url": "https://d202koqm588atp.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-samsungtvplus-stitched-publica/samsungtvplus_us_golfpass_001.m3u8?ads.caid=NBCUGolfpass&ads.csid=samsungtvplus_us_nbcugolfpass_ssai&ads.xumo_platform=samsung&ads._fw_is_lat=%7BTARGETOPT%7D&ads._fw_us_privacy=1YNY&ads._fw_coppa=0&ads._fw_did=%7BPSID%7D&ads._fw_content_category=IAB17&ads._fw_content_genre=sports&ads._fw_content_language=en&ads._fw_content_rating=tv-g&ads._fw_deviceMake=samsung&ads._fw_gdpr=0&ads.appName=%7BAPP_NAME%7D&ads.xumo_contentId=2794&ads.xumo_contentName=nbcugolfpass&ads.xumo_providerId=2794&ads.xumo_providerName=nbcugolfpass&ads.xumo_channelId=9999550&ads.xumo_channelName=Golfpass&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads._fw_app_store_url=%7BAPP_DOMAIN%7D"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports 1 (M3U)",
+      "url": "http://fl2.moveonjoy.com/BBC_AMERICA/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports 1 (M3U)",
+      "url": "https://cdn-cf.fite.tv/linear/fite247/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports 1 (M3U)",
+      "url": "http://fl2.moveonjoy.com/FOX_Sports_2/index.m3u8"
+    }
+  ]
+}

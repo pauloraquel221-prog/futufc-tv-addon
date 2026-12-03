@@ -3,11 +3,11 @@
     "id": "iracema_esportes_es_movistar_comedia_espanola_canais_espan",
     "type": "tv",
     "name": "[ES] Movistar Comedia Espanola",
-    "poster": "http://lgfp.one/WSQ3",
-    "background": "http://lgfp.one/WSQ3",
-    "logo": "http://lgfp.one/WSQ3",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais | Espanha"
     ]

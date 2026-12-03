@@ -3,11 +3,11 @@
     "id": "iracema_esportes_de_magenta_sport_7_canais_alema",
     "type": "tv",
     "name": "[DE] Magenta Sport 7",
-    "poster": "http://lgfp.one/WQI8",
-    "background": "http://lgfp.one/WQI8",
-    "logo": "http://lgfp.one/WQI8",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais | Alemanha"
     ]

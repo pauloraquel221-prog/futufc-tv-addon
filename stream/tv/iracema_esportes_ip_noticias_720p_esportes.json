@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "IP Noticias (720p)",
+      "url": "https://twitch-m3u8.bastypro112.workers.dev/argentina_12tw/index.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_persiana_fight_esportes",
+    "type": "tv",
+    "name": "Persiana Fight",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "FUTUFC • Esportes ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

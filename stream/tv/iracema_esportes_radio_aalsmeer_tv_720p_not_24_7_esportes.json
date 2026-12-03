@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Radio Aalsmeer TV (720p) [Not 24/7]",
+      "url": "https://radioaalsmeer.nl:4443/live/tv.m3u8"
+    }
+  ]
+}

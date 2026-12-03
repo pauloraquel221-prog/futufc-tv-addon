@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "DSports (RTMP)",
+      "url": "http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "DSports (RTMP)",
+      "url": "https://raw.githubusercontent.com/iprtl/m3u/live/Freetv.m3u"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TNT Sports Chile (M3U)",
+      "url": "https://vdochile.com:3131/live/redupxprlive.m3u8?PlaylistM3UCL"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Pro Arena (M3U)",
+      "url": "http://91.235.165.117:8002/play/a098/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Pro Arena (M3U)",
+      "url": "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Pro Arena (M3U)",
+      "url": "https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Pro Arena (M3U)",
+      "url": "https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Pro Arena (M3U)",
+      "url": "https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8"
+    }
+  ]
+}

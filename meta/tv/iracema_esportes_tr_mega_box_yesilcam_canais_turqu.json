@@ -3,11 +3,11 @@
     "id": "iracema_esportes_tr_mega_box_yesilcam_canais_turqu",
     "type": "tv",
     "name": "[TR] Mega Box Yeşilçam",
-    "poster": "http://lgfp.one/WZI6",
-    "background": "http://lgfp.one/WZI6",
-    "logo": "http://lgfp.one/WZI6",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais |  Turquia"
     ]

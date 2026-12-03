@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TNT Sports 1 (M3U8)",
+      "url": "http://cdn.balelbrus.com/bigteisti20/08946942/index.m3u8?token=eG1lbnRzMnx8V0RnNU1EZ3hNek16TURZMWVBPT0="
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TNT Sports 1 (M3U8)",
+      "url": "https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8?s=SgOdyf98CZAVo7FsteL-yg&e=2094087962&scheme=https"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TNT Sports 1 (M3U8)",
+      "url": "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TNT Sports 1 (M3U8)",
+      "url": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhmOjE3OTU2OTA4MDg3MzI6Y2RubGl2ZXR2LnR2OjEyYWI1NDMyMDFlOGIwN2UuNWRkYTUwNDg2NjVjOWJjZjVkMDYxMDYzOGFmYzllNTU5MzJlMGE4OGUzZDg2OTk0NzA2NzU2ZDZhYWM5OTVkNw"
+    }
+  ]
+}

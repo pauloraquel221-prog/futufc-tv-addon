@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "NET TV (720p)",
+      "url": "http://45.134.141.161:2200/ARG/Net_TV/index.m3u8"
+    }
+  ]
+}

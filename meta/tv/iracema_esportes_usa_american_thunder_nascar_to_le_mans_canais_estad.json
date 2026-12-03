@@ -3,11 +3,11 @@
     "id": "iracema_esportes_usa_american_thunder_nascar_to_le_mans_canais_estad",
     "type": "tv",
     "name": "[USA] American Thunder: NASCAR to Le Mans",
-    "poster": "http://lgfp.one/WKI6",
-    "background": "http://lgfp.one/WKI6",
-    "logo": "http://lgfp.one/WKI6",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais | Estados Unidos"
     ]

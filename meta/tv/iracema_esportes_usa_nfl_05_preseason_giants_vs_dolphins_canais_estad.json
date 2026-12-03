@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_usa_nfl_05_preseason_giants_vs_dolphins_canais_estad",
+    "type": "tv",
+    "name": "[USA] NFL 05 Preseason: Giants vs Dolphins",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "FUTUFC • Esportes ao vivo",
+    "genres": [
+      "Canais | Estados Unidos"
+    ]
+  }
+}

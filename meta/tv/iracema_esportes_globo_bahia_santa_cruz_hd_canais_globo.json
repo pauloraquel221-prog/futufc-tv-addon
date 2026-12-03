@@ -3,11 +3,11 @@
     "id": "iracema_esportes_globo_bahia_santa_cruz_hd_canais_globo",
     "type": "tv",
     "name": "Globo Bahia Santa Cruz [HD]",
-    "poster": "http://lgfp.one/ROI7",
-    "background": "http://lgfp.one/ROI7",
-    "logo": "http://lgfp.one/ROI7",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "square",
-    "description": "FUTUFC Canais ao vivo",
+    "description": "FUTUFC • Esportes ao vivo",
     "genres": [
       "Canais | Globo Nordeste"
     ]

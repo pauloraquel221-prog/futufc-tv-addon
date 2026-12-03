@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Premier Sport 1 (HLS)",
+      "url": "https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/Premier1.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Premier Sport 1 (HLS)",
+      "url": "http://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Premier Sport 1 (HLS)",
+      "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Premier Sport 1 (HLS)",
+      "url": "https://wahyu1ptv.pages.dev/PFL-HD.m3u8"
+    }
+  ]
+}
