@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Super TV (576p)",
+      "url": "http://iptv.supertv.ro:8000/play/a001/index.m3u8"
+    }
+  ]
+}

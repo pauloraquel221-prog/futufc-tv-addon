@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_discovery_turbo_esportes_lut",
+    "type": "tv",
+    "name": "Discovery Turbo",
+    "poster": "https://commons.wikimedia.org/wiki/File:Discovery_Turbo_logo.svg",
+    "background": "https://commons.wikimedia.org/wiki/File:Discovery_Turbo_logo.svg",
+    "logo": "https://commons.wikimedia.org/wiki/File:Discovery_Turbo_logo.svg",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

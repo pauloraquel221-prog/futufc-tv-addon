@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "RMC Sport 1 (RTMP)",
-      "url": "http://37.27.111.214:8080/live/7/hls.m3u8"
-    }
-  ]
-}

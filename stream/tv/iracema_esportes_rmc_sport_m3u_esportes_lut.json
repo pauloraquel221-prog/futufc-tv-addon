@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "RMC Sport (M3U)",
+      "url": "http://playerservices.streamtheworld.com/m3u/CKGMAMAAC.m3u"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "RMC Sport (M3U)",
+      "url": "https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "RMC Sport (M3U)",
+      "url": "https://27583.live.streamtheworld.com/RADIOBANDEIRANTESAAC/HLS/playlist.m3u8?dist=radios.com.br"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "RMC Sport (M3U)",
+      "url": "https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://45.5.117.57:8200/play/a058/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://181.114.57.246:4000/play/eGhTK4fJJR5p5M3N/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Fox Sports (M3U)",
+      "url": "http://181.114.57.246:4000/play/7mZEEEBQpQGypd9c/index.m3u8"
+    }
+  ]
+}

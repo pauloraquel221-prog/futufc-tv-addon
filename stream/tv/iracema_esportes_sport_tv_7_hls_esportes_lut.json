@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sport TV 7 (HLS)",
+      "url": "https://ssai.aniview.com/api/v1/hls/stream.m3u8?AV_WIDTH=1920&AV_HEIGHT=1080&AV_APPNAME=neotv+&AV_APPPKGNAME=com.neotv.app&AVS_SSAIID=69ee044381070c5365044514"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sport TV 7 (HLS)",
+      "url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRHZ7MZ9PNWS6/31947/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sport TV 7 (HLS)",
+      "url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRHZ7MZ9PNWS6/31948/index.m3u8"
+    }
+  ]
+}

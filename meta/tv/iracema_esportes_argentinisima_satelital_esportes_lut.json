@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_argentinisima_satelital_esportes_lut",
+    "type": "tv",
+    "name": "Argentinisima Satelital",
+    "poster": "https://geo.edge.pontiscloud.com:9002/images/4027/CH_LOGO/160/160/0/0/480102480757.png",
+    "background": "https://geo.edge.pontiscloud.com:9002/images/4027/CH_LOGO/160/160/0/0/480102480757.png",
+    "logo": "https://geo.edge.pontiscloud.com:9002/images/4027/CH_LOGO/160/160/0/0/480102480757.png",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

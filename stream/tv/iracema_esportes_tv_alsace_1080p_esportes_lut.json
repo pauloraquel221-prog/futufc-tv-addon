@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL • FHD [AO VIVO]",
+      "title": "TV Alsace (1080p)",
+      "url": "http://194.163.157.137:8080/hls/radioalsace.m3u8"
+    }
+  ]
+}

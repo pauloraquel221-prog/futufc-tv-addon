@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Eleven Sports 4 (HLS)",
+      "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8"
+    }
+  ]
+}

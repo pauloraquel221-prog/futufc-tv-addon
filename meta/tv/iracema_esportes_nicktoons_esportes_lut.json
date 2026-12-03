@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_nicktoons_esportes_lut",
+    "type": "tv",
+    "name": "NICKTOONS",
+    "poster": "https://commons.wikimedia.org/wiki/File:Nicktoons_Network_logo_2009.svg",
+    "background": "https://commons.wikimedia.org/wiki/File:Nicktoons_Network_logo_2009.svg",
+    "logo": "https://commons.wikimedia.org/wiki/File:Nicktoons_Network_logo_2009.svg",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

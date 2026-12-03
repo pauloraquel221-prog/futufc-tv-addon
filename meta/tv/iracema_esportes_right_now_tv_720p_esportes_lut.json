@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_right_now_tv_720p_esportes_lut",
+    "type": "tv",
+    "name": "Right Now TV (720p)",
+    "poster": "https://i.imgur.com/u8zXUOg.png",
+    "background": "https://i.imgur.com/u8zXUOg.png",
+    "logo": "https://i.imgur.com/u8zXUOg.png",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

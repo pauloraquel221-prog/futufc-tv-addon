@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "NBA TV (720p)",
-      "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8"
-    }
-  ]
-}

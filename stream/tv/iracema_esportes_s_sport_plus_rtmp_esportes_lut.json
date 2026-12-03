@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "S Sport Plus (RTMP)",
+      "url": "https://rtmp.baku.tv/hls/bakutv.m3u8"
+    }
+  ]
+}

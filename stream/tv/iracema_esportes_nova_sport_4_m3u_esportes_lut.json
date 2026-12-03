@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Nova Sport 4 (M3U)",
+      "url": "https://live.neatv.gr:8888/hls/neatv_high/index.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sportsnet Pacific (HLS)",
+      "url": "http://rogerslive-i.akamaihd.net/hls/live/202802/event/index.m3u8?sd=10&rebase=on"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sportsnet Pacific (HLS)",
+      "url": "http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8"
+    }
+  ]
+}

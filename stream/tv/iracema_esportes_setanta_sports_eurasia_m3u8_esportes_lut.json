@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Setanta Sports Eurasia (M3U8)",
+      "url": "http://cdn2.ujjina.com:1935/iptvbhtv/livebhtvtv/playlist.m3u"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Setanta Sports Eurasia (M3U8)",
+      "url": "https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EUTVqvs-700-1_live.m3u8"
+    }
+  ]
+}

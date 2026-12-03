@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_claro_sports_1_esportes_lut",
+    "type": "tv",
+    "name": "Claro sports 1",
+    "poster": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "background": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "logo": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

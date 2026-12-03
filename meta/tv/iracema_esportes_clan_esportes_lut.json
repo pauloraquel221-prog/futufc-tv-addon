@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_clan_esportes_lut",
+    "type": "tv",
+    "name": "Clan",
+    "poster": "https://commons.wikimedia.org/wiki/File:Tve_clan.png",
+    "background": "https://commons.wikimedia.org/wiki/File:Tve_clan.png",
+    "logo": "https://commons.wikimedia.org/wiki/File:Tve_clan.png",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

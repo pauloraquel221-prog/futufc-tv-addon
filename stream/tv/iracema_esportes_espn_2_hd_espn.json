@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "ENV-NOVOMUNDO • HD [AO VIVO]",
+      "title": "ESPN 2 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/437926.m3u8"
+    },
+    {
+      "name": "oneplayfastpro [AO VIVO]",
+      "title": "ESPN 2 [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/261.m3u8"
+    },
+    {
+      "name": "4kplay [AO VIVO]",
+      "title": "ESPN 2 [HD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/261.m3u8"
+    }
+  ]
+}

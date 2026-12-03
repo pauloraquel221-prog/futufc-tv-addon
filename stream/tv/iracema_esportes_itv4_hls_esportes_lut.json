@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV4 (HLS)",
+      "url": "https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV4 (HLS)",
+      "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_FUTBALL2SD/variant.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV4 (HLS)",
+      "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_FUTBALL1SD/variant.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV4 (HLS)",
+      "url": "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd08&isp=6"
+    }
+  ]
+}

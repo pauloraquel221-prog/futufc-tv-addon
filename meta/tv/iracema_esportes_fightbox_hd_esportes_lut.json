@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fightbox_hd_esportes_lut",
+    "type": "tv",
+    "name": "FightBox HD",
+    "poster": "https://i.imgur.com/mRsnztA.png",
+    "background": "https://i.imgur.com/mRsnztA.png",
+    "logo": "https://i.imgur.com/mRsnztA.png",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

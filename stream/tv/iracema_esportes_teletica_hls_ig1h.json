@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "Teletica (HLS)",
-      "url": "https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8"
-    }
-  ]
-}

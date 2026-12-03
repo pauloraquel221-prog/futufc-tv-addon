@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_discovery_channel_hd_esportes_lut",
+    "type": "tv",
+    "name": "Discovery Channel HD",
+    "poster": "https://commons.wikimedia.org/wiki/File:Discovery_Channel_-_Logo_2019.svg",
+    "background": "https://commons.wikimedia.org/wiki/File:Discovery_Channel_-_Logo_2019.svg",
+    "logo": "https://commons.wikimedia.org/wiki/File:Discovery_Channel_-_Logo_2019.svg",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

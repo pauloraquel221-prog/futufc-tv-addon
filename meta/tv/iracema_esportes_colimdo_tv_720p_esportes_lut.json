@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_colimdo_tv_720p_esportes_lut",
+    "type": "tv",
+    "name": "Colimdo TV (720p)",
+    "poster": "https://i.imgur.com/ZeUgLCa.png",
+    "background": "https://i.imgur.com/ZeUgLCa.png",
+    "logo": "https://i.imgur.com/ZeUgLCa.png",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

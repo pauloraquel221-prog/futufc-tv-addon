@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Match TV (RTMP)",
+      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Match TV (RTMP)",
+      "url": "http://ott.watch/stream/E9LDH2ZCN7/160.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Match TV (RTMP)",
+      "url": "http://cdnua03.hls.tv/524/hls/38723e07ee57679b516a78958abde705/4245/stream.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_comedy_central_esportes_lut",
+    "type": "tv",
+    "name": "COMEDY CENTRAL",
+    "poster": "https://commons.wikimedia.org/wiki/File:Comedy_Central_Logo_2011_vertikal.png",
+    "background": "https://commons.wikimedia.org/wiki/File:Comedy_Central_Logo_2011_vertikal.png",
+    "logo": "https://commons.wikimedia.org/wiki/File:Comedy_Central_Logo_2011_vertikal.png",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

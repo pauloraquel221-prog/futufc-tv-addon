@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_a_e_hd_esportes_lut",
+    "type": "tv",
+    "name": "A&E HD",
+    "poster": "https://commons.wikimedia.org/wiki/File:A%26E_HD.png",
+    "background": "https://commons.wikimedia.org/wiki/File:A%26E_HD.png",
+    "logo": "https://commons.wikimedia.org/wiki/File:A%26E_HD.png",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Arena Sport 3 (HLS)",
+      "url": "https://js1.amtb.cn/liveedge/_definst_/livetv/playlist.m3u8"
+    }
+  ]
+}

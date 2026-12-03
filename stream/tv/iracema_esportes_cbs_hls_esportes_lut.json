@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "CBS (HLS)",
+      "url": "https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "CBS (HLS)",
+      "url": "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "CBS (HLS)",
+      "url": "https://cbsn-dal.cbsnstream.cbsnews.com/out/v1/ffa98bbf7d2b4c038c229bd4d9122708/master.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "CBS (HLS)",
+      "url": "https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8"
+    }
+  ]
+}

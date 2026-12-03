@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TV Kujawy (576p) [Not 24/7]",
+      "url": "http://stream.tvkujawy.pl:8080/live/broadcast.m3u8"
+    }
+  ]
+}

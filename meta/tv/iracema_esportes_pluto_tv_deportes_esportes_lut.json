@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_pluto_tv_deportes_esportes_lut",
+    "type": "tv",
+    "name": "Pluto TV Deportes",
+    "poster": "https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG_1766080575034.png",
+    "background": "https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG_1766080575034.png",
+    "logo": "https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG_1766080575034.png",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

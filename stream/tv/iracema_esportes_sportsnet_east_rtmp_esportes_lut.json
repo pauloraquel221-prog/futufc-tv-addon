@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sportsnet East (RTMP)",
+      "url": "https://epg.pw/stream/b6b92f839830c390d9993d50373c9c129f5ca5df860a215269e5e4c611fffea8.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sportsnet East (RTMP)",
+      "url": "https://epg.pw/stream/979874b01377b9d6141868823cdd3ecc74ccbfebcabdec60932c80543da66cc9.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sportsnet East (RTMP)",
+      "url": "https://epg.pw/stream/06542a0ac87ec27b16f5e096012b684d8b14df05357d6189bdef61ffa47d1486.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sportsnet East (RTMP)",
+      "url": "https://epg.pw/stream/f8ae3dd8e3733a94372513915fe40697d1d1fcd28e2a662f2adf80213f881cf6.m3u8"
+    }
+  ]
+}

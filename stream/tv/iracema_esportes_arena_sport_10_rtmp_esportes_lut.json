@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Arena Sport 10 (RTMP)",
+      "url": "https://alpha.tv.online.tm/hls/ch004_720/index.m3u8"
+    }
+  ]
+}

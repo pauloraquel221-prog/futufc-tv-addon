@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Kapital TV (576i)",
+      "url": "https://hls02ns.antenaplay.ro/hls/kapital-tv-sd/index.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TVA Sports 1 (HLS)",
+      "url": "https://hls.savoir.media/live/stream.m3u8"
+    }
+  ]
+}

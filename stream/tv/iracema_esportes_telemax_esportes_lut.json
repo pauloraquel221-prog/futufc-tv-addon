@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Telemax",
+      "url": "https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sport TV 1 (HLS)",
+      "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sport TV 1 (HLS)",
+      "url": "http://217.174.225.146/hls/ch004_720/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sport TV 1 (HLS)",
+      "url": "https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8?checkedby:iptvcat.com"
+    }
+  ]
+}

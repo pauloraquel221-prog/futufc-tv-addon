@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Nova Sport (M3U)",
+      "url": "http://streams.fluxfm.de/passport/aac-64/audio/play.m3u"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Nova Sport (M3U)",
+      "url": "http://c3.radioboss.fm:8044/autodj.m3u"
+    }
+  ]
+}

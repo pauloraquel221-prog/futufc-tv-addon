@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV (M3U)",
+      "url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV (M3U)",
+      "url": "https://live.fanmingming.com/tv/m3u/itv.m3u"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV (M3U)",
+      "url": "https://live.fanmingming.com/radio/m3u/index.m3u"
+    }
+  ]
+}

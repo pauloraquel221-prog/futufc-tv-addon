@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_pequestv_esportes_lut",
+    "type": "tv",
+    "name": "pequestv",
+    "poster": "https://imgur.com/9FZ8LNN",
+    "background": "https://imgur.com/9FZ8LNN",
+    "logo": "https://imgur.com/9FZ8LNN",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

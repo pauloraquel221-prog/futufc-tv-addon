@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_tve_internacional_esportes_lut",
+    "type": "tv",
+    "name": "TVE Internacional",
+    "poster": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tve-internacional-int.png",
+    "background": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tve-internacional-int.png",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tve-internacional-int.png",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

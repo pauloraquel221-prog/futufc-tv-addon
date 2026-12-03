@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "T5 Satelital",
+      "url": "https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8"
+    }
+  ]
+}

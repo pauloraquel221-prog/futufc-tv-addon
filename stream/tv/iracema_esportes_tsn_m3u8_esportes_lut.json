@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TSN (M3U8)",
+      "url": "http://38b891c9.rossteleccom.net/iptv/LNE7CK973BXBGD/6522/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TSN (M3U8)",
+      "url": "https://epg.pw/stream/d5a298294459eaa9021a9cc47b8b9ddd07b0280e9ad2bfb5504bdcdd4558611a.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TSN (M3U8)",
+      "url": "https://epg.pw/stream/6fccf79b112c4509bff5fad2979d5e0fda54c3769f156b68a295d5e4f4dd27b5.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TSN (M3U8)",
+      "url": "https://epg.pw/stream/9022ad20050a187549d0fc1b030f1ed236e1f05f7a6818118be1bd39f2e3435a.m3u8"
+    }
+  ]
+}

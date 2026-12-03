@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "ENV-NOVOMUNDO • HD [AO VIVO]",
+      "title": "COMBATE HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/438041.m3u8"
+    },
+    {
+      "name": "oneplayfastpro [AO VIVO]",
+      "title": "COMBATE [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/257.m3u8"
+    },
+    {
+      "name": "4kplay [AO VIVO]",
+      "title": "COMBATE [HD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/257.m3u8"
+    }
+  ]
+}

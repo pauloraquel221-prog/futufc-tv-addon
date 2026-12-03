@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "NAT TV (1080p)",
-      "url": "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
-    }
-  ]
-}

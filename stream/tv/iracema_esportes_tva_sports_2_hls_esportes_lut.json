@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "TVA Sports 2 (HLS)",
+      "url": "https://digicom.hls.iptvdc.com/motorstv/index.m3u8"
+    }
+  ]
+}

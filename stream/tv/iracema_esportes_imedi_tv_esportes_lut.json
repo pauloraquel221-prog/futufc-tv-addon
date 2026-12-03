@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Imedi TV",
+      "url": "http://nue01-edge01.itdc.ge/imedihd/mpegts"
+    }
+  ]
+}

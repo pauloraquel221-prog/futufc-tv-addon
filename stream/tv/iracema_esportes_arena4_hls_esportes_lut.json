@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Arena4 (HLS)",
+      "url": "https://stream.iptvservice.eu/hls/balatontv.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_futbol_tv_1080p_esportes_lut",
+    "type": "tv",
+    "name": "Futbol TV (1080p)",
+    "poster": "https://i.ibb.co/h1gQSkbB/Futbol-TV.png",
+    "background": "https://i.ibb.co/h1gQSkbB/Futbol-TV.png",
+    "logo": "https://i.ibb.co/h1gQSkbB/Futbol-TV.png",
+    "posterShape": "square",
+    "description": "FUTUFC Canais ao vivo",
+    "genres": [
+      "Esportes / Lutas"
+    ]
+  }
+}

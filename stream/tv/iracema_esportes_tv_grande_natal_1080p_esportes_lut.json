@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL • FHD [AO VIVO]",
+      "title": "TV Grande Natal (1080p)",
+      "url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8"
+    }
+  ]
+}

@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "Eurosport (M3U)",
-      "url": "https://linear-80.frequency.stream/dist/localnow/80/hls/master/playlist.m3u8"
-    }
-  ]
-}

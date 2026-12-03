@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Polsat Sport News (M3U)",
+      "url": "https://stream15.polskieradio.pl/pr24_video/video_pr24.stream/chunklist_w1012403700.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Polsat Sport News (M3U)",
+      "url": "http://fr01.spr24.net/19139/index.m3u8?token=BQF9PmuRpcxUqR"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Polsat Sport News (M3U)",
+      "url": "http://fr01.spr24.net/19140/index.m3u8?token=BQF9PmuRpcxUqR"
+    }
+  ]
+}

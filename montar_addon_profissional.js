@@ -1,3 +1,9 @@
+process.on('unhandledRejection', () => {});
+process.on('uncaughtException', (err) => {
+  if (err && (err.name === 'AbortError' || /abort/i.test(String(err.message || '')))) return;
+  console.error('Aviso tratado:', err && err.message ? err.message : err);
+});
+
 const fs = require('node:fs');
 const path = require('node:path');
 
@@ -6,9 +12,6 @@ const ADDON_DIR = path.join(HOME, 'futufc-tv-addon');
 const IRACEMA_DIR = path.join(HOME, 'iracema-esportes-render');
 const XTREAM_ESPORTES_PATH = path.join(IRACEMA_DIR, 'canais-esportes-xtream.json');
 const XTREAM_DIR = path.join(IRACEMA_DIR, 'provedor', 'xtream');
-const CAPAS_DIR = path.join(ADDON_DIR, 'assets', 'capas');
-
-const GITHUB_RAW_CAPAS_BASE = 'https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/capas';
 
 const LOCAL_LIST_FILES = [
   'ufc_futebol_iptv.m3u',
@@ -29,7 +32,7 @@ const adultRegex = /(porn|xxx|adult|sex|anal|bbc|spank|babes?|milf|hentai|erotic
 
 const movieOrVodRegex = /\b(filmes?|movies?|series?|séries?|temporada\s*\d+|episodios?|episódios?|s\d{1,2}\s*e\d{1,2}|novelas?|animes?|desenhos?|cartoons?|kids?|infantil|documentarios?|documentários?|jogos\s*mortais|dublado|legendado|lancamentos?|lançamentos?)\b/i;
 
-const sportRegex = /(sport|esporte|desport|ufc|fight.?night|fight.?pass|ppv|pay.?per.?view|combate|bellator|pfl|one.?championship|glory|mma|fight|boxe?|boxing|kickboxing|muay.?thai|jiu.?jitsu|bjj|wwe|aew|luta|fut|soccer|football|match|nfl|nba|mlb|nhl|f1|formula.?1|motogp|nascar|indy|wrc|basquete|volei|vôlei|tenis|tênis|golfe|golf|rugby|cricket|olympic|olimp|espn|fox.?sport|sky.?sport|sportynet|bt.?sport|supersport|directv.?sport|win.?sport|gol.?tv|tyc|tsn|rds|setanta|eleven|movistar|sportv|bandsports?|band.?sport|xsport|getv|ge\s*tv|caze|cazé|goat|nsports|onefootball|nosso.?futebol|premiere|paramount|dazn|tnt|bein|euro|brasileirao|brasileirão|libertadores|champions|sul.?americana|copa|mundial|carioca|paulista|gaucho|gaúcho|mineiro|nordeste|jogos?\s*(de\s*)?(hoje|do\s*dia)|arena|campeao|campeão|torneio|liga)/i;
+const sportRegex = /(sport|esporte|desport|ufc|fight.?night|fight.?pass|ppv|pay.?per.?view|combate|bellator|pfl|one.?championship|glory|mma|fight|boxe?|boxing|kickboxing|muay.?thai|jiu.?jitsu|bjj|wwe|aew|luta|fut|soccer|football|laliga|match|nfl|nba|mlb|nhl|f1|formula.?1|motogp|nascar|indy|wrc|basquete|volei|vôlei|tenis|tênis|golfe|golf|rugby|cricket|olympic|olimp|espn|fox.?sport|sky.?sport|sportynet|bt.?sport|supersport|directv.?sport|win.?sport|gol.?tv|tyc|tsn|rds|setanta|eleven|movistar|sportv|bandsports?|band.?sport|xsport|getv|ge\s*tv|caze|cazé|goat|nsports|onefootball|nosso.?futebol|premiere|paramount|dazn|tnt|bein|euro|rmc.?sport|sport.?tv|brasileirao|brasileirão|libertadores|champions|sul.?americana|copa|mundial|carioca|paulista|gaucho|gaúcho|mineiro|nordeste|arena|campeao|campeão|torneio|liga)/i;
 
 const REAL_LOGOS = [
   { re: /ufc\s*24\s*h(rs?)?|\bufc\b/i, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/512px-UFC_Logo.svg.png' },
@@ -38,12 +41,13 @@ const REAL_LOGOS = [
   { re: /\bpremiere\b/i, url: 'https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png' },
   { re: /\bsportv\b/i, url: 'https://img.onetv.plus/icones_channels/SPORTV_HD.png' },
   { re: /\bespn\b/i, url: 'https://img.onetv.plus/icones_channels/ESPN_HD.png' },
+  { re: /\blaliga\s*tv|\blaliga\b/i, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/LaLiga_logo_2023.svg/512px-LaLiga_logo_2023.svg.png' },
+  { re: /\beurosport\b/i, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_logo.svg/512px-Eurosport_1_logo.svg.png' },
   { re: /\bband\s*sports?\b/i, url: 'https://img.onetv.plus/icones_channels/BAND_Sports_HD.png' },
   { re: /\bxsport(s)?\b/i, url: 'https://img.onetv.plus/icones_channels/BAND_Sports_HD.png' },
   { re: /\bcaze\s*tv|cazetv\b/i, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Caz%C3%A9TV_logo.svg/512px-Caz%C3%A9TV_logo.svg.png' },
   { re: /\bdazn\b/i, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/DAZN_logo.svg/512px-DAZN_logo.svg.png' },
   { re: /\btnt\s*sports?\b/i, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/TNT_Sports_logo.svg/512px-TNT_Sports_logo.svg.png' },
-  { re: /\beurosport\b/i, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_logo.svg/512px-Eurosport_1_logo.svg.png' },
   { re: /\bparamount\+?\b/i, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/512px-Paramount_Plus.svg.png' },
   { re: /\bprime\s*video\b/i, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/512px-Amazon_Prime_Video_logo.svg.png' },
   { re: /\btyc\s*sports?\b/i, url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TyC_Sports_logo.svg/512px-TyC_Sports_logo.svg.png' },
@@ -76,6 +80,15 @@ function cleanTitle(raw) {
     .trim();
 }
 
+function detectQualityTag(text) {
+  const s = String(text || '');
+  if (/\b(4k|uhd)\b/i.test(s)) return '4K';
+  if (/\b(fhd|full\s*hd|1080p?)\b/i.test(s)) return 'FHD';
+  if (/\b(hd|720p?)\b/i.test(s)) return 'HD';
+  if (/\b(sd|480p?)\b/i.test(s)) return 'SD';
+  return '';
+}
+
 function slugify(str) {
   return String(str || '')
     .normalize('NFD')
@@ -83,55 +96,23 @@ function slugify(str) {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '_')
     .replace(/^_+|_+$/g, '')
-    .slice(0, 48) || 'item';
+    .slice(0, 48) || 'canal';
 }
 
 function isValidUrl(u) {
   return /^https?:\/\/[^\s"'<>]+$/i.test(String(u || '').trim());
 }
 
-function escapeXml(str) {
-  return String(str || '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&apos;');
-}
-
-function createEventCoverSvg(title, subtitle, mode = 'futebol') {
-  const isFight = mode === 'luta';
-  const bgTop = isFight ? '#2b0608' : '#062418';
-  const bgBottom = isFight ? '#0b0b0e' : '#07131f';
-  const accent = isFight ? '#ff2a3c' : '#00e676';
-  const badgeText = isFight ? 'LUTA DO DIA • MMA / UFC / PFL' : 'JOGO DO DIA • FUTEBOL AO VIVO';
-
-  const safeTitle = escapeXml(title.slice(0, 36));
-  const safeSub = escapeXml(subtitle.slice(0, 44));
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="${bgTop}"/>
-      <stop offset="100%" stop-color="${bgBottom}"/>
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="36" fill="url(#g)"/>
-  <rect x="24" y="24" width="464" height="464" rx="28" fill="none" stroke="${accent}" stroke-opacity="0.35" stroke-width="3"/>
-  <rect x="44" y="48" width="424" height="42" rx="10" fill="${accent}" fill-opacity="0.18"/>
-  <text x="256" y="75" text-anchor="middle" fill="${accent}" font-family="Arial, sans-serif" font-size="18" font-weight="bold">${escapeXml(badgeText)}</text>
-  <circle cx="256" cy="205" r="76" fill="${accent}" fill-opacity="0.14" stroke="${accent}" stroke-width="3"/>
-  <text x="256" y="222" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="44" font-weight="bold">${isFight ? 'VS' : '⚽'}</text>
-  <text x="256" y="335" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="28" font-weight="bold">${safeTitle}</text>
-  <text x="256" y="380" text-anchor="middle" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="19">${safeSub}</text>
-  <text x="256" y="446" text-anchor="middle" fill="${accent}" font-family="Arial, sans-serif" font-size="17" font-weight="bold">FUTUFC • AO VIVO</text>
-</svg>`;
-}
-
-function resolveRealLogo(title, rawLogo) {
-  const candidate = String(rawLogo || '').trim();
-  const isFlagLike = /(flag|bandeira|\b(us|uk|gb|de|fr|es|it|pt|br|ar|ca|mx|cl)\.(png|jpg|jpeg|webp|svg))/i.test(candidate);
-  if (isValidUrl(candidate) && !isFlagLike) return candidate;
+function sanitizePoster(title, rawPoster) {
+  const poster = String(rawPoster || '').trim();
+  const isFlagLike = /(flag|bandeira|\b(us|uk|gb|de|fr|es|it|pt|br|ar|ca|mx|cl)\.(png|jpg|jpeg|webp|svg))/i.test(poster);
+  if (/espn/i.test(poster) && !/\bespn\b/i.test(title)) {
+    for (const item of REAL_LOGOS) {
+      if (item.re.test(title)) return item.url;
+    }
+    return NEUTRAL_TV_ICON;
+  }
+  if (isValidUrl(poster) && !isFlagLike) return poster;
   for (const item of REAL_LOGOS) {
     if (item.re.test(title)) return item.url;
   }
@@ -169,6 +150,7 @@ function familyPriority(family) {
   if (/\bdazn\b/i.test(f)) return 13;
   if (/\btnt\s*sports?\b/i.test(f)) return 14;
   if (/\beurosport\b/i.test(f)) return 15;
+  if (/\blaliga/i.test(f)) return 16;
   return 50;
 }
 
@@ -182,48 +164,65 @@ function buildHeaders(ua, url) {
   return headers;
 }
 
-async function fetchJsonSafe(url, ua, timeoutMs = 9000) {
-  const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+async function fetchJsonSafe(url, ua, timeoutMs = 6500) {
+  let timer = null;
   try {
+    const ctrl = new AbortController();
+    timer = setTimeout(() => {
+      try { ctrl.abort(); } catch {}
+    }, timeoutMs);
     const res = await fetch(url, { signal: ctrl.signal, headers: buildHeaders(ua, url) });
-    clearTimeout(timer);
-    if (!res.ok) return null;
+    if (timer) clearTimeout(timer);
+    if (!res || !res.ok) return null;
     return await res.json();
   } catch {
-    clearTimeout(timer);
+    if (timer) clearTimeout(timer);
     return null;
   }
 }
 
-async function verifyStreamAlive(url, ua, timeoutMs = 2500) {
+async function verifyStreamAlive(url, ua, timeoutMs = 3000) {
   if (!isValidUrl(url)) return { alive: false, ms: Infinity };
   for (let attempt = 0; attempt < 2; attempt++) {
     const started = Date.now();
-    const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    let timer = null;
+    let readTimer = null;
     try {
+      const ctrl = new AbortController();
+      timer = setTimeout(() => {
+        try { ctrl.abort(); } catch {}
+      }, timeoutMs);
+
       const res = await fetch(url, {
         method: 'GET',
         signal: ctrl.signal,
         headers: buildHeaders(ua, url)
       });
-      if (!res.ok) {
-        clearTimeout(timer);
+
+      if (!res || !res.ok) {
+        if (timer) clearTimeout(timer);
         continue;
       }
+
       const reader = res.body && typeof res.body.getReader === 'function' ? res.body.getReader() : null;
       if (reader) {
-        await Promise.race([
-          reader.read(),
-          new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 1300))
-        ]).catch(() => null);
-        try { reader.cancel(); } catch {}
+        try {
+          await Promise.race([
+            reader.read(),
+            new Promise((resolve) => {
+              readTimer = setTimeout(resolve, 1400);
+            })
+          ]);
+        } catch {}
+        if (readTimer) clearTimeout(readTimer);
+        try { await reader.cancel(); } catch {}
       }
-      clearTimeout(timer);
+
+      if (timer) clearTimeout(timer);
       return { alive: true, ms: Date.now() - started };
     } catch {
-      clearTimeout(timer);
+      if (readTimer) clearTimeout(readTimer);
+      if (timer) clearTimeout(timer);
     }
   }
   return { alive: false, ms: Infinity };
@@ -232,10 +231,14 @@ async function verifyStreamAlive(url, ua, timeoutMs = 2500) {
 async function runPool(items, concurrency, fn) {
   const out = new Array(items.length);
   let i = 0;
-  const workers = Array.from({ length: Math.min(concurrency, items.length) }, async () => {
+  const workers = Array.from({ length: Math.min(concurrency, Math.max(1, items.length)) }, async () => {
     while (i < items.length) {
       const idx = i++;
-      out[idx] = await fn(items[idx], idx);
+      try {
+        out[idx] = await fn(items[idx], idx);
+      } catch {
+        out[idx] = null;
+      }
     }
   });
   await Promise.all(workers);
@@ -286,39 +289,46 @@ function parseLocalListFile(filePath) {
   return out;
 }
 
-async function fetchTodayScheduleEvents() {
-  const todayStr = new Date().toISOString().slice(0, 10);
-  const events = [];
-
-  const endpoints = [
-    `https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d=${todayStr}&s=Soccer`,
-    `https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d=${todayStr}&s=Fighting`,
-    'https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard',
-    'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard'
-  ];
-
-  for (const ep of endpoints) {
-    const data = await fetchJsonSafe(ep, 'Mozilla/5.0', 3500);
-    if (Array.isArray(data?.events)) {
-      for (const ev of data.events) {
-        const title = cleanTitle(ev.strEvent || ev.name || ev.shortName || '');
-        if (!title || isBlocked(title)) continue;
-        const isFight = /ufc|pfl|mma|fight|combat|boxe|boxing/i.test(`${title} ${ev.strSport || ''} ${ep}`);
-        const sub = cleanTitle(ev.strLeague || ev.season?.slug || (isFight ? 'Luta do Dia' : 'Jogo do Dia'));
-        events.push({
-          title,
-          subtitle: sub || (isFight ? 'Luta do Dia' : 'Jogo do Dia'),
-          mode: isFight ? 'luta' : 'futebol'
-        });
-      }
+function orderSequentially(list) {
+  const buckets = new Map();
+  for (const item of list) {
+    const seq = parseChannelSequence(item.name);
+    item._seq = seq;
+    const famKey = slugify(seq.family) || slugify(item.name);
+    if (!buckets.has(famKey)) {
+      buckets.set(famKey, {
+        famKey,
+        family: seq.family,
+        prio: familyPriority(seq.family),
+        bestMs: Infinity,
+        items: []
+      });
     }
+    const b = buckets.get(famKey);
+    if (item.ms < b.bestMs) b.bestMs = item.ms;
+    b.items.push(item);
   }
 
-  return events;
+  const sortedFamilies = Array.from(buckets.values()).sort((a, b) => {
+    if (a.prio !== b.prio) return a.prio - b.prio;
+    if (a.bestMs !== b.bestMs) return a.bestMs - b.bestMs;
+    return a.family.localeCompare(b.family);
+  });
+
+  const out = [];
+  for (const b of sortedFamilies) {
+    const sortedItems = b.items.slice().sort((a, b) => {
+      if (a._seq.num !== b._seq.num) return a._seq.num - b._seq.num;
+      if (a._seq.hasNum !== b._seq.hasNum) return a._seq.hasNum ? 1 : -1;
+      if (a.ms !== b.ms) return a.ms - b.ms;
+      return a.name.localeCompare(b.name);
+    });
+    out.push(...sortedItems);
+  }
+  return out;
 }
 
 (async () => {
-  fs.mkdirSync(CAPAS_DIR, { recursive: true });
   const catDir = path.join(ADDON_DIR, 'catalog', 'tv');
   const metaDir = path.join(ADDON_DIR, 'meta', 'tv');
   const streamDir = path.join(ADDON_DIR, 'stream', 'tv');
@@ -326,7 +336,29 @@ async function fetchTodayScheduleEvents() {
   fs.mkdirSync(metaDir, { recursive: true });
   fs.mkdirSync(streamDir, { recursive: true });
 
+  const preservedStreamsByTitle = new Map();
+  for (const f of fs.readdirSync(metaDir)) {
+    if (!f.endsWith('.json')) continue;
+    try {
+      const mData = JSON.parse(fs.readFileSync(path.join(metaDir, f), 'utf8'));
+      const meta = mData.meta || mData;
+      const sPath = path.join(streamDir, f);
+      if (meta?.name && fs.existsSync(sPath)) {
+        const sData = JSON.parse(fs.readFileSync(sPath, 'utf8'));
+        const key = slugify(cleanTitle(meta.name));
+        const arr = Array.isArray(sData.streams) ? sData.streams : [];
+        if (!preservedStreamsByTitle.has(key)) preservedStreamsByTitle.set(key, []);
+        for (const st of arr) {
+          if (st?.url && isValidUrl(st.url) && !preservedStreamsByTitle.get(key).some((x) => x.url === st.url)) {
+            preservedStreamsByTitle.get(key).push(st);
+          }
+        }
+      }
+    } catch {}
+  }
+
   const grouped = new Map();
+  const providerCounts = new Map();
 
   function addCandidate(rawName, rawCategory, rawUrl, rawLogo, sourceTag, ua = '') {
     const name = cleanTitle(rawName);
@@ -334,30 +366,33 @@ async function fetchTodayScheduleEvents() {
     const url = String(rawUrl || '').trim();
     if (!name || !isValidUrl(url) || !isSport(name, category)) return;
 
-    const normKey = `${slugify(name)}_${slugify(category)}`;
-    const poster = resolveRealLogo(name, rawLogo);
-    const streamEntry = { name: `${sourceTag} [AO VIVO]`, title: name, url };
+    const normKey = slugify(name);
+    const poster = sanitizePoster(name, rawLogo);
+    const qTag = detectQualityTag(`${name} ${category}`);
+    const label = qTag ? `${sourceTag} • ${qTag} [AO VIVO]` : `${sourceTag} [AO VIVO]`;
+    const streamEntry = { name: label, title: name, url };
+
+    providerCounts.set(sourceTag, (providerCounts.get(sourceTag) || 0) + 1);
 
     if (!grouped.has(normKey)) {
+      const oldStreams = preservedStreamsByTitle.get(normKey) || [];
+      const merged = [streamEntry, ...oldStreams.filter((o) => o.url !== url)].slice(0, 5);
       grouped.set(normKey, {
         name,
         category,
         poster,
         ua,
-        streams: [streamEntry]
+        streams: merged
       });
     } else {
-      const existing = grouped.get(normKey);
-      if (existing.poster === NEUTRAL_TV_ICON && poster !== NEUTRAL_TV_ICON) {
-        existing.poster = poster;
-      }
-      if (!existing.streams.some((s) => s.url === url)) {
-        existing.streams.push(streamEntry);
+      const ex = grouped.get(normKey);
+      if (ex.poster === NEUTRAL_TV_ICON && poster !== NEUTRAL_TV_ICON) ex.poster = poster;
+      if (!ex.streams.some((s) => s.url === url) && ex.streams.length < 5) {
+        ex.streams.push(streamEntry);
       }
     }
   }
 
-  // 1. Varre canais-esportes-xtream.json
   if (fs.existsSync(XTREAM_ESPORTES_PATH)) {
     try {
       const rawList = JSON.parse(fs.readFileSync(XTREAM_ESPORTES_PATH, 'utf8'));
@@ -368,14 +403,13 @@ async function fetchTodayScheduleEvents() {
             ch.category || ch.category_name || '',
             ch.streamUrl || ch.url || '',
             ch.stream_icon || ch.logo || ch.poster || '',
-            ch.sourceId || ch.providerFile || 'ESPORTES'
+            String(ch.sourceId || ch.providerFile || 'ESPORTES').toUpperCase().slice(0, 16)
           );
         }
       }
     } catch {}
   }
 
-  // 2. Varre TODOS os servidores Xtream configurados (Novo Mundo, 4KPlay, etc.)
   if (fs.existsSync(XTREAM_DIR)) {
     const provFiles = fs.readdirSync(XTREAM_DIR).filter((f) => f.endsWith('.json')).sort();
     for (const pfile of provFiles) {
@@ -390,8 +424,8 @@ async function fetchTodayScheduleEvents() {
         if (!base || !u || !p) continue;
 
         const [streams, cats] = await Promise.all([
-          fetchJsonSafe(`${base}/player_api.php?username=${u}&password=${p}&action=get_live_streams`, ua, 9000),
-          fetchJsonSafe(`${base}/player_api.php?username=${u}&password=${p}&action=get_live_categories`, ua, 6000)
+          fetchJsonSafe(`${base}/player_api.php?username=${u}&password=${p}&action=get_live_streams`, ua, 6500),
+          fetchJsonSafe(`${base}/player_api.php?username=${u}&password=${p}&action=get_live_categories`, ua, 4500)
         ]);
 
         if (!Array.isArray(streams)) continue;
@@ -408,7 +442,6 @@ async function fetchTodayScheduleEvents() {
     }
   }
 
-  // 3. Varre listas locais (.m3u / .m3u8 / .json)
   for (const fname of LOCAL_LIST_FILES) {
     const full = path.join(HOME, fname);
     if (!fs.existsSync(full)) continue;
@@ -418,14 +451,14 @@ async function fetchTodayScheduleEvents() {
   }
 
   const candidates = Array.from(grouped.values());
-  console.log(`Testando ${candidates.length} canais de todos os servidores para remover quem esta fora do ar...`);
+  console.log(`Fontes coletadas: ${candidates.length} canais unicos | Testando streams ativos...`);
 
-  await runPool(candidates, 32, async (entry) => {
+  await runPool(candidates, 16, async (entry) => {
     const aliveStreams = [];
     let bestMs = Infinity;
 
     for (const st of entry.streams.slice(0, 4)) {
-      const check = await verifyStreamAlive(st.url, entry.ua || '', 2400);
+      const check = await verifyStreamAlive(st.url, entry.ua || '', 3000);
       if (check.alive) {
         aliveStreams.push(st);
         if (check.ms < bestMs) bestMs = check.ms;
@@ -437,108 +470,47 @@ async function fetchTodayScheduleEvents() {
     entry.ms = bestMs;
   });
 
-  const liveEntries = candidates.filter((e) => e.alive);
+  const liveAll = orderSequentially(candidates.filter((e) => e.alive));
 
-  // Coleta eventos/jogos/lutas do dia para o topo com capa SVG
-  const scheduleEvents = await fetchTodayScheduleEvents();
-  const matchLikeRegex = /(\s+x\s+|\s+vs\.?\s+|jogos?\s*(de\s*)?(hoje|do\s*dia)|lutas?\s*(de\s*)?(hoje|do\s*dia)|ufc|pfl|combate)/i;
+  const topBrList = orderSequentially(
+    liveAll.filter((e) => /(premiere|sportv|espn|combate|band\s*sports?|xsport|caze|cazé|ge\s*tv|getv|dazn|tnt\s*sports?|paramount|prime\s*video|ufc|pfl|nosso\s*futebol|brasileirao|brasileirão|copa\s*do\s*brasil|libertadores)/i.test(`${e.name} ${e.category}`))
+  );
 
-  const topEventEntries = [];
-  const seenEventKeys = new Set();
+  const combatePpvList = orderSequentially(
+    liveAll.filter((e) => /(ufc|pfl|combate|mma|boxe?|boxing|kickboxing|muay|bjj|jiu|wwe|aew|luta|fight|ppv|pay.?per.?view)/i.test(`${e.name} ${e.category}`))
+  );
 
-  const fallbackLiveStreams = liveEntries
-    .filter((e) => /(premiere|sportv|espn|combate|ufc|pfl|dazn|tnt|paramount|band|caze|xsport)/i.test(e.name))
-    .slice(0, 14)
-    .flatMap((e) => e.streams);
+  const ultra4kList = orderSequentially(
+    liveAll.filter((e) => /\b(4k|uhd|fhd|full\s*hd)\b/i.test(`${e.name} ${e.category}`))
+  );
 
-  for (const ev of scheduleEvents.slice(0, 20)) {
-    const evKey = slugify(ev.title);
-    if (seenEventKeys.has(evKey)) continue;
-    seenEventKeys.add(evKey);
+  const tdList = orderSequentially(
+    liveAll.filter((e) => !topBrList.some((x) => x.name === e.name) || /(eurosport|laliga|tyc|sky\s*sports?|fox\s*sports?|bein|supersport|nba|nfl|f1|formula|motogp|tenis|tênis|golfe|golf|rugby|volei|vôlei)/i.test(`${e.name} ${e.category}`))
+  );
 
-    const matchingStreams = liveEntries
-      .filter((e) => {
-        const parts = ev.title.toLowerCase().split(/\s+(?:x|vs\.?|-)\s+/i).filter((p) => p.length >= 3);
-        return parts.some((p) => e.name.toLowerCase().includes(p));
-      })
-      .flatMap((e) => e.streams);
+  const catalogDefinitions = [
+    { file: 'iracema_esportes_tv.json', items: liveAll, desc: 'FUTUFC Canais ao vivo' },
+    { file: 'iracema_esportes_tv_top_br.json', items: topBrList.length ? topBrList : liveAll, desc: 'FUTUFC TV Top BR • Esportes ao vivo' },
+    { file: 'iracema_esportes_tv_combate_ppv.json', items: combatePpvList.length ? combatePpvList : liveAll, desc: 'FUTUFC Combate, UFC, PFL & PPV' },
+    { file: 'iracema_esportes_tv_ultra_4k.json', items: ultra4kList.length ? ultra4kList : liveAll, desc: 'FUTUFC Ultra 4K / FHD Esportes' },
+    { file: 'iracema_esportes_tv_td.json', items: tdList.length ? tdList : liveAll, desc: 'FUTUFC TD • Esportes & Ligas' }
+  ];
 
-    const chosenStreams = matchingStreams.length > 0 ? matchingStreams.slice(0, 4) : fallbackLiveStreams.slice(0, 3);
-    if (chosenStreams.length === 0) continue;
+  const masterMap = new Map();
+  const usedIds = new Set();
 
-    const svgName = `evento_${evKey}.svg`;
-    fs.writeFileSync(path.join(CAPAS_DIR, svgName), createEventCoverSvg(ev.title, ev.subtitle, ev.mode));
-
-    topEventEntries.push({
-      name: ev.title,
-      category: ev.mode === 'luta' ? 'Lutas do Dia' : 'Jogos do Dia',
-      poster: `${GITHUB_RAW_CAPAS_BASE}/${svgName}`,
-      streams: chosenStreams,
-      isTopEvent: true
-    });
-  }
-
-  for (const entry of liveEntries) {
-    if (!matchLikeRegex.test(entry.name)) continue;
-    const evKey = slugify(entry.name);
-    if (seenEventKeys.has(evKey)) continue;
-    seenEventKeys.add(evKey);
-
-    const isFight = /ufc|pfl|mma|luta|combate|boxe|fight/i.test(entry.name);
-    const svgName = `evento_${evKey}.svg`;
-    fs.writeFileSync(
-      path.join(CAPAS_DIR, svgName),
-      createEventCoverSvg(entry.name, isFight ? 'Evento de Lutas Ao Vivo' : 'Partida Ao Vivo', isFight ? 'luta' : 'futebol')
-    );
-
-    topEventEntries.push({
-      name: entry.name,
-      category: isFight ? 'Lutas do Dia' : 'Jogos do Dia',
-      poster: `${GITHUB_RAW_CAPAS_BASE}/${svgName}`,
-      streams: entry.streams,
-      isTopEvent: true
-    });
-    if (topEventEntries.length >= 28) break;
-  }
-
-  // Agrupa canais por família e numeração (ex.: PARAMOUNT+, PARAMOUNT+ 1, PARAMOUNT+ 2...)
-  const familyBuckets = new Map();
-  for (const entry of liveEntries) {
-    const seq = parseChannelSequence(entry.name);
-    entry._seq = seq;
-    const famKey = slugify(seq.family) || slugify(entry.name);
-    if (!familyBuckets.has(famKey)) {
-      familyBuckets.set(famKey, {
-        famKey,
-        family: seq.family,
-        prio: familyPriority(seq.family),
-        bestMs: Infinity,
-        items: []
-      });
+  for (const entry of liveAll) {
+    const id = `iracema_esportes_${slugify(entry.name)}_${slugify(entry.category).slice(0, 12) || 'tv'}`;
+    let finalId = id;
+    let counter = 2;
+    while (usedIds.has(finalId)) {
+      finalId = `${id}_${counter++}`;
     }
-    const bucket = familyBuckets.get(famKey);
-    if (entry.ms < bucket.bestMs) bucket.bestMs = entry.ms;
-    bucket.items.push(entry);
+    usedIds.add(finalId);
+    entry._id = finalId;
+    entry._poster = sanitizePoster(entry.name, entry.poster);
+    masterMap.set(entry.name, entry);
   }
-
-  const orderedFamilies = Array.from(familyBuckets.values()).sort((a, b) => {
-    if (a.prio !== b.prio) return a.prio - b.prio;
-    if (a.bestMs !== b.bestMs) return a.bestMs - b.bestMs;
-    return a.family.localeCompare(b.family);
-  });
-
-  const channelSequence = [];
-  for (const bucket of orderedFamilies) {
-    const seqItems = bucket.items.slice().sort((a, b) => {
-      if (a._seq.num !== b._seq.num) return a._seq.num - b._seq.num;
-      if (a._seq.hasNum !== b._seq.hasNum) return a._seq.hasNum ? 1 : -1;
-      if (a.ms !== b.ms) return a.ms - b.ms;
-      return a.name.localeCompare(b.name);
-    });
-    channelSequence.push(...seqItems);
-  }
-
-  const finalOrdered = [...topEventEntries, ...channelSequence];
 
   for (const dir of [metaDir, streamDir]) {
     for (const f of fs.readdirSync(dir)) {
@@ -546,34 +518,40 @@ async function fetchTodayScheduleEvents() {
     }
   }
 
-  const usedIds = new Set();
-  const metas = [];
-
-  for (const entry of finalOrdered) {
-    let id = `iracema_esportes_${slugify(entry.name)}_${Math.random().toString(36).slice(2, 6)}`;
-    while (usedIds.has(id)) id = `${id}_${Math.random().toString(36).slice(2, 4)}`;
-    usedIds.add(id);
-
-    const poster = entry.isTopEvent ? entry.poster : resolveRealLogo(entry.name, entry.poster);
+  for (const entry of masterMap.values()) {
     const meta = {
-      id,
+      id: entry._id,
       type: 'tv',
       name: entry.name,
-      poster,
-      background: poster,
-      logo: poster,
+      poster: entry._poster,
+      background: entry._poster,
+      logo: entry._poster,
       posterShape: 'square',
-      description: entry.isTopEvent ? `${entry.category} • FUTUFC Canais` : 'FUTUFC Canais ao vivo',
+      description: 'FUTUFC Canais ao vivo',
       genres: [entry.category || 'Esportes']
     };
-
-    metas.push(meta);
-    fs.writeFileSync(path.join(metaDir, `${id}.json`), JSON.stringify({ meta }, null, 2));
-    fs.writeFileSync(path.join(streamDir, `${id}.json`), JSON.stringify({ streams: entry.streams }, null, 2));
+    fs.writeFileSync(path.join(metaDir, `${entry._id}.json`), JSON.stringify({ meta }, null, 2));
+    fs.writeFileSync(path.join(streamDir, `${entry._id}.json`), JSON.stringify({ streams: entry.streams }, null, 2));
   }
 
-  fs.writeFileSync(path.join(catDir, 'iracema_esportes_tv.json'), JSON.stringify({ metas }, null, 2));
+  for (const def of catalogDefinitions) {
+    const metas = def.items.map((entry) => ({
+      id: entry._id,
+      type: 'tv',
+      name: entry.name,
+      poster: entry._poster,
+      background: entry._poster,
+      logo: entry._poster,
+      posterShape: 'square',
+      description: def.desc,
+      genres: [entry.category || 'Esportes']
+    }));
 
-  console.log(`Concluido: ${metas.length} itens ativos (${topEventEntries.length} jogos/lutas no topo + ${channelSequence.length} canais na sequencia) | ${candidates.length - liveEntries.length} fora do ar removidos.`);
-  console.log('Topo do catalogo:', metas.slice(0, 12).map((m) => m.name));
+    fs.writeFileSync(path.join(catDir, def.file), JSON.stringify({ metas }, null, 2));
+    const espnCount = metas.filter((m) => /espn/i.test(String(m.poster || '')) && !/\bespn\b/i.test(m.name)).length;
+    console.log(`${def.file.padEnd(35)} -> ativos: ${metas.length} | logo espn indevido: ${espnCount}`);
+  }
+
+  console.log('Por provedor/fonte:', Object.fromEntries(providerCounts));
+  console.log(`Total canais vivos: ${liveAll.length} | Fora do ar removidos: ${candidates.length - liveAll.length}`);
 })();
