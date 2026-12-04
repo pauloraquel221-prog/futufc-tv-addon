@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_1663_disney",
+    "type": "tv",
+    "name": "Disney",
+    "poster": "https://commons.wikimedia.org/wiki/File:Disney_logo.png",
+    "background": "https://commons.wikimedia.org/wiki/File:Disney_logo.png",
+    "logo": "https://commons.wikimedia.org/wiki/File:Disney_logo.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

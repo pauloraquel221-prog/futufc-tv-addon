@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "ENV-NOVOMUNDO [AO VIVO]",
+      "title": "MUSIC BOX BRAZIL HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235703.m3u8"
+    },
+    {
+      "name": "AFG154 [AO VIVO]",
+      "title": "MUSIC BOX BRAZIL HD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/138719.m3u8"
+    },
+    {
+      "name": "VAIAGORA [AO VIVO]",
+      "title": "Music Box Brazil HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72186.m3u8"
+    }
+  ]
+}

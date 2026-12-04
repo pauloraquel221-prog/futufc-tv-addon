@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_1969_fb_tv",
+    "type": "tv",
+    "name": "FB TV",
+    "poster": "https://i.imgur.com/qBVqtYd.png",
+    "background": "https://i.imgur.com/qBVqtYd.png",
+    "logo": "https://i.imgur.com/qBVqtYd.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

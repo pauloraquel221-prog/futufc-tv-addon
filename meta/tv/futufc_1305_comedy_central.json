@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_1305_comedy_central",
+    "type": "tv",
+    "name": "COMEDY CENTRAL",
+    "poster": "https://commons.wikimedia.org/wiki/File:Comedy_Central_Logo_2011_vertikal.png",
+    "background": "https://commons.wikimedia.org/wiki/File:Comedy_Central_Logo_2011_vertikal.png",
+    "logo": "https://commons.wikimedia.org/wiki/File:Comedy_Central_Logo_2011_vertikal.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

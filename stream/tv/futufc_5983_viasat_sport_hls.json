@@ -1,0 +1,34 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Viasat Sport (HLS)",
+      "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIANEXTREMEULTRA_HLS/bw6000000/variant.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Viasat Sport (HLS)",
+      "url": "http://217.174.225.146/legacyhls/ch004_720/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Viasat Sport (HLS)",
+      "url": "http://217.174.225.146/legacyhls/ch004_400/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Viasat Sport (HLS)",
+      "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v3a1/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Viasat Sport (HLS)",
+      "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v1a1/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Viasat Sport (HLS)",
+      "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v2a1/index.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_1072_bravo_tv",
+    "type": "tv",
+    "name": "Bravo TV",
+    "poster": "https://geo.edge.pontiscloud.com:9002/images/2561/CH_LOGO/160/160/0/0/23653274077154.png",
+    "background": "https://geo.edge.pontiscloud.com:9002/images/2561/CH_LOGO/160/160/0/0/23653274077154.png",
+    "logo": "https://geo.edge.pontiscloud.com:9002/images/2561/CH_LOGO/160/160/0/0/23653274077154.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

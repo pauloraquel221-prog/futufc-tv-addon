@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "NOVO MUNDO [AO VIVO]",
+      "title": "TVE Bahia HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1773694.m3u8"
+    },
+    {
+      "name": "ONEPLAYFASTPRO [AO VIVO]",
+      "title": "TVE Bahia [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356560.m3u8"
+    },
+    {
+      "name": "AFG154 [AO VIVO]",
+      "title": "TVE BAHIA HD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/167151.m3u8"
+    },
+    {
+      "name": "VAI AGORA [AO VIVO]",
+      "title": "TVE Bahia HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/241552.m3u8"
+    },
+    {
+      "name": "4KPLAY [AO VIVO]",
+      "title": "TVE Bahia [HD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/356560.m3u8"
+    }
+  ]
+}

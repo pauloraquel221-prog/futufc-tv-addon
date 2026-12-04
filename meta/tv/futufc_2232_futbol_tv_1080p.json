@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_2232_futbol_tv_1080p",
+    "type": "tv",
+    "name": "Futbol TV (1080p)",
+    "poster": "https://i.ibb.co/h1gQSkbB/Futbol-TV.png",
+    "background": "https://i.ibb.co/h1gQSkbB/Futbol-TV.png",
+    "logo": "https://i.ibb.co/h1gQSkbB/Futbol-TV.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

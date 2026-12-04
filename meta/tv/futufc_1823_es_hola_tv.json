@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_1823_es_hola_tv",
+    "type": "tv",
+    "name": "[ES] Hola TV",
+    "poster": "http://lgfp.one/WSU2",
+    "background": "http://lgfp.one/WSU2",
+    "logo": "http://lgfp.one/WSU2",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

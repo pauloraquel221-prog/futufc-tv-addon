@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_4713_talent_tv_720p",
+    "type": "tv",
+    "name": "Talent TV (720p)",
+    "poster": "https://talenttv.lk/logo-footer.png",
+    "background": "https://talenttv.lk/logo-footer.png",
+    "logo": "https://talenttv.lk/logo-footer.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

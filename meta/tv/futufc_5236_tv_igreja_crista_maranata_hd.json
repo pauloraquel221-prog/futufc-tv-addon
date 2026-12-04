@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_5236_tv_igreja_crista_maranata_hd",
+    "type": "tv",
+    "name": "TV IGREJA CRISTÃ MARANATA HD",
+    "poster": "https://radiomaanaim.s3.sa-east-1.amazonaws.com/LOGO_TVM_SITE_OK.png",
+    "background": "https://radiomaanaim.s3.sa-east-1.amazonaws.com/LOGO_TVM_SITE_OK.png",
+    "logo": "https://radiomaanaim.s3.sa-east-1.amazonaws.com/LOGO_TVM_SITE_OK.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

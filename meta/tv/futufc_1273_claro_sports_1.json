@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_1273_claro_sports_1",
+    "type": "tv",
+    "name": "Claro sports 1",
+    "poster": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "background": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "logo": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

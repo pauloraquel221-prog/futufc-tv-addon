@@ -1,0 +1,34 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Match! Boets (HLS)",
+      "url": "https://api.alpaca.t62a.com/hls/9110/stream0.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Match! Boets (HLS)",
+      "url": "https://cdn.rabta.stream/M-Sports/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Match! Boets (HLS)",
+      "url": "https://srvx1.selftv.video/dmchannel/live/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Match! Boets (HLS)",
+      "url": "https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Match! Boets (HLS)",
+      "url": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Match! Boets (HLS)",
+      "url": "https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8"
+    }
+  ]
+}

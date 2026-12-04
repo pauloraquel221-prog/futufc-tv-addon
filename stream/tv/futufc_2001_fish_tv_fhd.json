@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "NOVO MUNDO [AO VIVO]",
+      "title": "FISH TV FHD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1338662.m3u8"
+    },
+    {
+      "name": "ONEPLAYFASTPRO [AO VIVO]",
+      "title": "FISH TV [FHD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/100.m3u8"
+    },
+    {
+      "name": "AFG154 [AO VIVO]",
+      "title": "FISH TV FHD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/168665.m3u8"
+    },
+    {
+      "name": "VAI AGORA [AO VIVO]",
+      "title": "Fish TV FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71928.m3u8"
+    },
+    {
+      "name": "4KPLAY [AO VIVO]",
+      "title": "FISH TV [FHD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/100.m3u8"
+    }
+  ]
+}

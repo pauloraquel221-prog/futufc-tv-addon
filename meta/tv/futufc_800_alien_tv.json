@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_800_alien_tv",
+    "type": "tv",
+    "name": "Alien TV",
+    "poster": "https://image.tmdb.org/t/p/w500/q9rI6rggGsO7tua4hsthFy1mL7R.png",
+    "background": "https://image.tmdb.org/t/p/w500/q9rI6rggGsO7tua4hsthFy1mL7R.png",
+    "logo": "https://image.tmdb.org/t/p/w500/q9rI6rggGsO7tua4hsthFy1mL7R.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

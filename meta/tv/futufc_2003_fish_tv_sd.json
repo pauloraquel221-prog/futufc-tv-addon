@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_2003_fish_tv_sd",
+    "type": "tv",
+    "name": "FISH TV SD",
+    "poster": "https://bravi.tv/wp-content/uploads/2019/09/Logo-Fish-TV-versao-mono-principal-1-1.png",
+    "background": "https://bravi.tv/wp-content/uploads/2019/09/Logo-Fish-TV-versao-mono-principal-1-1.png",
+    "logo": "https://bravi.tv/wp-content/uploads/2019/09/Logo-Fish-TV-versao-mono-principal-1-1.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

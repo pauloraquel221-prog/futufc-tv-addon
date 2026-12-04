@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sport TV+ (M3U)",
+      "url": "https://raw.githubusercontent.com/edumserrano/pt-iptv/main/M3U/TVI.m3u8"
+    }
+  ]
+}

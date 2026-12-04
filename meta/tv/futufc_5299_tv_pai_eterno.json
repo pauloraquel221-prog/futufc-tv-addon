@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_5299_tv_pai_eterno",
+    "type": "tv",
+    "name": "TV Pai Eterno",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/paieterno.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/paieterno.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/paieterno.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

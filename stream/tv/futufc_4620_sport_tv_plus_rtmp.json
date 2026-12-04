@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Sport TV+ (RTMP)",
+      "url": "http://rtmp.tvpro-online.ru/hls/ch1.m3u8"
+    }
+  ]
+}

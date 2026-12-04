@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_1270_cinemax",
+    "type": "tv",
+    "name": "CineMax",
+    "poster": "https://commons.wikimedia.org/wiki/File:Cinemax_Logo.png",
+    "background": "https://commons.wikimedia.org/wiki/File:Cinemax_Logo.png",
+    "logo": "https://commons.wikimedia.org/wiki/File:Cinemax_Logo.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

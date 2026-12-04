@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "NOVO MUNDO [AO VIVO]",
+      "title": "HGTV 4K",
+      "url": "http://novomundo.live:80/live/41625496/52949419/674836.m3u8"
+    },
+    {
+      "name": "VAI AGORA [AO VIVO]",
+      "title": "HGTV 4K",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/103493.m3u8"
+    }
+  ]
+}

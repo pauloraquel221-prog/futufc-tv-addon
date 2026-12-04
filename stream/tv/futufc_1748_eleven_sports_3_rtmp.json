@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Eleven Sports 3 (RTMP)",
+      "url": "https://stream.elseis.do/canal6/live_1080.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Eleven Sports 3 (RTMP)",
+      "url": "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Eleven Sports 3 (RTMP)",
+      "url": "https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "Eleven Sports 3 (RTMP)",
+      "url": "https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8"
+    }
+  ]
+}

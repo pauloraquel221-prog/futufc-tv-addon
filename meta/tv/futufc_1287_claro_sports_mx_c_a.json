@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_1287_claro_sports_mx_c_a",
+    "type": "tv",
+    "name": "CLARO SPORTS MX/C.A.",
+    "poster": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "background": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "logo": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

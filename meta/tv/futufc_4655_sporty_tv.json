@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_4655_sporty_tv",
+    "type": "tv",
+    "name": "Sporty TV",
+    "poster": "https://i.imgur.com/Wz5bQKx.jpeg",
+    "background": "https://i.imgur.com/Wz5bQKx.jpeg",
+    "logo": "https://i.imgur.com/Wz5bQKx.jpeg",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

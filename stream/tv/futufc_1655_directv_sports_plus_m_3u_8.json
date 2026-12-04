@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "DirecTV Sports+ (M3U8)",
+      "url": "http://198.204.228.26/live/qhws.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "DirecTV Sports+ (M3U8)",
+      "url": "http://198.204.228.26/live/nxws.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "DirecTV Sports+ (M3U8)",
+      "url": "http://198.204.228.26/live/xzws.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "DirecTV Sports+ (M3U8)",
+      "url": "https://mdstrm.com/live-stream-playlist/5d4b0fec848918070128c8cb.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "DirecTV Sports+ (M3U8)",
+      "url": "https://snhls-i.akamaihd.net/hls/live/249774/internal_live/master.m3u8"
+    }
+  ]
+}

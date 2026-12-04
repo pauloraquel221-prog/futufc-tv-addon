@@ -1,0 +1,29 @@
+{
+  "streams": [
+    {
+      "name": "ENV-NOVOMUNDO [AO VIVO]",
+      "title": "DAZN 03 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/234501.m3u8"
+    },
+    {
+      "name": "ENV-NOVOMUNDO [AO VIVO]",
+      "title": "Dazn 03 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/2341281.m3u8"
+    },
+    {
+      "name": "ONEPLAYFASTPRO [AO VIVO]",
+      "title": "DAZN 3 [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132330.m3u8"
+    },
+    {
+      "name": "AFG154 [AO VIVO]",
+      "title": "DAZN 03 HD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/71483.m3u8"
+    },
+    {
+      "name": "4KPLAY [AO VIVO]",
+      "title": "DAZN 3 [HD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/132330.m3u8"
+    }
+  ]
+}

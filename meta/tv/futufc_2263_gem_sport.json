@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_2263_gem_sport",
+    "type": "tv",
+    "name": "GEM Sport",
+    "poster": "https://www.gemgroup.tv/assets/images/channels/icon_34.png",
+    "background": "https://www.gemgroup.tv/assets/images/channels/icon_34.png",
+    "logo": "https://www.gemgroup.tv/assets/images/channels/icon_34.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

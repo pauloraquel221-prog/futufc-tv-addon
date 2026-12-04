@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "ENV-NOVOMUNDO [AO VIVO]",
+      "title": "Sport TV 02 FHD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/2341264.m3u8"
+    },
+    {
+      "name": "AFG154 [AO VIVO]",
+      "title": "SPORT TV 2 FHD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/39986.m3u8"
+    }
+  ]
+}

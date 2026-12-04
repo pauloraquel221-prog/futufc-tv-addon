@@ -1,0 +1,34 @@
+{
+  "streams": [
+    {
+      "name": "ENV-NOVOMUNDO [AO VIVO]",
+      "title": "ESPN 2 SD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/437928.m3u8"
+    },
+    {
+      "name": "ONEPLAYFASTPRO [AO VIVO]",
+      "title": "ESPN 2 [SD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/267.m3u8"
+    },
+    {
+      "name": "AFG154 [AO VIVO]",
+      "title": "ESPN 2 SD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/71192.m3u8"
+    },
+    {
+      "name": "VAIAGORA [AO VIVO]",
+      "title": "ESPN 2 SD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71923.m3u8"
+    },
+    {
+      "name": "4KPLAY [AO VIVO]",
+      "title": "ESPN 2 [SD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/267.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ESPN 2 SD",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/6590"
+    }
+  ]
+}

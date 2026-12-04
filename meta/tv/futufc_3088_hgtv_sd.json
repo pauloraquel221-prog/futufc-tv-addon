@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_3088_hgtv_sd",
+    "type": "tv",
+    "name": "HGTV SD",
+    "poster": "https://img.onetv.plus/icones_channels/HGTV.png",
+    "background": "https://img.onetv.plus/icones_channels/HGTV.png",
+    "logo": "https://img.onetv.plus/icones_channels/HGTV.png",
+    "posterShape": "square",
+    "description": "Esportes • Ao vivo",
+    "genres": [
+      "Esportes"
+    ]
+  }
+}

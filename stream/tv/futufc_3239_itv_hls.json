@@ -1,0 +1,34 @@
+{
+  "streams": [
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV (HLS)",
+      "url": "http://hls.nntv.cn/nnlive/NNTV_METRO_A.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV (HLS)",
+      "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV (HLS)",
+      "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV (HLS)",
+      "url": "http://180.165.12.42:50001/tsfile/live/0001_19.m3u8?key=txiptv&playlive=1&authid=0"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV (HLS)",
+      "url": "http://zh.sqitv.com:888/hls/62/index.m3u8"
+    },
+    {
+      "name": "LOCAL [AO VIVO]",
+      "title": "ITV (HLS)",
+      "url": "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd"
+    }
+  ]
+}
