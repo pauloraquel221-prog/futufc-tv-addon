@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_115_eleven_sports_3_rtmp",
+    "type": "tv",
+    "name": "Eleven Sports 3 (RTMP)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

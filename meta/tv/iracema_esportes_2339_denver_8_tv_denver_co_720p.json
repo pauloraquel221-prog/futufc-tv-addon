@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2339_denver_8_tv_denver_co_720p",
+    "type": "tv",
+    "name": "Denver 8 TV (Denver CO) (720p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

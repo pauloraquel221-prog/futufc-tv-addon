@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_119_espn_2_hls",
+    "type": "tv",
+    "name": "ESPN 2 (HLS)",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

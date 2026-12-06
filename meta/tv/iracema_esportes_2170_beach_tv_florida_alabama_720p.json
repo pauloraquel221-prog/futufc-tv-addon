@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2170_beach_tv_florida_alabama_720p",
+    "type": "tv",
+    "name": "Beach TV Florida & Alabama (720p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

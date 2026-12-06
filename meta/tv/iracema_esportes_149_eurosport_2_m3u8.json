@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_149_eurosport_2_m3u8",
+    "type": "tv",
+    "name": "Eurosport 2 (M3U8)",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

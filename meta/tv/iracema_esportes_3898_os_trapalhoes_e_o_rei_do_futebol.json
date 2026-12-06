@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3898_os_trapalhoes_e_o_rei_do_futebol",
+    "type": "tv",
+    "name": "Os Trapalhoes e o Rei do Futebol - 1986",
+    "poster": "./assets/logos/logo_laliga.svg",
+    "background": "./assets/logos/logo_laliga.svg",
+    "logo": "./assets/logos/logo_laliga.svg",
+    "posterShape": "square",
+    "description": "FUTEBOL_RAW [LISTA] • SD/AUTO",
+    "genres": [
+      "FUTEBOL_RAW [LISTA]"
+    ]
+  }
+}

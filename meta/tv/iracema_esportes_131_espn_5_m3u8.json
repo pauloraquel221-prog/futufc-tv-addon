@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_131_espn_5_m3u8",
+    "type": "tv",
+    "name": "ESPN 5 (M3U8)",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

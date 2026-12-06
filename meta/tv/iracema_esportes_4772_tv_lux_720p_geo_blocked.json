@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_4772_tv_lux_720p_geo_blocked",
+    "type": "tv",
+    "name": "TV Lux (720p) [Geo-blocked]",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

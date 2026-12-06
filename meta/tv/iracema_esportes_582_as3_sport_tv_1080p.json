@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_582_as3_sport_tv_1080p",
+    "type": "tv",
+    "name": "AS3 Sport TV (1080p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • FHD 1080p",
+    "genres": [
+      "M3U_TOTALMENTE_CONSOLIDADA [LISTA]"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_339_supersport_m3u",
+    "type": "tv",
+    "name": "SuperSport (M3U)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

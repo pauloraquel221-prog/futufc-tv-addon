@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_143_eurosport_m3u",
+    "type": "tv",
+    "name": "Eurosport (M3U)",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2220_campeonato_mineiro",
+    "type": "tv",
+    "name": "Campeonato mineiro",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | Copinhas e Estaduais  2026 • SD/AUTO",
+    "genres": [
+      "Canais | Copinhas e Estaduais  2026"
+    ]
+  }
+}

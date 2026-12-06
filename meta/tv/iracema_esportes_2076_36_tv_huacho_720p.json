@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2076_36_tv_huacho_720p",
+    "type": "tv",
+    "name": "36 TV Huacho (720p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

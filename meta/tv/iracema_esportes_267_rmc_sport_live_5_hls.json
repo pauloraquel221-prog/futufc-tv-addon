@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_267_rmc_sport_live_5_hls",
+    "type": "tv",
+    "name": "RMC Sport Live 5 (HLS)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2307_conecta2tv_720p_not_24_7",
+    "type": "tv",
+    "name": "Conecta2TV (720p) [Not 24/7]",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • HD 720p",
+    "genres": [
+      "M3U_TOTALMENTE_CONSOLIDADA [LISTA]"
+    ]
+  }
+}

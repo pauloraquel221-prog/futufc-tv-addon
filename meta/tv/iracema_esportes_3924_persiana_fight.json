@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3924_persiana_fight",
+    "type": "tv",
+    "name": "Persiana Fight",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • SD/AUTO",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_177_goltv_rtmp",
+    "type": "tv",
+    "name": "GolTV (RTMP)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

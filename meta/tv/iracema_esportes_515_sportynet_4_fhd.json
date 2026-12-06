@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_515_sportynet_4_fhd",
+    "type": "tv",
+    "name": "SportyNet 4 FHD",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | Campeonatos Estaduais • FHD 1080p",
+    "genres": [
+      "Canais | Campeonatos Estaduais"
+    ]
+  }
+}

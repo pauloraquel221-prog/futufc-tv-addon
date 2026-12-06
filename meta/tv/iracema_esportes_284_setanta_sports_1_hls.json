@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_284_setanta_sports_1_hls",
+    "type": "tv",
+    "name": "Setanta Sports 1 (HLS)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

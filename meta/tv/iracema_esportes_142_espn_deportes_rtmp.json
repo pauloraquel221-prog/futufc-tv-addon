@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_142_espn_deportes_rtmp",
+    "type": "tv",
+    "name": "ESPN Deportes (RTMP)",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

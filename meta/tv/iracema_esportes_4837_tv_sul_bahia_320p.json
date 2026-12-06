@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_4837_tv_sul_bahia_320p",
+    "type": "tv",
+    "name": "TV Sul Bahia (320p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • SD/AUTO",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

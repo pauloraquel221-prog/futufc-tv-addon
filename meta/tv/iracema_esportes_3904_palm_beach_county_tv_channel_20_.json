@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3904_palm_beach_county_tv_channel_20_",
+    "type": "tv",
+    "name": "Palm Beach County TV Channel 20 (Palm Beach County FL) (720p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

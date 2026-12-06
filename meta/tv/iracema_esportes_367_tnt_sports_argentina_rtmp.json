@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_367_tnt_sports_argentina_rtmp",
+    "type": "tv",
+    "name": "TNT Sports Argentina (RTMP)",
+    "poster": "./assets/logos/logo_tnt.svg",
+    "background": "./assets/logos/logo_tnt.svg",
+    "logo": "./assets/logos/logo_tnt.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}
