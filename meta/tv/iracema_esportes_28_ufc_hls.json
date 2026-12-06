@@ -3,9 +3,9 @@
     "id": "iracema_esportes_28_ufc_hls",
     "type": "tv",
     "name": "UFC (HLS)",
-    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+    "poster": "https://img.faz-o-eli.online/ufc.png",
+    "background": "https://img.faz-o-eli.online/ufc.png",
+    "logo": "https://img.faz-o-eli.online/ufc.png",
     "posterShape": "square",
     "description": "UFC • SD/AUTO",
     "genres": [
