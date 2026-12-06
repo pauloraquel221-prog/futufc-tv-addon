@@ -12,10 +12,23 @@ const CAT_DIR = path.join(ADDON_DIR, 'catalog', 'tv');
 
 const CONFIG = Object.freeze({
   PORT: process.env.PORT || '7000',
+  M3U_URL: process.env.M3U_URL || './playlist-real-full.m3u',
   TMDB_API_KEY: process.env.TMDB_API_KEY || '12a263eb78c5a66bf238a09bf48a413b',
   TMDB_LANGUAGE: process.env.TMDB_LANGUAGE || 'pt-BR',
+  CONTENT_PROFILE: process.env.CONTENT_PROFILE || 'clean',
+  CACHE_TTL_MS: Number(process.env.CACHE_TTL_MS || 900000),
+  CATALOG_LIMIT: Number(process.env.CATALOG_LIMIT || 0),
+  MAX_M3U_ITEMS: Number(process.env.MAX_M3U_ITEMS || 0),
+  XTREAM_TIMEOUT_MS: Number(process.env.XTREAM_TIMEOUT_MS || 8000),
   LIVE_TV_API_BASE: String(process.env.LIVE_TV_API_BASE || 'https://api.reidoscanais.my').replace(/\/$/, ''),
+  LIVE_TV_CACHE_MS: Number(process.env.LIVE_TV_CACHE_MS || 300000),
+  LIVE_TV_RESOLVE_CACHE_MS: Number(process.env.LIVE_TV_RESOLVE_CACHE_MS || 600000),
+  LIVE_TV_MAX_CAPTURE_PAGES: Number(process.env.LIVE_TV_MAX_CAPTURE_PAGES || 8),
   LIVE_TV_PAGE_TIMEOUT_MS: Number(process.env.LIVE_TV_PAGE_TIMEOUT_MS || 6000),
+  PROVIDER_RESOLVER_TIMEOUT_MS: Number(process.env.PROVIDER_RESOLVER_TIMEOUT_MS || 12000),
+  PROVIDER_RESOLVER_MAX_HTML_BYTES: Number(process.env.PROVIDER_RESOLVER_MAX_HTML_BYTES || 1000000),
+  PROVIDER_RESOLVER_MAX_IFRAME_DEPTH: Number(process.env.PROVIDER_RESOLVER_MAX_IFRAME_DEPTH || 2),
+  PROVIDER_RESOLVER_MAX_PAGES: Number(process.env.PROVIDER_RESOLVER_MAX_PAGES || 8),
   REI_HLS_PROXY_BASE: String(process.env.REI_HLS_PROXY_BASE || '').replace(/\/$/, ''),
   REI_HLS_DIR: path.join(os.tmpdir(), 'futufc-rei-hls')
 });
@@ -94,6 +107,10 @@ function prioritizeEmbedCanais(options) {
   });
 }
 
+function createReiJobId() {
+  return crypto.randomBytes(12).toString('hex');
+}
+
 function resolveOfficialColorLogo(name, currentLogo) {
   const cur = String(currentLogo || '').trim();
   const isValid = /^https?:\/\/[^\s"'<>]+$/i.test(cur);
@@ -159,6 +176,7 @@ module.exports = {
   reiPlaylistSegments,
   reiProxyUrl,
   prioritizeEmbedCanais,
+  createReiJobId,
   resolveOfficialColorLogo,
   applyOfficialLogosEverywhere,
   buildStreamHeaders,
