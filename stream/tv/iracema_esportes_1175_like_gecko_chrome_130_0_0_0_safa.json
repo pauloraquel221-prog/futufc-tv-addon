@@ -1,15 +1,15 @@
 {
   "streams": [
     {
-      "name": "SPORTS [LISTA] • FHD 1080p",
-      "title": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Sports\",Setanta Sports (1080p)",
-      "url": "http://stream.mcquack.net/313/index.m3u8",
+      "name": "SPORTS [LISTA] • SD/AUTO",
+      "title": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Sports\",Setanta Sports 1",
+      "url": "http://158.101.222.193:88/georgia_play.php?id=setanta_georgia",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://stream.mcquack.net/",
-            "Origin": "http://stream.mcquack.net"
+            "Referer": "http://158.101.222.193:88/",
+            "Origin": "http://158.101.222.193:88"
           }
         }
       }

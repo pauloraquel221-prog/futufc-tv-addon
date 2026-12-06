@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3703_nfl_tv_hd",
+    "type": "tv",
+    "name": "NFL TV HD",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "ESPORTES • HD 720p",
+    "genres": [
+      "ESPORTES"
+    ]
+  }
+}

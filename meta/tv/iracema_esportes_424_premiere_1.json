@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_424_premiere_1",
+    "type": "tv",
+    "name": "Premiere 1",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_premiere.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_premiere.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "futebol • SD/AUTO",
+    "genres": [
+      "futebol"
+    ]
+  }
+}

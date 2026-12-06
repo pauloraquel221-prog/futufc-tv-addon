@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "ONEPLAYFASTPRO [XTREAM] • FHD 1080p",
-      "title": "17:00 - Brentford x Manchester City [FHD]",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/312854.m3u8",
+      "name": "ONEPLAYFASTPRO [XTREAM] • HD 720p",
+      "title": "17:00 - Brentford x Manchester City [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/312853.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -15,9 +15,9 @@
       }
     },
     {
-      "name": "4KPLAY [XTREAM] • FHD 1080p",
-      "title": "17:00 - Brentford x Manchester City [FHD]",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/312854.m3u8",
+      "name": "4KPLAY [XTREAM] • HD 720p",
+      "title": "17:00 - Brentford x Manchester City [HD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/312853.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {

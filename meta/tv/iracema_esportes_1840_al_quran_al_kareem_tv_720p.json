@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1840_al_quran_al_kareem_tv_720p",
+    "type": "tv",
+    "name": "Al Quran Al Kareem TV (720p)",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

@@ -3,9 +3,9 @@
     "id": "iracema_esportes_194_band_sports_720p",
     "type": "tv",
     "name": "Band Sports (720p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Rede_Bandeirantes_logo.svg/512px-Rede_Bandeirantes_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Rede_Bandeirantes_logo.svg/512px-Rede_Bandeirantes_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Rede_Bandeirantes_logo.svg/512px-Rede_Bandeirantes_logo.svg.png",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_band.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_band.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_band.svg",
     "posterShape": "square",
     "description": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • HD 720p",
     "genres": [

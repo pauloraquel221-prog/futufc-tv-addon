@@ -2,12 +2,12 @@
   "meta": {
     "id": "iracema_esportes_3143_globo_tv_fronteira_presidente_pr",
     "type": "tv",
-    "name": "GLOBO TV FRONTEIRA PRESIDENTE PRUDENTE [HD]",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+    "name": "GLOBO TV FRONTEIRA PRESIDENTE PRUDENTE [SD]",
+    "poster": "http://lgfp.one/VET",
+    "background": "http://lgfp.one/VET",
+    "logo": "http://lgfp.one/VET",
     "posterShape": "square",
-    "description": "Canais | Globo Sudeste • HD 720p",
+    "description": "Canais | Globo Sudeste • SD/AUTO",
     "genres": [
       "Canais | Globo Sudeste"
     ]

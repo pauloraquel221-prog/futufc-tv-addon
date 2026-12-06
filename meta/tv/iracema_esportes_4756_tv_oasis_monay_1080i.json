@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_4756_tv_oasis_monay_1080i",
+    "type": "tv",
+    "name": "TV Oasis Monay (1080i)",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • SD/AUTO",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

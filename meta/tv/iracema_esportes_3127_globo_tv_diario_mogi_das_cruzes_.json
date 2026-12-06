@@ -2,12 +2,12 @@
   "meta": {
     "id": "iracema_esportes_3127_globo_tv_diario_mogi_das_cruzes_",
     "type": "tv",
-    "name": "Globo TV Diario Mogi das Cruzes HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+    "name": "Globo TV Diario Mogi das Cruzes SD",
+    "poster": "http://vaiagora.vip/static/logos/canais/globo.png",
+    "background": "http://vaiagora.vip/static/logos/canais/globo.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/globo.png",
     "posterShape": "square",
-    "description": "Canais | Globos Sudeste • HD 720p",
+    "description": "Canais | Globos Sudeste • SD/AUTO",
     "genres": [
       "Canais | Globos Sudeste"
     ]

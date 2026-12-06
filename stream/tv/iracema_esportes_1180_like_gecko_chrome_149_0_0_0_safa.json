@@ -1,15 +1,15 @@
 {
   "streams": [
     {
-      "name": "SPORTS [LISTA] • SD/AUTO",
-      "title": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Sports\",Arena Sport 2",
-      "url": "http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8",
+      "name": "SPORTS [LISTA] • FHD 1080p",
+      "title": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Sports\",Setanta Sports 1 Eurasia (1080p)",
+      "url": "http://stream.mcquack.net/234/index.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://88.212.15.50/",
-            "Origin": "http://88.212.15.50"
+            "Referer": "http://stream.mcquack.net/",
+            "Origin": "http://stream.mcquack.net"
           }
         }
       }

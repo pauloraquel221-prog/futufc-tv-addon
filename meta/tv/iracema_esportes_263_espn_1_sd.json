@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_263_espn_1_sd",
+    "type": "tv",
+    "name": "ESPN 1 SD",
+    "poster": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "posterShape": "square",
+    "description": "ESPN • SD/AUTO",
+    "genres": [
+      "ESPN"
+    ]
+  }
+}

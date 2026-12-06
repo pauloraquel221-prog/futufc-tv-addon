@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2495_fox_sports_1080p",
+    "type": "tv",
+    "name": "FOX Sports (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • FHD 1080p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

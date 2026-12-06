@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2065_classique_tv_360p",
+    "type": "tv",
+    "name": "Classique TV (360p)",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • SD/AUTO",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

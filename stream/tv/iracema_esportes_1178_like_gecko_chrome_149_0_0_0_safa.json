@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • SD/AUTO",
+      "title": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Sports\",Arena Sport 1",
+      "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://88.212.15.50/",
+            "Origin": "http://88.212.15.50"
+          }
+        }
+      }
+    }
+  ]
+}

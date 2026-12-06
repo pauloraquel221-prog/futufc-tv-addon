@@ -1,43 +1,15 @@
 {
   "streams": [
     {
-      "name": "ONEPLAYFASTPRO [XTREAM] • FHD 1080p",
-      "title": "RecordTV Paranaiba de Uberlandia [FHD]",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330475.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://oneplayfastpro.xyz/",
-            "Origin": "http://oneplayfastpro.xyz"
-          }
-        }
-      }
-    },
-    {
-      "name": "VAI AGORA [XTREAM] • FHD 1080p",
-      "title": "RecordTV Paranaiba de Uberlandia FHD",
-      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/218796.m3u8",
+      "name": "VAI AGORA [XTREAM] • HD 720p",
+      "title": "RecordTV Paranaiba de Uberlandia HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/218797.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "http://vaiagora.vip/",
             "Origin": "http://vaiagora.vip"
-          }
-        }
-      }
-    },
-    {
-      "name": "4KPLAY [XTREAM] • FHD 1080p",
-      "title": "RecordTV Paranaiba de Uberlandia [FHD]",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/330475.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://4kplay33.icu/",
-            "Origin": "http://4kplay33.icu"
           }
         }
       }

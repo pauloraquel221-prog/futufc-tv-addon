@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "ONEPLAYFASTPRO [XTREAM] • FHD 1080p",
-      "title": "GLOBO TV INTEGRACAO JUIZ DE FORA [FHD]",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/65249.m3u8",
+      "name": "ONEPLAYFASTPRO [XTREAM] • HD 720p",
+      "title": "GLOBO TV INTEGRACAO JUIZ DE FORA [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/65248.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -15,9 +15,9 @@
       }
     },
     {
-      "name": "VAI AGORA [XTREAM] • FHD 1080p",
-      "title": "Globo TV Integracao Juiz de Fora FHD",
-      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72067.m3u8",
+      "name": "VAI AGORA [XTREAM] • HD 720p",
+      "title": "Globo TV Integracao Juiz de Fora HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72068.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -29,9 +29,9 @@
       }
     },
     {
-      "name": "4KPLAY [XTREAM] • FHD 1080p",
-      "title": "GLOBO TV INTEGRACAO JUIZ DE FORA [FHD]",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/65249.m3u8",
+      "name": "4KPLAY [XTREAM] • HD 720p",
+      "title": "GLOBO TV INTEGRACAO JUIZ DE FORA [HD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/65248.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {

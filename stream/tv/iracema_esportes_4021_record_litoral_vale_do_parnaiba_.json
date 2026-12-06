@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "NOVO MUNDO [XTREAM] • FHD 1080p",
-      "title": "RECORD LITORAL VALE DO PARNAIBA FHD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1773720.m3u8",
+      "name": "NOVO MUNDO [XTREAM] • HD 720p",
+      "title": "RECORD LITORAL VALE DO PARNAIBA HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1773719.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {

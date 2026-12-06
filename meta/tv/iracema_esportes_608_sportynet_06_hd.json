@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_608_sportynet_06_hd",
+    "type": "tv",
+    "name": "SPORTYNET 06 HD",
+    "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "posterShape": "square",
+    "description": "SPORTYNET • HD 720p",
+    "genres": [
+      "SPORTYNET"
+    ]
+  }
+}

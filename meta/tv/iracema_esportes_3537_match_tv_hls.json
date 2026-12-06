@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3537_match_tv_hls",
+    "type": "tv",
+    "name": "Match TV (HLS)",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • FHD 1080p",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

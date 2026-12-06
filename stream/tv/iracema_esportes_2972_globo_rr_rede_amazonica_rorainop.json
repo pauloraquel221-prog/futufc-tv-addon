@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "NOVO MUNDO [XTREAM] • HD 720p",
-      "title": "GLOBO RR - REDE AMAZONICA RORAINOPOLIS HD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/235490.m3u8",
+      "name": "NOVO MUNDO [XTREAM] • SD/AUTO",
+      "title": "GLOBO RR - REDE AMAZONICA RORAINOPOLIS SD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235489.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
