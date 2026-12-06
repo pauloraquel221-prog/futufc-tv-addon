@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2377_espn",
+    "type": "tv",
+    "name": "ESPN",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Deportes • SD/AUTO",
+    "genres": [
+      "Deportes"
+    ]
+  }
+}

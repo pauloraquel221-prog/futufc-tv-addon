@@ -1,0 +1,144 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (M3U8)",
+      "url": "https://d9ssxzmclhfo4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t7en7ol3kq3sp/f881b29a-280a-4416-be20-40db0fcc0f07/3.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://d9ssxzmclhfo4.cloudfront.net/",
+            "Origin": "https://d9ssxzmclhfo4.cloudfront.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (M3U8)",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rbmn-live.akamaized.net/",
+            "Origin": "https://rbmn-live.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (M3U8)",
+      "url": "https://play3166.com/20201215/FK5qPyMF/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://play3166.com/",
+            "Origin": "https://play3166.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (M3U8)",
+      "url": "http://wpc.d1627.nucdn.net:80/80D1627/o-tvri/Content/HLS/Live/Channel(TVRI4)/Stream(03)/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://wpc.d1627.nucdn.net/",
+            "Origin": "http://wpc.d1627.nucdn.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (M3U8)",
+      "url": "https://s.obby.ca/hls/ufc.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://s.obby.ca/",
+            "Origin": "https://s.obby.ca"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (M3U8)",
+      "url": "https://live.obnoxious.lol/stream/ufc.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live.obnoxious.lol/",
+            "Origin": "https://live.obnoxious.lol"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "UFC (M3U8)",
+      "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://linear-893.frequency.stream/",
+            "Origin": "https://linear-893.frequency.stream"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "UFC (M3U8)",
+      "url": "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/194a140c-0cf5-443e-b747-08bf621d75a8/0.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://dbrb49pjoymg4.cloudfront.net/",
+            "Origin": "https://dbrb49pjoymg4.cloudfront.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "UFC (M3U8)",
+      "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228143/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://live.aikan.miguvideo.com/",
+            "Origin": "http://live.aikan.miguvideo.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "UFC (M3U8)",
+      "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228152/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://live.aikan.miguvideo.com/",
+            "Origin": "http://live.aikan.miguvideo.com"
+          }
+        }
+      }
+    }
+  ]
+}

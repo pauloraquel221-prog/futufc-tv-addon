@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Luna TV Canal 53 (720p)",
+      "url": "https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://tv.wracanal10.com:3671/",
+            "Origin": "https://tv.wracanal10.com:3671"
+          }
+        }
+      }
+    }
+  ]
+}

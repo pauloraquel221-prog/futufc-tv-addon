@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO",
+      "title": "EP032-Cavaleiro_pernalonga",
+      "url": "https://raw.githubusercontent.com/mariosanthos/arquivo2/main/EP032-Cavaleiro_pernalonga.mkv",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.githubusercontent.com/",
+            "Origin": "https://raw.githubusercontent.com"
+          }
+        }
+      }
+    }
+  ]
+}

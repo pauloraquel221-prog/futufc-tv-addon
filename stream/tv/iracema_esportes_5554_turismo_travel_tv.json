@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Turismo Travel TV",
+      "url": "https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stmv3.voxtvhd.com.br/",
+            "Origin": "https://stmv3.voxtvhd.com.br"
+          }
+        }
+      }
+    }
+  ]
+}

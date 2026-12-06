@@ -1,0 +1,116 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Sportsnet East (HLS)",
+      "url": "http://rogerslive-i.akamaihd.net/hls/live/202799/event/index.m3u8?sd=10&rebase=on",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rogerslive-i.akamaihd.net/",
+            "Origin": "http://rogerslive-i.akamaihd.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet East (HLS)",
+      "url": "http://iptv.tvfix.org/hls/tvbkf.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://iptv.tvfix.org/",
+            "Origin": "http://iptv.tvfix.org"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet East (HLS)",
+      "url": "http://rogerslive-i.akamaihd.net/hls/live/202802/event/007.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rogerslive-i.akamaihd.net/",
+            "Origin": "http://rogerslive-i.akamaihd.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet East (HLS)",
+      "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/59b722526996084038c01e1b/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=734&deviceId=59b722526996084038c01e1b&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://service-stitcher.clusters.pluto.tv/",
+            "Origin": "https://service-stitcher.clusters.pluto.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet East (HLS)",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5251197255879398624_hlshd15.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://txmov2.a.kwimgs.com/",
+            "Origin": "https://txmov2.a.kwimgs.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet East (HLS)",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5256826755663896297_hlshd15.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://txmov2.a.kwimgs.com/",
+            "Origin": "https://txmov2.a.kwimgs.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet East (HLS)",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5217420261875933947_hlshd15.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://txmov2.a.kwimgs.com/",
+            "Origin": "https://txmov2.a.kwimgs.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet East (HLS)",
+      "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951180/hls/playlist.m3u8?ads.xumo_channelId=99951180&ads._fw_ifa_type=&ads._fw_did=03e44044-960c-4a0f-9677-5f21ed6bd3fb&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=RightsBoosterStrongmanChamp&ads.csid=xumo_web_RightsBoosterStrongmanChamp_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_rating=&ads.xumo_contentId=3808&ads.xumo_contentName=RightsBoosterStrongmanChamp&ads.xumo_providerId=3808&ads.xumo_providerName=RightsBoosterStrongmanChamp&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99951180&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://dbrb49pjoymg4.cloudfront.net/",
+            "Origin": "https://dbrb49pjoymg4.cloudfront.net"
+          }
+        }
+      }
+    }
+  ]
+}

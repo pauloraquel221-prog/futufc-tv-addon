@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • SD/AUTO",
+      "title": "like Gecko) Chrome/120.0.0.0 Safari/537.36\" group-title=\"Sports\",Sport 2 (Hungary)",
+      "url": "http://88.212.7.14/live/sport2_hun/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://88.212.7.14/",
+            "Origin": "http://88.212.7.14"
+          }
+        }
+      }
+    }
+  ]
+}

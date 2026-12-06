@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Mission TV (720p) [Not 24/7]",
+      "url": "http://stream.missiontv.com:1935/live/missiontv_720p/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://stream.missiontv.com:1935/",
+            "Origin": "http://stream.missiontv.com:1935"
+          }
+        }
+      }
+    }
+  ]
+}

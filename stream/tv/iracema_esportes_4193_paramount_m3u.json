@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Paramount+ (M3U)",
+      "url": "https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://jmp2.uk/",
+            "Origin": "https://jmp2.uk"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Paramount+ (M3U)",
+      "url": "https://stream.revma.ihrhls.com/zc10055/hls.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream.revma.ihrhls.com/",
+            "Origin": "https://stream.revma.ihrhls.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Paramount+ (M3U)",
+      "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://tv01.zas.media:1936/",
+            "Origin": "https://tv01.zas.media:1936"
+          }
+        }
+      }
+    }
+  ]
+}

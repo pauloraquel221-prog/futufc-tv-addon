@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Janta TV (1080p)",
+      "url": "https://live.jswk.online/IK_RTPM/live/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live.jswk.online/",
+            "Origin": "https://live.jswk.online"
+          }
+        }
+      }
+    }
+  ]
+}

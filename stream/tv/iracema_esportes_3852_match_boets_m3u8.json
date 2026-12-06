@@ -1,0 +1,88 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Match! Boets (M3U8)",
+      "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://streams2.sofast.tv/",
+            "Origin": "https://streams2.sofast.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Match! Boets (M3U8)",
+      "url": "https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream8.cinerama.uz/",
+            "Origin": "https://stream8.cinerama.uz"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Match! Boets (M3U8)",
+      "url": "http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://185.23.80.23:8080/",
+            "Origin": "http://185.23.80.23:8080"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "Match! Boets (M3U8)",
+      "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://kwtspta.cdn.mangomolo.com/",
+            "Origin": "https://kwtspta.cdn.mangomolo.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "Match! Boets (M3U8)",
+      "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://kwtsplta.cdn.mangomolo.com/",
+            "Origin": "https://kwtsplta.cdn.mangomolo.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "Match! Boets (M3U8)",
+      "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://streaming.astrakhan.ru/",
+            "Origin": "https://streaming.astrakhan.ru"
+          }
+        }
+      }
+    }
+  ]
+}

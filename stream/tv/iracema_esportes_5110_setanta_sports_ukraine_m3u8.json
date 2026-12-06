@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Setanta Sports Ukraine (M3U8)",
+      "url": "http://dbb8ff8e1.kazaktelekom.com/iptv/VNVZ92DFR4NTTMUFX4SL4HGM/10006/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://dbb8ff8e1.kazaktelekom.com/",
+            "Origin": "http://dbb8ff8e1.kazaktelekom.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Setanta Sports Ukraine (M3U8)",
+      "url": "http://dbb8ff8e1.kazaktelekom.com/iptv/VNVZ92DFR4NTTMUFX4SL4HGM/271/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://dbb8ff8e1.kazaktelekom.com/",
+            "Origin": "http://dbb8ff8e1.kazaktelekom.com"
+          }
+        }
+      }
+    }
+  ]
+}

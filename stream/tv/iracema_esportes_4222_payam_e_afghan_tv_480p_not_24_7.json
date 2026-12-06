@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Payam-e-Afghan TV (480p) [Not 24/7]",
+      "url": "https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/mono.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://g5nl6xx5lpq6-hls-live.5centscdn.com/",
+            "Origin": "https://g5nl6xx5lpq6-hls-live.5centscdn.com"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Claro Sports 1 (M3U8)",
+      "url": "http://181.78.49.113:9999/play/a01i/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.49.113:9999/",
+            "Origin": "http://181.78.49.113:9999"
+          }
+        }
+      }
+    }
+  ]
+}

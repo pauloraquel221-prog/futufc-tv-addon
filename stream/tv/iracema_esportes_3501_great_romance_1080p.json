@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Great! Romance (1080p)",
+      "url": "https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/",
+            "Origin": "https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

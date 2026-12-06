@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • FHD 1080p",
+      "title": "One Music Television",
+      "url": "https://oneapp.b-cdn.net/1080p/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://oneapp.b-cdn.net/",
+            "Origin": "https://oneapp.b-cdn.net"
+          }
+        }
+      }
+    }
+  ]
+}

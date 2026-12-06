@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Seneweb TV [Geo-blocked]",
+      "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://vdo2.pro-fhi.net:3297/",
+            "Origin": "https://vdo2.pro-fhi.net:3297"
+          }
+        }
+      }
+    }
+  ]
+}

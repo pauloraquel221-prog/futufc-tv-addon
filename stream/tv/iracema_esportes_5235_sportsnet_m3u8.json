@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet (M3U8)",
+      "url": "https://v12.thetvapp.to/hls/sportsnet-one/tracks-v1a1/mono.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://v12.thetvapp.to/",
+            "Origin": "https://v12.thetvapp.to"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet (M3U8)",
+      "url": "http://fl2.moveonjoy.com/CBSEAST/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://fl2.moveonjoy.com/",
+            "Origin": "http://fl2.moveonjoy.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet (M3U8)",
+      "url": "http://fl2.moveonjoy.com/CBS_SPORTS_NETWORK/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://fl2.moveonjoy.com/",
+            "Origin": "http://fl2.moveonjoy.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_PREVIEW [LISTA] • SD/AUTO",
+      "title": "Sportsnet (M3U8)",
+      "url": "http://fl2.moveonjoy.com/CARTOON_NETWORK/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://fl2.moveonjoy.com/",
+            "Origin": "http://fl2.moveonjoy.com"
+          }
+        }
+      }
+    }
+  ]
+}

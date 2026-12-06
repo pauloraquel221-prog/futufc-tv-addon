@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • HD 720p",
+      "title": "Star Sports 2 Telugu HD (576p)",
+      "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://real-vk.proxy.nellaiiptv.com/",
+            "Origin": "https://real-vk.proxy.nellaiiptv.com"
+          }
+        }
+      }
+    }
+  ]
+}

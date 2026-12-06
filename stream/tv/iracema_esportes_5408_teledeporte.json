@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • SD/AUTO",
+      "title": "Teledeporte",
+      "url": "https://rtve01p.origin.c21livecloud.com/live-origin/tdp-hls/bitrate_1.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rtve01p.origin.c21livecloud.com/",
+            "Origin": "https://rtve01p.origin.c21livecloud.com"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Delta TV Canal 50 (720p) [Not 24/7]",
+      "url": "https://fox.hostlagarto.com:8081/deltatv50/tracks-v1a1/mono.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://fox.hostlagarto.com:8081/",
+            "Origin": "https://fox.hostlagarto.com:8081"
+          }
+        }
+      }
+    }
+  ]
+}

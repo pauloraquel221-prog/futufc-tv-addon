@@ -1,0 +1,144 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (M3U)",
+      "url": "http://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://fox-foxnewsnow-samsungus.amagi.tv/",
+            "Origin": "http://fox-foxnewsnow-samsungus.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (M3U)",
+      "url": "http://45.5.117.57:8200/play/a058/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.5.117.57:8200/",
+            "Origin": "http://45.5.117.57:8200"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (M3U)",
+      "url": "http://181.114.57.246:4000/play/eGhTK4fJJR5p5M3N/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.114.57.246:4000/",
+            "Origin": "http://181.114.57.246:4000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (M3U)",
+      "url": "http://181.114.57.246:4000/play/7mZEEEBQpQGypd9c/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.114.57.246:4000/",
+            "Origin": "http://181.114.57.246:4000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (M3U)",
+      "url": "http://180.97.247.27:8088/liveplay-kk.rtxapp.com/live/program/live/cctv4k/15000000/mnf.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://180.97.247.27:8088/",
+            "Origin": "http://180.97.247.27:8088"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (M3U)",
+      "url": "https://jfk01-10gbe.fscdn.fun/foxsports2/tracks-v1a1/mono.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://jfk01-10gbe.fscdn.fun/",
+            "Origin": "https://jfk01-10gbe.fscdn.fun"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (M3U)",
+      "url": "https://waw01-1gbe.fscdn.fun/espn/tracks-v1a1/mono.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://waw01-1gbe.fscdn.fun/",
+            "Origin": "https://waw01-1gbe.fscdn.fun"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (M3U)",
+      "url": "http://172.31.31.100:8001/play/a00u/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://172.31.31.100:8001/",
+            "Origin": "http://172.31.31.100:8001"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (M3U)",
+      "url": "http://172.31.31.100:8001/play/a03s/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://172.31.31.100:8001/",
+            "Origin": "http://172.31.31.100:8001"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (M3U)",
+      "url": "http://172.31.31.100:8001/play/a049/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://172.31.31.100:8001/",
+            "Origin": "http://172.31.31.100:8001"
+          }
+        }
+      }
+    }
+  ]
+}

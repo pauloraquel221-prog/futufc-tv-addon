@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ZDF (HLS)",
+      "url": "https://zdf-hls-06.akamaized.net/hls/live/2016301/none/high/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://zdf-hls-06.akamaized.net/",
+            "Origin": "https://zdf-hls-06.akamaized.net"
+          }
+        }
+      }
+    }
+  ]
+}

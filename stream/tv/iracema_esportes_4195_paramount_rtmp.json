@@ -1,0 +1,130 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Paramount+ (RTMP)",
+      "url": "https://d155hi8td9k2ns.cloudfront.net/out/wapo-medialive3-rtmp/live.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://d155hi8td9k2ns.cloudfront.net/",
+            "Origin": "https://d155hi8td9k2ns.cloudfront.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Paramount+ (RTMP)",
+      "url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5ff8c708653d080007361b14/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&channel_id=channel&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&genre=ROKU_ADS_CONTENT_GENRE&is_lat=1&platform=web&rdid=channel&studio_id=viacom&tags=ROKU_CONTENT_TAGS",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://service-stitcher.clusters.pluto.tv/",
+            "Origin": "https://service-stitcher.clusters.pluto.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Paramount+ (RTMP)",
+      "url": "http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/60812fc8539963000707d1e1/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=2c8bf321-e98a-11eb-a932-2f3c780ff9ff&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=7ebb5004-1cd6-44bb-990a-082fdcdcba6d",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://service-stitcher.clusters.pluto.tv/",
+            "Origin": "http://service-stitcher.clusters.pluto.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Paramount+ (RTMP)",
+      "url": "https://samuelgoldwyn-films-roku.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://samuelgoldwyn-films-roku.amagi.tv/",
+            "Origin": "https://samuelgoldwyn-films-roku.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Paramount+ (RTMP)",
+      "url": "https://i.mjh.nz/au/Sydney/tv.320203000307.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://i.mjh.nz/",
+            "Origin": "https://i.mjh.nz"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Paramount+ (RTMP)",
+      "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cb0cae7a461406ffe3f5213/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5cb0cae7a461406ffe3f5213&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=100&terminate=false&userId=",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://service-stitcher.clusters.pluto.tv/",
+            "Origin": "https://service-stitcher.clusters.pluto.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Paramount+ (RTMP)",
+      "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ff8c708653d080007361b14/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5d14fc31252d35decbc4080b&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=873&terminate=false&userId=",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://service-stitcher.clusters.pluto.tv/",
+            "Origin": "https://service-stitcher.clusters.pluto.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Paramount+ (RTMP)",
+      "url": "http://23.237.104.106:8080/USA_SHOWTIME/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://23.237.104.106:8080/",
+            "Origin": "http://23.237.104.106:8080"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Paramount+ (RTMP)",
+      "url": "http://rtmp.santhoratv.zecast.net/santhora/santhorashortfilm/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rtmp.santhoratv.zecast.net/",
+            "Origin": "http://rtmp.santhoratv.zecast.net"
+          }
+        }
+      }
+    }
+  ]
+}

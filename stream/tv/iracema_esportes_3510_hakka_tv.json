@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Hakka TV",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://h5cul1yar48um3t.wcetv.com/",
+            "Origin": "https://h5cul1yar48um3t.wcetv.com"
+          }
+        }
+      }
+    }
+  ]
+}

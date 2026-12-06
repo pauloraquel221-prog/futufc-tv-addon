@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Rede TV! (720p)",
+      "url": "http://45.162.64.114/REDE_TV/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.162.64.114/",
+            "Origin": "http://45.162.64.114"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Rede TV! (720p)",
+      "url": "http://186.219.52.187/rede_tv/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://186.219.52.187/",
+            "Origin": "http://186.219.52.187"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Rede TV! (720p)",
+      "url": "http://170.83.16.50/REDE_TV/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://170.83.16.50/",
+            "Origin": "http://170.83.16.50"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Rede TV! (720p)",
+      "url": "http://170.83.49.66:8083/REDETVHD/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://170.83.49.66:8083/",
+            "Origin": "http://170.83.49.66:8083"
+          }
+        }
+      }
+    }
+  ]
+}

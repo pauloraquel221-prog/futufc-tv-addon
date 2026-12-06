@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "English Club TV",
+      "url": "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://dash2.antik.sk/",
+            "Origin": "https://dash2.antik.sk"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Sport TV (RTMP)",
+      "url": "https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream.sen-gt.com/",
+            "Origin": "https://stream.sen-gt.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Sport TV (RTMP)",
+      "url": "https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/",
+            "Origin": "https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Sport TV+ (RTMP)",
+      "url": "http://rtmp.tvpro-online.ru/hls/ch1.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rtmp.tvpro-online.ru/",
+            "Origin": "http://rtmp.tvpro-online.ru"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "Sport TV (RTMP)",
+      "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://webstream.multistream.it/",
+            "Origin": "https://webstream.multistream.it"
+          }
+        }
+      }
+    }
+  ]
+}

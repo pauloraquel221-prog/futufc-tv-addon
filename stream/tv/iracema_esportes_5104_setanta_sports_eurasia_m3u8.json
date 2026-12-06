@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Setanta Sports Eurasia (M3U8)",
+      "url": "http://cdn2.ujjina.com:1935/iptvbhtv/livebhtvtv/playlist.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://cdn2.ujjina.com:1935/",
+            "Origin": "http://cdn2.ujjina.com:1935"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Setanta Sports Eurasia (M3U8)",
+      "url": "https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EUTVqvs-700-1_live.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://liveprodeuwest.akamaized.net/",
+            "Origin": "https://liveprodeuwest.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "Setanta Sports Eurasia (M3U8)",
+      "url": "http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://stream3.cinerama.uz/",
+            "Origin": "http://stream3.cinerama.uz"
+          }
+        }
+      }
+    }
+  ]
+}

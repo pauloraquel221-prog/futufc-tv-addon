@@ -1,0 +1,144 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (RTMP)",
+      "url": "http://rt-news.secure.footprint.net:80/1103_2500Kb.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rt-news.secure.footprint.net/",
+            "Origin": "http://rt-news.secure.footprint.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (RTMP)",
+      "url": "http://rt-usa.secure.footprint.net/1105.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rt-usa.secure.footprint.net/",
+            "Origin": "http://rt-usa.secure.footprint.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (RTMP)",
+      "url": "http://rt-doc.secure.footprint.net/1101_2500Kb.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rt-doc.secure.footprint.net/",
+            "Origin": "http://rt-doc.secure.footprint.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (RTMP)",
+      "url": "https://uiptv.do.am/1ufc/300663722/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://uiptv.do.am/",
+            "Origin": "https://uiptv.do.am"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (RTMP)",
+      "url": "http://uiptv.do.am/1ufc/000000006/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://uiptv.do.am/",
+            "Origin": "http://uiptv.do.am"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (RTMP)",
+      "url": "https://www.navchina.cf/IPTV/sbs.php?id=S01",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://www.navchina.cf/",
+            "Origin": "https://www.navchina.cf"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (RTMP)",
+      "url": "https://streaming-a-802.cdn.nextologies.com/SBS_Live_HD/live/SBS_Live_HD_1500k/chunks.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://streaming-a-802.cdn.nextologies.com/",
+            "Origin": "https://streaming-a-802.cdn.nextologies.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC (RTMP)",
+      "url": "http://rtmp.api.rt.com/hls/rtdru.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rtmp.api.rt.com/",
+            "Origin": "http://rtmp.api.rt.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "UFC (RTMP)",
+      "url": "http://rt-news.secure.footprint.net:80/1103_2500Kb.m3u8#http://rt-news-gd.secure2.footprint.net/1103_2500Kb.m3u8#https://strm.yandex.ru/kal/rt_hd/rt_hd0.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rt-news.secure.footprint.net/",
+            "Origin": "http://rt-news.secure.footprint.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "UFC (RTMP)",
+      "url": "https://uiptv.do.am/1ufc/300663722/playlist.m3u8#http://rtmp.api.rt.com/hls/rtdru.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://uiptv.do.am/",
+            "Origin": "https://uiptv.do.am"
+          }
+        }
+      }
+    }
+  ]
+}

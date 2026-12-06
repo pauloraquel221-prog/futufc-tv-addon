@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2657_fox_sports_premium_rtmp",
+    "type": "tv",
+    "name": "Fox Sports Premium (RTMP)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Fox Sports Premium • SD/AUTO",
+    "genres": [
+      "Fox Sports Premium"
+    ]
+  }
+}

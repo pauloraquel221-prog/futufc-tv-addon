@@ -1,0 +1,144 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (RTMP)",
+      "url": "https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://radiovid.foxnews.com/",
+            "Origin": "https://radiovid.foxnews.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (RTMP)",
+      "url": "https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://bozztv.com/",
+            "Origin": "https://bozztv.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://ilg.club/streamlink.m3u8?channel_id=71f197de056e499a85265c03b44bdab1&bitrate=800",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://ilg.club/",
+            "Origin": "http://ilg.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://ilg.club/streamlink.m3u8?channel_id=2f18d4ba25224edaa8bb9aac94b00d4f&bitrate=800",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://ilg.club/",
+            "Origin": "http://ilg.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://pili-live-hdl.qhmywl.com:80/dsdtv/a726b0d8db38a23435c5c3ba95507d3e.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://pili-live-hdl.qhmywl.com/",
+            "Origin": "http://pili-live-hdl.qhmywl.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://pili-live-hdl.qhmywl.com:80/dsdtv/1a4ff6880b679dd340e42a9b61fe2d9f.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://pili-live-hdl.qhmywl.com/",
+            "Origin": "http://pili-live-hdl.qhmywl.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://fnurtmp-f.akamaihd.net/i/FNRADIO_1@92141/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://fnurtmp-f.akamaihd.net/",
+            "Origin": "http://fnurtmp-f.akamaihd.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (RTMP)",
+      "url": "https://fox-foxsoul-samsungus.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://fox-foxsoul-samsungus.amagi.tv/",
+            "Origin": "https://fox-foxsoul-samsungus.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://213.163.65.9:8081/live/foxsportk/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://213.163.65.9:8081/",
+            "Origin": "http://213.163.65.9:8081"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "Fox Sports (RTMP)",
+      "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://85.237.89.160:9590/",
+            "Origin": "http://85.237.89.160:9590"
+          }
+        }
+      }
+    }
+  ]
+}

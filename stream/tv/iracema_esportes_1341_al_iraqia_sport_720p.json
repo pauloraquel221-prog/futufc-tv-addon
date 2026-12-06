@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Al Iraqia Sport (720p)",
+      "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://imn-live.esite-lab.com/",
+            "Origin": "https://imn-live.esite-lab.com"
+          }
+        }
+      }
+    }
+  ]
+}

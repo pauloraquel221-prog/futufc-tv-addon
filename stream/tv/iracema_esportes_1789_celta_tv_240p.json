@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Celta TV (240p)",
+      "url": "https://vivo.solumedia.com:19360/celta/celta.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://vivo.solumedia.com:19360/",
+            "Origin": "https://vivo.solumedia.com:19360"
+          }
+        }
+      }
+    }
+  ]
+}

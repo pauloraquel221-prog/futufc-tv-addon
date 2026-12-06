@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "PowerHD",
+      "url": "https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live2.tensila.com/",
+            "Origin": "https://live2.tensila.com"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_5246_sportsnet_ontario_m3u8",
+    "type": "tv",
+    "name": "Sportsnet Ontario (M3U8)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Sportsnet Ontario • SD/AUTO",
+    "genres": [
+      "Sportsnet Ontario"
+    ]
+  }
+}

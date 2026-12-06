@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • HD 720p",
+      "title": "Canal 8 Catacaos (720p) [Not 24/7]",
+      "url": "https://live.obslivestream.com/canal8/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live.obslivestream.com/",
+            "Origin": "https://live.obslivestream.com"
+          }
+        }
+      }
+    }
+  ]
+}

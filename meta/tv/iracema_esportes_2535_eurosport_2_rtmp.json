@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2535_eurosport_2_rtmp",
+    "type": "tv",
+    "name": "Eurosport 2 (RTMP)",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

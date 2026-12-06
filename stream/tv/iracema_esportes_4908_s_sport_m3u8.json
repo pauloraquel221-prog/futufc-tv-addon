@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "S Sport (M3U8)",
+      "url": "https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network480.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://d39accvx65hq9o.cloudfront.net/",
+            "Origin": "https://d39accvx65hq9o.cloudfront.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "S Sport (M3U8)",
+      "url": "https://fms.premio.link/fishingtv/tracks-v5a1/mono.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://fms.premio.link/",
+            "Origin": "https://fms.premio.link"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "S Sport (M3U8)",
+      "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/d5e6bad6-9955-4397-b1ad-0fbf0d1eb54b/2.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://streams2.sofast.tv/",
+            "Origin": "https://streams2.sofast.tv"
+          }
+        }
+      }
+    }
+  ]
+}

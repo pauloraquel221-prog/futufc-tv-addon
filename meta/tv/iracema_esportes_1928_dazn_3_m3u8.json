@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1928_dazn_3_m3u8",
+    "type": "tv",
+    "name": "DAZN 3 (M3U8)",
+    "poster": "./assets/logos/logo_dazn.svg",
+    "background": "./assets/logos/logo_dazn.svg",
+    "logo": "./assets/logos/logo_dazn.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (HLS)",
+      "url": "http://38.226.49.253:8000/play/a042/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://38.226.49.253:8000/",
+            "Origin": "http://38.226.49.253:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (HLS)",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rbmn-live.akamaized.net/",
+            "Origin": "https://rbmn-live.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (HLS)",
+      "url": "https://cnbc.akamaized.net/hls/live/2003459/cnbc/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cnbc.akamaized.net/",
+            "Origin": "https://cnbc.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (HLS)",
+      "url": "https://foxbusiness.akamaized.net/hls/live/2003459/foxbusiness/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://foxbusiness.akamaized.net/",
+            "Origin": "https://foxbusiness.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (HLS)",
+      "url": "https://pgatour-roku.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://pgatour-roku.amagi.tv/",
+            "Origin": "https://pgatour-roku.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (HLS)",
+      "url": "https://ufc-roku.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ufc-roku.amagi.tv/",
+            "Origin": "https://ufc-roku.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (HLS)",
+      "url": "https://wwenetwork-roku.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://wwenetwork-roku.amagi.tv/",
+            "Origin": "https://wwenetwork-roku.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (HLS)",
+      "url": "https://hls-gateway.vpstv.net/streams/709375.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://hls-gateway.vpstv.net/",
+            "Origin": "https://hls-gateway.vpstv.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (HLS)",
+      "url": "https://hls-gateway.vpstv.net/streams/709376.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://hls-gateway.vpstv.net/",
+            "Origin": "https://hls-gateway.vpstv.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (HLS)",
+      "url": "https://hls-gateway.vpstv.net/streams/709377.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://hls-gateway.vpstv.net/",
+            "Origin": "https://hls-gateway.vpstv.net"
+          }
+        }
+      }
+    }
+  ]
+}

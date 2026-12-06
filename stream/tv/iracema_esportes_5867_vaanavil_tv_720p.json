@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Vaanavil TV (720p)",
+      "url": "https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://6n3yope4d9ok-hls-live.5centscdn.com/",
+            "Origin": "https://6n3yope4d9ok-hls-live.5centscdn.com"
+          }
+        }
+      }
+    }
+  ]
+}

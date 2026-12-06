@@ -1,0 +1,88 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Viasat Sport (HLS)",
+      "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIANEXTREMEULTRA_HLS/bw6000000/variant.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://zabava-htlive.cdn.ngenix.net/",
+            "Origin": "http://zabava-htlive.cdn.ngenix.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Viasat Sport (HLS)",
+      "url": "http://217.174.225.146/legacyhls/ch004_720/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://217.174.225.146/",
+            "Origin": "http://217.174.225.146"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Viasat Sport (HLS)",
+      "url": "http://217.174.225.146/legacyhls/ch004_400/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://217.174.225.146/",
+            "Origin": "http://217.174.225.146"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Viasat Sport (HLS)",
+      "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v3a1/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://streaming.astrakhan.ru/",
+            "Origin": "https://streaming.astrakhan.ru"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Viasat Sport (HLS)",
+      "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v1a1/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://streaming.astrakhan.ru/",
+            "Origin": "https://streaming.astrakhan.ru"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Viasat Sport (HLS)",
+      "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v2a1/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://streaming.astrakhan.ru/",
+            "Origin": "https://streaming.astrakhan.ru"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Win sports",
+      "url": "https://streamtp.sbs/global1.php?stream=winsports",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://streamtp.sbs/",
+            "Origin": "https://streamtp.sbs"
+          }
+        }
+      }
+    }
+  ]
+}

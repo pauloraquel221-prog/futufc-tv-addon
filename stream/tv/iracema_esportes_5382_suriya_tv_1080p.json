@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Suriya TV (1080p)",
+      "url": "https://stream.ottlive.co.in/suryatvtamil/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream.ottlive.co.in/",
+            "Origin": "https://stream.ottlive.co.in"
+          }
+        }
+      }
+    }
+  ]
+}

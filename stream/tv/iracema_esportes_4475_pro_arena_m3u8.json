@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Pro Arena (M3U8)",
+      "url": "https://d31mw7o1gs0dap.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y5pbi2sq9r609/NOVE_IT.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://d31mw7o1gs0dap.cloudfront.net/",
+            "Origin": "https://d31mw7o1gs0dap.cloudfront.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Pro Arena (M3U8)",
+      "url": "http://e9d72880.megatv.fun/iptv/W3PLF7YX827A3SN2PX8UKD8M/2042/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://e9d72880.megatv.fun/",
+            "Origin": "http://e9d72880.megatv.fun"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Pro Arena (M3U8)",
+      "url": "http://e9d72880.megatv.fun/iptv/W3PLF7YX827A3SN2PX8UKD8M/6989/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://e9d72880.megatv.fun/",
+            "Origin": "http://e9d72880.megatv.fun"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Pro Arena (M3U8)",
+      "url": "https://media.3netmedia.ro/hls/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://media.3netmedia.ro/",
+            "Origin": "https://media.3netmedia.ro"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2422_espn_4_hls",
+    "type": "tv",
+    "name": "ESPN 4 (HLS)",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "UFC • HD 720p",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

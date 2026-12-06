@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Banijay Mr Bean Animé (1080p)",
+      "url": "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/",
+            "Origin": "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

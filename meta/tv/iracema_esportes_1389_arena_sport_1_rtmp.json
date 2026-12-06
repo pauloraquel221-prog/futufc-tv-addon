@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1389_arena_sport_1_rtmp",
+    "type": "tv",
+    "name": "Arena Sport 1 (RTMP)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

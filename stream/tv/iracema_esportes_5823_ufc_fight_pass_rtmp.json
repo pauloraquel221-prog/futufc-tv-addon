@@ -1,0 +1,144 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (RTMP)",
+      "url": "http://61.221.215.25:8800/hls/9/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://61.221.215.25:8800/",
+            "Origin": "http://61.221.215.25:8800"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (RTMP)",
+      "url": "http://61.221.215.25:8800/hls/47/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://61.221.215.25:8800/",
+            "Origin": "http://61.221.215.25:8800"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (RTMP)",
+      "url": "http://tv1.intv.mk:1935/live/intv/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://tv1.intv.mk:1935/",
+            "Origin": "http://tv1.intv.mk:1935"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (RTMP)",
+      "url": "https://rtmp.info/iqtv/envivo/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rtmp.info/",
+            "Origin": "https://rtmp.info"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (RTMP)",
+      "url": "https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream.nasatv.com.mk/",
+            "Origin": "https://stream.nasatv.com.mk"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (RTMP)",
+      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477700.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdn.metvbox.stream/",
+            "Origin": "https://cdn.metvbox.stream"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (RTMP)",
+      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709632.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdn.metvbox.stream/",
+            "Origin": "https://cdn.metvbox.stream"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (RTMP)",
+      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709240.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdn.metvbox.stream/",
+            "Origin": "https://cdn.metvbox.stream"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (RTMP)",
+      "url": "http://streaming.astrakhan.ru/astrakhan24/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://streaming.astrakhan.ru/",
+            "Origin": "http://streaming.astrakhan.ru"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (RTMP)",
+      "url": "https://hls-gateway.vpstv.net/streams/709631.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://hls-gateway.vpstv.net/",
+            "Origin": "https://hls-gateway.vpstv.net"
+          }
+        }
+      }
+    }
+  ]
+}

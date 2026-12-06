@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • FHD 1080p",
+      "title": "Prime (Syria) (1080p)",
+      "url": "https://cdn.bestream.io/prime/prime.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdn.bestream.io/",
+            "Origin": "https://cdn.bestream.io"
+          }
+        }
+      }
+    }
+  ]
+}

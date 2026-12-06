@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • FHD 1080p",
+      "title": "TJK TV (1080p)",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://tjktv-live.tjk.org/",
+            "Origin": "https://tjktv-live.tjk.org"
+          }
+        }
+      }
+    }
+  ]
+}

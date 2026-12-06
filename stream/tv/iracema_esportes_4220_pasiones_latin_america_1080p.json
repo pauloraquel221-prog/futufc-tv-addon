@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • FHD 1080p",
+      "title": "Pasiones Latin America (1080p)",
+      "url": "http://190.93.224.42/PASIONES/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://190.93.224.42/",
+            "Origin": "http://190.93.224.42"
+          }
+        }
+      }
+    },
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • FHD 1080p",
+      "title": "Pasiones Latin America (1080p)",
+      "url": "http://45.224.97.181:9999/Pasiones/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.224.97.181:9999/",
+            "Origin": "http://45.224.97.181:9999"
+          }
+        }
+      }
+    }
+  ]
+}

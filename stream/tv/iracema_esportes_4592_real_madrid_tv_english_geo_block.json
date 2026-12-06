@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO",
+      "title": "Real Madrid TV English [Geo-blocked]",
+      "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rmtv.akamaized.net/",
+            "Origin": "https://rmtv.akamaized.net"
+          }
+        }
+      }
+    }
+  ]
+}

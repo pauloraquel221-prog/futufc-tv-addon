@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • FHD 1080p",
+      "title": "TV Globo Brasilia (1080p)",
+      "url": "http://79.127.238.228:14173/",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://79.127.238.228:14173/",
+            "Origin": "http://79.127.238.228:14173"
+          }
+        }
+      }
+    }
+  ]
+}

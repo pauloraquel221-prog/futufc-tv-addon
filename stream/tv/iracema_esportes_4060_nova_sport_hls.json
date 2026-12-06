@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Nova Sport (HLS)",
+      "url": "https://20043.live.streamtheworld.com/OC_BADAJOZAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Aradioestadio-noche",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://20043.live.streamtheworld.com/",
+            "Origin": "https://20043.live.streamtheworld.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Nova Sport (HLS)",
+      "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_radio_five_live.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://a.files.bbci.co.uk/",
+            "Origin": "https://a.files.bbci.co.uk"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Nova Sport (HLS)",
+      "url": "https://wdrhf.akamaized.net/hls/live/2027973/wdr2aachenundregion/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://wdrhf.akamaized.net/",
+            "Origin": "https://wdrhf.akamaized.net"
+          }
+        }
+      }
+    }
+  ]
+}

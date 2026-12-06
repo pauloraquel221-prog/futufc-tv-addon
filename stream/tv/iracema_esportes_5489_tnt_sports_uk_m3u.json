@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TNT Sports UK (M3U)",
+      "url": "https://dearbulut.github.io/iptv/playlists/category/sports.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://dearbulut.github.io/",
+            "Origin": "https://dearbulut.github.io"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TNT Sports UK (M3U)",
+      "url": "https://dearbulut.github.io/iptv/playlists/online.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://dearbulut.github.io/",
+            "Origin": "https://dearbulut.github.io"
+          }
+        }
+      }
+    }
+  ]
+}

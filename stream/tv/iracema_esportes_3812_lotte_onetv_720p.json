@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • HD 720p",
+      "title": "Lotte OneTV (720p)",
+      "url": "https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://onetvhlslive.lotteimall.com/",
+            "Origin": "https://onetvhlslive.lotteimall.com"
+          }
+        }
+      }
+    }
+  ]
+}

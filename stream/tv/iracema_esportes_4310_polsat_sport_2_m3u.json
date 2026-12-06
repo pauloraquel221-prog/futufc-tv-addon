@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Polsat Sport 2 (M3U)",
+      "url": "https://raw.githubusercontent.com/travino/tvpi/main/streams/tvp1.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.githubusercontent.com/",
+            "Origin": "https://raw.githubusercontent.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Polsat Sport 2 (M3U)",
+      "url": "https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://str.onnetwork.tv/",
+            "Origin": "https://str.onnetwork.tv"
+          }
+        }
+      }
+    }
+  ]
+}

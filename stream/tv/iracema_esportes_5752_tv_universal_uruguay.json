@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TV Universal Uruguay",
+      "url": "https://stream.universal.org.uy/hls/0/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream.universal.org.uy/",
+            "Origin": "https://stream.universal.org.uy"
+          }
+        }
+      }
+    }
+  ]
+}

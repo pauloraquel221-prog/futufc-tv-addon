@@ -1,0 +1,144 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U)",
+      "url": "http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/318bc7e5-16cc-40fe-8ec2-67fd5bace1db.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://europlayiptv.de/",
+            "Origin": "http://europlayiptv.de"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U)",
+      "url": "http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/350ad2eb-5ece-4271-bb79-97e11cbb604c.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://europlayiptv.de/",
+            "Origin": "http://europlayiptv.de"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U)",
+      "url": "http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/2d8004e6-f885-4570-9fe2-c933241f2ac2.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://europlayiptv.de/",
+            "Origin": "http://europlayiptv.de"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U)",
+      "url": "http://89.187.181.239:25461/live/RENO87/AaBbCc54321/711.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://89.187.181.239:25461/",
+            "Origin": "http://89.187.181.239:25461"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U)",
+      "url": "http://89.187.181.239:25461/live/RENO87/AaBbCc54321/706.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://89.187.181.239:25461/",
+            "Origin": "http://89.187.181.239:25461"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U)",
+      "url": "http://89.187.181.239:25461/live/RENO87/AaBbCc54321/8617.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://89.187.181.239:25461/",
+            "Origin": "http://89.187.181.239:25461"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U)",
+      "url": "http://89.187.181.239:25461/live/RENO87/AaBbCc54321/702.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://89.187.181.239:25461/",
+            "Origin": "http://89.187.181.239:25461"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U)",
+      "url": "https://cdn.klowdtv.net/803B48A/n1.klowdtv.net/live1/smc_720p/chunks.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdn.klowdtv.net/",
+            "Origin": "https://cdn.klowdtv.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U)",
+      "url": "http://pfsv.io:80/pu1411/HP5729/131818.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://pfsv.io/",
+            "Origin": "http://pfsv.io"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U)",
+      "url": "https://abc.embedmax.site/espn2/tracks-v1a1/mono.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://abc.embedmax.site/",
+            "Origin": "https://abc.embedmax.site"
+          }
+        }
+      }
+    }
+  ]
+}

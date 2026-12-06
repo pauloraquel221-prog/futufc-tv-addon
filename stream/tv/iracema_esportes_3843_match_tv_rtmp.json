@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Match TV (RTMP)",
+      "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/",
+            "Origin": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Match TV (RTMP)",
+      "url": "http://ott.watch/stream/E9LDH2ZCN7/160.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://ott.watch/",
+            "Origin": "http://ott.watch"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Match TV (RTMP)",
+      "url": "http://cdnua03.hls.tv/524/hls/38723e07ee57679b516a78958abde705/4245/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://cdnua03.hls.tv/",
+            "Origin": "http://cdnua03.hls.tv"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ITV (M3U)",
+      "url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live.fanmingming.com/",
+            "Origin": "https://live.fanmingming.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ITV (M3U)",
+      "url": "https://live.fanmingming.com/tv/m3u/itv.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live.fanmingming.com/",
+            "Origin": "https://live.fanmingming.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ITV (M3U)",
+      "url": "https://live.fanmingming.com/radio/m3u/index.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live.fanmingming.com/",
+            "Origin": "https://live.fanmingming.com"
+          }
+        }
+      }
+    }
+  ]
+}

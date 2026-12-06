@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "KTV Sport Plus (1080p)",
+      "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://kwtsplta.cdn.mangomolo.com/",
+            "Origin": "https://kwtsplta.cdn.mangomolo.com"
+          }
+        }
+      }
+    }
+  ]
+}

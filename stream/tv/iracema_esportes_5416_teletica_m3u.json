@@ -1,0 +1,88 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Teletica (M3U)",
+      "url": "https://g2qd375ol7an-hls-live.5centscdn.com/Radio/eae835e83c0494a376229f254f7d3392.sdp/chunks.m3u8?n=7b0e6bf00473415ec184",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://g2qd375ol7an-hls-live.5centscdn.com/",
+            "Origin": "https://g2qd375ol7an-hls-live.5centscdn.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Teletica (M3U)",
+      "url": "https://g2qd375ol7an-hls-live.5centscdn.com/Radio/eae835e83c0494a376229f254f7d3392.sdp/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://g2qd375ol7an-hls-live.5centscdn.com/",
+            "Origin": "https://g2qd375ol7an-hls-live.5centscdn.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Teletica (M3U)",
+      "url": "https://g2qd375ol7an-hls-live.5centscdn.com/Radio/eae835e83c0494a376229f254f7d3392.sdp/chunks.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://g2qd375ol7an-hls-live.5centscdn.com/",
+            "Origin": "https://g2qd375ol7an-hls-live.5centscdn.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Teletica (M3U)",
+      "url": "https://zkpywb8qybeg-hls-live.5centscdn.com/TeleticaRadio/d35b51b639528d580362ca7042de6a0e.sdp/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://zkpywb8qybeg-hls-live.5centscdn.com/",
+            "Origin": "https://zkpywb8qybeg-hls-live.5centscdn.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Teletica (M3U)",
+      "url": "https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/66b0f440b47ad3416c6a654a/playlist.m3u8?aid=6673187c6f5d5e97c952d9c6&pid=ayxZCte3JQvYBg36wjr682j7iiC4yxDo&sid=bhgKt0fo2eodSAL3eqEJIGxIDsKZN6DI&uid=o58U4bhvnV6hwxnLoBMzeOHKr5RKQ6nO&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793150853220&ot=QHHVyfJ_FLzi5kzpYvNG9Q&proto=https&pz=us&cP=128000&awCollectionId=6673187c6f5d5e97c952d9c6&liveId=66b0f440b47ad3416c6a654a&listenerId=o58U4bhvnV6hwxnLoBMzeOHKr5RKQ6nO",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/",
+            "Origin": "https://us-b4-p-e-ml19-audio.cdn.mdstrm.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Teletica (M3U)",
+      "url": "https://as-hls-ww.live.cf.md.bbci.co.uk/pool_11351741/live/ww/bbc_radio_one_anthems/bbc_radio_one_anthems.isml/bbc_radio_one_anthems-audio%3d96000.norewind.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://as-hls-ww.live.cf.md.bbci.co.uk/",
+            "Origin": "https://as-hls-ww.live.cf.md.bbci.co.uk"
+          }
+        }
+      }
+    }
+  ]
+}

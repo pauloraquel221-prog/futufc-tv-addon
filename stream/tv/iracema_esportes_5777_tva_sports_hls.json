@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TVA Sports (HLS)",
+      "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rmtv.akamaized.net/",
+            "Origin": "https://rmtv.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TVA Sports (HLS)",
+      "url": "https://dai.google.com/linear/hls/event/FK1bjW0AThepH1W7CJrByg/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://dai.google.com/",
+            "Origin": "https://dai.google.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TVA Sports (HLS)",
+      "url": "http://telecaribe-deportes.gcdn.anvato.net/hls/live/telecaribedeporteshd2/2196k/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://telecaribe-deportes.gcdn.anvato.net/",
+            "Origin": "http://telecaribe-deportes.gcdn.anvato.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TVA Sports (HLS)",
+      "url": "http://tvegolf-i.Akamaihd.net/hls/live/218225/golfx/4296k/prog.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://tvegolf-i.akamaihd.net/",
+            "Origin": "http://tvegolf-i.akamaihd.net"
+          }
+        }
+      }
+    }
+  ]
+}

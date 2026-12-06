@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2406_espn_3_720p",
+    "type": "tv",
+    "name": "ESPN 3 (720p)",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

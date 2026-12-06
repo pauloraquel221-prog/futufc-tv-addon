@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 7 (HLS)",
+      "url": "http://as-hls-ww-live.akamaized.net/pool_01935182/live/ww/bbc_radio_nan_gaidheal/bbc_radio_nan_gaidheal.isml/bbc_radio_nan_gaidheal-audio%3d128000.norewind.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://as-hls-ww-live.akamaized.net/",
+            "Origin": "http://as-hls-ww-live.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 7 (HLS)",
+      "url": "https://envivo.cncity.live/hls/envivo.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://envivo.cncity.live/",
+            "Origin": "https://envivo.cncity.live"
+          }
+        }
+      }
+    }
+  ]
+}

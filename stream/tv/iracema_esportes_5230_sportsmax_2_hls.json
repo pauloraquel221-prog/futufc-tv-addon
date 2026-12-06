@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "SportsMax 2 (HLS)",
+      "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://streaming.madanichannel.tv/",
+            "Origin": "https://streaming.madanichannel.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "SportsMax 2 (HLS)",
+      "url": "https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://nmx1ota.akamaized.net/",
+            "Origin": "https://nmx1ota.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "SportsMax 2 (HLS)",
+      "url": "https://live.leveex.hr/hls/live.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live.leveex.hr/",
+            "Origin": "https://live.leveex.hr"
+          }
+        }
+      }
+    }
+  ]
+}

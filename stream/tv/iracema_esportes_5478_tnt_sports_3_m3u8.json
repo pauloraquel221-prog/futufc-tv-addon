@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "TNT Sports 3 (M3U8)",
+      "url": "http://cdn.balelbrus.com/bigteisti20/08946945/index.m3u8?token=eG1lbnRzMnx8V0RnNU1EZ3hNek16TURZMWVBPT0=",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://cdn.balelbrus.com/",
+            "Origin": "http://cdn.balelbrus.com"
+          }
+        }
+      }
+    }
+  ]
+}

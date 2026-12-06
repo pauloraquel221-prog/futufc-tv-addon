@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2464_espn_7_m3u",
+    "type": "tv",
+    "name": "ESPN 7 (M3U)",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

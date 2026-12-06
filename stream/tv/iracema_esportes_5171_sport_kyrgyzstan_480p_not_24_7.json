@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • SD/AUTO",
+      "title": "Sport (Kyrgyzstan) (480p) [Not 24/7]",
+      "url": "https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://st2.mediabay.tv/",
+            "Origin": "https://st2.mediabay.tv"
+          }
+        }
+      }
+    }
+  ]
+}

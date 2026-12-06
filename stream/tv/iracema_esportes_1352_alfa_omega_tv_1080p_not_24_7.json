@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • FHD 1080p",
+      "title": "Alfa Omega TV (1080p) [Not 24/7]",
+      "url": "https://aom-live.maghost.ro/aomTV/streams/OOztu5o9Fx6dh9mD1711027803849.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://aom-live.maghost.ro/",
+            "Origin": "https://aom-live.maghost.ro"
+          }
+        }
+      }
+    }
+  ]
+}

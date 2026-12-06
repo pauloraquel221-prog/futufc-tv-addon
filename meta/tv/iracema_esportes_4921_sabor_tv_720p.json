@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_4921_sabor_tv_720p",
+    "type": "tv",
+    "name": "Sabor TV (720p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

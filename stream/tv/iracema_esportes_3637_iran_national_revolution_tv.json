@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Iran National Revolution TV",
+      "url": "https://hls.irannrtv.live/hls/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://hls.irannrtv.live/",
+            "Origin": "https://hls.irannrtv.live"
+          }
+        }
+      }
+    }
+  ]
+}

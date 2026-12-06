@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1541_barca_tv",
+    "type": "tv",
+    "name": "Barca TV",
+    "poster": "https://i.imgur.com/d8x7c8i.png",
+    "background": "https://i.imgur.com/d8x7c8i.png",
+    "logo": "https://i.imgur.com/d8x7c8i.png",
+    "posterShape": "square",
+    "description": "Sports • SD/AUTO",
+    "genres": [
+      "Sports"
+    ]
+  }
+}

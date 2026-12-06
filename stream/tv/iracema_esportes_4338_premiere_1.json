@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "EVENTOS_AO_VIVO [LISTA] • SD/AUTO",
+      "title": "Premiere 1",
+      "url": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/premiere",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/",
+            "Origin": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc"
+          }
+        }
+      }
+    }
+  ]
+}

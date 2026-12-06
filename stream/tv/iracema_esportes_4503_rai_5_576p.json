@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Rai 5 (576p)",
+      "url": "http://team-tv.co:81/rai5/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://team-tv.co:81/",
+            "Origin": "http://team-tv.co:81"
+          }
+        }
+      }
+    }
+  ]
+}

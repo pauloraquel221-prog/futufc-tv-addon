@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Onda TV (568p)",
+      "url": "https://5926fc9c7c5b2.streamlock.net/9040/9040/chunklist_w1373908906.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://5926fc9c7c5b2.streamlock.net/",
+            "Origin": "https://5926fc9c7c5b2.streamlock.net"
+          }
+        }
+      }
+    }
+  ]
+}

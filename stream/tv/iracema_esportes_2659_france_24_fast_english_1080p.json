@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "France 24 FAST English (1080p)",
+      "url": "https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/",
+            "Origin": "https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

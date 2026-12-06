@@ -1,0 +1,102 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Claro Sports 1 (RTMP)",
+      "url": "https://rtmp.info/cabinafides/envivo/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rtmp.info/",
+            "Origin": "https://rtmp.info"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Claro Sports 1 (RTMP)",
+      "url": "http://38.224.22.255:8000/play/a0bz/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://38.224.22.255:8000/",
+            "Origin": "http://38.224.22.255:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Claro Sports 1 (RTMP)",
+      "url": "http://38.224.22.255:8000/play/a05c/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://38.224.22.255:8000/",
+            "Origin": "http://38.224.22.255:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Claro Sports 1 (RTMP)",
+      "url": "https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rtmp.streams.ovh:1936/",
+            "Origin": "https://rtmp.streams.ovh:1936"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Claro Sports 1 (RTMP)",
+      "url": "http://45.5.117.57:8999/play/a05m/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.5.117.57:8999/",
+            "Origin": "http://45.5.117.57:8999"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Claro Sports 1 (RTMP)",
+      "url": "https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://uni01rtmp.tulix.tv/",
+            "Origin": "https://uni01rtmp.tulix.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Claro Sports 1 (RTMP)",
+      "url": "http://digicom.hls.iptvdc.com/canalmotor/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://digicom.hls.iptvdc.com/",
+            "Origin": "http://digicom.hls.iptvdc.com"
+          }
+        }
+      }
+    }
+  ]
+}

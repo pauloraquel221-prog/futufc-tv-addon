@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "RMC Sport (HLS)",
+      "url": "https://29347.live.streamtheworld.com/RTE_1_INTAACLC/HLS/playlist.m3u8?tdsdk=rte",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://29347.live.streamtheworld.com/",
+            "Origin": "https://29347.live.streamtheworld.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "RMC Sport (HLS)",
+      "url": "https://liveaudio.rte.ie/hls-radio/radio1/chunklist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://liveaudio.rte.ie/",
+            "Origin": "https://liveaudio.rte.ie"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "RMC Sport (HLS)",
+      "url": "https://wdrhf.akamaized.net/hls/live/2028169/wdrevent/192/seglist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://wdrhf.akamaized.net/",
+            "Origin": "https://wdrhf.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "RMC Sport (HLS)",
+      "url": "https://27943.live.streamtheworld.com/RTE_1_INTAACLC/HLS/playlist.m3u8?tdsdk=rte",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://27943.live.streamtheworld.com/",
+            "Origin": "https://27943.live.streamtheworld.com"
+          }
+        }
+      }
+    }
+  ]
+}

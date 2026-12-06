@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "RCM (1080p)",
+      "url": "https://samsungau-rialtosamsungaustralia-al2rg.amagi.tv/playlist/samsungau-rialtosamsungaustralia/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://samsungau-rialtosamsungaustralia-al2rg.amagi.tv/",
+            "Origin": "https://samsungau-rialtosamsungaustralia-al2rg.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "RCM (1080p)",
+      "url": "https://amg01076-lightningintern-rialto-samsungnz-03h40.amagi.tv/playlist/amg01076-lightningintern-rialto-samsungnz/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg01076-lightningintern-rialto-samsungnz-03h40.amagi.tv/",
+            "Origin": "https://amg01076-lightningintern-rialto-samsungnz-03h40.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

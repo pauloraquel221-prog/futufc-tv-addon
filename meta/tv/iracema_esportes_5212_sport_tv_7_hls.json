@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_5212_sport_tv_7_hls",
+    "type": "tv",
+    "name": "Sport TV 7 (HLS)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • FHD 1080p",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

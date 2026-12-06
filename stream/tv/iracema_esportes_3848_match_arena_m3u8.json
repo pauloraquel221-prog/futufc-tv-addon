@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Match! Arena (M3U8)",
+      "url": "https://stream8.cinerama.uz/1244/tracks-v1a1/mono.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream8.cinerama.uz/",
+            "Origin": "https://stream8.cinerama.uz"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Match! Arena (M3U8)",
+      "url": "http://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://streams2.sofast.tv/",
+            "Origin": "http://streams2.sofast.tv"
+          }
+        }
+      }
+    }
+  ]
+}

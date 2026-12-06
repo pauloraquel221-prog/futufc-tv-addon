@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_5491_tnt_sports_ultimate_hls",
+    "type": "tv",
+    "name": "TNT Sports Ultimate (HLS)",
+    "poster": "./assets/logos/logo_tnt.svg",
+    "background": "./assets/logos/logo_tnt.svg",
+    "logo": "./assets/logos/logo_tnt.svg",
+    "posterShape": "square",
+    "description": "UFC • FHD 1080p",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO",
+      "title": "One 31",
+      "url": "https://live-us1.thaimomo.com/live-as/chone-3/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live-us1.thaimomo.com/",
+            "Origin": "https://live-us1.thaimomo.com"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "HBO Max (M3U)",
+      "url": "http://archive.org/download/ns_20210520/FRIEND.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://archive.org/",
+            "Origin": "http://archive.org"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "HBO Max (M3U)",
+      "url": "http://archive.org/download/g-4-m-30-ftr-0-n-0-m-3-u_202010/G4M30FTR0N0%24M3U.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://archive.org/",
+            "Origin": "http://archive.org"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "HBO Max (M3U)",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.github.com/",
+            "Origin": "https://raw.github.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "HBO Max (M3U)",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/A.CASA.DO.DRAGAO.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.github.com/",
+            "Origin": "https://raw.github.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "HBO Max (M3U)",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/MALDOSAS.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.github.com/",
+            "Origin": "https://raw.github.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "HBO Max (M3U)",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/OS.ORIGINAIS.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.github.com/",
+            "Origin": "https://raw.github.com"
+          }
+        }
+      }
+    }
+  ]
+}

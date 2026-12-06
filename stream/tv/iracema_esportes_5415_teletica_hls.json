@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Teletica (HLS)",
+      "url": "https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream.burrianateve.com:8443/",
+            "Origin": "https://stream.burrianateve.com:8443"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Teletica (HLS)",
+      "url": "https://valldeuxo.gestec-video.com/hls/lavall.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://valldeuxo.gestec-video.com/",
+            "Origin": "https://valldeuxo.gestec-video.com"
+          }
+        }
+      }
+    }
+  ]
+}

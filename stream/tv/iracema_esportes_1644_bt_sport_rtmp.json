@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "BT Sport (RTMP)",
+      "url": "https://57068da1deb21.streamlock.net/bwr/bwr/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://57068da1deb21.streamlock.net/",
+            "Origin": "https://57068da1deb21.streamlock.net"
+          }
+        }
+      }
+    }
+  ]
+}

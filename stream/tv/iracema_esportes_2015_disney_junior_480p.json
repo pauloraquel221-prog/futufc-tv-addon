@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO",
+      "title": "Disney Junior (480p)",
+      "url": "http://tvsen5.aynascope.net/disney/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://tvsen5.aynascope.net/",
+            "Origin": "http://tvsen5.aynascope.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO",
+      "title": "Disney Junior (480p)",
+      "url": "http://tvsen7.aynascope.net/disneyjr/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://tvsen7.aynascope.net/",
+            "Origin": "http://tvsen7.aynascope.net"
+          }
+        }
+      }
+    }
+  ]
+}

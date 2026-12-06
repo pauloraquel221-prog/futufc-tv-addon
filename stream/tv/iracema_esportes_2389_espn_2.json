@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 2",
+      "url": "http://45.173.231.22:8000/play/a08a/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.173.231.22:8000/",
+            "Origin": "http://45.173.231.22:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "EVENTOS_AO_VIVO [LISTA] • SD/AUTO",
+      "title": "Espn 2",
+      "url": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/espn2",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/",
+            "Origin": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc"
+          }
+        }
+      }
+    }
+  ]
+}

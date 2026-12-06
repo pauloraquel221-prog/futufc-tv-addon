@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Eurosport 2 (M3U8)",
+      "url": "https://linear-253.frequency.stream/dist/xumo/253/hls/master/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://linear-253.frequency.stream/",
+            "Origin": "https://linear-253.frequency.stream"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Eurosport 2 (M3U8)",
+      "url": "http://185.221.213.254:8080/Okko/tracks-v1a1/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://185.221.213.254:8080/",
+            "Origin": "http://185.221.213.254:8080"
+          }
+        }
+      }
+    }
+  ]
+}

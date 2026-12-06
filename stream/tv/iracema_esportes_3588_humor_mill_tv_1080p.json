@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Humor Mill TV (1080p)",
+      "url": "https://du1gyxfing4ke.cloudfront.net/scheduler/scheduleMaster/152.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://du1gyxfing4ke.cloudfront.net/",
+            "Origin": "https://du1gyxfing4ke.cloudfront.net"
+          }
+        }
+      }
+    }
+  ]
+}

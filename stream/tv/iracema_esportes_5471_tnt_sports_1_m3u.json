@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TNT Sports 1 (M3U)",
+      "url": "https://varun-iptv.netlify.app/m3u/discoverybengali.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://varun-iptv.netlify.app/",
+            "Origin": "https://varun-iptv.netlify.app"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "TNT Sports 1 (M3U)",
+      "url": "http://1.1usd.tv:34000/ch236/mono.m3u8?token=1usdtv_kol218.FQLwEoHD4r5K2LNrRWktdNaqAirFMGhN7snmkusBGLPL6nWTZteIDWbfX9VCQlXS",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://1.1usd.tv:34000/",
+            "Origin": "http://1.1usd.tv:34000"
+          }
+        }
+      }
+    }
+  ]
+}

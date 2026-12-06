@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "TamilVision-TV (1080p)",
+      "url": "https://live.cmr24.fm/TVI/HD/chunks.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live.cmr24.fm/",
+            "Origin": "https://live.cmr24.fm"
+          }
+        }
+      }
+    }
+  ]
+}

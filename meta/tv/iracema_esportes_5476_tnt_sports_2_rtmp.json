@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_5476_tnt_sports_2_rtmp",
+    "type": "tv",
+    "name": "TNT Sports 2 (RTMP)",
+    "poster": "./assets/logos/logo_tnt.svg",
+    "background": "./assets/logos/logo_tnt.svg",
+    "logo": "./assets/logos/logo_tnt.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

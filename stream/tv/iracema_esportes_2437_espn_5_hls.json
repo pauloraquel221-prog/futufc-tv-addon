@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 5 (HLS)",
+      "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc6us/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://qvc-amd-live.akamaized.net/",
+            "Origin": "https://qvc-amd-live.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 5 (HLS)",
+      "url": "https://livestream.perucast.com/hls/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://livestream.perucast.com/",
+            "Origin": "https://livestream.perucast.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 5 (HLS)",
+      "url": "http://181.114.57.246:4000/play/tKvLD8GZp9nGM8JC/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.114.57.246:4000/",
+            "Origin": "http://181.114.57.246:4000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 5 (HLS)",
+      "url": "http://181.114.57.246:4000/play/zMbqBSS3gramuTPy/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.114.57.246:4000/",
+            "Origin": "http://181.114.57.246:4000"
+          }
+        }
+      }
+    }
+  ]
+}

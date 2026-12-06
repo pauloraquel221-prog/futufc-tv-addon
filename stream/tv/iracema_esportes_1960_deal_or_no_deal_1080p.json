@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Deal or No Deal (1080p)",
+      "url": "https://amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungau/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv/",
+            "Origin": "https://amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Deal or No Deal (1080p)",
+      "url": "https://amg00627-banijaygroup-dealornodeal-samsungnz-swf41.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungnz/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00627-banijaygroup-dealornodeal-samsungnz-swf41.amagi.tv/",
+            "Origin": "https://amg00627-banijaygroup-dealornodeal-samsungnz-swf41.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Trace Sport Stars (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/TraceSport/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://mumbai-edge.smartplaytv.in/",
+            "Origin": "https://mumbai-edge.smartplaytv.in"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • FHD 1080p",
+      "title": "Disney XD (1080p)",
+      "url": "http://89.187.179.148:826/1368/gXwiagaXda/1672",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://89.187.179.148:826/",
+            "Origin": "http://89.187.179.148:826"
+          }
+        }
+      }
+    }
+  ]
+}

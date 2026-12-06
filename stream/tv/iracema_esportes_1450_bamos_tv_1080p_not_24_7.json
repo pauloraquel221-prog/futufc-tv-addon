@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "BAMOS TV (1080p) [Not 24/7]",
+      "url": "https://video2.getstreamhosting.com:19360/8092/8092.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://video2.getstreamhosting.com:19360/",
+            "Origin": "https://video2.getstreamhosting.com:19360"
+          }
+        }
+      }
+    }
+  ]
+}

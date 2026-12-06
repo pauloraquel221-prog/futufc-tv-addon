@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Play TV (720p)",
+      "url": "http://45.162.64.114/PLAY_TV/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.162.64.114/",
+            "Origin": "http://45.162.64.114"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Play TV (720p)",
+      "url": "https://isaocorp.cloudecast.com/playtv/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://isaocorp.cloudecast.com/",
+            "Origin": "https://isaocorp.cloudecast.com"
+          }
+        }
+      }
+    }
+  ]
+}

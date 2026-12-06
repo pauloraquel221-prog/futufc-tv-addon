@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "ESPN Deportes (M3U8)",
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://85.237.89.160:9590/",
+            "Origin": "http://85.237.89.160:9590"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN Deportes (M3U8)",
+      "url": "https://stream2.cinerama.uz/1264/tracks-v1a1/mono.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream2.cinerama.uz/",
+            "Origin": "https://stream2.cinerama.uz"
+          }
+        }
+      }
+    }
+  ]
+}

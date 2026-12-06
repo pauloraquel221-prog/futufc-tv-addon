@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "S Sport (RTMP)",
+      "url": "http://sk.cri.cn/hyhq.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://sk.cri.cn/",
+            "Origin": "http://sk.cri.cn"
+          }
+        }
+      }
+    }
+  ]
+}

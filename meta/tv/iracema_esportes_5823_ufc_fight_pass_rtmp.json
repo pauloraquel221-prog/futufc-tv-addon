@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_5823_ufc_fight_pass_rtmp",
+    "type": "tv",
+    "name": "UFC Fight Pass (RTMP)",
+    "poster": "./assets/logos/logo_ufc.svg",
+    "background": "./assets/logos/logo_ufc.svg",
+    "logo": "./assets/logos/logo_ufc.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

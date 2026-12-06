@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "SportsMax 2 (M3U8)",
+      "url": "https://sportsgrid-plex.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://sportsgrid-plex.amagi.tv/",
+            "Origin": "https://sportsgrid-plex.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "SportsMax 2 (M3U8)",
+      "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://tv-trtworld.medya.trt.com.tr/",
+            "Origin": "https://tv-trtworld.medya.trt.com.tr"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "SportsMax 2 (M3U8)",
+      "url": "https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdnapi.kaltura.com/",
+            "Origin": "https://cdnapi.kaltura.com"
+          }
+        }
+      }
+    }
+  ]
+}

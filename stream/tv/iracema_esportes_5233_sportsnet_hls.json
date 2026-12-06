@@ -1,0 +1,130 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Sportsnet (HLS)",
+      "url": "https://rogers-hls.leanstream.co/rogers/cal960.stream/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rogers-hls.leanstream.co/",
+            "Origin": "https://rogers-hls.leanstream.co"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Sportsnet (HLS)",
+      "url": "http://radioamd-i.akamaihd.net/hls/live/562166/cisl/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://radioamd-i.akamaihd.net/",
+            "Origin": "http://radioamd-i.akamaihd.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Sportsnet (HLS)",
+      "url": "http://rogerslive-i.akamaihd.net/hls/live/202800/event/index.m3u8?sd=10&rebase=on",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rogerslive-i.akamaihd.net/",
+            "Origin": "http://rogerslive-i.akamaihd.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet (HLS)",
+      "url": "https://medias.sgr.globo.com/hls/aCBNSP/aCBNSP.m3u8)",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://medias.sgr.globo.com/",
+            "Origin": "https://medias.sgr.globo.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet (HLS)",
+      "url": "http://radioamd-i.akamaihd.net/hls/live/562166/cisl/master.m3u8)",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://radioamd-i.akamaihd.net/",
+            "Origin": "http://radioamd-i.akamaihd.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet (HLS)",
+      "url": "http://hlslive-l3c.med2.med.nhl.com/ls04/nhl/2016/02/10/NHL_GAME_VIDEO_TBLMTL_M2_HOME_20160210/master_wired_web.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://hlslive-l3c.med2.med.nhl.com/",
+            "Origin": "http://hlslive-l3c.med2.med.nhl.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet+ (HLS)",
+      "url": "https://damitv.st/player/hls/?v=542&url=%2Fc%2F9047d6ff46.m3u8&name=Sportsnet%20West",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://damitv.st/",
+            "Origin": "https://damitv.st"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet+ (HLS)",
+      "url": "http://ams-lp6.9c9media.com/hls-live/livepkgr/_definst_/liveNews/News38.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://ams-lp6.9c9media.com/",
+            "Origin": "http://ams-lp6.9c9media.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet+ (HLS)",
+      "url": "http://ams-lp5.9c9media.com/hls-live/livepkgr/_definst_/liveNews/News48.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://ams-lp5.9c9media.com/",
+            "Origin": "http://ams-lp5.9c9media.com"
+          }
+        }
+      }
+    }
+  ]
+}

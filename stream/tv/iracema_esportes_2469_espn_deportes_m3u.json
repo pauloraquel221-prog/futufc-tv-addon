@@ -1,0 +1,74 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN Deportes (M3U)",
+      "url": "https://ais-sa1.streamon.fm/7004_24k.aac/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ais-sa1.streamon.fm/",
+            "Origin": "https://ais-sa1.streamon.fm"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN Deportes (M3U)",
+      "url": "https://stream.zenolive.com/zr5fhpha568uv.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream.zenolive.com/",
+            "Origin": "https://stream.zenolive.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN Deportes (M3U)",
+      "url": "https://stream.revma.ihrhls.com/zc689/hls.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream.revma.ihrhls.com/",
+            "Origin": "https://stream.revma.ihrhls.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN Deportes (M3U)",
+      "url": "https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/64a44d807cb6630627ab0c82/playlist.m3u8?aid=64a43cdb8d930205d958b6b5&pid=6Rlo7yv3poV4H7PO7Owjurg6RcFB0LFJ&sid=0xjnNz5Etyt8IPolLJRyiTsC4DmoxaSu&uid=GBEERVi7SEZfxyHYPDamcZLH10OGz4lS&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1792997006945&ot=AVNQ7bQXttHZM0k-ykLDpg&proto=https&pz=us&cP=128000&awCollectionId=64a43cdb8d930205d958b6b5&aw_0_1st.playerId=excelsior-radio&liveId=64a44d807cb6630627ab0c82&propertyName=excelsior-radio&listenerId=GBEERVi7SEZfxyHYPDamcZLH10OGz4lS",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/",
+            "Origin": "https://us-b4-p-e-pb13-audio.cdn.mdstrm.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN Deportes (M3U)",
+      "url": "https://streams.kqed.org/kqedradio.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://streams.kqed.org/",
+            "Origin": "https://streams.kqed.org"
+          }
+        }
+      }
+    }
+  ]
+}

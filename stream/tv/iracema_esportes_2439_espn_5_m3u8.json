@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 5 (M3U8)",
+      "url": "http://168.196.127.137:6001/play/a06j/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://168.196.127.137:6001/",
+            "Origin": "http://168.196.127.137:6001"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 5 (M3U8)",
+      "url": "http://45.186.106.207:8000/play/a08z/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.186.106.207:8000/",
+            "Origin": "http://45.186.106.207:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 5 (M3U8)",
+      "url": "http://181.78.49.113:9999/play/a07f/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.49.113:9999/",
+            "Origin": "http://181.78.49.113:9999"
+          }
+        }
+      }
+    }
+  ]
+}

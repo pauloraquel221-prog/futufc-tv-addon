@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Sport 1 (RTMP)",
+      "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_CN/variant.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://hlsstr02.svc.iptv.rt.ru/",
+            "Origin": "http://hlsstr02.svc.iptv.rt.ru"
+          }
+        }
+      }
+    }
+  ]
+}

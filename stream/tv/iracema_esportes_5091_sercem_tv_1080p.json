@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Sercem TV (1080p)",
+      "url": "https://canli.sercemtv.com.tr/hls/0/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://canli.sercemtv.com.tr/",
+            "Origin": "https://canli.sercemtv.com.tr"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Wipeout Xtra (1080p)",
+      "url": "https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/",
+            "Origin": "https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Wipeout Xtra (1080p)",
+      "url": "https://amg00627-banijaygroup-wipeoutxtranz-samsungnz-j1dyx.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtranz-samsungnz/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00627-banijaygroup-wipeoutxtranz-samsungnz-j1dyx.amagi.tv/",
+            "Origin": "https://amg00627-banijaygroup-wipeoutxtranz-samsungnz-j1dyx.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

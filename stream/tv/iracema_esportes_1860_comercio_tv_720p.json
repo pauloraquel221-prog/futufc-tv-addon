@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Comercio TV (720p)",
+      "url": "https://amg00082-tarima-amg00082c1-tunein-us-7960.playouts.now.amagi.tv/playlist/amg00082-tarima-comercio-tuneinus/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00082-tarima-amg00082c1-tunein-us-7960.playouts.now.amagi.tv/",
+            "Origin": "https://amg00082-tarima-amg00082c1-tunein-us-7960.playouts.now.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

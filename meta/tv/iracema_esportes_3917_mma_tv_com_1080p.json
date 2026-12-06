@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3917_mma_tv_com_1080p",
+    "type": "tv",
+    "name": "MMA TV.com (1080p)",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • FHD 1080p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

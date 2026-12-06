@@ -1,0 +1,130 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ZDF (M3U8)",
+      "url": "https://derste247livede.akamaized.net/hls/live/658317/daserste_de/master_640p_1028.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://derste247livede.akamaized.net/",
+            "Origin": "https://derste247livede.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ZDF (M3U8)",
+      "url": "https://sportschau-event.ard-mcdn.de/sportschau/event13-ma/hls/de/master1080p5000.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://sportschau-event.ard-mcdn.de/",
+            "Origin": "https://sportschau-event.ard-mcdn.de"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ZDF (M3U8)",
+      "url": "https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://tagesschau-live.ard-mcdn.de/",
+            "Origin": "https://tagesschau-live.ard-mcdn.de"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ZDF (M3U8)",
+      "url": "https://s6.hopslan.com/tele5X/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://s6.hopslan.com/",
+            "Origin": "https://s6.hopslan.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ZDF (M3U8)",
+      "url": "https://s6.hopslan.com/tlcX/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://s6.hopslan.com/",
+            "Origin": "https://s6.hopslan.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ZDF (M3U8)",
+      "url": "https://s6.hopslan.com/voxz/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://s6.hopslan.com/",
+            "Origin": "https://s6.hopslan.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ZDF (M3U8)",
+      "url": "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://wdr-live.ard-mcdn.de/",
+            "Origin": "https://wdr-live.ard-mcdn.de"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ZDF (M3U8)",
+      "url": "https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://wdw.iptv-playoutcenter.de/",
+            "Origin": "https://wdw.iptv-playoutcenter.de"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ZDF (M3U8)",
+      "url": "https://s6.hopslan.com/zdfX1/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://s6.hopslan.com/",
+            "Origin": "https://s6.hopslan.com"
+          }
+        }
+      }
+    }
+  ]
+}

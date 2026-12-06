@@ -1,0 +1,144 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Fox Sports 1 (M3U8)",
+      "url": "https://wahyu1ptv.pages.dev/SkySportBundesliga-HD.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://wahyu1ptv.pages.dev/",
+            "Origin": "https://wahyu1ptv.pages.dev"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports 1 (M3U8)",
+      "url": "https://ch.iptvmate.net/074b98b0389d9f7c683d9a8eae039d6e.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports 1 (M3U8)",
+      "url": "https://ch.iptvmate.net/600f8a428e5f34fa3d518db66d63ca84.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports 1 (M3U8)",
+      "url": "https://ch.iptvmate.net/fc90ca68bf6e4f665615f931d438f23e.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports 1 (M3U8)",
+      "url": "https://ch.iptvmate.net/fbbc7106197e23464b064405b8499279.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports 1 (M3U8)",
+      "url": "https://ch.iptvmate.net/06120677f1e79f3541dd084464dca876.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports 1 (M3U8)",
+      "url": "https://ch.iptvmate.net/ace307e887bfc523322614a45f6b95d1.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports 1 (M3U8)",
+      "url": "https://ch.iptvmate.net/fc886ea154c8da05b56567949c6b5a91.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports 1 (M3U8)",
+      "url": "https://ch.iptvmate.net/98ed54fbfb71830d943a68f67597b625.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports 1 (M3U8)",
+      "url": "https://ch.iptvmate.net/65d401fd95a3476eb0b306975e08842f.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    }
+  ]
+}

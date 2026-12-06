@@ -1,0 +1,88 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "SportsMax (HLS)",
+      "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cloud.fastchannel.es/",
+            "Origin": "https://cloud.fastchannel.es"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "SportsMax (HLS)",
+      "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cloud.fastchannel.es/",
+            "Origin": "https://cloud.fastchannel.es"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "SportsMax (HLS)",
+      "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cloud.fastchannel.es/",
+            "Origin": "https://cloud.fastchannel.es"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "SportsMax (HLS)",
+      "url": "https://cdnlive.klicgo.net/sportsmaxnews/live/chunklist_w419857861_DVR.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdnlive.klicgo.net/",
+            "Origin": "https://cdnlive.klicgo.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "SportsMax (HLS)",
+      "url": "https://cdnlive.klicgo.net/hrmax/live/chunklist_w713107667.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdnlive.klicgo.net/",
+            "Origin": "https://cdnlive.klicgo.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "SportsMax (HLS)",
+      "url": "https://cdnlive.klicgo.net/esportsmax/live/chunklist_w1598557418_DVR.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdnlive.klicgo.net/",
+            "Origin": "https://cdnlive.klicgo.net"
+          }
+        }
+      }
+    }
+  ]
+}

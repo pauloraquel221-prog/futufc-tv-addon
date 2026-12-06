@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Open Rotterdam (480p) [Not 24/7]",
+      "url": "https://ms2.mx-cd.net/tv/141-573555/OPEN_Rotterdam.smil/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ms2.mx-cd.net/",
+            "Origin": "https://ms2.mx-cd.net"
+          }
+        }
+      }
+    }
+  ]
+}

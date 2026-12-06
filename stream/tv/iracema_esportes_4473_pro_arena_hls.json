@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Pro Arena (HLS)",
+      "url": "https://hls02ns.antenaplay.ro/hls/inedit-tv-hd/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://hls02ns.antenaplay.ro/",
+            "Origin": "https://hls02ns.antenaplay.ro"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Pro Arena (HLS)",
+      "url": "https://live.ro24tv.ro/hls/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live.ro24tv.ro/",
+            "Origin": "https://live.ro24tv.ro"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Pro Arena (HLS)",
+      "url": "https://jobtvserver.eu/hls/stream_src/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://jobtvserver.eu/",
+            "Origin": "https://jobtvserver.eu"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Pro Arena (HLS)",
+      "url": "http://novapress.ro:2022/live/nova/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novapress.ro:2022/",
+            "Origin": "http://novapress.ro:2022"
+          }
+        }
+      }
+    }
+  ]
+}

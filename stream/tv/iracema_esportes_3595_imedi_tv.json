@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Imedi TV",
+      "url": "http://nue01-edge01.itdc.ge/imedihd/mpegts",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://nue01-edge01.itdc.ge/",
+            "Origin": "http://nue01-edge01.itdc.ge"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_5471_tnt_sports_1_m3u",
+    "type": "tv",
+    "name": "TNT Sports 1 (M3U)",
+    "poster": "./assets/logos/logo_tnt.svg",
+    "background": "./assets/logos/logo_tnt.svg",
+    "logo": "./assets/logos/logo_tnt.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

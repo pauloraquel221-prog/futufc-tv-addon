@@ -1,0 +1,144 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U8)",
+      "url": "https://isaocorp.cloudecast.com/astraltv/index.fmp4.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://isaocorp.cloudecast.com/",
+            "Origin": "https://isaocorp.cloudecast.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U8)",
+      "url": "https://ch.iptvmate.net/ad144973187307b16f5191d160ec7db2.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U8)",
+      "url": "https://ch.iptvmate.net/c01214c5c2e91655084ddbbb3ef9d64e.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U8)",
+      "url": "https://ch.iptvmate.net/c3efe335c4a9c787d62aae0a01bc002c.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U8)",
+      "url": "https://ch.iptvmate.net/83b4cc61cbb89682ea61f802da2cc1d2.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U8)",
+      "url": "https://ch.iptvmate.net/fd407a1e7e9f8fbe0418c2a7e5e9cc3c.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U8)",
+      "url": "https://ch.iptvmate.net/21fde73ebd54a9f7e67664f1fd49e1c5.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U8)",
+      "url": "https://ch.iptvmate.net/cba98263c52d070dd5478e36b3adeb8a.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U8)",
+      "url": "https://ch.iptvmate.net/7b20a3ab9ad70f27cd3d503fbda23b3c.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass (M3U8)",
+      "url": "https://ch.iptvmate.net/4bcdde239ae68dc5aefd7137d83dc40b.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1818_claro_sports_1",
+    "type": "tv",
+    "name": "Claro sports 1",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "DEPORTES • SD/AUTO",
+    "genres": [
+      "DEPORTES"
+    ]
+  }
+}

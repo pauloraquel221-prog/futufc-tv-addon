@@ -1,0 +1,102 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Eurosport 1 (M3U8)",
+      "url": "http://vod.splay.uz/live_splay/original/Eurosport2HD/tracks-v1a1/mono.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vod.splay.uz/",
+            "Origin": "http://vod.splay.uz"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Eurosport 1 (M3U8)",
+      "url": "http://178.134.1.158:8081/eurosport/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://178.134.1.158:8081/",
+            "Origin": "http://178.134.1.158:8081"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Eurosport 1 (M3U8)",
+      "url": "http://online-video.rbc.ru/spb/rbctv_spb.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://online-video.rbc.ru/",
+            "Origin": "http://online-video.rbc.ru"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Eurosport 1 (M3U8)",
+      "url": "http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v1a1/mono.ts.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://streaming.astrakhan.ru/",
+            "Origin": "http://streaming.astrakhan.ru"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Eurosport 1 (M3U8)",
+      "url": "http://cdn.adultiptv.net/milf.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://cdn.adultiptv.net/",
+            "Origin": "http://cdn.adultiptv.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "Eurosport 1 (M3U8)",
+      "url": "http://cdnx1.plusx.tv:8880/264/mono.m3u8?token=35961652592f488c012222",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://cdnx1.plusx.tv:8880/",
+            "Origin": "http://cdnx1.plusx.tv:8880"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "Eurosport 1 (M3U8)",
+      "url": "http://cdnx1.plusx.tv:8880/263/mono.m3u8?token=35961652592f488c012222",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://cdnx1.plusx.tv:8880/",
+            "Origin": "http://cdnx1.plusx.tv:8880"
+          }
+        }
+      }
+    }
+  ]
+}

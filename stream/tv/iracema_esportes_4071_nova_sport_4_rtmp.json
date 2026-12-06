@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Nova Sport 4 (RTMP)",
+      "url": "http://de.online24.pm/play/1125/0E5BF0B5A9755BD/video.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://de.online24.pm/",
+            "Origin": "http://de.online24.pm"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Nova Sport 4 (RTMP)",
+      "url": "http://de.online24.pm/play/1126/0E5BF0B5A9755BD/video.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://de.online24.pm/",
+            "Origin": "http://de.online24.pm"
+          }
+        }
+      }
+    }
+  ]
+}

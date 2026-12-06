@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "GB News (1080p)",
+      "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-gbnewsnz-samsungnz/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdn-apse1-prod.tsv2.amagi.tv/",
+            "Origin": "https://cdn-apse1-prod.tsv2.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "GB News (1080p)",
+      "url": "https://amg01076-lightningintern-gbnewsse-samsungse-q7qjc.amagi.tv/playlist/amg01076-lightningintern-gbnewsse-samsungse/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg01076-lightningintern-gbnewsse-samsungse-q7qjc.amagi.tv/",
+            "Origin": "https://amg01076-lightningintern-gbnewsse-samsungse-q7qjc.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "GB News (1080p)",
+      "url": "https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/",
+            "Origin": "https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

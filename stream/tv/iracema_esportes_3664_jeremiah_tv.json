@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Jeremiah TV",
+      "url": "https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://x.streamablecloud.com/",
+            "Origin": "https://x.streamablecloud.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Jeremiah TV",
+      "url": "https://x.streamablecloud.com/stream/hls/jeremiahtv/1_2/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://x.streamablecloud.com/",
+            "Origin": "https://x.streamablecloud.com"
+          }
+        }
+      }
+    }
+  ]
+}

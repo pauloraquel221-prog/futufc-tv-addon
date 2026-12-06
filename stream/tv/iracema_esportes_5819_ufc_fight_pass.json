@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "AFG154 [XTREAM] • SD/AUTO",
+      "title": "UFC FIGHT PASS",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/253998.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://afg154.life/",
+            "Origin": "http://afg154.life"
+          }
+        }
+      }
+    },
+    {
+      "name": "EVENTOS_AO_VIVO [LISTA] • SD/AUTO",
+      "title": "UFC Fight Pass",
+      "url": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/ufcfightpass",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/",
+            "Origin": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc"
+          }
+        }
+      }
+    }
+  ]
+}

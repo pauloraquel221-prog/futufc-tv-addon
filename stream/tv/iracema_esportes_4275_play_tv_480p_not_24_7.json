@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Play TV (480p) [Not 24/7]",
+      "url": "http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://web.onair-radio.eu:1935/",
+            "Origin": "http://web.onair-radio.eu:1935"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (RTMP)",
+      "url": "http://rtmp.cdn.upx.net.br/723b/myStream.sdp/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rtmp.cdn.upx.net.br/",
+            "Origin": "http://rtmp.cdn.upx.net.br"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (RTMP)",
+      "url": "http://blackaddon.com/play/pl-228.php?c=527&f=.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://blackaddon.com/",
+            "Origin": "http://blackaddon.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (RTMP)",
+      "url": "http://blackaddon.com/play/pl-228.php?c=512&f=.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://blackaddon.com/",
+            "Origin": "http://blackaddon.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (RTMP)",
+      "url": "https://liveplus.rctiplus.id/RTMP-IN-avc1_3500000=8-mp4a_128000=2.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://liveplus.rctiplus.id/",
+            "Origin": "https://liveplus.rctiplus.id"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (RTMP)",
+      "url": "http://rtmp.info:8081/anexiontv/envivo/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rtmp.info:8081/",
+            "Origin": "http://rtmp.info:8081"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (RTMP)",
+      "url": "https://play.accolamedia.id/accola/salingsapatv-rtmp.stream_360p/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://play.accolamedia.id/",
+            "Origin": "https://play.accolamedia.id"
+          }
+        }
+      }
+    }
+  ]
+}

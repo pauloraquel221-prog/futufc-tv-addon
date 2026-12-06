@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_5784_tva_sports_1_rtmp",
+    "type": "tv",
+    "name": "TVA Sports 1 (RTMP)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "TVA Sports 1 • SD/AUTO",
+    "genres": [
+      "TVA Sports 1"
+    ]
+  }
+}

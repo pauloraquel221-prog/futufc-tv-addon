@@ -1,0 +1,116 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 4 (M3U8)",
+      "url": "http://179.1.87.75:8098/play/a0ew/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://179.1.87.75:8098/",
+            "Origin": "http://179.1.87.75:8098"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 4 (M3U8)",
+      "url": "http://179.1.87.75:8098/play/a0hn/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://179.1.87.75:8098/",
+            "Origin": "http://179.1.87.75:8098"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 4 (M3U8)",
+      "url": "http://179.1.87.75:8098/play/a0fu/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://179.1.87.75:8098/",
+            "Origin": "http://179.1.87.75:8098"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 4 (M3U8)",
+      "url": "http://179.1.87.75:8098/play/a0ge/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://179.1.87.75:8098/",
+            "Origin": "http://179.1.87.75:8098"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 4 (M3U8)",
+      "url": "http://45.186.106.207:8000/play/a06s/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.186.106.207:8000/",
+            "Origin": "http://45.186.106.207:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 4 (M3U8)",
+      "url": "http://45.186.106.207:8000/play/a06r/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.186.106.207:8000/",
+            "Origin": "http://45.186.106.207:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 4 (M3U8)",
+      "url": "http://181.78.49.113:9999/play/a07s/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.49.113:9999/",
+            "Origin": "http://181.78.49.113:9999"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 4 (M3U8)",
+      "url": "http://181.78.49.113:9999/play/a07r/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.49.113:9999/",
+            "Origin": "http://181.78.49.113:9999"
+          }
+        }
+      }
+    }
+  ]
+}

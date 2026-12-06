@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • FHD 1080p",
+      "title": "Sport TV (1080p)",
+      "url": "http://178.124.179.122:8080/SportTV/mpegts",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://178.124.179.122:8080/",
+            "Origin": "http://178.124.179.122:8080"
+          }
+        }
+      }
+    }
+  ]
+}

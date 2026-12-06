@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTA1 [LISTA] • SD/AUTO",
+      "title": "Space",
+      "url": "http://177.234.218.66:8084/play/a09e/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://177.234.218.66:8084/",
+            "Origin": "http://177.234.218.66:8084"
+          }
+        }
+      }
+    }
+  ]
+}

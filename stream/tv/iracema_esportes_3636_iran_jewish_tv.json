@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Iran Jewish TV",
+      "url": "http://iran620.com:1935/live/IranJewishTv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://iran620.com:1935/",
+            "Origin": "http://iran620.com:1935"
+          }
+        }
+      }
+    }
+  ]
+}

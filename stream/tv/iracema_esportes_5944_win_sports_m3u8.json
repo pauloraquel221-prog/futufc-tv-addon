@@ -1,0 +1,88 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Win Sports (M3U8)",
+      "url": "http://181.78.12.119:16123/play/ch58a/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.12.119:16123/",
+            "Origin": "http://181.78.12.119:16123"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Win Sports (M3U8)",
+      "url": "http://179.1.87.75:8098/play/a0et/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://179.1.87.75:8098/",
+            "Origin": "http://179.1.87.75:8098"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Win Sports (M3U8)",
+      "url": "http://179.1.87.75:8098/play/a0he/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://179.1.87.75:8098/",
+            "Origin": "http://179.1.87.75:8098"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Win Sports (M3U8)",
+      "url": "http://179.1.87.75:8098/play/a0dr/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://179.1.87.75:8098/",
+            "Origin": "http://179.1.87.75:8098"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Win Sports (M3U8)",
+      "url": "http://181.78.84.78:8910/play/a0gr/index.m3u8?hls",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.84.78:8910/",
+            "Origin": "http://181.78.84.78:8910"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "Win Sports (M3U8)",
+      "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://138.121.15.230:9002/",
+            "Origin": "http://138.121.15.230:9002"
+          }
+        }
+      }
+    }
+  ]
+}

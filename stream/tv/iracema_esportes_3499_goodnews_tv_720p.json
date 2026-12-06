@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "GoodNews TV (720p)",
+      "url": "https://bpgdlwwar3ze-hls-live.wmncdn.net/goodnews/live.stream/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://bpgdlwwar3ze-hls-live.wmncdn.net/",
+            "Origin": "https://bpgdlwwar3ze-hls-live.wmncdn.net"
+          }
+        }
+      }
+    }
+  ]
+}

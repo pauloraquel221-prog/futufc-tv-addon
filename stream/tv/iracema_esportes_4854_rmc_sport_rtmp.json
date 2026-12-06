@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "RMC Sport (RTMP)",
+      "url": "http://wz6.dnip.com.br/rvicosahd//rvicosahd.stream/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://wz6.dnip.com.br/",
+            "Origin": "http://wz6.dnip.com.br"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "RMC Sport (RTMP)",
+      "url": "https://stream.itv.az/rtmp:/radio/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream.itv.az/",
+            "Origin": "https://stream.itv.az"
+          }
+        }
+      }
+    }
+  ]
+}

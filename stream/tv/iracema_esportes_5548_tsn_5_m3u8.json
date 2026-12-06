@@ -1,0 +1,144 @@
+{
+  "streams": [
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "TSN 5 (M3U8)",
+      "url": "http://212.102.60.231/TSN_5/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://212.102.60.231/",
+            "Origin": "http://212.102.60.231"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "TSN 5 (M3U8)",
+      "url": "https://fl2.moveonjoy.com/CBS_SPORTS_NETWORK/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://fl2.moveonjoy.com/",
+            "Origin": "https://fl2.moveonjoy.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "TSN 5 (M3U8)",
+      "url": "https://tvsen5.aynaott.com/tsn3/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://tvsen5.aynaott.com/",
+            "Origin": "https://tvsen5.aynaott.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "TSN 5 (M3U8)",
+      "url": "https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed42/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDQyOjE3OTU2NTY2MDk3MzE6Y2RubGl2ZXR2LnR2OjgxMmNjNmM4NGUyMTQzYzUuNWI0YTdhM2M2NWIwMDIzM2NiMmY4N2NmYTNmNGJlNzc2N2QzNTJhZGZjMDdmZTYyMTBmM2M0MWJiNzBlZjVkYw",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdnlivetv.tv/",
+            "Origin": "https://cdnlivetv.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "TSN 5 (M3U8)",
+      "url": "https://tvsen6.aynaott.com/usa/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://tvsen6.aynaott.com/",
+            "Origin": "https://tvsen6.aynaott.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "TSN 5 (M3U8)",
+      "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://tvsen6.aynaott.com/",
+            "Origin": "https://tvsen6.aynaott.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "TSN 5 (M3U8)",
+      "url": "https://o2.greektoday.shop/es-tsn4.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://o2.greektoday.shop/",
+            "Origin": "https://o2.greektoday.shop"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "TSN 5 (M3U8)",
+      "url": "https://o2.greektoday.shop/es-tsn5.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://o2.greektoday.shop/",
+            "Origin": "https://o2.greektoday.shop"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "TSN 5 (M3U8)",
+      "url": "https://ch.iptvmate.net/ca19027154d1d684b1f52f077c96fef1.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "TSN 5 (M3U8)",
+      "url": "https://ch.iptvmate.net/90e53972ac334619cf6f8a212b01e039.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    }
+  ]
+}

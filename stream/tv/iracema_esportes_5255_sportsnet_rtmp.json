@@ -1,0 +1,74 @@
+{
+  "streams": [
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet+ (RTMP)",
+      "url": "http://nlds187.cdnak.neulion.com/nlds/sportsnetnow/sn_360/as/live/sn_360_hd_ipad.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://nlds187.cdnak.neulion.com/",
+            "Origin": "http://nlds187.cdnak.neulion.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet+ (RTMP)",
+      "url": "http://hdflash_1-lh.akamaihd.net/i/cancbft_1@95875/index_1200_av-b.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://hdflash_1-lh.akamaihd.net/",
+            "Origin": "http://hdflash_1-lh.akamaihd.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet+ (RTMP)",
+      "url": "http://localhost:8898/iptvsubstv.m3u?&pkid=0&tmp=0&portal=1&channel=147",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://localhost:8898/",
+            "Origin": "http://localhost:8898"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet+ (RTMP)",
+      "url": "http://localhost:8898/iptvsubstv.m3u?&pkid=0&tmp=0&portal=1&channel=150",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://localhost:8898/",
+            "Origin": "http://localhost:8898"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet+ (RTMP)",
+      "url": "http://localhost:8898/iptvsubstv.m3u?&pkid=0&tmp=0&portal=1&channel=407",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://localhost:8898/",
+            "Origin": "http://localhost:8898"
+          }
+        }
+      }
+    }
+  ]
+}

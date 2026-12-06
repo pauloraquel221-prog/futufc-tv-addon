@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Good Idea TV (720p) [Not 24/7]",
+      "url": "http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://stream1.ai-net.net:1935/",
+            "Origin": "http://stream1.ai-net.net:1935"
+          }
+        }
+      }
+    }
+  ]
+}

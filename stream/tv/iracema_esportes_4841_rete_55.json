@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Rete 55",
+      "url": "https://live1.giocabet.tv/stream/6/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live1.giocabet.tv/",
+            "Origin": "https://live1.giocabet.tv"
+          }
+        }
+      }
+    }
+  ]
+}

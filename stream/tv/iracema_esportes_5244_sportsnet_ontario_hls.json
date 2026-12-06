@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet Ontario (HLS)",
+      "url": "https://master.starmena-cloud.com/hls/yemenshabab.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://master.starmena-cloud.com/",
+            "Origin": "https://master.starmena-cloud.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet Ontario (HLS)",
+      "url": "https://hls-gateway.vpstv.net/streams/709613.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://hls-gateway.vpstv.net/",
+            "Origin": "https://hls-gateway.vpstv.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet Ontario (HLS)",
+      "url": "https://linear-556.frequency.stream/dist/vix/556/hls/master/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://linear-556.frequency.stream/",
+            "Origin": "https://linear-556.frequency.stream"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "Sportsnet Ontario (HLS)",
+      "url": "https://cdn1.eco.cdn.moderntv.eu/econocable/stream/ESPNMAS/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DESPNMAS2_stream_l4&_cdn_session=863704043&_cdn_timestamp=1686151858&_cdn_token=03206dea73779b26ac3fd07d427d1f9d5561eb0d",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdn1.eco.cdn.moderntv.eu/",
+            "Origin": "https://cdn1.eco.cdn.moderntv.eu"
+          }
+        }
+      }
+    }
+  ]
+}

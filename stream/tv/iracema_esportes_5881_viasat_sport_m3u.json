@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Viasat Sport (M3U)",
+      "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_VIASATSPORT/variant.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://hlsstr02.svc.iptv.rt.ru/",
+            "Origin": "http://hlsstr02.svc.iptv.rt.ru"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Viasat Sport (M3U)",
+      "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_4/variant.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://zabava-htlive.cdn.ngenix.net/",
+            "Origin": "http://zabava-htlive.cdn.ngenix.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Viasat Sport (M3U)",
+      "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://zabava-htlive.cdn.ngenix.net/",
+            "Origin": "http://zabava-htlive.cdn.ngenix.net"
+          }
+        }
+      }
+    }
+  ]
+}

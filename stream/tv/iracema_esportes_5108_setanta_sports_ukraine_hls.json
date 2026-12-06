@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Setanta Sports Ukraine (HLS)",
+      "url": "http://iptv.prosto.tv:7000/ch313/video.m3u8?secret=cledwwov",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://iptv.prosto.tv:7000/",
+            "Origin": "http://iptv.prosto.tv:7000"
+          }
+        }
+      }
+    }
+  ]
+}

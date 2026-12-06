@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1654_campeonato_carioca",
+    "type": "tv",
+    "name": "Campeonato Carioca",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | Copinhas e Estaduais  2026 • SD/AUTO",
+    "genres": [
+      "Canais | Copinhas e Estaduais  2026"
+    ]
+  }
+}

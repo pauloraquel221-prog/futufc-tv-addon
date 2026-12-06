@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • HD 720p",
+      "title": "One Golf (720p)",
+      "url": "http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://162.250.201.58:6211/",
+            "Origin": "http://162.250.201.58:6211"
+          }
+        }
+      }
+    }
+  ]
+}

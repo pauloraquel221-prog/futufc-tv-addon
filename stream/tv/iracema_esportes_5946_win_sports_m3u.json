@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Win Sports+ (M3U)",
+      "url": "http://190.60.37.154:45000/play/a05a/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://190.60.37.154:45000/",
+            "Origin": "http://190.60.37.154:45000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Win Sports+ (M3U)",
+      "url": "http://190.60.37.154:45000/play/a00q/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://190.60.37.154:45000/",
+            "Origin": "http://190.60.37.154:45000"
+          }
+        }
+      }
+    }
+  ]
+}

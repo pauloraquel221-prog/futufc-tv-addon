@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1546_bbc_news",
+    "type": "tv",
+    "name": "BBC News",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "LISTA_ARGENTINA [LISTA] • SD/AUTO",
+    "genres": [
+      "LISTA_ARGENTINA [LISTA]"
+    ]
+  }
+}

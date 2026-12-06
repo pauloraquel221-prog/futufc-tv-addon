@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "RMC Sport (M3U)",
+      "url": "http://playerservices.streamtheworld.com/m3u/CKGMAMAAC.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://playerservices.streamtheworld.com/",
+            "Origin": "http://playerservices.streamtheworld.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "RMC Sport (M3U)",
+      "url": "https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://liverdgaupoa.rbsdirect.com.br/",
+            "Origin": "https://liverdgaupoa.rbsdirect.com.br"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "RMC Sport (M3U)",
+      "url": "https://27583.live.streamtheworld.com/RADIOBANDEIRANTESAAC/HLS/playlist.m3u8?dist=radios.com.br",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://27583.live.streamtheworld.com/",
+            "Origin": "https://27583.live.streamtheworld.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "RMC Sport (M3U)",
+      "url": "https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://piccpndali.v.myalicdn.com/",
+            "Origin": "https://piccpndali.v.myalicdn.com"
+          }
+        }
+      }
+    }
+  ]
+}

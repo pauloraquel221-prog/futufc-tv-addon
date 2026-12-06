@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3850_match_boets_hls",
+    "type": "tv",
+    "name": "Match! Boets (HLS)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

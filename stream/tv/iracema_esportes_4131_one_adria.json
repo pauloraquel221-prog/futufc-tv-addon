@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • FHD 1080p",
+      "title": "One Adria",
+      "url": "https://oneadriaapp.b-cdn.net/1080p/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://oneadriaapp.b-cdn.net/",
+            "Origin": "https://oneadriaapp.b-cdn.net"
+          }
+        }
+      }
+    }
+  ]
+}

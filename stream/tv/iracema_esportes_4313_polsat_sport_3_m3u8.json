@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "Polsat Sport 3 (M3U8)",
+      "url": "http://4.team.ga:80/ch934/mono.m3u8?token=ajonas.dBuBTtgm2TiHPzOguiYYW5txrU_myCNil4h9_yFKtB9PapkLbvZfD471iQPwmnDn",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4.team.ga/",
+            "Origin": "http://4.team.ga"
+          }
+        }
+      }
+    }
+  ]
+}

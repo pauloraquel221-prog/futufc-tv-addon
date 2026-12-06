@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • FHD 1080p",
+      "title": "TV5Monde Europe (1080p)",
+      "url": "http://5.180.164.197:8080/TV5MONDE/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://5.180.164.197:8080/",
+            "Origin": "http://5.180.164.197:8080"
+          }
+        }
+      }
+    }
+  ]
+}

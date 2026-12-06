@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Samiaki TV (540p) [Not 24/7]",
+      "url": "http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://live.cast-control.eu:1935/",
+            "Origin": "http://live.cast-control.eu:1935"
+          }
+        }
+      }
+    }
+  ]
+}

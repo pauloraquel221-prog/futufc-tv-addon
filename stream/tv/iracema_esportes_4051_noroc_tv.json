@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Noroc TV",
+      "url": "https://media.noroc.tv/noroc/bitrate_1080p.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://media.noroc.tv/",
+            "Origin": "https://media.noroc.tv"
+          }
+        }
+      }
+    }
+  ]
+}

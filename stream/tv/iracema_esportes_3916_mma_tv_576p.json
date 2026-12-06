@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • SD/AUTO",
+      "title": "MMA TV (576p)",
+      "url": "http://31.148.48.15/M1_Global/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://31.148.48.15/",
+            "Origin": "http://31.148.48.15"
+          }
+        }
+      }
+    }
+  ]
+}

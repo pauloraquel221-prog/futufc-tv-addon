@@ -1,0 +1,144 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (M3U)",
+      "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://tigocloud.desdeparaguay.net/",
+            "Origin": "https://tigocloud.desdeparaguay.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (M3U)",
+      "url": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://copacogen.desdeparaguay.net/",
+            "Origin": "https://copacogen.desdeparaguay.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (M3U)",
+      "url": "http://190.61.101.11:7050/play/a06t/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://190.61.101.11:7050/",
+            "Origin": "http://190.61.101.11:7050"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (M3U)",
+      "url": "http://45.238.141.222:8000/play/a0pf/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.238.141.222:8000/",
+            "Origin": "http://45.238.141.222:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (M3U)",
+      "url": "https://5fc584f3f19c9.streamlock.net/agape/videoagape/chunklist_w153454298.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://5fc584f3f19c9.streamlock.net/",
+            "Origin": "https://5fc584f3f19c9.streamlock.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (M3U)",
+      "url": "https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://5eac7b031d945.streamlock.net/",
+            "Origin": "https://5eac7b031d945.streamlock.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (M3U)",
+      "url": "http://168.196.127.137:6001/play/a064/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://168.196.127.137:6001/",
+            "Origin": "http://168.196.127.137:6001"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (M3U)",
+      "url": "http://168.196.127.137:6001/play/a0b0/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://168.196.127.137:6001/",
+            "Origin": "http://168.196.127.137:6001"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (M3U)",
+      "url": "http://200.115.120.1:8000/play/ca066/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://200.115.120.1:8000/",
+            "Origin": "http://200.115.120.1:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (M3U)",
+      "url": "http://45.171.64.30:6060/play/a04k/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.171.64.30:6060/",
+            "Origin": "http://45.171.64.30:6060"
+          }
+        }
+      }
+    }
+  ]
+}

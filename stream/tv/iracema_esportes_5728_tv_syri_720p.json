@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "TV Syri (720p)",
+      "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://gjirafa-video-live.gjirafa.net/",
+            "Origin": "https://gjirafa-video-live.gjirafa.net"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Nova Sport (M3U)",
+      "url": "http://streams.fluxfm.de/passport/aac-64/audio/play.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://streams.fluxfm.de/",
+            "Origin": "http://streams.fluxfm.de"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Nova Sport (M3U)",
+      "url": "http://c3.radioboss.fm:8044/autodj.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://c3.radioboss.fm:8044/",
+            "Origin": "http://c3.radioboss.fm:8044"
+          }
+        }
+      }
+    }
+  ]
+}

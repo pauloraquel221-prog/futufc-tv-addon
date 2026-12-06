@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "INFAST (1080p)",
+      "url": "https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungau/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/",
+            "Origin": "https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "INFAST (1080p)",
+      "url": "https://amg00861-terninternation-lifestyle-samsungnz-e3zqy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungnz/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00861-terninternation-lifestyle-samsungnz-e3zqy.amagi.tv/",
+            "Origin": "https://amg00861-terninternation-lifestyle-samsungnz-e3zqy.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

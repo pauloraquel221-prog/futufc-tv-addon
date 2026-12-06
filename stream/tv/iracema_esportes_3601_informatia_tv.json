@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Informatia TV",
+      "url": "https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://informatia.streamnet.ro/",
+            "Origin": "https://informatia.streamnet.ro"
+          }
+        }
+      }
+    }
+  ]
+}

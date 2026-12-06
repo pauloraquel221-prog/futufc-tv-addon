@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_5976_x_sports_sd",
+    "type": "tv",
+    "name": "X Sports SD",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | Esportes • SD/AUTO",
+    "genres": [
+      "Canais | Esportes"
+    ]
+  }
+}

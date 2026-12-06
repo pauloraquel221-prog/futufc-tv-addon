@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Oli TV (1080p)",
+      "url": "https://v4.tustreaming.cl/retroplaytv/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://v4.tustreaming.cl/",
+            "Origin": "https://v4.tustreaming.cl"
+          }
+        }
+      }
+    }
+  ]
+}

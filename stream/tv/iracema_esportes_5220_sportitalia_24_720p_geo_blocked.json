@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • HD 720p",
+      "title": "Sportitalia 24 (720p) [Geo-blocked]",
+      "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:silive24.smil/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://di-yx2saj20.vo.lswcdn.net/",
+            "Origin": "https://di-yx2saj20.vo.lswcdn.net"
+          }
+        }
+      }
+    }
+  ]
+}

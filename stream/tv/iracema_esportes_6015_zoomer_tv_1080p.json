@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Zoomer TV (1080p)",
+      "url": "https://d3p8ecnk6t4t73.cloudfront.net/scheduler/scheduleMaster/316.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://d3p8ecnk6t4t73.cloudfront.net/",
+            "Origin": "https://d3p8ecnk6t4t73.cloudfront.net"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_4267_pfl_mma_720p",
+    "type": "tv",
+    "name": "PFL MMA (720p)",
+    "poster": "./assets/logos/logo_pfl.svg",
+    "background": "./assets/logos/logo_pfl.svg",
+    "logo": "./assets/logos/logo_pfl.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

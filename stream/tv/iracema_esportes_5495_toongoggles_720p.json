@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "ToonGoggles (720p)",
+      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/",
+            "Origin": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

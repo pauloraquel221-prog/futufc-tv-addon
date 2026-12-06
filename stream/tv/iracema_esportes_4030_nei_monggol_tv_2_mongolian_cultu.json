@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO",
+      "title": "Nei Monggol TV 2 Mongolian Culture Channel (1080i) [Not 24/7]",
+      "url": "http://play1-qk.nmtv.cn/live/1769652109096027.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://play1-qk.nmtv.cn/",
+            "Origin": "http://play1-qk.nmtv.cn"
+          }
+        }
+      }
+    }
+  ]
+}

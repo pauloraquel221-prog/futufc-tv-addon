@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • SD/AUTO",
+      "title": "YES",
+      "url": "https://customer-ujex1meek7koqd9x.cloudflarestream.com/4f0b316cdb0fbb7f8ca93860ed11d38b/manifest/video.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://customer-ujex1meek7koqd9x.cloudflarestream.com/",
+            "Origin": "https://customer-ujex1meek7koqd9x.cloudflarestream.com"
+          }
+        }
+      }
+    }
+  ]
+}

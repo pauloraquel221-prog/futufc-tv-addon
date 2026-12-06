@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_5490_tnt_sports_uk_m3u8",
+    "type": "tv",
+    "name": "TNT Sports UK (M3U8)",
+    "poster": "./assets/logos/logo_tnt.svg",
+    "background": "./assets/logos/logo_tnt.svg",
+    "logo": "./assets/logos/logo_tnt.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

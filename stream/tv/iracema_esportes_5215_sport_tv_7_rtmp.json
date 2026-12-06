@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Sport TV 7 (RTMP)",
+      "url": "http://9udld7sa.megatv.fun/iptv/5SZPYLB5U9UTDB/31947/index.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://9udld7sa.megatv.fun/",
+            "Origin": "http://9udld7sa.megatv.fun"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Sport TV 7 (RTMP)",
+      "url": "http://9udld7sa.megatv.fun/iptv/BCYMV3R4DKK6QL/31947/index.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://9udld7sa.megatv.fun/",
+            "Origin": "http://9udld7sa.megatv.fun"
+          }
+        }
+      }
+    }
+  ]
+}

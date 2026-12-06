@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Altanto TV (1080p) [Not 24/7]",
+      "url": "https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream.haislin.com/",
+            "Origin": "https://stream.haislin.com"
+          }
+        }
+      }
+    }
+  ]
+}

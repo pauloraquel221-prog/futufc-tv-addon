@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Viaplay (M3U)",
+      "url": "https://jmp2.uk/plu-65c340383a116800078c8454.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://jmp2.uk/",
+            "Origin": "https://jmp2.uk"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Viaplay (M3U)",
+      "url": "https://jmp2.uk/plu-66290c12801af8000850c1a9.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://jmp2.uk/",
+            "Origin": "https://jmp2.uk"
+          }
+        }
+      }
+    }
+  ]
+}

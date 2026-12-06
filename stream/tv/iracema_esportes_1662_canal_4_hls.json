@@ -1,0 +1,88 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Canal 4 (HLS)",
+      "url": "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://mdstrm.com/",
+            "Origin": "http://mdstrm.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Canal 4 (HLS)",
+      "url": "http://canalmalaga-tv-live.flumotion.com/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://canalmalaga-tv-live.flumotion.com/",
+            "Origin": "http://canalmalaga-tv-live.flumotion.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Canal 4 (HLS)",
+      "url": "http://217.182.77.27/live/alcarriatv-livestream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://217.182.77.27/",
+            "Origin": "http://217.182.77.27"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Canal 4 (HLS)",
+      "url": "https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://media2.streambrothers.com:1936/",
+            "Origin": "https://media2.streambrothers.com:1936"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Canal 4 (HLS)",
+      "url": "https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://nlb1-live.emitstream.com/",
+            "Origin": "https://nlb1-live.emitstream.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Canal 4 (HLS)",
+      "url": "http://intelincloud01.com.ar/hls/cn3/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://intelincloud01.com.ar/",
+            "Origin": "http://intelincloud01.com.ar"
+          }
+        }
+      }
+    }
+  ]
+}

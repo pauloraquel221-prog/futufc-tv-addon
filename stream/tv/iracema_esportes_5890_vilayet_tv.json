@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Vilayet TV",
+      "url": "https://nl.livekadeh.com/hls2/vilayet.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://nl.livekadeh.com/",
+            "Origin": "https://nl.livekadeh.com"
+          }
+        }
+      }
+    }
+  ]
+}

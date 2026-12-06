@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Viaplay Sport (M3U)",
+      "url": "http://amiko.kazaktelekom.com/iptv/75LBH2GAEC367T/9258/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://amiko.kazaktelekom.com/",
+            "Origin": "http://amiko.kazaktelekom.com"
+          }
+        }
+      }
+    }
+  ]
+}

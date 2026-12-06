@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Ishtar TV (1080p)",
+      "url": "https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream.ishtartv.com/",
+            "Origin": "https://stream.ishtartv.com"
+          }
+        }
+      }
+    }
+  ]
+}

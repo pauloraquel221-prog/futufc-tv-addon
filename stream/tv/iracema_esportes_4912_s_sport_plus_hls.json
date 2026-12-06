@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "S Sport Plus (HLS)",
+      "url": "https://anthology-live.duckdns.org/live/ssportplus1.m3u8?username=anthology&password=falsisdevwashere",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://anthology-live.duckdns.org/",
+            "Origin": "https://anthology-live.duckdns.org"
+          }
+        }
+      }
+    }
+  ]
+}

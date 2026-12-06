@@ -1,0 +1,144 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (M3U8)",
+      "url": "http://xdplus.site:2082/live/NHWSZ/YVKFH/588166.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://xdplus.site:2082/",
+            "Origin": "http://xdplus.site:2082"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (M3U8)",
+      "url": "http://190.61.101.11:7050/play/a08t/index.m3u8?hls",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://190.61.101.11:7050/",
+            "Origin": "http://190.61.101.11:7050"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (M3U8)",
+      "url": "https://ch.iptvmate.net/3e2e96f66afa37ecf4ac34c8fb77d623.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (M3U8)",
+      "url": "https://ch.iptvmate.net/19fcd00d832070554efaa40f07c617f5.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (M3U8)",
+      "url": "https://ch.iptvmate.net/6b3c5ee153b4785f899e779abf1511b5.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (M3U8)",
+      "url": "https://ch.iptvmate.net/c1e11e6af5465b864890c909ae9e4554.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (M3U8)",
+      "url": "https://ch.iptvmate.net/ed2af6890b0ceda7bc59a54f6512dbf4.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (M3U8)",
+      "url": "https://ch.iptvmate.net/ed29500b2a31c3afdf752ddb547940d8.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (M3U8)",
+      "url": "https://ch.iptvmate.net/85ae1fa9e3be0616dccc8cee316ecd85.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Fox Sports Premium (M3U8)",
+      "url": "https://ch.iptvmate.net/4a0a7dce71079ce5b831025f056dd001.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://ch.iptvmate.net/",
+            "Origin": "https://ch.iptvmate.net"
+          }
+        }
+      }
+    }
+  ]
+}

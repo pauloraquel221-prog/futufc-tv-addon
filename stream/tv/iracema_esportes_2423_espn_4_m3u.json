@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 4 (M3U)",
+      "url": "http://45.134.141.161:80/ARG/TELEFE_HD/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.134.141.161/",
+            "Origin": "http://45.134.141.161"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 4 (M3U)",
+      "url": "https://outsidetv-grvty-localnow.amagi.tv/localnow.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://outsidetv-grvty-localnow.amagi.tv/",
+            "Origin": "https://outsidetv-grvty-localnow.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 4 (M3U)",
+      "url": "http://181.114.57.246:4000/play/zxCvBnM159QsGhk5/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.114.57.246:4000/",
+            "Origin": "http://181.114.57.246:4000"
+          }
+        }
+      }
+    }
+  ]
+}

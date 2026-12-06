@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1955_dazn_tv_720p",
+    "type": "tv",
+    "name": "DAZN TV (720p)",
+    "poster": "./assets/logos/logo_dazn.svg",
+    "background": "./assets/logos/logo_dazn.svg",
+    "logo": "./assets/logos/logo_dazn.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

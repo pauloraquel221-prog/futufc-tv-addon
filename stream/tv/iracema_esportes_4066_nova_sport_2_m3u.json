@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Nova Sport 2 (M3U)",
+      "url": "https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://vysilani.zaktv.cz/",
+            "Origin": "https://vysilani.zaktv.cz"
+          }
+        }
+      }
+    }
+  ]
+}

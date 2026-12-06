@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "ESPORTES_UNIFICADO [LISTA] • SD/AUTO",
+      "title": "ESPN 6",
+      "url": "http://181.78.12.119:16123/play/ch21/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.12.119:16123/",
+            "Origin": "http://181.78.12.119:16123"
+          }
+        }
+      }
+    },
+    {
+      "name": "EVENTOS_AO_VIVO [LISTA] • SD/AUTO",
+      "title": "Espn 6",
+      "url": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/espn6",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/",
+            "Origin": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc"
+          }
+        }
+      }
+    }
+  ]
+}

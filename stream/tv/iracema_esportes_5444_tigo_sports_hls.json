@@ -1,0 +1,88 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (HLS)",
+      "url": "https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://videostream.shockmedia.com.ar/",
+            "Origin": "https://videostream.shockmedia.com.ar"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (HLS)",
+      "url": "https://rtp.noxun.net/hls/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rtp.noxun.net/",
+            "Origin": "https://rtp.noxun.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (HLS)",
+      "url": "https://streaming.imagenfm105-1.com/hls/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://streaming.imagenfm105-1.com/",
+            "Origin": "https://streaming.imagenfm105-1.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (HLS)",
+      "url": "http://45.170.130.224:8000/play/a050/index.m3u8?hls",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.170.130.224:8000/",
+            "Origin": "http://45.170.130.224:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (HLS)",
+      "url": "http://45.170.130.224:8000/play/a04y/index.m3u8?hls",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.170.130.224:8000/",
+            "Origin": "http://45.170.130.224:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Tigo Sports (HLS)",
+      "url": "http://45.170.130.224:8000/play/a036/index.m3u8?hls",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.170.130.224:8000/",
+            "Origin": "http://45.170.130.224:8000"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1727_canal_sierra_de_cadiz_1080p_not_",
+    "type": "tv",
+    "name": "Canal Sierra de Cádiz (1080p) [Not 24/7]",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • FHD 1080p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

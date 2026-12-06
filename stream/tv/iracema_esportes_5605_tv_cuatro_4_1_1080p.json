@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "TV Cuatro 4.1 (1080p)",
+      "url": "https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://5f1af61612fb5.streamlock.net/",
+            "Origin": "https://5f1af61612fb5.streamlock.net"
+          }
+        }
+      }
+    }
+  ]
+}

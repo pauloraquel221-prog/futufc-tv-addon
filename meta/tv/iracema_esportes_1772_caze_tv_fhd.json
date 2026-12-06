@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1772_caze_tv_fhd",
+    "type": "tv",
+    "name": "Caze TV FHD",
+    "poster": "./assets/logos/logo_caze.svg",
+    "background": "./assets/logos/logo_caze.svg",
+    "logo": "./assets/logos/logo_caze.svg",
+    "posterShape": "square",
+    "description": "Canais | PPV • FHD 1080p",
+    "genres": [
+      "Canais | PPV"
+    ]
+  }
+}

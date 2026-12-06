@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • FHD 1080p",
+      "title": "Golf Channel Latin America (1080p)",
+      "url": "http://72.1.184.5:8089/play/a0cw/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://72.1.184.5:8089/",
+            "Origin": "http://72.1.184.5:8089"
+          }
+        }
+      }
+    },
+    {
+      "name": "SPORTS [LISTA] • FHD 1080p",
+      "title": "Golf Channel Latin America (1080p)",
+      "url": "http://15.204.246.24:8080/GolfChannelHD/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://15.204.246.24:8080/",
+            "Origin": "http://15.204.246.24:8080"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "YourTime TV",
+      "url": "https://live.yourtime.tv/hls/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live.yourtime.tv/",
+            "Origin": "https://live.yourtime.tv"
+          }
+        }
+      }
+    }
+  ]
+}

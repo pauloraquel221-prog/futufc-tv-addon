@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Match4 (M3U8)",
+      "url": "http://makomedia.mikrohalo.hu/hls/makotv.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://makomedia.mikrohalo.hu/",
+            "Origin": "http://makomedia.mikrohalo.hu"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Match4 (M3U8)",
+      "url": "http://141.94.193.53/MAX4_HD/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://141.94.193.53/",
+            "Origin": "http://141.94.193.53"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -15,8 +15,7 @@ const FALTANTES_FILE = path.join(RELATORIO_DIR, 'faltantes_para_outras_fontes.tx
 const META_DIR = path.join(ADDON_DIR, 'meta', 'tv');
 const STREAM_DIR = path.join(ADDON_DIR, 'stream', 'tv');
 const CAT_DIR = path.join(ADDON_DIR, 'catalog', 'tv');
-
-const NEUTRAL_TV_ICON = 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png';
+const LOGOS_DIR = path.join(ADDON_DIR, 'assets', 'logos');
 
 const ARQUIVOS_OUTRAS_FONTES = [
   'm3u_totalmente_consolidada.m3u',
@@ -34,6 +33,26 @@ const ARQUIVOS_OUTRAS_FONTES = [
   'ufc_futebol_iptv.m3u',
   'esportes_online.m3u',
   'lista1.m3u'
+];
+
+const LOGO_MAP = [
+  { re: /\bufc\s*24\b/i, file: 'logo_ufc24.svg' },
+  { re: /\b(ufc|fight\s*pass)\b/i, file: 'logo_ufc.svg' },
+  { re: /\bpfl\b/i, file: 'logo_pfl.svg' },
+  { re: /\bbellator\b/i, file: 'logo_bellator.svg' },
+  { re: /\bcombate\b/i, file: 'logo_combate.svg' },
+  { re: /\b(fight\s*music\s*show|fms|mma|boxe|boxing|fight|luta|ksw|rizin|oktagon|bkfc|one)\b/i, file: 'logo_mma.svg' },
+  { re: /\bpremiere\b/i, file: 'logo_premiere.svg' },
+  { re: /\bsportv\b/i, file: 'logo_sportv.svg' },
+  { re: /\bespn\b/i, file: 'logo_espn.svg' },
+  { re: /\bdazn\b/i, file: 'logo_dazn.svg' },
+  { re: /\b(tnt|space)\b/i, file: 'logo_tnt.svg' },
+  { re: /\bparamount\b/i, file: 'logo_paramount.svg' },
+  { re: /\b(bandsports?|band)\b/i, file: 'logo_band.svg' },
+  { re: /\bxsports?\b/i, file: 'logo_xsport.svg' },
+  { re: /\b(caze|cazé|goat|getv)\b/i, file: 'logo_caze.svg' },
+  { re: /\beurosport\b/i, file: 'logo_eurosport.svg' },
+  { re: /\b(laliga|premier\s*league|champions|libertadores|futebol|soccer)\b/i, file: 'logo_laliga.svg' }
 ];
 
 const adultRegex = /(porn|xxx|adult|sex|anal|bbc|spank|babes?|milf|hentai|erotic|erotico|erótico|nude|fetish|bdsm|swinger|playboy|brazzers|xvideos|redtube|youporn|cam4|chaturbate|stripchat|onlyfans|fansly|lesbian|gay|incest|shemale|trans|escort|putaria|sacanagem|sexo|pelada|safad)/i;
@@ -56,10 +75,34 @@ function isValidUrl(u) {
   return /^https?:\/\/[^\s"'<>]+$/i.test(String(u || '').trim());
 }
 
-function sanitizePoster(icon) {
+function resolveLogo(name, icon) {
   const u = String(icon || '').trim();
-  const isFlag = /(flag|bandeira|\b(us|uk|gb|de|fr|es|it|pt|br|ar|ca|mx|cl)\.(png|jpg|jpeg|webp|svg))/i.test(u);
-  return (!isValidUrl(u) || isFlag) ? NEUTRAL_TV_ICON : u;
+  const isFlag = /(flag|bandeira|television_icon|\b(us|uk|gb|de|fr|es|it|pt|br|ar|ca|mx|cl)\.(png|jpg|jpeg|webp|svg))/i.test(u);
+  if (isValidUrl(u) && !isFlag) return u;
+  for (const item of LOGO_MAP) {
+    if (item.re.test(name) && fs.existsSync(path.join(LOGOS_DIR, item.file))) {
+      return `./assets/logos/${item.file}`;
+    }
+  }
+  return fs.existsSync(path.join(LOGOS_DIR, 'logo_esportes.svg')) ? './assets/logos/logo_esportes.svg' : './assets/logos/logo_tv.svg';
+}
+
+function detectQuality(text) {
+  const s = String(text || '');
+  if (/\b(4k|uhd|2160p?)\b/i.test(s)) return '4K UHD';
+  if (/\b(fhd|1080p?|60fps)\b/i.test(s)) return 'FHD 1080p';
+  if (/\b(hd|720p?)\b/i.test(s)) return 'HD 720p';
+  return 'SD/AUTO';
+}
+
+function buildHeaders(url) {
+  const headers = { 'User-Agent': 'VLC/3.0.20 LibVLC/3.0.20' };
+  try {
+    const parsed = new URL(url);
+    headers.Referer = `${parsed.origin}/`;
+    headers.Origin = parsed.origin;
+  } catch {}
+  return headers;
 }
 
 function parseFile(fullPath, tag) {
@@ -116,16 +159,6 @@ function parseFile(fullPath, tag) {
   return rows;
 }
 
-function buildHeaders(url) {
-  const headers = { 'User-Agent': 'VLC/3.0.20 LibVLC/3.0.20' };
-  try {
-    const parsed = new URL(url);
-    headers.Referer = `${parsed.origin}/`;
-    headers.Origin = parsed.origin;
-  } catch {}
-  return headers;
-}
-
 async function isReachable(url, timeoutMs = 4000) {
   let timer = null;
   try {
@@ -164,16 +197,18 @@ async function runPool(items, concurrency = 24, fn) {
 
 (async () => {
   console.log('====================================================');
-  console.log('PASSO 2: BUSCANDO FALTANTES EM OUTRAS FONTES');
+  console.log('PASSO 2: BUSCANDO FALTANTES + FIGHT MUSIC SHOW (FMS)');
   console.log('====================================================');
 
-  const faltantesAlvo = fs.existsSync(FALTANTES_FILE)
+  fs.mkdirSync(RELATORIO_DIR, { recursive: true });
+  const baseFaltantes = fs.existsSync(FALTANTES_FILE)
     ? fs.readFileSync(FALTANTES_FILE, 'utf8').split(/\r?\n/).map((s) => s.trim()).filter(Boolean)
     : [];
 
-  if (faltantesAlvo.length === 0) {
-    console.log('Nenhum canal faltante listado em faltantes_para_outras_fontes.txt.');
-    return;
+  for (const extraTerm of ['Fight Music Show', 'FMS']) {
+    if (!baseFaltantes.some((x) => slug(x) === slug(extraTerm))) {
+      baseFaltantes.unshift(extraTerm);
+    }
   }
 
   const poolExtra = [];
@@ -189,14 +224,16 @@ async function runPool(items, concurrency = 24, fn) {
     poolExtra.push(...parseFile(espXtream, 'XTREAM_CACHE'));
   }
 
-  // Filtra apenas candidatos que batem com algum item da lista de faltantes
   const candidatos = [];
   const seenUrl = new Set();
   for (const row of poolExtra) {
     if (seenUrl.has(row.url)) continue;
     const sRow = slug(row.name);
-    const matchedAlvo = faltantesAlvo.find((alvo) => {
+    const matchedAlvo = baseFaltantes.find((alvo) => {
       const sAlvo = slug(alvo);
+      if (sAlvo === 'fms') {
+        return /\b(fms|fight\s*music\s*show)\b/i.test(`${row.name} ${row.category}`);
+      }
       return sAlvo.length >= 2 && (sRow === sAlvo || sRow.includes(sAlvo));
     });
     if (matchedAlvo) {
@@ -208,9 +245,8 @@ async function runPool(items, concurrency = 24, fn) {
   console.log(`Candidatos encontrados nas outras fontes: ${candidatos.length}. Testando links...`);
   const flags = await runPool(candidatos, 24, (c) => isReachable(c.url, 4000));
   const vivosExtra = candidatos.filter((_, i) => flags[i]);
-  console.log(`Links vivos resgatados nas outras fontes: ${vivosExtra.length}`);
+  console.log(`Links vivos resgatados: ${vivosExtra.length}`);
 
-  // Carrega catálogos atuais do Passo 1
   const mainCatPath = path.join(CAT_DIR, 'iracema_esportes_tv.json');
   const mainData = fs.existsSync(mainCatPath) ? JSON.parse(fs.readFileSync(mainCatPath, 'utf8')) : { metas: [] };
   const metas = Array.isArray(mainData.metas) ? [...mainData.metas] : [];
@@ -222,8 +258,9 @@ async function runPool(items, concurrency = 24, fn) {
   for (const item of vivosExtra) {
     const baseName = item.name;
     const nSlug = slug(baseName) || 'canal_extra';
-    const id = `futufc_extra_${addedCount + 1}_${nSlug.slice(0, 26)}`;
-    const poster = sanitizePoster(item.icon);
+    const id = `iracema_esportes_extra_${addedCount + 1}_${nSlug.slice(0, 26)}`;
+    const poster = resolveLogo(baseName, item.icon);
+    const q = detectQuality(`${baseName} ${item.url}`);
     const meta = {
       id,
       type: 'tv',
@@ -232,10 +269,15 @@ async function runPool(items, concurrency = 24, fn) {
       background: poster,
       logo: poster,
       posterShape: 'square',
-      description: `${item.category} • ${item.src}`,
+      description: `${item.category} • ${item.src} • ${q}`,
       genres: [item.category || 'Esportes']
     };
-    const streams = [{ name: `${item.src} [RESGATADO]`, title: baseName, url: item.url }];
+    const streams = [{
+      name: `${item.src} [RESGATADO] • ${q}`,
+      title: baseName,
+      url: item.url,
+      behaviorHints: { proxyHeaders: { request: buildHeaders(item.url) } }
+    }];
 
     fs.writeFileSync(path.join(META_DIR, `${id}.json`), JSON.stringify({ meta }, null, 2));
     fs.writeFileSync(path.join(STREAM_DIR, `${id}.json`), JSON.stringify({ streams }, null, 2));
@@ -245,14 +287,17 @@ async function runPool(items, concurrency = 24, fn) {
     if (!resgatados.includes(item.matchedAlvo)) resgatados.push(item.matchedAlvo);
   }
 
-  const aindaFaltantes = faltantesAlvo.filter((alvo) => {
+  const aindaFaltantes = baseFaltantes.filter((alvo) => {
     const sAlvo = slug(alvo);
+    if (sAlvo === 'fms') {
+      return !metas.some((m) => /\b(fms|fight\s*music\s*show)\b/i.test(`${m.name} ${m.description}`));
+    }
     return !Array.from(existingNameSlugs).some((k) => k === sAlvo || k.includes(sAlvo));
   });
 
-  const isFight = (m) => /\b(ufc|combate|pfl|bellator|mma|boxe|boxing|fight|luta|wwe|kickboxing|muay|ksw|rizin|oktagon|bkfc|one|triller|fite)\b/i.test(`${m.name} ${m.description}`);
+  const isFight = (m) => /\b(ufc|combate|pfl|bellator|mma|boxe|boxing|fight|fight\s*music\s*show|fms|luta|wwe|kickboxing|muay|ksw|rizin|oktagon|bkfc|one|triller|fite)\b/i.test(`${m.name} ${m.description}`);
   const is4K = (m) => /\b(4k|uhd|fhd|1080|60fps)\b/i.test(`${m.name} ${m.description}`);
-  const isBR = (m) => /\b(sportv|premiere|espn|band|bandsports|globo|sbt|record|caze|cazé|goat|getv|nosso futebol|sportynet|xsports|paramount|dazn|tnt|space|combate|flatv|palmeiras|corinthians|santos|brasileirao|brasileirão|libertadores|sul-americana|copa)\b/i.test(`${m.name} ${m.description}`);
+  const isBR = (m) => /\b(sportv|premiere|espn|band|bandsports|globo|sbt|record|caze|cazé|goat|getv|nosso futebol|sportynet|xsports|paramount|dazn|tnt|space|combate|fight\s*music\s*show|fms|flatv|palmeiras|corinthians|santos|brasileirao|brasileirão|libertadores|sul-americana|copa)\b/i.test(`${m.name} ${m.description}`);
 
   fs.writeFileSync(mainCatPath, JSON.stringify({ metas }, null, 2));
   fs.writeFileSync(path.join(CAT_DIR, 'iracema_esportes_tv_combate_ppv.json'), JSON.stringify({ metas: metas.filter(isFight) }, null, 2));
@@ -264,9 +309,10 @@ async function runPool(items, concurrency = 24, fn) {
   fs.writeFileSync(FALTANTES_FILE, aindaFaltantes.join('\n') + '\n');
 
   console.log('\n====================================================');
-  console.log('RESUMO DO PASSO 2');
+  console.log('RESUMO DO PASSO 2 (COM FMS / FIGHT MUSIC SHOW)');
   console.log('====================================================');
-  console.log(`Total geral de canais nos catalogos agora: ${metas.length} (+${addedCount} entradas resgatadas)`);
+  console.log(`Total geral de canais nos catalogos: ${metas.length} (+${addedCount} adicionados)`);
   console.log(`Itens da lista resgatados: ${resgatados.length}`);
-  console.log(`Ainda faltantes (para proxima busca externa): ${aindaFaltantes.length}`);
+  console.log(`Ainda faltantes: ${aindaFaltantes.length}`);
+  console.log(`FMS / Fight Music Show presente nos catalogos: ${metas.some((m) => /\b(fms|fight\s*music\s*show)\b/i.test(`${m.name} ${m.description}`)) ? 'SIM' : 'NAO (entrou na lista de faltantes)'}`);
 })();

@@ -1,0 +1,88 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Arena4 (M3U8)",
+      "url": "http://88.212.7.14/live/arena4/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://88.212.7.14/",
+            "Origin": "http://88.212.7.14"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Arena4 (M3U8)",
+      "url": "https://live.apostoltv.hu/live/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live.apostoltv.hu/",
+            "Origin": "https://live.apostoltv.hu"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Arena4 (M3U8)",
+      "url": "http://141.94.193.53/axn_black/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://141.94.193.53/",
+            "Origin": "http://141.94.193.53"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Arena4 (M3U8)",
+      "url": "https://dethich.pw/thvl4/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://dethich.pw/",
+            "Origin": "https://dethich.pw"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Arena4 (M3U8)",
+      "url": "http://88.212.7.14/live/ozone/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://88.212.7.14/",
+            "Origin": "http://88.212.7.14"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Arena4 (M3U8)",
+      "url": "http://88.212.7.14/live/uatlmvixrr/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://88.212.7.14/",
+            "Origin": "http://88.212.7.14"
+          }
+        }
+      }
+    }
+  ]
+}

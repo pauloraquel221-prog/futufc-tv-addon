@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • SD/AUTO",
+      "title": "HTV Sports (1080i)",
+      "url": "https://vmttv.dpdns.org/tv360/?id=htv-the-thao",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://vmttv.dpdns.org/",
+            "Origin": "https://vmttv.dpdns.org"
+          }
+        }
+      }
+    }
+  ]
+}

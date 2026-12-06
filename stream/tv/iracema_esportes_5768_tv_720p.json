@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "TV+ (720p)",
+      "url": "http://190.234.82.52:8000/play/a0lz/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://190.234.82.52:8000/",
+            "Origin": "http://190.234.82.52:8000"
+          }
+        }
+      }
+    }
+  ]
+}

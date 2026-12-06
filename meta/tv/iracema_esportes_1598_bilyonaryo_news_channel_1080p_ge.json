@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1598_bilyonaryo_news_channel_1080p_ge",
+    "type": "tv",
+    "name": "Bilyonaryo News Channel (1080p) [Geo-blocked]",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • FHD 1080p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

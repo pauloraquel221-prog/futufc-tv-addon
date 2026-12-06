@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Larivision TV (720p) [Not 24/7]",
+      "url": "https://live.larivision.net/livelan/live.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live.larivision.net/",
+            "Origin": "https://live.larivision.net"
+          }
+        }
+      }
+    }
+  ]
+}

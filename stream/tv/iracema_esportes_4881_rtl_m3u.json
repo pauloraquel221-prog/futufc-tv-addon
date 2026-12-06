@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "RTL (M3U)",
+      "url": "https://github.com/Tundrak/IPTV-Italia/raw/main/iptvitaplus.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://github.com/",
+            "Origin": "https://github.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "RTL (M3U)",
+      "url": "https://github.com/Tundrak/IPTV-Italia/raw/main/ipradioita.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://github.com/",
+            "Origin": "https://github.com"
+          }
+        }
+      }
+    }
+  ]
+}

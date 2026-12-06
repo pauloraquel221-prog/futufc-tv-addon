@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TNT Sports Chile (M3U)",
+      "url": "https://vdochile.com:3131/live/redupxprlive.m3u8?PlaylistM3UCL",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://vdochile.com:3131/",
+            "Origin": "https://vdochile.com:3131"
+          }
+        }
+      }
+    }
+  ]
+}

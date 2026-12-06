@@ -1,0 +1,116 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "DirecTV Sports 2 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-MXD/aym_sports_256fe359.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://bugsfreeweb.github.io/",
+            "Origin": "https://bugsfreeweb.github.io"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "DirecTV Sports 2 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-MXD/directv_sports_2_70a33a65.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://bugsfreeweb.github.io/",
+            "Origin": "https://bugsfreeweb.github.io"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "DirecTV Sports 2 (M3U)",
+      "url": "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://unlimited1-us.dps.live/",
+            "Origin": "https://unlimited1-us.dps.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "DirecTV Sports 2 (M3U)",
+      "url": "http://190.117.20.37:8000/play/a08d/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://190.117.20.37:8000/",
+            "Origin": "http://190.117.20.37:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "DirecTV Sports 2 (M3U)",
+      "url": "http://daleplay.club:8080/live/UserMkeG/9zYuquSkXP/8de55819-3988-40df-831a-4ebf871cf722.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://daleplay.club:8080/",
+            "Origin": "http://daleplay.club:8080"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "DirecTV Sports 2 (M3U)",
+      "url": "http://daleplay.club:8080/live/UserMkeG/9zYuquSkXP/51d9a926-e9da-4ac2-b7f0-f2437e0d29a3.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://daleplay.club:8080/",
+            "Origin": "http://daleplay.club:8080"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "DirecTV Sports 2 (M3U)",
+      "url": "http://daleplay.club:8080/live/UserMkeG/9zYuquSkXP/ecda062a-70df-49b1-a320-21535968d42c.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://daleplay.club:8080/",
+            "Origin": "http://daleplay.club:8080"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "DirecTV Sports 2 (M3U)",
+      "url": "https://redirector.dps.live/hls/13viajes/playlist.m3u8?PlaylistM3UCL",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://redirector.dps.live/",
+            "Origin": "https://redirector.dps.live"
+          }
+        }
+      }
+    }
+  ]
+}

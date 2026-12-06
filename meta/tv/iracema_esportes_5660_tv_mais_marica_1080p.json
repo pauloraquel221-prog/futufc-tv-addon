@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_5660_tv_mais_marica_1080p",
+    "type": "tv",
+    "name": "TV Mais Maricá (1080p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • FHD 1080p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

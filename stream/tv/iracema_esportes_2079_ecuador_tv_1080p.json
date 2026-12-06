@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "Ecuador TV (1080p)",
+      "url": "http://45.224.97.181:9999/EcuadorTV/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.224.97.181:9999/",
+            "Origin": "http://45.224.97.181:9999"
+          }
+        }
+      }
+    }
+  ]
+}

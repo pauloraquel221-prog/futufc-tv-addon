@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 5 (RTMP)",
+      "url": "https://iptv-org.github.io/iptv/countries/ve.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://iptv-org.github.io/",
+            "Origin": "https://iptv-org.github.io"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "ESPN 5 (RTMP)",
+      "url": "http://rtmp.info:8081/iqtv/envivo/playlist.m3u8?PlaylistM3UCL",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rtmp.info:8081/",
+            "Origin": "http://rtmp.info:8081"
+          }
+        }
+      }
+    }
+  ]
+}

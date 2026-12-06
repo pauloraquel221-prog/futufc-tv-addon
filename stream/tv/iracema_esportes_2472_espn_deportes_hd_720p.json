@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • HD 720p",
+      "title": "ESPN Deportes HD (720p)",
+      "url": "http://168.228.44.241:9998/play/a0dz/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://168.228.44.241:9998/",
+            "Origin": "http://168.228.44.241:9998"
+          }
+        }
+      }
+    }
+  ]
+}

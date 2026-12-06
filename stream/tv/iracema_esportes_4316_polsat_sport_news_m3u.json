@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Polsat Sport News (M3U)",
+      "url": "https://stream15.polskieradio.pl/pr24_video/video_pr24.stream/chunklist_w1012403700.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream15.polskieradio.pl/",
+            "Origin": "https://stream15.polskieradio.pl"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "Polsat Sport News (M3U)",
+      "url": "http://fr01.spr24.net/19139/index.m3u8?token=BQF9PmuRpcxUqR",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://fr01.spr24.net/",
+            "Origin": "http://fr01.spr24.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "title": "Polsat Sport News (M3U)",
+      "url": "http://fr01.spr24.net/19140/index.m3u8?token=BQF9PmuRpcxUqR",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://fr01.spr24.net/",
+            "Origin": "http://fr01.spr24.net"
+          }
+        }
+      }
+    }
+  ]
+}

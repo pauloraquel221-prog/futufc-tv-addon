@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2410_espn_3_rtmp",
+    "type": "tv",
+    "name": "ESPN 3 (RTMP)",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

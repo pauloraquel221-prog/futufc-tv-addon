@@ -1,0 +1,88 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TVA Sports (RTMP)",
+      "url": "https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/chunklist_w133198316.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://uni01rtmp.tulix.tv/",
+            "Origin": "https://uni01rtmp.tulix.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TVA Sports (RTMP)",
+      "url": "http://rtmp.infomaniak.ch/livecast/beats_1/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://rtmp.infomaniak.ch/",
+            "Origin": "http://rtmp.infomaniak.ch"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TVA Sports (RTMP)",
+      "url": "http://vlc.news:9000/live/sharpstar_955951/MG4z24H0/100005.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vlc.news:9000/",
+            "Origin": "http://vlc.news:9000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TVA Sports (RTMP)",
+      "url": "http://vlc.news:9000/live/sharpstar_955951/MG4z24H0/100015.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vlc.news:9000/",
+            "Origin": "http://vlc.news:9000"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "TVA Sports (RTMP)",
+      "url": "http://vapi.vaders.tv/play/57579.m3u8?token=eyJ1c2VybmFtZSI6ImVwZWRyb3NhNSIsInBhc3N3b3JkIjoiZW5wcTA1MjMifQ==",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vapi.vaders.tv/",
+            "Origin": "http://vapi.vaders.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "title": "TVA Sports (RTMP)",
+      "url": "http://vapi.vaders.tv/play/73296.m3u8?token=eyJ1c2VybmFtZSI6ImVwZWRyb3NhNSIsInBhc3N3b3JkIjoiZW5wcTA1MjMifQ==",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vapi.vaders.tv/",
+            "Origin": "http://vapi.vaders.tv"
+          }
+        }
+      }
+    }
+  ]
+}

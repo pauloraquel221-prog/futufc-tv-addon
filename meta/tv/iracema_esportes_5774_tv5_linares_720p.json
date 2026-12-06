@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_5774_tv5_linares_720p",
+    "type": "tv",
+    "name": "TV5 Linares (720p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • HD 720p",
+    "genres": [
+      "M3U_TOTALMENTE_CONSOLIDADA [LISTA]"
+    ]
+  }
+}

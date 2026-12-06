@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "China Travel (1080p)",
+      "url": "https://amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnchinatravel-distrotvus/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv/",
+            "Origin": "https://amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

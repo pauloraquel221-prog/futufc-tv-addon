@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "The Wicked Tuna Channel (1080p)",
+      "url": "https://amg00353-lionsgatestudio-wickedtuna-samsungau-26lq4.amagi.tv/playlist/amg00353-lionsgatestudio-wickedtuna-samsungau/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00353-lionsgatestudio-wickedtuna-samsungau-26lq4.amagi.tv/",
+            "Origin": "https://amg00353-lionsgatestudio-wickedtuna-samsungau-26lq4.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "The Wicked Tuna Channel (1080p)",
+      "url": "https://amg00353-lionsgatestudio-wickedtunase-samsungse-w4kcr.amagi.tv/playlist/amg00353-lionsgatestudio-wickedtunase-samsungse/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00353-lionsgatestudio-wickedtunase-samsungse-w4kcr.amagi.tv/",
+            "Origin": "https://amg00353-lionsgatestudio-wickedtunase-samsungse-w4kcr.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "The Wicked Tuna Channel (1080p)",
+      "url": "https://amg00353-lionsgatestudio-wickedtuna-samsunguk-ajti1.amagi.tv/playlist/amg00353-lionsgatestudio-wickedtuna-samsunguk/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00353-lionsgatestudio-wickedtuna-samsunguk-ajti1.amagi.tv/",
+            "Origin": "https://amg00353-lionsgatestudio-wickedtuna-samsunguk-ajti1.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "MTRSPT 1 (1080p)",
+      "url": "https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungau/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/",
+            "Origin": "https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "MTRSPT 1 (1080p)",
+      "url": "https://amg02873-kravemedia-mtrspt1-samsungnz-k70ln.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungnz/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg02873-kravemedia-mtrspt1-samsungnz-k70ln.amagi.tv/",
+            "Origin": "https://amg02873-kravemedia-mtrspt1-samsungnz-k70ln.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • HD 720p",
+      "title": "KHL (720p)",
+      "url": "http://31.148.48.15/KHL_TV/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://31.148.48.15/",
+            "Origin": "http://31.148.48.15"
+          }
+        }
+      }
+    }
+  ]
+}

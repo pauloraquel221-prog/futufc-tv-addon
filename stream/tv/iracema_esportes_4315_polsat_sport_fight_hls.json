@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Polsat Sport Fight (HLS)",
+      "url": "https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://edge06.cdn.emitel.pl/",
+            "Origin": "https://edge06.cdn.emitel.pl"
+          }
+        }
+      }
+    }
+  ]
+}

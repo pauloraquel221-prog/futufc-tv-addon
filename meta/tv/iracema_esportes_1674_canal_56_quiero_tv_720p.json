@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1674_canal_56_quiero_tv_720p",
+    "type": "tv",
+    "name": "Canal 56 Quiero TV (720p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Del Pueblo TV [Not 24/7]",
+      "url": "https://vdopanel.jlahozconsulting.com:3869/hybrid/play.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://vdopanel.jlahozconsulting.com:3869/",
+            "Origin": "https://vdopanel.jlahozconsulting.com:3869"
+          }
+        }
+      }
+    }
+  ]
+}

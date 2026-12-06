@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "LISTAG [LISTA] • FHD 1080p",
+      "title": "MMA TV.com (1080p)",
+      "url": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://streams2.sofast.tv/",
+            "Origin": "https://streams2.sofast.tv"
+          }
+        }
+      }
+    }
+  ]
+}

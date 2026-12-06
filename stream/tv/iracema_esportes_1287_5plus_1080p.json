@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "SPORTS [LISTA] • FHD 1080p",
+      "title": "5Plus (1080p)",
+      "url": "http://89.33.29.115:8080/sportplus/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://89.33.29.115:8080/",
+            "Origin": "http://89.33.29.115:8080"
+          }
+        }
+      }
+    }
+  ]
+}
