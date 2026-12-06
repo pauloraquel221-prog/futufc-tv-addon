@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_3338_sportynet_1_sd",
+    "type": "tv",
+    "name": "SportyNet 1 SD",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | Campeonatos Estaduais • Ao vivo • SD/AUTO",
+    "genres": [
+      "Canais | Campeonatos Estaduais"
+    ]
+  }
+}

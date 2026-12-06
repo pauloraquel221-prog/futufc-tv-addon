@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "RMC Sport Live 5 (HLS)",
-      "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8"
-    }
-  ]
-}

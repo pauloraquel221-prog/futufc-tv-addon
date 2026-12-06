@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "Eurosport 2 (RTMP)",
-      "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_EUROSPORT2/variant.m3u8?version=2"
-    }
-  ]
-}

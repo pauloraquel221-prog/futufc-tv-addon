@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "NOVO MUNDO [XTREAM] • HD 720p",
+      "title": "GE TV HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1608808.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONEPLAYFASTPRO [XTREAM] • HD 720p",
+      "title": "GE TV [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/328893.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "AFG154 [XTREAM] • HD 720p",
+      "title": "GE TV HD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/356418.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://afg154.life/",
+            "Origin": "http://afg154.life"
+          }
+        }
+      }
+    },
+    {
+      "name": "4KPLAY [XTREAM] • HD 720p",
+      "title": "GE TV [HD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/328893.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    }
+  ]
+}

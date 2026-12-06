@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "Sport 1 (RTMP)",
-      "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_CN/variant.m3u8"
-    }
-  ]
-}

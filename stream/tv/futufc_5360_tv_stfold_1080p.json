@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "TV Østfold (1080p)",
-      "url": "https://streamnorge.com:8088/hls/tvo.m3u8"
-    }
-  ]
-}

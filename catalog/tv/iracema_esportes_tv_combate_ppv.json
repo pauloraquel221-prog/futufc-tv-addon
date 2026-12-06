@@ -1,1641 +1,510 @@
 {
   "metas": [
     {
-      "id": "futufc_vaiagora_1_bjj_stars_fhd",
+      "id": "futufc_50_24h_ufc_24h",
       "type": "tv",
-      "name": "BJJ STARS FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "[24H] UFC 24H",
+      "poster": "http://lgfp.one/OOK7",
+      "background": "http://lgfp.one/OOK7",
+      "logo": "http://lgfp.one/OOK7",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | PPV",
+      "description": "Canais | 24 Horas • Ao vivo • SD/AUTO",
       "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | PPV"
+        "Canais | 24 Horas"
       ]
     },
     {
-      "id": "futufc_vaiagora_2_bjj_stars_hd",
+      "id": "futufc_91_ca_fight_network",
       "type": "tv",
-      "name": "BJJ STARS HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "[CA] Fight Network",
+      "poster": "http://lgfp.one/WMS7",
+      "background": "http://lgfp.one/WMS7",
+      "logo": "http://lgfp.one/WMS7",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | PPV",
+      "description": "Canais | Canada • Ao vivo • SD/AUTO",
       "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | PPV"
+        "Canais | Canada"
       ]
     },
     {
-      "id": "futufc_vaiagora_3_bjj_stars_sd",
+      "id": "futufc_97_ca_one_soccer",
       "type": "tv",
-      "name": "BJJ STARS SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "[CA] One Soccer",
+      "poster": "http://lgfp.one/WNB7",
+      "background": "http://lgfp.one/WNB7",
+      "logo": "http://lgfp.one/WNB7",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | PPV",
+      "description": "Canais | Canada • Ao vivo • SD/AUTO",
       "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | PPV"
+        "Canais | Canada"
       ]
     },
     {
-      "id": "futufc_vaiagora_4_combate_4k",
+      "id": "futufc_112_ca_sportsnet_one",
       "type": "tv",
-      "name": "Combate 4K",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "[CA] SportsNet One",
+      "poster": "http://lgfp.one/WNE8",
+      "background": "http://lgfp.one/WNE8",
+      "logo": "http://lgfp.one/WNE8",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Esportes",
+      "description": "Canais | Canada • Ao vivo • SD/AUTO",
       "genres": [
-        "FUTUFC TV Combate & PPV",
+        "Canais | Canada"
+      ]
+    },
+    {
+      "id": "futufc_113_ca_sportsnet_one_uhd",
+      "type": "tv",
+      "name": "[CA] SportsNet One UHD",
+      "poster": "http://lgfp.one/WNE9",
+      "background": "http://lgfp.one/WNE9",
+      "logo": "http://lgfp.one/WNE9",
+      "posterShape": "square",
+      "description": "Canais | Canada • Ao vivo • 4K UHD",
+      "genres": [
+        "Canais | Canada"
+      ]
+    },
+    {
+      "id": "futufc_129_ca_wwe_network",
+      "type": "tv",
+      "name": "[CA] WWE Network",
+      "poster": "http://lgfp.one/WNK4",
+      "background": "http://lgfp.one/WNK4",
+      "logo": "http://lgfp.one/WNK4",
+      "posterShape": "square",
+      "description": "Canais | Canada • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Canada"
+      ]
+    },
+    {
+      "id": "futufc_294_de_one_1_music_tv",
+      "type": "tv",
+      "name": "[DE] One 1 Music TV",
+      "poster": "http://lgfp.one/WPJ6",
+      "background": "http://lgfp.one/WPJ6",
+      "logo": "http://lgfp.one/WPJ6",
+      "posterShape": "square",
+      "description": "Canais | Alemanha • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Alemanha"
+      ]
+    },
+    {
+      "id": "futufc_620_pt_combate",
+      "type": "tv",
+      "name": "[PT] Combate",
+      "poster": "http://lgfp.one/WNO5",
+      "background": "http://lgfp.one/WNO5",
+      "logo": "http://lgfp.one/WNO5",
+      "posterShape": "square",
+      "description": "Canais | Portugal • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Portugal"
+      ]
+    },
+    {
+      "id": "futufc_633_pt_fight_network",
+      "type": "tv",
+      "name": "[PT] Fight Network",
+      "poster": "http://lgfp.one/WNP8",
+      "background": "http://lgfp.one/WNP8",
+      "logo": "http://lgfp.one/WNP8",
+      "posterShape": "square",
+      "description": "Canais | Portugal • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Portugal"
+      ]
+    },
+    {
+      "id": "futufc_764_uk_fight_network",
+      "type": "tv",
+      "name": "[UK] Fight Network",
+      "poster": "http://lgfp.one/WWU3",
+      "background": "http://lgfp.one/WWU3",
+      "logo": "http://lgfp.one/WWU3",
+      "posterShape": "square",
+      "description": "Canais | Reino Unido • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Reino Unido"
+      ]
+    },
+    {
+      "id": "futufc_888_usa_fight_network",
+      "type": "tv",
+      "name": "[USA] Fight Network",
+      "poster": "http://lgfp.one/WDH7",
+      "background": "http://lgfp.one/WDH7",
+      "logo": "http://lgfp.one/WDH7",
+      "posterShape": "square",
+      "description": "Canais | Estados Unidos • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "futufc_889_usa_fight_network_mma_networ",
+      "type": "tv",
+      "name": "[USA] Fight Network / MMA Network",
+      "poster": "http://lgfp.one/WDH8",
+      "background": "http://lgfp.one/WDH8",
+      "logo": "http://lgfp.one/WDH8",
+      "posterShape": "square",
+      "description": "Canais | Estados Unidos • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "futufc_890_usa_fight_or_flight",
+      "type": "tv",
+      "name": "[USA] Fight or Flight",
+      "poster": "http://lgfp.one/WLF3",
+      "background": "http://lgfp.one/WLF3",
+      "logo": "http://lgfp.one/WLF3",
+      "posterShape": "square",
+      "description": "Canais | Estados Unidos • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "futufc_891_usa_fight_sport_hd",
+      "type": "tv",
+      "name": "[USA] Fight Sport HD",
+      "poster": "http://lgfp.one/WET4",
+      "background": "http://lgfp.one/WET4",
+      "logo": "http://lgfp.one/WET4",
+      "posterShape": "square",
+      "description": "Canais | Estados Unidos • Ao vivo • HD 720p",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "futufc_1107_usa_pfl_mma",
+      "type": "tv",
+      "name": "[USA] PFL MMA",
+      "poster": "http://lgfp.one/WHK0",
+      "background": "http://lgfp.one/WHK0",
+      "logo": "http://lgfp.one/WHK0",
+      "posterShape": "square",
+      "description": "Canais | Estados Unidos • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "futufc_1124_usa_ppv_ufc_fight_pass",
+      "type": "tv",
+      "name": "[USA] PPV UFC FIGHT PASS",
+      "poster": "http://lgfp.one/WHB0",
+      "background": "http://lgfp.one/WHB0",
+      "logo": "http://lgfp.one/WHB0",
+      "posterShape": "square",
+      "description": "Canais | Estados Unidos • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "futufc_1137_usa_sportsnet_one",
+      "type": "tv",
+      "name": "[USA] SportsNet One",
+      "poster": "http://lgfp.one/WCW6",
+      "background": "http://lgfp.one/WCW6",
+      "logo": "http://lgfp.one/WCW6",
+      "posterShape": "square",
+      "description": "Canais | Estados Unidos • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "futufc_1169_usa_ufc",
+      "type": "tv",
+      "name": "[USA] UFC",
+      "poster": "http://lgfp.one/WHN6",
+      "background": "http://lgfp.one/WHN6",
+      "logo": "http://lgfp.one/WHN6",
+      "posterShape": "square",
+      "description": "Canais | Estados Unidos • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "futufc_1170_usa_ufc_fight_pass",
+      "type": "tv",
+      "name": "[USA] UFC Fight Pass",
+      "poster": "http://lgfp.one/WET8",
+      "background": "http://lgfp.one/WET8",
+      "logo": "http://lgfp.one/WET8",
+      "posterShape": "square",
+      "description": "Canais | Estados Unidos • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "futufc_1183_usa_wwe",
+      "type": "tv",
+      "name": "[USA] WWE",
+      "poster": "http://lgfp.one/WES6",
+      "background": "http://lgfp.one/WES6",
+      "logo": "http://lgfp.one/WES6",
+      "posterShape": "square",
+      "description": "Canais | Estados Unidos • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "futufc_1208_za_supersport_wwe",
+      "type": "tv",
+      "name": "[ZA] SuperSport WWE",
+      "poster": "http://lgfp.one/WOK9",
+      "background": "http://lgfp.one/WOK9",
+      "logo": "http://lgfp.one/WOK9",
+      "posterShape": "square",
+      "description": "Canais | Africa do Sul • Ao vivo • SD/AUTO",
+      "genres": [
+        "Canais | Africa do Sul"
+      ]
+    },
+    {
+      "id": "futufc_1383_combate_fhd_h265",
+      "type": "tv",
+      "name": "COMBATE [FHD][H265]",
+      "poster": "http://lgfp.one/WJZ",
+      "background": "http://lgfp.one/WJZ",
+      "logo": "http://lgfp.one/WJZ",
+      "posterShape": "square",
+      "description": "Canais | Esportes • Ao vivo • FHD 1080p",
+      "genres": [
         "Canais | Esportes"
       ]
     },
     {
-      "id": "futufc_vaiagora_5_combate_fhd",
+      "id": "futufc_1384_combate_4k",
       "type": "tv",
-      "name": "Combate FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "COMBATE 4K",
+      "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Esportes",
+      "description": "CANAIS 4K • Ao vivo • 4K UHD",
       "genres": [
-        "FUTUFC TV Combate & PPV",
+        "CANAIS 4K"
+      ]
+    },
+    {
+      "id": "futufc_1385_combate_fhd",
+      "type": "tv",
+      "name": "COMBATE FHD",
+      "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "posterShape": "square",
+      "description": "COMBATE | UFC • Ao vivo • FHD 1080p",
+      "genres": [
+        "COMBATE | UFC"
+      ]
+    },
+    {
+      "id": "futufc_1386_combate_h265",
+      "type": "tv",
+      "name": "COMBATE H265",
+      "poster": "https://lh3.googleusercontent.com/-p-mKcW0upVg/YG3ykNgTxxI/AAAAAAAAKNc/LOlaEXCTG24HHBEF8iq6_W4jSN1uA8mywCLcBGAsYHQ/COMBATE%2BFHD%2BDUAL%2BAUDIO%2BH265.png",
+      "background": "https://lh3.googleusercontent.com/-p-mKcW0upVg/YG3ykNgTxxI/AAAAAAAAKNc/LOlaEXCTG24HHBEF8iq6_W4jSN1uA8mywCLcBGAsYHQ/COMBATE%2BFHD%2BDUAL%2BAUDIO%2BH265.png",
+      "logo": "https://lh3.googleusercontent.com/-p-mKcW0upVg/YG3ykNgTxxI/AAAAAAAAKNc/LOlaEXCTG24HHBEF8iq6_W4jSN1uA8mywCLcBGAsYHQ/COMBATE%2BFHD%2BDUAL%2BAUDIO%2BH265.png",
+      "posterShape": "square",
+      "description": "SPORTS • Ao vivo • SD/AUTO",
+      "genres": [
+        "SPORTS"
+      ]
+    },
+    {
+      "id": "futufc_1387_combate_hd",
+      "type": "tv",
+      "name": "COMBATE HD",
+      "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "posterShape": "square",
+      "description": "COMBATE | UFC • Ao vivo • HD 720p",
+      "genres": [
+        "COMBATE | UFC"
+      ]
+    },
+    {
+      "id": "futufc_1388_combate_sd",
+      "type": "tv",
+      "name": "COMBATE SD",
+      "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "posterShape": "square",
+      "description": "COMBATE | UFC • Ao vivo • SD/AUTO",
+      "genres": [
+        "COMBATE | UFC"
+      ]
+    },
+    {
+      "id": "futufc_1389_combate_uhd",
+      "type": "tv",
+      "name": "COMBATE UHD",
+      "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "posterShape": "square",
+      "description": "COMBATE | UFC • Ao vivo • 4K UHD",
+      "genres": [
+        "COMBATE | UFC"
+      ]
+    },
+    {
+      "id": "futufc_1588_fight_box_hd",
+      "type": "tv",
+      "name": "FIGHT BOX [HD]",
+      "poster": "./assets/logos/logo_mma.svg",
+      "background": "./assets/logos/logo_mma.svg",
+      "logo": "./assets/logos/logo_mma.svg",
+      "posterShape": "square",
+      "description": "Canais | Esportes • Ao vivo • HD 720p",
+      "genres": [
         "Canais | Esportes"
       ]
     },
     {
-      "id": "futufc_vaiagora_6_combate_fhd_h265",
+      "id": "futufc_1589_fight_network_hd",
       "type": "tv",
-      "name": "Combate FHD [H265]",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "Fight Network HD",
+      "poster": "http://top-logos.xyz/pt/fightnetwork.png",
+      "background": "http://top-logos.xyz/pt/fightnetwork.png",
+      "logo": "http://top-logos.xyz/pt/fightnetwork.png",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Esportes",
+      "description": "PORTUGAL | ESPORTES • Ao vivo • HD 720p",
       "genres": [
-        "FUTUFC TV Combate & PPV",
+        "PORTUGAL | ESPORTES"
+      ]
+    },
+    {
+      "id": "futufc_3499_ufc_fight_pass",
+      "type": "tv",
+      "name": "UFC FIGHT PASS",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "posterShape": "square",
+      "description": "SPORTS • Ao vivo • SD/AUTO",
+      "genres": [
+        "SPORTS"
+      ]
+    },
+    {
+      "id": "futufc_3500_ufc_fight_pass_1",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 1",
+      "poster": "http://lgfp.one/XRL",
+      "background": "http://lgfp.one/XRL",
+      "logo": "http://lgfp.one/XRL",
+      "posterShape": "square",
+      "description": "Canais | Esportes • Ao vivo • SD/AUTO",
+      "genres": [
         "Canais | Esportes"
       ]
     },
     {
-      "id": "futufc_vaiagora_7_combate_hd",
+      "id": "futufc_3501_ufc_fight_pass_2",
       "type": "tv",
-      "name": "Combate HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "UFC Fight Pass 2",
+      "poster": "http://lgfp.one/DYS4",
+      "background": "http://lgfp.one/DYS4",
+      "logo": "http://lgfp.one/DYS4",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Esportes",
+      "description": "Canais | Esportes • Ao vivo • SD/AUTO",
       "genres": [
-        "FUTUFC TV Combate & PPV",
         "Canais | Esportes"
       ]
     },
     {
-      "id": "futufc_vaiagora_8_combate_sd",
+      "id": "futufc_3502_ufc_fight_pass_3",
       "type": "tv",
-      "name": "Combate SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "UFC FIGHT PASS 3",
+      "poster": "http://lgfp.one/XRK",
+      "background": "http://lgfp.one/XRK",
+      "logo": "http://lgfp.one/XRK",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Esportes",
+      "description": "Canais | Esportes • Ao vivo • SD/AUTO",
       "genres": [
-        "FUTUFC TV Combate & PPV",
         "Canais | Esportes"
       ]
     },
     {
-      "id": "futufc_vaiagora_9_copa_do_brasil_1_fhd",
+      "id": "futufc_3503_ufc_fight_pass_fhd",
       "type": "tv",
-      "name": "Copa do Brasil 1 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "UFC FIGHT PASS FHD",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Prime Video",
+      "description": "SPORTS • Ao vivo • FHD 1080p",
       "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Prime Video"
+        "SPORTS"
       ]
     },
     {
-      "id": "futufc_vaiagora_10_copa_do_brasil_1_hd",
+      "id": "futufc_3504_ufc_fight_pass_hd",
       "type": "tv",
-      "name": "Copa do Brasil 1 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "UFC FIGHT PASS HD",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Prime Video",
+      "description": "SPORTS • Ao vivo • HD 720p",
       "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Prime Video"
+        "SPORTS"
       ]
     },
     {
-      "id": "futufc_vaiagora_11_copa_do_brasil_1_sd",
+      "id": "futufc_3505_ufc_fight_pass_sd",
       "type": "tv",
-      "name": "Copa do Brasil 1 SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "UFC Fight Pass SD",
+      "poster": "./assets/logos/logo_ufc.svg",
+      "background": "./assets/logos/logo_ufc.svg",
+      "logo": "./assets/logos/logo_ufc.svg",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Prime Video",
+      "description": "Canais | PPV • Ao vivo • SD/AUTO",
       "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_12_copa_do_brasil_2_fhd",
-      "type": "tv",
-      "name": "Copa do Brasil 2 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Prime Video",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_13_copa_do_brasil_2_hd",
-      "type": "tv",
-      "name": "Copa do Brasil 2 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Prime Video",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_14_copa_do_brasil_2_sd",
-      "type": "tv",
-      "name": "Copa do Brasil 2 SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Prime Video",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_15_dazn_1_fhd",
-      "type": "tv",
-      "name": "DAZN 1 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | DAZN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | DAZN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_16_dazn_1_hd",
-      "type": "tv",
-      "name": "DAZN 1 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | DAZN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | DAZN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_17_dazn_1_sd",
-      "type": "tv",
-      "name": "DAZN 1 SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | DAZN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | DAZN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_18_dazn_2_fhd",
-      "type": "tv",
-      "name": "DAZN 2 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | DAZN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | DAZN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_19_dazn_2_hd",
-      "type": "tv",
-      "name": "DAZN 2 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | DAZN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | DAZN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_20_dazn_2_sd",
-      "type": "tv",
-      "name": "DAZN 2 SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | DAZN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | DAZN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_21_espn_2_4k",
-      "type": "tv",
-      "name": "ESPN 2 4K",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_22_espn_2_fhd",
-      "type": "tv",
-      "name": "ESPN 2 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_23_espn_2_fhd_h265",
-      "type": "tv",
-      "name": "ESPN 2 FHD [H265]",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_24_espn_2_hd",
-      "type": "tv",
-      "name": "ESPN 2 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_25_espn_3_4k",
-      "type": "tv",
-      "name": "ESPN 3 4K",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_26_espn_3_fhd",
-      "type": "tv",
-      "name": "ESPN 3 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_27_espn_3_fhd_h265",
-      "type": "tv",
-      "name": "ESPN 3 FHD [H265]",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_28_espn_3_hd",
-      "type": "tv",
-      "name": "ESPN 3 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_29_espn_3_sd",
-      "type": "tv",
-      "name": "ESPN 3 SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_30_espn_4_4k",
-      "type": "tv",
-      "name": "ESPN 4 4K",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_31_espn_4_fhd",
-      "type": "tv",
-      "name": "ESPN 4 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_32_espn_4_fhd_h265",
-      "type": "tv",
-      "name": "ESPN 4 FHD [H265]",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_33_espn_4_hd",
-      "type": "tv",
-      "name": "ESPN 4 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_34_espn_4_sd",
-      "type": "tv",
-      "name": "ESPN 4 SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_35_espn_4k",
-      "type": "tv",
-      "name": "ESPN 4K",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_36_espn_6_4k",
-      "type": "tv",
-      "name": "ESPN 6 4K",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_37_espn_6_fhd",
-      "type": "tv",
-      "name": "ESPN 6 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_38_espn_6_fhd_h265",
-      "type": "tv",
-      "name": "ESPN 6 FHD [H265]",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_39_espn_6_hd",
-      "type": "tv",
-      "name": "ESPN 6 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_40_espn_6_sd",
-      "type": "tv",
-      "name": "ESPN 6 SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_41_espn_fhd",
-      "type": "tv",
-      "name": "ESPN FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_42_espn_fhd_h265",
-      "type": "tv",
-      "name": "ESPN FHD [H265]",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_43_espn_hd",
-      "type": "tv",
-      "name": "ESPN HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_44_espn_sd",
-      "type": "tv",
-      "name": "ESPN SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_45_caze_tv_fhd",
-      "type": "tv",
-      "name": "Caze TV FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | PPV",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
         "Canais | PPV"
       ]
     },
     {
-      "id": "futufc_vaiagora_46_eurochannel_fhd",
+      "id": "futufc_3506_ufc_paramount_1_hd",
       "type": "tv",
-      "name": "Eurochannel FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "UFC PARAMOUNT+ 1 HD",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Notícias",
+      "description": "COMBATE | UFC • Ao vivo • HD 720p",
       "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Notícias"
+        "COMBATE | UFC"
       ]
     },
     {
-      "id": "futufc_vaiagora_47_eurochannel_hd",
+      "id": "futufc_3530_wwe_network_hd",
       "type": "tv",
-      "name": "Eurochannel HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
+      "name": "Wwe Network HD",
+      "poster": "http://top-logos.xyz/pt/wwe.png",
+      "background": "http://top-logos.xyz/pt/wwe.png",
+      "logo": "http://top-logos.xyz/pt/wwe.png",
       "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Notícias",
+      "description": "PORTUGAL | ESPORTES • Ao vivo • HD 720p",
       "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Notícias"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_48_eurochannel_sd",
-      "type": "tv",
-      "name": "Eurochannel SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Notícias",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Notícias"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_49_formula_1_tv_fhd",
-      "type": "tv",
-      "name": "Formula 1 TV FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | PPV",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | PPV"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_50_formula_1_tv_hd",
-      "type": "tv",
-      "name": "Formula 1 TV HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | PPV",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | PPV"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_51_formula_1_tv_sd",
-      "type": "tv",
-      "name": "Formula 1 TV SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | PPV",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | PPV"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_52_espn_5_4k",
-      "type": "tv",
-      "name": "ESPN 5 4K",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_53_espn_5_fhd",
-      "type": "tv",
-      "name": "ESPN 5 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_54_espn_5_h265",
-      "type": "tv",
-      "name": "ESPN 5 [H265]",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_55_espn_5_hd",
-      "type": "tv",
-      "name": "ESPN 5 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_56_espn_5_sd",
-      "type": "tv",
-      "name": "ESPN 5 SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | ESPN",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | ESPN"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_57_copa_do_brasil_3_fhd",
-      "type": "tv",
-      "name": "Copa do Brasil 3 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Prime Video",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_58_copa_do_brasil_3_hd",
-      "type": "tv",
-      "name": "Copa do Brasil 3 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Prime Video",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_59_copa_do_brasil_3_sd",
-      "type": "tv",
-      "name": "Copa do Brasil 3 SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Prime Video",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_60_futura_4k",
-      "type": "tv",
-      "name": "Futura 4K",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Abertos",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Abertos"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_61_futura_fhd",
-      "type": "tv",
-      "name": "Futura FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Abertos",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Abertos"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_62_futura_fhd_h265",
-      "type": "tv",
-      "name": "Futura FHD [H265]",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Abertos",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Abertos"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_63_futura_hd",
-      "type": "tv",
-      "name": "Futura HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Abertos",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Abertos"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_64_futura_sd",
-      "type": "tv",
-      "name": "Futura SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Abertos",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Abertos"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_65_globo_inter_tv_cabugi_fhd",
-      "type": "tv",
-      "name": "Globo Inter TV Cabugi FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_66_globo_inter_tv_cabugi_hd",
-      "type": "tv",
-      "name": "Globo Inter TV Cabugi HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_67_globo_nordeste_fhd",
-      "type": "tv",
-      "name": "Globo Nordeste FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_68_globo_nordeste_hd",
-      "type": "tv",
-      "name": "Globo Nordeste HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_69_globo_nordeste_sd",
-      "type": "tv",
-      "name": "Globo Nordeste SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_70_globo_rede_bahia_fhd",
-      "type": "tv",
-      "name": "Globo Rede Bahia FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_71_globo_rede_bahia_hd",
-      "type": "tv",
-      "name": "Globo Rede Bahia HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_72_globo_rede_bahia_sd",
-      "type": "tv",
-      "name": "Globo Rede Bahia SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_73_globo_tv_anhanguera_sd",
-      "type": "tv",
-      "name": "Globo TV Anhanguera SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_74_globo_tv_asa_branca_fhd",
-      "type": "tv",
-      "name": "Globo TV Asa Branca FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_75_globo_tv_asa_branca_hd",
-      "type": "tv",
-      "name": "Globo TV Asa Branca HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_76_globo_tv_asa_branca_sd",
-      "type": "tv",
-      "name": "Globo TV Asa Branca SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_77_globo_tv_cabo_branco_fhd",
-      "type": "tv",
-      "name": "Globo TV Cabo Branco FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_78_globo_tv_cabo_branco_hd",
-      "type": "tv",
-      "name": "Globo TV Cabo Branco HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_79_globo_tv_cabo_branco_sd",
-      "type": "tv",
-      "name": "Globo TV Cabo Branco SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_80_globo_tv_clube_teresina_fhd",
-      "type": "tv",
-      "name": "Globo TV Clube Teresina FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_81_globo_tv_clube_teresina_hd",
-      "type": "tv",
-      "name": "Globo TV Clube Teresina HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_82_globo_tv_clube_teresina_sd",
-      "type": "tv",
-      "name": "Globo TV Clube Teresina SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_83_globo_tv_gazeta_alagoas_fhd",
-      "type": "tv",
-      "name": "Globo TV Gazeta Alagoas FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_84_globo_tv_gazeta_alagoas_hd",
-      "type": "tv",
-      "name": "Globo TV Gazeta Alagoas HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_85_globo_tv_gazeta_alagoas_sd",
-      "type": "tv",
-      "name": "Globo TV Gazeta Alagoas SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_86_globo_tv_mirante_cocais_fhd",
-      "type": "tv",
-      "name": "Globo TV Mirante Cocais FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_87_globo_tv_mirante_cocais_hd",
-      "type": "tv",
-      "name": "Globo TV Mirante Cocais HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_88_globo_tv_mirante_cocais_sd",
-      "type": "tv",
-      "name": "Globo TV Mirante Cocais SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_89_globo_tv_mirante_sao_luis_fh",
-      "type": "tv",
-      "name": "Globo TV Mirante Sao Luis FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_90_globo_tv_mirante_sao_luis_sd",
-      "type": "tv",
-      "name": "Globo TV Mirante Sao Luis SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_91_globo_tv_sergipe_fhd",
-      "type": "tv",
-      "name": "Globo TV Sergipe FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_92_globo_tv_sergipe_hd",
-      "type": "tv",
-      "name": "Globo TV Sergipe HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_93_globo_tv_sergipe_sd",
-      "type": "tv",
-      "name": "Globo TV Sergipe SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_94_globo_tv_subae_fhd",
-      "type": "tv",
-      "name": "Globo TV Subae FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_95_globo_tv_subae_sd",
-      "type": "tv",
-      "name": "Globo TV Subae SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_96_globo_tv_sudoeste_fhd",
-      "type": "tv",
-      "name": "Globo TV Sudoeste FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_97_globo_tv_sudoeste_hd",
-      "type": "tv",
-      "name": "Globo TV Sudoeste HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_98_globo_tv_sudoeste_sd",
-      "type": "tv",
-      "name": "Globo TV Sudoeste SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_99_globo_tv_verdes_mares_fhd",
-      "type": "tv",
-      "name": "Globo TV Verdes Mares FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_100_globo_tv_verdes_mares_hd",
-      "type": "tv",
-      "name": "Globo TV Verdes Mares HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_101_globo_tv_verdes_mares_sd",
-      "type": "tv",
-      "name": "Globo TV Verdes Mares SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Globos Nordeste",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Globos Nordeste"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_102_sportynet_2_hd",
-      "type": "tv",
-      "name": "SportyNet 2 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Campeonatos Estaduais",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Campeonatos Estaduais"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_103_sportynet_3_4k",
-      "type": "tv",
-      "name": "SportyNet 3 4K",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Campeonatos Estaduais",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Campeonatos Estaduais"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_104_sportynet_3_fhd",
-      "type": "tv",
-      "name": "SportyNet 3 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Campeonatos Estaduais",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Campeonatos Estaduais"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_105_sportynet_3_fhd_h265",
-      "type": "tv",
-      "name": "SportyNet 3 FHD [H265]",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Campeonatos Estaduais",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Campeonatos Estaduais"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_106_sportynet_4_fhd",
-      "type": "tv",
-      "name": "SportyNet 4 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Campeonatos Estaduais",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Campeonatos Estaduais"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_107_sportynet_fhd_h265",
-      "type": "tv",
-      "name": "SportyNet FHD [H265]",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Campeonatos Estaduais",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Campeonatos Estaduais"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_108_sportynet_4_hd",
-      "type": "tv",
-      "name": "SportyNet 4 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Campeonatos Estaduais",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Campeonatos Estaduais"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_109_sportynet_4_sd",
-      "type": "tv",
-      "name": "SportyNet 4 SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Campeonatos Estaduais",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Campeonatos Estaduais"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_110_onefootball_1_fhd",
-      "type": "tv",
-      "name": "OneFootball 1 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | PPV",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | PPV"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_111_onefootball_1_hd",
-      "type": "tv",
-      "name": "OneFootball 1 HD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | PPV",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | PPV"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_112_onefootball_1_sd",
-      "type": "tv",
-      "name": "OneFootball 1 SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | PPV",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | PPV"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_113_paramount_1_4k",
-      "type": "tv",
-      "name": "Paramount + 1 4K",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Paramount +",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Paramount +"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_114_paramount_1_fhd",
-      "type": "tv",
-      "name": "Paramount + 1 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Paramount +",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Paramount +"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_115_paramount_2_fhd",
-      "type": "tv",
-      "name": "Paramount + 2 FHD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Paramount +",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Paramount +"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_116_paramount_2_fhd_h265",
-      "type": "tv",
-      "name": "Paramount + 2 FHD [H265]",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Paramount +",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Paramount +"
-      ]
-    },
-    {
-      "id": "futufc_vaiagora_117_paramount_2_sd",
-      "type": "tv",
-      "name": "Paramount + 2 SD",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Television_icon.svg/512px-Television_icon.svg.png",
-      "posterShape": "square",
-      "description": "FUTUFC TV Combate & PPV • Canais | Paramount +",
-      "genres": [
-        "FUTUFC TV Combate & PPV",
-        "Canais | Paramount +"
+        "PORTUGAL | ESPORTES"
       ]
     }
   ]

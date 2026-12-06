@@ -1,0 +1,74 @@
+{
+  "streams": [
+    {
+      "name": "NOVO MUNDO [XTREAM] • HD 720p",
+      "title": "DISNEY + 8 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1618933.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "NOVO MUNDO [XTREAM] • HD 720p",
+      "title": "DISNEY + 8 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1773361.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "NOVO MUNDO [XTREAM] • HD 720p",
+      "title": "DISNEY+ 8 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1774219.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONEPLAYFASTPRO [XTREAM] • HD 720p",
+      "title": "DISNEY+ 8 [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/300952.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "4KPLAY [XTREAM] • HD 720p",
+      "title": "DISNEY+ 8 [HD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/300952.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_1891_globo_petrolina_pe_fhd",
+    "type": "tv",
+    "name": "GLOBO PETROLINA PE [FHD]",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | Globo Nordeste • Ao vivo • FHD 1080p",
+    "genres": [
+      "Canais | Globo Nordeste"
+    ]
+  }
+}

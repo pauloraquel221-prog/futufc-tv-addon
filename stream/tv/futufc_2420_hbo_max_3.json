@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "AFG154 [XTREAM] • SD/AUTO",
+      "title": "HBO MAX 3",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/123221.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://afg154.life/",
+            "Origin": "http://afg154.life"
+          }
+        }
+      }
+    }
+  ]
+}

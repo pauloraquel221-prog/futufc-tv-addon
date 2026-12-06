@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "TN (1080p)",
-      "url": "http://15.204.246.24:8080/TNHD/index.m3u8"
-    }
-  ]
-}

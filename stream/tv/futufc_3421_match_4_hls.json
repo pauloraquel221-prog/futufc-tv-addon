@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "Match4 (HLS)",
-      "url": "http://88.212.7.14/live/mozi/index.m3u8"
-    }
-  ]
-}

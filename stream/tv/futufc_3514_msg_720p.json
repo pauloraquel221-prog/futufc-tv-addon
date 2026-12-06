@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "MSG (720p)",
-      "url": "http://23.237.104.106:8080/USA_MSG/index.m3u8"
-    }
-  ]
-}

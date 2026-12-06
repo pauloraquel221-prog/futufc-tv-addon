@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_3360_teste_2222222222",
+    "type": "tv",
+    "name": "TESTE 2222222222",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "GLOBO • Ao vivo • SD/AUTO",
+    "genres": [
+      "GLOBO"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_3507_unique_sports_hd",
+    "type": "tv",
+    "name": "Unique Sports [HD]",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | Esportes • Ao vivo • HD 720p",
+    "genres": [
+      "Canais | Esportes"
+    ]
+  }
+}

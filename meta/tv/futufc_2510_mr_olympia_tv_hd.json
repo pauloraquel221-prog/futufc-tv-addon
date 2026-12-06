@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_2510_mr_olympia_tv_hd",
+    "type": "tv",
+    "name": "Mr. Olympia TV HD",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | PPV • Ao vivo • HD 720p",
+    "genres": [
+      "Canais | PPV"
+    ]
+  }
+}

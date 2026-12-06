@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "ONEPLAYFASTPRO [XTREAM] • SD/AUTO",
+      "title": "[USA] FOX Sports Prime Ticket",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431535.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "4KPLAY [XTREAM] • SD/AUTO",
+      "title": "[USA] FOX Sports Prime Ticket",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/431535.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    }
+  ]
+}

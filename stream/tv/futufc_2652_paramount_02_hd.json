@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "NOVO MUNDO [XTREAM] • HD 720p",
+      "title": "PARAMOUNT+ 02 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1774535.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "NOVO MUNDO [XTREAM] • HD 720p",
+      "title": "PARAMOUNT+ 02 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1774536.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "NOVO MUNDO [XTREAM] • HD 720p",
+      "title": "PARAMOUNT+ 02 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1774537.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "NOVO MUNDO [XTREAM] • HD 720p",
+      "title": "PARAMOUNT+ 02 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1774538.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    }
+  ]
+}

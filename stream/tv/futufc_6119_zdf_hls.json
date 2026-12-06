@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "ZDF (HLS)",
-      "url": "https://zdf-hls-06.akamaized.net/hls/live/2016301/none/high/master.m3u8"
-    }
-  ]
-}

@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "VAI AGORA [XTREAM] • 4K UHD",
+      "title": "ESPN 3 4K",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/103504.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip/",
+            "Origin": "http://vaiagora.vip"
+          }
+        }
+      }
+    }
+  ]
+}

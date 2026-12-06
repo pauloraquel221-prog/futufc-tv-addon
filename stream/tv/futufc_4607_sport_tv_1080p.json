@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "Sport TV (1080p)",
-      "url": "http://178.124.179.122:8080/SportTV/mpegts"
-    }
-  ]
-}

@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "Tarima TV (720p)",
-      "url": "http://190.122.104.210:5080/LiveApp/streams/tarima.m3u8"
-    }
-  ]
-}

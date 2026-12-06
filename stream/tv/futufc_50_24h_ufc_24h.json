@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "ONEPLAYFASTPRO [XTREAM] • SD/AUTO",
+      "title": "[24H] UFC 24H",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/227562.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "VAI AGORA [XTREAM] • SD/AUTO",
+      "title": "[24H] UFC 24H",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/223831.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip/",
+            "Origin": "http://vaiagora.vip"
+          }
+        }
+      }
+    },
+    {
+      "name": "4KPLAY [XTREAM] • SD/AUTO",
+      "title": "[24H] UFC 24H",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/227562.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    }
+  ]
+}

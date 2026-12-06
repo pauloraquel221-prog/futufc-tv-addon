@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_3346_sportynet_3_4k",
+    "type": "tv",
+    "name": "SportyNet 3 4K",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | Campeonatos Estaduais • Ao vivo • 4K UHD",
+    "genres": [
+      "Canais | Campeonatos Estaduais"
+    ]
+  }
+}

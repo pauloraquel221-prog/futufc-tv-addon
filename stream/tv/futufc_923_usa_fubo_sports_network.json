@@ -1,0 +1,88 @@
+{
+  "streams": [
+    {
+      "name": "ONEPLAYFASTPRO [XTREAM] • SD/AUTO",
+      "title": "[USA] FUBO SPORTS NETWORK",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430640.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONEPLAYFASTPRO [XTREAM] • SD/AUTO",
+      "title": "[USA] Fubo Sports Network",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431687.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONEPLAYFASTPRO [XTREAM] • SD/AUTO",
+      "title": "[USA] Fubo Sports Network",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431714.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "4KPLAY [XTREAM] • SD/AUTO",
+      "title": "[USA] FUBO SPORTS NETWORK",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/430640.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    },
+    {
+      "name": "4KPLAY [XTREAM] • SD/AUTO",
+      "title": "[USA] Fubo Sports Network",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/431687.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    },
+    {
+      "name": "4KPLAY [XTREAM] • SD/AUTO",
+      "title": "[USA] Fubo Sports Network",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/431714.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    }
+  ]
+}

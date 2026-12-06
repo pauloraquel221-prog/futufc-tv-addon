@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "ONEPLAYFASTPRO [XTREAM] • FHD 1080p",
+      "title": "GLOBO MINAS [FHD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/362.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "AFG154 [XTREAM] • FHD 1080p",
+      "title": "GLOBO MINAS FHD",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/71205.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://afg154.life/",
+            "Origin": "http://afg154.life"
+          }
+        }
+      }
+    },
+    {
+      "name": "VAI AGORA [XTREAM] • FHD 1080p",
+      "title": "Globo Minas FHD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/131200.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip/",
+            "Origin": "http://vaiagora.vip"
+          }
+        }
+      }
+    },
+    {
+      "name": "4KPLAY [XTREAM] • FHD 1080p",
+      "title": "GLOBO MINAS [FHD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/362.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    }
+  ]
+}

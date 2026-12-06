@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_1585_fcf_tv_2_fhd",
+    "type": "tv",
+    "name": "FCF TV 2 FHD",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | PPV • Ao vivo • FHD 1080p",
+    "genres": [
+      "Canais | PPV"
+    ]
+  }
+}

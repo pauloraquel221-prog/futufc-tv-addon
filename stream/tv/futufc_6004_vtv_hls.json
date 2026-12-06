@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "VTV (HLS)",
-      "url": "https://raw.githubusercontent.com/vietng228/m3u/main/m3u.m3u"
-    }
-  ]
-}

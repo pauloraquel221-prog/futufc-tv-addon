@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "futufc_3531_x_sports_fhd",
+    "type": "tv",
+    "name": "X Sports FHD",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | Esportes • Ao vivo • FHD 1080p",
+    "genres": [
+      "Canais | Esportes"
+    ]
+  }
+}

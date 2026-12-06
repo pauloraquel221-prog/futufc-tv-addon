@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "LOCAL [AO VIVO]",
-      "title": "TV Estrella (720p)",
-      "url": "https://s.emisoras.tv:8081/tve/index.m3u8"
-    }
-  ]
-}

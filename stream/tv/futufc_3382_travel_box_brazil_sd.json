@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "NOVO MUNDO [XTREAM] • SD/AUTO",
+      "title": "TRAVEL BOX BRAZIL SD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/809291.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "VAI AGORA [XTREAM] • SD/AUTO",
+      "title": "Travel Box Brazil SD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72393.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip/",
+            "Origin": "http://vaiagora.vip"
+          }
+        }
+      }
+    }
+  ]
+}
