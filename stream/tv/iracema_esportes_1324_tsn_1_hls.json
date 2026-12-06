@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "LISTAG [LISTA] • SD/AUTO",
+      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
       "title": "TSN 1 (HLS)",
-      "url": "https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8",
+      "url": "https://rogers-hls.leanstream.co/rogers/cal960.stream/playlist.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -17,13 +17,13 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "TSN 1 (HLS)",
-      "url": "https://mmg-hls.streamguys1.com/AsempaFM-mp3/playlist.m3u8",
+      "url": "https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://mmg-hls.streamguys1.com/",
-            "Origin": "https://mmg-hls.streamguys1.com"
+            "Referer": "https://rogers-hls.leanstream.co/",
+            "Origin": "https://rogers-hls.leanstream.co"
           }
         }
       }
@@ -45,69 +45,13 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "TSN 1 (HLS)",
-      "url": "https://streams.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/anyaott5_sofast/2516e6dc-178a-4ad5-9b52-a90c8895968f_0_HLS/manifest.m3u8?channel_name=chronotv",
+      "url": "https://mmg-hls.streamguys1.com/AsempaFM-mp3/playlist.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://streams.sofast.tv/",
-            "Origin": "https://streams.sofast.tv"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "TSN 1 (HLS)",
-      "url": "https://tvs2.aynaott.com/tsn1/index.m3u8?hdnts=st=1707793258~exp=1707836458~acl=/tsn1/*~data=103.90.200.200-PHONE~hmac=31df0630a637494d4f99feb68d50119aa53cf41faf0a0f8aa56e5dfa439301d1",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://tvs2.aynaott.com/",
-            "Origin": "https://tvs2.aynaott.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "TSN 1 (HLS)",
-      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://turnerlive.warnermediacdn.com/",
-            "Origin": "https://turnerlive.warnermediacdn.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "TSN 1 (HLS)",
-      "url": "https://rogers-hls.leanstream.co/rogers/cal960.stream/playlist.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://rogers-hls.leanstream.co/",
-            "Origin": "https://rogers-hls.leanstream.co"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "TSN 1 (HLS)",
-      "url": "https://medias.sgr.globo.com/hls/aCBNSP/aCBNSP.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://medias.sgr.globo.com/",
-            "Origin": "https://medias.sgr.globo.com"
+            "Referer": "https://mmg-hls.streamguys1.com/",
+            "Origin": "https://mmg-hls.streamguys1.com"
           }
         }
       }

@@ -15,20 +15,6 @@
       }
     },
     {
-      "name": "VAI AGORA [XTREAM] • HD 720p",
-      "title": "Globo RBS TV Santa Maria HD",
-      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/135424.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://vaiagora.vip/",
-            "Origin": "http://vaiagora.vip"
-          }
-        }
-      }
-    },
-    {
       "name": "4KPLAY [XTREAM] • HD 720p",
       "title": "GLOBO RBS TV SANTA MARIA [HD]",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/43839.m3u8",

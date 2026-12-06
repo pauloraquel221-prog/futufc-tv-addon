@@ -1,20 +1,6 @@
 {
   "streams": [
     {
-      "name": "ONEPLAYFASTPRO [XTREAM] • HD 720p",
-      "title": "Globo TV ANHANGUERA JATAI [HD]",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330282.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://oneplayfastpro.xyz/",
-            "Origin": "http://oneplayfastpro.xyz"
-          }
-        }
-      }
-    },
-    {
       "name": "4KPLAY [XTREAM] • HD 720p",
       "title": "Globo TV ANHANGUERA JATAI [HD]",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/330282.m3u8",
@@ -24,6 +10,20 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "http://4kplay33.icu/",
             "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONEPLAYFASTPRO [XTREAM] • HD 720p",
+      "title": "Globo TV ANHANGUERA JATAI [HD]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330282.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
           }
         }
       }

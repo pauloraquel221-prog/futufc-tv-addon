@@ -3,35 +3,21 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Sportsnet East (RTMP)",
-      "url": "https://epg.pw/stream/b6b92f839830c390d9993d50373c9c129f5ca5df860a215269e5e4c611fffea8.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://epg.pw/",
-            "Origin": "https://epg.pw"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Sportsnet East (RTMP)",
-      "url": "https://epg.pw/stream/979874b01377b9d6141868823cdd3ecc74ccbfebcabdec60932c80543da66cc9.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://epg.pw/",
-            "Origin": "https://epg.pw"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Sportsnet East (RTMP)",
       "url": "https://epg.pw/stream/06542a0ac87ec27b16f5e096012b684d8b14df05357d6189bdef61ffa47d1486.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://epg.pw/",
+            "Origin": "https://epg.pw"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Sportsnet East (RTMP)",
+      "url": "https://epg.pw/stream/b6b92f839830c390d9993d50373c9c129f5ca5df860a215269e5e4c611fffea8.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -71,29 +57,15 @@
       }
     },
     {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Sportsnet East (RTMP)",
-      "url": "http://rogerslive-i.akamaihd.net/hls/live/202799/event/007.m3u8",
+      "url": "https://epg.pw/stream/979874b01377b9d6141868823cdd3ecc74ccbfebcabdec60932c80543da66cc9.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://rogerslive-i.akamaihd.net/",
-            "Origin": "http://rogerslive-i.akamaihd.net"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet East (RTMP)",
-      "url": "http://rogerslive-i.akamaihd.net/hls/live/202800/event/007.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://rogerslive-i.akamaihd.net/",
-            "Origin": "http://rogerslive-i.akamaihd.net"
+            "Referer": "https://epg.pw/",
+            "Origin": "https://epg.pw"
           }
         }
       }

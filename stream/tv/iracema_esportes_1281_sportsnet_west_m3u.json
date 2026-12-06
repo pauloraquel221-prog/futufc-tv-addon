@@ -3,104 +3,6 @@
     {
       "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
       "title": "Sportsnet West (M3U)",
-      "url": "http://localhost:8898/tsf4mst.m3u?&pkid=0&tmp=1&portal=1&channel=http://37.187.162.224:1557/live/drenbox16/kJdjsAImAT/4030.ts",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://localhost:8898/",
-            "Origin": "http://localhost:8898"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (M3U)",
-      "url": "http://localhost:8898/tsf4mst.m3u?&pkid=0&tmp=1&portal=1&channel=http://37.187.162.224:1557/live/drenbox16/kJdjsAImAT/4031.ts",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://localhost:8898/",
-            "Origin": "http://localhost:8898"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (M3U)",
-      "url": "http://localhost:8898/tsf4mst.m3u?&pkid=0&tmp=1&portal=1&channel=http://37.187.162.224:1557/live/drenbox16/kJdjsAImAT/4032.ts",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://localhost:8898/",
-            "Origin": "http://localhost:8898"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (M3U)",
-      "url": "http://localhost:8898/tsf4mst.m3u?&pkid=0&tmp=1&portal=1&channel=http://ksportiptv.com:1557/live/mix17/7NKUutyFUc/4030.ts",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://localhost:8898/",
-            "Origin": "http://localhost:8898"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (M3U)",
-      "url": "http://localhost:8898/tsf4mst.m3u?&pkid=0&tmp=1&portal=1&channel=http://ksportiptv.com:1557/live/mix17/7NKUutyFUc/4031.ts",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://localhost:8898/",
-            "Origin": "http://localhost:8898"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (M3U)",
-      "url": "http://localhost:8898/tsf4mst.m3u?&pkid=0&tmp=1&portal=1&channel=http://ksportiptv.com:1557/live/mix17/7NKUutyFUc/4032.ts",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://localhost:8898/",
-            "Origin": "http://localhost:8898"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (M3U)",
-      "url": "http://fl3.moveonjoy.com/American_Heroes_Channel/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://fl3.moveonjoy.com/",
-            "Origin": "http://fl3.moveonjoy.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (M3U)",
       "url": "https://stream.revma.ihrhls.com/zc10055/hls.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -108,34 +10,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://stream.revma.ihrhls.com/",
             "Origin": "https://stream.revma.ihrhls.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (M3U)",
-      "url": "http://tvmedia2.com:8080/andrea/andrea/167801.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://tvmedia2.com:8080/",
-            "Origin": "http://tvmedia2.com:8080"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (M3U)",
-      "url": "http://tvmedia2.com:8080/andrea/andrea/167802.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://tvmedia2.com:8080/",
-            "Origin": "http://tvmedia2.com:8080"
           }
         }
       }

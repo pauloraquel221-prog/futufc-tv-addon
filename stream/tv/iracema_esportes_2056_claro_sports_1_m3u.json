@@ -3,20 +3,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Claro Sports 1 (M3U)",
-      "url": "http://201.207.54.159:8000/play/a06l/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://201.207.54.159:8000/",
-            "Origin": "http://201.207.54.159:8000"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Claro Sports 1 (M3U)",
       "url": "http://201.207.54.159:8000/play/a06m/index.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -59,13 +45,13 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Claro Sports 1 (M3U)",
-      "url": "http://190.117.20.37:8000/play/a08d/index.m3u",
+      "url": "http://201.207.54.159:8000/play/a06l/index.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://190.117.20.37:8000/",
-            "Origin": "http://190.117.20.37:8000"
+            "Referer": "http://201.207.54.159:8000/",
+            "Origin": "http://201.207.54.159:8000"
           }
         }
       }
@@ -73,13 +59,13 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Claro Sports 1 (M3U)",
-      "url": "https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8?PlaylistM3UCL",
+      "url": "http://190.117.20.37:8000/play/a08d/index.m3u",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://mdstrm.com/",
-            "Origin": "https://mdstrm.com"
+            "Referer": "http://190.117.20.37:8000/",
+            "Origin": "http://190.117.20.37:8000"
           }
         }
       }
@@ -101,7 +87,21 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Claro Sports 1 (M3U)",
-      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-MXD/claro_sports_1_92382b44.m3u8",
+      "url": "https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8?PlaylistM3UCL",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://mdstrm.com/",
+            "Origin": "https://mdstrm.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Claro Sports 1 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-MXD/tvr_74cf6e51.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -115,7 +115,7 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Claro Sports 1 (M3U)",
-      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-MXD/tvr_74cf6e51.m3u8",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-MXD/claro_sports_1_92382b44.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {

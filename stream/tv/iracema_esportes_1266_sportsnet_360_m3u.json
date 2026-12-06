@@ -3,20 +3,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Sportsnet 360 (M3U)",
-      "url": "https://jmp2.uk/rok-62f1cd0d4c395a2a8ab72cff688666a0.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://jmp2.uk/",
-            "Origin": "https://jmp2.uk"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Sportsnet 360 (M3U)",
       "url": "https://varun-iptv.netlify.app/m3u/TLC.m3u8",
       "behaviorHints": {
         "proxyHeaders": {

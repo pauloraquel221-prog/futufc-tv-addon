@@ -45,20 +45,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Canal 4 (M3U)",
-      "url": "https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://5f2c1b0d880e5.streamlock.net/",
-            "Origin": "https://5f2c1b0d880e5.streamlock.net"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Canal 4 (M3U)",
       "url": "https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -66,6 +52,20 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://5cd577a3dd8ec.streamlock.net/",
             "Origin": "https://5cd577a3dd8ec.streamlock.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Canal 4 (M3U)",
+      "url": "https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://5f2c1b0d880e5.streamlock.net/",
+            "Origin": "https://5f2c1b0d880e5.streamlock.net"
           }
         }
       }
@@ -87,20 +87,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Canal 4 (M3U)",
-      "url": "https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://5924d3ad0efcf.streamlock.net/",
-            "Origin": "https://5924d3ad0efcf.streamlock.net"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Canal 4 (M3U)",
       "url": "https://videos.canal56.com/directe/stream/index.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -108,6 +94,20 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://videos.canal56.com/",
             "Origin": "https://videos.canal56.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Canal 4 (M3U)",
+      "url": "https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://5924d3ad0efcf.streamlock.net/",
+            "Origin": "https://5924d3ad0efcf.streamlock.net"
           }
         }
       }

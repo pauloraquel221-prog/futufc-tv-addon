@@ -17,6 +17,20 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Setanta Sports+ (RTMP)",
+      "url": "https://radiocret.net:8082/hls/tvcret.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://radiocret.net:8082/",
+            "Origin": "https://radiocret.net:8082"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Setanta Sports+ (RTMP)",
       "url": "https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -38,20 +52,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://espbrics.mediacdn.ru/",
             "Origin": "https://espbrics.mediacdn.ru"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports+ (RTMP)",
-      "url": "https://radiocret.net:8082/hls/tvcret.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://radiocret.net:8082/",
-            "Origin": "https://radiocret.net:8082"
           }
         }
       }

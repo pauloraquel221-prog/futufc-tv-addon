@@ -1,15 +1,15 @@
 {
   "streams": [
     {
-      "name": "NOVO MUNDO [XTREAM] • FHD 1080p",
-      "title": "CNN BRASIL MONEY FHD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/234160.m3u8",
+      "name": "4KPLAY [XTREAM] • FHD 1080p",
+      "title": "CNN Brasil Money [FHD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/249504.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
           }
         }
       }
@@ -29,15 +29,15 @@
       }
     },
     {
-      "name": "4KPLAY [XTREAM] • FHD 1080p",
-      "title": "CNN Brasil Money [FHD]",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/249504.m3u8",
+      "name": "NOVO MUNDO [XTREAM] • FHD 1080p",
+      "title": "CNN BRASIL MONEY FHD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/234160.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://4kplay33.icu/",
-            "Origin": "http://4kplay33.icu"
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
           }
         }
       }

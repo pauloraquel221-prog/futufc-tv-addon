@@ -45,6 +45,20 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "UFC",
+      "url": "https://jmp2.uk/plu-67921b873de7c8cf94233f52.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://jmp2.uk/",
+            "Origin": "https://jmp2.uk"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "UFC",
       "url": "https://jmp2.uk/plu-677d9adfa9a51b0008497fa0.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -60,20 +74,6 @@
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "UFC",
       "url": "https://jmp2.uk/plu-679205a13de7c8cf941e7857.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://jmp2.uk/",
-            "Origin": "https://jmp2.uk"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "UFC",
-      "url": "https://jmp2.uk/plu-67921b873de7c8cf94233f52.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {

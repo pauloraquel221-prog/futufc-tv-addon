@@ -3,20 +3,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "TSN 4 (RTMP)",
-      "url": "http://38b891c9.rossteleccom.net/iptv/LNE7CK973BXBGD/6445/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://38b891c9.rossteleccom.net/",
-            "Origin": "http://38b891c9.rossteleccom.net"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "TSN 4 (RTMP)",
       "url": "https://epg.pw/stream/023bb7943c2a21f0d43a2e421e22d2128cbd271c90db9f5e5f4779e458da4933.m3u8",
       "behaviorHints": {
         "proxyHeaders": {

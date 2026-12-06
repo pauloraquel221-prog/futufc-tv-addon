@@ -2,14 +2,14 @@
   "streams": [
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "DirecTV Sports+ (M3U8)",
-      "url": "http://198.204.228.26/live/qhws.m3u8",
+      "title": "DirecTV Sports (M3U8)",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://198.204.228.26/",
-            "Origin": "http://198.204.228.26"
+            "Referer": "https://rbmn-live.akamaized.net/",
+            "Origin": "https://rbmn-live.akamaized.net"
           }
         }
       }
@@ -17,7 +17,7 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "DirecTV Sports+ (M3U8)",
-      "url": "http://198.204.228.26/live/nxws.m3u8",
+      "url": "http://198.204.228.26/live/qhws.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -45,6 +45,20 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "DirecTV Sports+ (M3U8)",
+      "url": "http://198.204.228.26/live/nxws.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://198.204.228.26/",
+            "Origin": "http://198.204.228.26"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "DirecTV Sports+ (M3U8)",
       "url": "https://mdstrm.com/live-stream-playlist/5d4b0fec848918070128c8cb.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -59,13 +73,13 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "DirecTV Sports (M3U8)",
-      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8",
+      "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://rbmn-live.akamaized.net/",
-            "Origin": "https://rbmn-live.akamaized.net"
+            "Referer": "https://cnn.livestreaminggroup.info:3132/",
+            "Origin": "https://cnn.livestreaminggroup.info:3132"
           }
         }
       }
@@ -80,20 +94,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://snhls-i.akamaihd.net/",
             "Origin": "https://snhls-i.akamaihd.net"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "DirecTV Sports (M3U8)",
-      "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://cnn.livestreaminggroup.info:3132/",
-            "Origin": "https://cnn.livestreaminggroup.info:3132"
           }
         }
       }

@@ -17,20 +17,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "TNT Sports UK (M3U8)",
-      "url": "https://teleonline.github.io/listas/tv.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://teleonline.github.io/",
-            "Origin": "https://teleonline.github.io"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "TNT Sports UK (M3U8)",
       "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -38,6 +24,20 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://vs-hls-push-ww-live.akamaized.net/",
             "Origin": "https://vs-hls-push-ww-live.akamaized.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "TNT Sports UK (M3U8)",
+      "url": "https://teleonline.github.io/listas/tv.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://teleonline.github.io/",
+            "Origin": "https://teleonline.github.io"
           }
         }
       }

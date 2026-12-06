@@ -3,20 +3,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "BBC One (M3U8)",
-      "url": "http://a.files.bbci.co.uk/media/live/manifesto/audio_video/simulcast/hls/uk/abr_hdtv/ak/bbc_one_hd.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://a.files.bbci.co.uk/",
-            "Origin": "http://a.files.bbci.co.uk"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "BBC One (M3U8)",
       "url": "https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -24,6 +10,20 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://livehub-voidnet.onrender.com/",
             "Origin": "https://livehub-voidnet.onrender.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "BBC One (M3U8)",
+      "url": "http://a.files.bbci.co.uk/media/live/manifesto/audio_video/simulcast/hls/uk/hls_tablet/ak/bbc_one_london.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://a.files.bbci.co.uk/",
+            "Origin": "http://a.files.bbci.co.uk"
           }
         }
       }
@@ -59,7 +59,7 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "BBC One (M3U8)",
-      "url": "http://a.files.bbci.co.uk/media/live/manifesto/audio_video/simulcast/hls/uk/hls_tablet/ak/bbc_one_london.m3u8",
+      "url": "http://a.files.bbci.co.uk/media/live/manifesto/audio_video/simulcast/hls/uk/abr_hdtv/ak/bbc_one_hd.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {

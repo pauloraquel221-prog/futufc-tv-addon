@@ -1,20 +1,6 @@
 {
   "streams": [
     {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "UFC (HLS)",
-      "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://d12a2vxqkkh1bo.cloudfront.net/",
-            "Origin": "https://d12a2vxqkkh1bo.cloudfront.net"
-          }
-        }
-      }
-    },
-    {
       "name": "UFC_LISTA [LISTA] • SD/AUTO",
       "title": "UFC (HLS)",
       "url": "https://jmp2.uk/plu-66ed3eb27358ce000830df49.m3u8",
@@ -38,20 +24,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://jmp2.uk/",
             "Origin": "https://jmp2.uk"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "UFC (HLS)",
-      "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8$LR•IPV4•28『线路3』",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://linear-893.frequency.stream/",
-            "Origin": "https://linear-893.frequency.stream"
           }
         }
       }

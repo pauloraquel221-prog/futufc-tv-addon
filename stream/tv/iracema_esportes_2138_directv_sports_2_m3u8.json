@@ -17,7 +17,7 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "DirecTV Sports 2 (M3U8)",
-      "url": "http://45.5.59.237:8000/play/a066/index.m3u8",
+      "url": "http://45.5.59.237:8000/play/a011/index.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -31,7 +31,7 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "DirecTV Sports 2 (M3U8)",
-      "url": "http://45.5.59.237:8000/play/a011/index.m3u8",
+      "url": "http://45.5.59.237:8000/play/a066/index.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {

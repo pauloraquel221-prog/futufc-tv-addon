@@ -17,20 +17,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Setanta Sports Ukraine (M3U)",
-      "url": "http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://61.10.2.140/",
-            "Origin": "http://61.10.2.140"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports Ukraine (M3U)",
       "url": "http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u",
       "behaviorHints": {
         "proxyHeaders": {
@@ -38,6 +24,20 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "http://61.10.2.141/",
             "Origin": "http://61.10.2.141"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Setanta Sports Ukraine (M3U)",
+      "url": "http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://61.10.2.140/",
+            "Origin": "http://61.10.2.140"
           }
         }
       }

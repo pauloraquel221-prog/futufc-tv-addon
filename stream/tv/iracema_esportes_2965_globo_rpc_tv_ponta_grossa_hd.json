@@ -15,20 +15,6 @@
       }
     },
     {
-      "name": "VAI AGORA [XTREAM] • HD 720p",
-      "title": "Globo RPC TV Ponta Grossa HD",
-      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72037.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://vaiagora.vip/",
-            "Origin": "http://vaiagora.vip"
-          }
-        }
-      }
-    },
-    {
       "name": "4KPLAY [XTREAM] • HD 720p",
       "title": "Globo RPC TV Ponta Grossa [HD]",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/319128.m3u8",
@@ -38,6 +24,20 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "http://4kplay33.icu/",
             "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    },
+    {
+      "name": "VAI AGORA [XTREAM] • HD 720p",
+      "title": "Globo RPC TV Ponta Grossa HD",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72037.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip/",
+            "Origin": "http://vaiagora.vip"
           }
         }
       }
