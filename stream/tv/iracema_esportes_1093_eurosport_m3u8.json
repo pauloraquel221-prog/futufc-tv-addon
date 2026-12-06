@@ -3,20 +3,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Eurosport (M3U8)",
-      "url": "https://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/219/stream.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://cdnua06.hls.tv/",
-            "Origin": "https://cdnua06.hls.tv"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Eurosport (M3U8)",
       "url": "http://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/216/stream.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -38,6 +24,20 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://d3b6q2ou5kp8ke.cloudfront.net/",
             "Origin": "https://d3b6q2ou5kp8ke.cloudfront.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Eurosport (M3U8)",
+      "url": "https://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/219/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdnua06.hls.tv/",
+            "Origin": "https://cdnua06.hls.tv"
           }
         }
       }

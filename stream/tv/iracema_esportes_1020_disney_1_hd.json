@@ -3,20 +3,6 @@
     {
       "name": "NOVO MUNDO [XTREAM] • HD 720p",
       "title": "DISNEY + 1 HD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1603262.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
-      "name": "NOVO MUNDO [XTREAM] • HD 720p",
-      "title": "DISNEY + 1 HD",
       "url": "http://novomundo.live:80/live/41625496/52949419/1603263.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -31,7 +17,7 @@
     {
       "name": "NOVO MUNDO [XTREAM] • HD 720p",
       "title": "DISNEY + 1 HD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1603261.m3u8",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1603262.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -57,6 +43,20 @@
       }
     },
     {
+      "name": "NOVO MUNDO [XTREAM] • HD 720p",
+      "title": "DISNEY + 1 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1603261.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
       "name": "ONEPLAYFASTPRO [XTREAM] • HD 720p",
       "title": "DISNEY+ 1 [HD]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/300945.m3u8",
@@ -66,20 +66,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "http://oneplayfastpro.xyz/",
             "Origin": "http://oneplayfastpro.xyz"
-          }
-        }
-      }
-    },
-    {
-      "name": "VAI AGORA [XTREAM] • HD 720p",
-      "title": "Disney + 1 HD",
-      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/128347.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://vaiagora.vip/",
-            "Origin": "http://vaiagora.vip"
           }
         }
       }

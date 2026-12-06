@@ -17,20 +17,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Flow Sports 1 (RTMP)",
-      "url": "https://rtmp.edentv.bj/hls/stream.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://rtmp.edentv.bj/",
-            "Origin": "https://rtmp.edentv.bj"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Flow Sports 1 (RTMP)",
       "url": "https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -38,6 +24,20 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://jmp2.uk/",
             "Origin": "https://jmp2.uk"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Flow Sports 1 (RTMP)",
+      "url": "https://rtmp.edentv.bj/hls/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rtmp.edentv.bj/",
+            "Origin": "https://rtmp.edentv.bj"
           }
         }
       }

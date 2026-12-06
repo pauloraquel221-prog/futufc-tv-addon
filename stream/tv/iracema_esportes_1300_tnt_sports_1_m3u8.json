@@ -1,15 +1,15 @@
 {
   "streams": [
     {
-      "name": "LISTAG [LISTA] • SD/AUTO",
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
       "title": "TNT Sports 1 (M3U8)",
-      "url": "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8",
+      "url": "http://cdn.balelbrus.com/bigteisti20/08946942/index.m3u8?token=eG1lbnRzMnx8V0RnNU1EZ3hNek16TURZMWVBPT0=",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://cdn-shop-lc-01.vos360.video/",
-            "Origin": "https://cdn-shop-lc-01.vos360.video"
+            "Referer": "http://cdn.balelbrus.com/",
+            "Origin": "http://cdn.balelbrus.com"
           }
         }
       }
@@ -29,29 +29,15 @@
       }
     },
     {
-      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "TNT Sports 1 (M3U8)",
-      "url": "http://cdn.balelbrus.com/bigteisti20/08946942/index.m3u8?token=eG1lbnRzMnx8V0RnNU1EZ3hNek16TURZMWVBPT0=",
+      "url": "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://cdn.balelbrus.com/",
-            "Origin": "http://cdn.balelbrus.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "UFC_LISTA [LISTA] • SD/AUTO",
-      "title": "TNT Sports 1 (M3U8)",
-      "url": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhmOjE3OTU2OTA4MDg3MzI6Y2RubGl2ZXR2LnR2OjEyYWI1NDMyMDFlOGIwN2UuNWRkYTUwNDg2NjVjOWJjZjVkMDYxMDYzOGFmYzllNTU5MzJlMGE4OGUzZDg2OTk0NzA2NzU2ZDZhYWM5OTVkNw",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://cdnlivetv.tv/",
-            "Origin": "https://cdnlivetv.tv"
+            "Referer": "https://cdn-shop-lc-01.vos360.video/",
+            "Origin": "https://cdn-shop-lc-01.vos360.video"
           }
         }
       }

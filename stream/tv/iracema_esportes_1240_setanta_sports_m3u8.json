@@ -2,90 +2,6 @@
   "streams": [
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports (M3U8)",
-      "url": "https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://live-uvelirochka.cdnvideo.ru/",
-            "Origin": "https://live-uvelirochka.cdnvideo.ru"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports (M3U8)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVSANGATTV/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://mumt06.tangotv.in/",
-            "Origin": "https://mumt06.tangotv.in"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports (M3U8)",
-      "url": "https://s7.iptv-24.net/1263/tracks-v1a1a1/mono.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://s7.iptv-24.net/",
-            "Origin": "https://s7.iptv-24.net"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports (M3U8)",
-      "url": "https://s7.iptv-24.net/1264/tracks-v1a1a1/mono.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://s7.iptv-24.net/",
-            "Origin": "https://s7.iptv-24.net"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports (M3U8)",
-      "url": "https://s7.iptv-24.net/blocked/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://s7.iptv-24.net/",
-            "Origin": "https://s7.iptv-24.net"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports (M3U8)",
-      "url": "http://hls.goodgame.ru/hls/206355.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://hls.goodgame.ru/",
-            "Origin": "http://hls.goodgame.ru"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Setanta Sports+ (M3U8)",
       "url": "http://85.117.61.84/setanta2/index.m3u8",
       "behaviorHints": {
@@ -94,48 +10,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "http://85.117.61.84/",
             "Origin": "http://85.117.61.84"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports+ (M3U8)",
-      "url": "http://cdn.adultiptv.net/gangbang.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://cdn.adultiptv.net/",
-            "Origin": "http://cdn.adultiptv.net"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports+ (M3U8)",
-      "url": "http://59ec5453559f0.streamlock.net:1935/Miamitv/smil:WEB/chuklist.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://59ec5453559f0.streamlock.net:1935/",
-            "Origin": "http://59ec5453559f0.streamlock.net:1935"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports+ (M3U8)",
-      "url": "http://live.redtraffic.xyz/bigdick.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://live.redtraffic.xyz/",
-            "Origin": "http://live.redtraffic.xyz"
           }
         }
       }

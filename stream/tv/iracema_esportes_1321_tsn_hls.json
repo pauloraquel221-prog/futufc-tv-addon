@@ -1,34 +1,6 @@
 {
   "streams": [
     {
-      "name": "GERADA_CORRIGIDA [LISTA] • HD 720p",
-      "title": "TSN (HLS)",
-      "url": "https://cdnesmain.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://cdnesmain.telesur.ultrabase.net/",
-            "Origin": "https://cdnesmain.telesur.ultrabase.net"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • HD 720p",
-      "title": "TSN (HLS)",
-      "url": "https://cdnenmain.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://cdnenmain.telesur.ultrabase.net/",
-            "Origin": "https://cdnenmain.telesur.ultrabase.net"
-          }
-        }
-      }
-    },
-    {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "TSN (HLS)",
       "url": "https://lajiao-bo.com/20190514/tSN0gPlb/index.m3u8",
@@ -38,104 +10,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://lajiao-bo.com/",
             "Origin": "https://lajiao-bo.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "TSN (HLS)",
-      "url": "https://youku.cdn2-okzy.com/20191118/5673_d457e476/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://youku.cdn2-okzy.com/",
-            "Origin": "https://youku.cdn2-okzy.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "TSN (HLS)",
-      "url": "https://sp04-ba.shcjh.org/videos/orange-prod/2019/12/05/0d8fe360-171c-11ea-8ed5-00d861528fee/hls/480/2a2cb826-1731-11ea-8ed5-00d861528fee.m3u8?horizontal=1",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://sp04-ba.shcjh.org/",
-            "Origin": "https://sp04-ba.shcjh.org"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "TSN (HLS)",
-      "url": "https://videozm.dlyilian.com:8091/20191024/bDWD8mKU/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://videozm.dlyilian.com:8091/",
-            "Origin": "https://videozm.dlyilian.com:8091"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "TSN (HLS)",
-      "url": "https://xxx.sdhdbd1.com/52av/20191209/%e6%97%a5%e9%9f%a9%e6%97%a0%e7%a0%81/%e5%96%9c%e6%ac%a2%e4%b8%8a%e5%a5%b9/SD/playlist.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://xxx.sdhdbd1.com/",
-            "Origin": "https://xxx.sdhdbd1.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "TSN (HLS)",
-      "url": "https://xxx.sdhdbd1.com/52av/20191212/%e4%b8%ad%e6%96%87%e5%ad%97%e5%b9%95/%e5%8f%8b%e4%ba%ba%e3%81%ae%e5%a6%bb%e3%81%af%e3%83%89%e3%82%b9%e3%82%b1/SD/playlist.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://xxx.sdhdbd1.com/",
-            "Origin": "https://xxx.sdhdbd1.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "TSN (HLS)",
-      "url": "https://cdn30.liveonlineservices.com/hls/tagtv.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://cdn30.liveonlineservices.com/",
-            "Origin": "https://cdn30.liveonlineservices.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "TSN (HLS)",
-      "url": "https://59d8c0cee6f3d.streamlock.net/tsn/tsn_mobile/playlist.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://59d8c0cee6f3d.streamlock.net/",
-            "Origin": "https://59d8c0cee6f3d.streamlock.net"
           }
         }
       }

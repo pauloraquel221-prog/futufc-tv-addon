@@ -13,20 +13,6 @@
           }
         }
       }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "DSports (RTMP)",
-      "url": "https://raw.githubusercontent.com/iprtl/m3u/live/Freetv.m3u",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://raw.githubusercontent.com/",
-            "Origin": "https://raw.githubusercontent.com"
-          }
-        }
-      }
     }
   ]
 }

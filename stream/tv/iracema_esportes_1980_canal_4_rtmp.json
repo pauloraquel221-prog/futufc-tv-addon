@@ -3,20 +3,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Canal 4 (RTMP)",
-      "url": "https://avantstreaming.es/hls/canal3.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://avantstreaming.es/",
-            "Origin": "https://avantstreaming.es"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Canal 4 (RTMP)",
       "url": "https://5caf24a595d94.streamlock.net:1937/8014/8014/playlist.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -31,13 +17,13 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Canal 4 (RTMP)",
-      "url": "https://ingest1-video.streaming-pro.com/canaltaronja/central/playlist.m3u8",
+      "url": "https://avantstreaming.es/hls/canal3.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://ingest1-video.streaming-pro.com/",
-            "Origin": "https://ingest1-video.streaming-pro.com"
+            "Referer": "https://avantstreaming.es/",
+            "Origin": "https://avantstreaming.es"
           }
         }
       }

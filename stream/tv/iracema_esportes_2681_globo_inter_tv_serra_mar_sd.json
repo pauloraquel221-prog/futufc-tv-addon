@@ -1,6 +1,20 @@
 {
   "streams": [
     {
+      "name": "4KPLAY [XTREAM] • SD/AUTO",
+      "title": "GLOBO INTER TV SERRA MAR [SD]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/446.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    },
+    {
       "name": "ONEPLAYFASTPRO [XTREAM] • SD/AUTO",
       "title": "GLOBO INTER TV SERRA MAR [SD]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/446.m3u8",
@@ -24,20 +38,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "http://vaiagora.vip/",
             "Origin": "http://vaiagora.vip"
-          }
-        }
-      }
-    },
-    {
-      "name": "4KPLAY [XTREAM] • SD/AUTO",
-      "title": "GLOBO INTER TV SERRA MAR [SD]",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/446.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://4kplay33.icu/",
-            "Origin": "http://4kplay33.icu"
           }
         }
       }

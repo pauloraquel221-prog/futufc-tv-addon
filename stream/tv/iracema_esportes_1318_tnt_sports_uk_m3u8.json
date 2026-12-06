@@ -3,13 +3,13 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "TNT Sports UK (M3U8)",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8",
+      "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://shd-gcp-live.edgenextcdn.net/",
-            "Origin": "https://shd-gcp-live.edgenextcdn.net"
+            "Referer": "https://iptv-org.github.io/",
+            "Origin": "https://iptv-org.github.io"
           }
         }
       }
@@ -24,20 +24,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://teleonline.github.io/",
             "Origin": "https://teleonline.github.io"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "TNT Sports UK (M3U8)",
-      "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://iptv-org.github.io/",
-            "Origin": "https://iptv-org.github.io"
           }
         }
       }

@@ -2,14 +2,14 @@
   "streams": [
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports (M3U)",
-      "url": "https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8",
+      "title": "Setanta Sports+ (M3U)",
+      "url": "http://178.134.1.158:8081/viasatsport/index.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://qcpdqumitwf.a.trbcdn.net/",
-            "Origin": "https://qcpdqumitwf.a.trbcdn.net"
+            "Referer": "http://178.134.1.158:8081/",
+            "Origin": "http://178.134.1.158:8081"
           }
         }
       }
@@ -31,111 +31,13 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Setanta Sports (M3U)",
-      "url": "https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8",
+      "url": "https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://public.apsny.camera/",
-            "Origin": "https://public.apsny.camera"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports (M3U)",
-      "url": "http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/2523/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://tpjgkqnu.vexiumis.top/",
-            "Origin": "http://tpjgkqnu.vexiumis.top"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports (M3U)",
-      "url": "http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/6544/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://tpjgkqnu.vexiumis.top/",
-            "Origin": "http://tpjgkqnu.vexiumis.top"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports+ (M3U)",
-      "url": "https://stream.sstv.ge/live/sstv/playlist.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://stream.sstv.ge/",
-            "Origin": "https://stream.sstv.ge"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports+ (M3U)",
-      "url": "http://178.134.1.158:8081/viasatsport/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://178.134.1.158:8081/",
-            "Origin": "http://178.134.1.158:8081"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports+ (M3U)",
-      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BD/bein_sports_hd_7ade2467.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://bugsfreeweb.github.io/",
-            "Origin": "https://bugsfreeweb.github.io"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports+ (M3U)",
-      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BD/star_sports_1_hindi_b4d51c45.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://bugsfreeweb.github.io/",
-            "Origin": "https://bugsfreeweb.github.io"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Setanta Sports+ (M3U)",
-      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BD/setanta_sports_2_1dcaffa1.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://bugsfreeweb.github.io/",
-            "Origin": "https://bugsfreeweb.github.io"
+            "Referer": "https://qcpdqumitwf.a.trbcdn.net/",
+            "Origin": "https://qcpdqumitwf.a.trbcdn.net"
           }
         }
       }

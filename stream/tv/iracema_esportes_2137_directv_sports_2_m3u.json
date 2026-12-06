@@ -3,6 +3,20 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "DirecTV Sports 2 (M3U)",
+      "url": "http://190.117.20.37:8000/play/a08d/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://190.117.20.37:8000/",
+            "Origin": "http://190.117.20.37:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "DirecTV Sports 2 (M3U)",
       "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-MXD/aym_sports_256fe359.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -45,20 +59,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "DirecTV Sports 2 (M3U)",
-      "url": "http://190.117.20.37:8000/play/a08d/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://190.117.20.37:8000/",
-            "Origin": "http://190.117.20.37:8000"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "DirecTV Sports 2 (M3U)",
       "url": "http://daleplay.club:8080/live/UserMkeG/9zYuquSkXP/8de55819-3988-40df-831a-4ebf871cf722.m3u",
       "behaviorHints": {
         "proxyHeaders": {
@@ -94,20 +94,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "http://daleplay.club:8080/",
             "Origin": "http://daleplay.club:8080"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "DirecTV Sports 2 (M3U)",
-      "url": "https://redirector.dps.live/hls/13viajes/playlist.m3u8?PlaylistM3UCL",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://redirector.dps.live/",
-            "Origin": "https://redirector.dps.live"
           }
         }
       }

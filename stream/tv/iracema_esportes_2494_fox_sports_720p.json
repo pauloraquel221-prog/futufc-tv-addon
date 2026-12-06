@@ -13,20 +13,6 @@
           }
         }
       }
-    },
-    {
-      "name": "LISTAG [LISTA] • HD 720p",
-      "title": "Fox Sports (720p)",
-      "url": "https://futbol9865.ultratv13.workers.dev/deportivo111/78.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://futbol9865.ultratv13.workers.dev/",
-            "Origin": "https://futbol9865.ultratv13.workers.dev"
-          }
-        }
-      }
     }
   ]
 }

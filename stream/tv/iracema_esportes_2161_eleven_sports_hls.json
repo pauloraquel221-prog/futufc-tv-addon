@@ -1,20 +1,6 @@
 {
   "streams": [
     {
-      "name": "LISTAG [LISTA] • HD 720p",
-      "title": "Eleven Sports (HLS)",
-      "url": "https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://nosignal1.antenaplay.ro/",
-            "Origin": "https://nosignal1.antenaplay.ro"
-          }
-        }
-      }
-    },
-    {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Eleven Sports (HLS)",
       "url": "http://92.114.85.87:8016/play/a005/index.m3u8",
@@ -52,6 +38,20 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://cdn3.wowza.com/",
             "Origin": "https://cdn3.wowza.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • HD 720p",
+      "title": "Eleven Sports (HLS)",
+      "url": "https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://nosignal1.antenaplay.ro/",
+            "Origin": "https://nosignal1.antenaplay.ro"
           }
         }
       }

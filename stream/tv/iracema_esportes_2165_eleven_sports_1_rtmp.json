@@ -17,20 +17,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Eleven Sports 1 (RTMP)",
-      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://sw1.tanitweb.net/",
-            "Origin": "https://sw1.tanitweb.net"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Eleven Sports 1 (RTMP)",
       "url": "https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -38,6 +24,20 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://rtmp.elektrika.cz/",
             "Origin": "https://rtmp.elektrika.cz"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Eleven Sports 1 (RTMP)",
+      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://sw1.tanitweb.net/",
+            "Origin": "https://sw1.tanitweb.net"
           }
         }
       }

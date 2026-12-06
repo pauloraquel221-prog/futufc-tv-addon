@@ -29,34 +29,6 @@
       }
     },
     {
-      "name": "AFG154 [XTREAM] • FHD 1080p",
-      "title": "ESPN 2 FHD",
-      "url": "http://afg154.life/live/2517196817962/1854172424814/71116.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://afg154.life/",
-            "Origin": "http://afg154.life"
-          }
-        }
-      }
-    },
-    {
-      "name": "VAI AGORA [XTREAM] • FHD 1080p",
-      "title": "ESPN 2 FHD",
-      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71919.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://vaiagora.vip/",
-            "Origin": "http://vaiagora.vip"
-          }
-        }
-      }
-    },
-    {
       "name": "4KPLAY [XTREAM] • FHD 1080p",
       "title": "ESPN 2 [FHD]",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/251.m3u8",
@@ -71,29 +43,15 @@
       }
     },
     {
-      "name": "FUTEBOL_RAW [LISTA] • FHD 1080p",
+      "name": "VAI AGORA [XTREAM] • FHD 1080p",
       "title": "ESPN 2 FHD",
-      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/6932",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71919.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://canal231.com/",
-            "Origin": "https://canal231.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "FUTEBOL_RAW [LISTA] • FHD 1080p",
-      "title": "ESPN 2 FHD",
-      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/26161",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://canal231.com/",
-            "Origin": "https://canal231.com"
+            "Referer": "http://vaiagora.vip/",
+            "Origin": "http://vaiagora.vip"
           }
         }
       }

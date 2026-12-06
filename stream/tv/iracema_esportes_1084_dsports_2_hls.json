@@ -1,15 +1,15 @@
 {
   "streams": [
     {
-      "name": "LISTAG [LISTA] • SD/AUTO",
+      "name": "UFC_LISTA [LISTA] • SD/AUTO",
       "title": "DSports 2 (HLS)",
-      "url": "https://wescottcc.piksel.tech/hls/live/2041478/adp/playlist.m3u8",
+      "url": "https://stream1.sersat.com/hls/garagetv.m3u8?wowzasessionid=@iprtlk",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://wescottcc.piksel.tech/",
-            "Origin": "https://wescottcc.piksel.tech"
+            "Referer": "https://stream1.sersat.com/",
+            "Origin": "https://stream1.sersat.com"
           }
         }
       }
@@ -29,15 +29,15 @@
       }
     },
     {
-      "name": "UFC_LISTA [LISTA] • SD/AUTO",
+      "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "DSports 2 (HLS)",
-      "url": "https://stream1.sersat.com/hls/garagetv.m3u8?wowzasessionid=@iprtlk",
+      "url": "https://wescottcc.piksel.tech/hls/live/2041478/adp/playlist.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://stream1.sersat.com/",
-            "Origin": "https://stream1.sersat.com"
+            "Referer": "https://wescottcc.piksel.tech/",
+            "Origin": "https://wescottcc.piksel.tech"
           }
         }
       }

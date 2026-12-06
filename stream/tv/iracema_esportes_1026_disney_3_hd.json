@@ -3,7 +3,7 @@
     {
       "name": "NOVO MUNDO [XTREAM] • HD 720p",
       "title": "DISNEY + 3 HD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1603259.m3u8",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1603266.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -16,8 +16,8 @@
     },
     {
       "name": "NOVO MUNDO [XTREAM] • HD 720p",
-      "title": "DISNEY + 3 HD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1603266.m3u8",
+      "title": "DISNEY+ 3 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1774214.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -44,8 +44,8 @@
     },
     {
       "name": "NOVO MUNDO [XTREAM] • HD 720p",
-      "title": "DISNEY+ 3 HD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1774214.m3u8",
+      "title": "DISNEY + 3 HD",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1603259.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -66,34 +66,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "http://oneplayfastpro.xyz/",
             "Origin": "http://oneplayfastpro.xyz"
-          }
-        }
-      }
-    },
-    {
-      "name": "VAI AGORA [XTREAM] • HD 720p",
-      "title": "Disney + 3 HD",
-      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/129346.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://vaiagora.vip/",
-            "Origin": "http://vaiagora.vip"
-          }
-        }
-      }
-    },
-    {
-      "name": "4KPLAY [XTREAM] • HD 720p",
-      "title": "DISNEY+ 3 [HD]",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/300947.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://4kplay33.icu/",
-            "Origin": "http://4kplay33.icu"
           }
         }
       }

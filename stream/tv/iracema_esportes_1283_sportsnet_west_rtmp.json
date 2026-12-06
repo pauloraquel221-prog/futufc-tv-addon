@@ -1,34 +1,6 @@
 {
   "streams": [
     {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (RTMP)",
-      "url": "https://epg.pw/stream/d8ea0e185eab979c4a2545cf65fc91a4c2457329319ec5c2921176bf36ff2c33.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://epg.pw/",
-            "Origin": "https://epg.pw"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (RTMP)",
-      "url": "http://217.11.177.56/streams/media/o2tv_720x576/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://217.11.177.56/",
-            "Origin": "http://217.11.177.56"
-          }
-        }
-      }
-    },
-    {
       "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
       "title": "Sportsnet West (RTMP)",
       "url": "http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8",
@@ -38,48 +10,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "http://1.rtmp.org/",
             "Origin": "http://1.rtmp.org"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (RTMP)",
-      "url": "http://alv.encohd.co:39591/live/j0roNAC/n3XT33/358.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://alv.encohd.co:39591/",
-            "Origin": "http://alv.encohd.co:39591"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (RTMP)",
-      "url": "http://alv.encohd.co:39591/live/j0roNAC/n3XT33/359.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://alv.encohd.co:39591/",
-            "Origin": "http://alv.encohd.co:39591"
-          }
-        }
-      }
-    },
-    {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
-      "title": "Sportsnet West (RTMP)",
-      "url": "http://rogerslive-i.akamaihd.net/hls/live/202801/event/007.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://rogerslive-i.akamaihd.net/",
-            "Origin": "http://rogerslive-i.akamaihd.net"
           }
         }
       }

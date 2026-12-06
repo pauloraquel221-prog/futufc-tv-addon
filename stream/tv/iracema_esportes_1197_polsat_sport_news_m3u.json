@@ -17,7 +17,7 @@
     {
       "name": "UFC_LISTA [LISTA] • SD/AUTO",
       "title": "Polsat Sport News (M3U)",
-      "url": "http://fr01.spr24.net/19139/index.m3u8?token=BQF9PmuRpcxUqR",
+      "url": "http://fr01.spr24.net/19140/index.m3u8?token=BQF9PmuRpcxUqR",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
@@ -31,7 +31,7 @@
     {
       "name": "UFC_LISTA [LISTA] • SD/AUTO",
       "title": "Polsat Sport News (M3U)",
-      "url": "http://fr01.spr24.net/19140/index.m3u8?token=BQF9PmuRpcxUqR",
+      "url": "http://fr01.spr24.net/19139/index.m3u8?token=BQF9PmuRpcxUqR",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {

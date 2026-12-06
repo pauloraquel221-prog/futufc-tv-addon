@@ -17,20 +17,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "BBC One (M3U8)",
-      "url": "https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master_5.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/",
-            "Origin": "https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "BBC One (M3U8)",
       "url": "https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -52,6 +38,20 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://content.uplynk.com/",
             "Origin": "https://content.uplynk.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "BBC One (M3U8)",
+      "url": "https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master_5.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/",
+            "Origin": "https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com"
           }
         }
       }

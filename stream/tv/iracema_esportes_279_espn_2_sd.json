@@ -1,20 +1,6 @@
 {
   "streams": [
     {
-      "name": "NOVO MUNDO [XTREAM] • SD/AUTO",
-      "title": "ESPN 2 SD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/437928.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
       "name": "ONEPLAYFASTPRO [XTREAM] • SD/AUTO",
       "title": "ESPN 2 [SD]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/267.m3u8",
@@ -29,29 +15,15 @@
       }
     },
     {
-      "name": "AFG154 [XTREAM] • SD/AUTO",
+      "name": "NOVO MUNDO [XTREAM] • SD/AUTO",
       "title": "ESPN 2 SD",
-      "url": "http://afg154.life/live/2517196817962/1854172424814/71192.m3u8",
+      "url": "http://novomundo.live:80/live/41625496/52949419/437928.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://afg154.life/",
-            "Origin": "http://afg154.life"
-          }
-        }
-      }
-    },
-    {
-      "name": "VAI AGORA [XTREAM] • SD/AUTO",
-      "title": "ESPN 2 SD",
-      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71923.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://vaiagora.vip/",
-            "Origin": "http://vaiagora.vip"
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
           }
         }
       }
@@ -71,29 +43,15 @@
       }
     },
     {
-      "name": "FUTEBOL_RAW [LISTA] • SD/AUTO",
+      "name": "VAI AGORA [XTREAM] • SD/AUTO",
       "title": "ESPN 2 SD",
-      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/6590",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71923.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://canal231.com/",
-            "Origin": "https://canal231.com"
-          }
-        }
-      }
-    },
-    {
-      "name": "FUTEBOL_RAW [LISTA] • SD/AUTO",
-      "title": "ESPN 2 SD",
-      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/10826",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://canal231.com/",
-            "Origin": "https://canal231.com"
+            "Referer": "http://vaiagora.vip/",
+            "Origin": "http://vaiagora.vip"
           }
         }
       }

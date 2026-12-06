@@ -15,20 +15,6 @@
       }
     },
     {
-      "name": "AFG154 [XTREAM] • HD 720p",
-      "title": "FOX SPORTS 2 HD",
-      "url": "http://afg154.life/live/2517196817962/1854172424814/71342.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://afg154.life/",
-            "Origin": "http://afg154.life"
-          }
-        }
-      }
-    },
-    {
       "name": "4KPLAY [XTREAM] • HD 720p",
       "title": "FOX SPORTS 2 [HD]",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/263.m3u8",

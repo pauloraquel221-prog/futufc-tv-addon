@@ -3,6 +3,20 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Claro Sports (HLS)",
+      "url": "https://live-content.xumo.com/2592/content/XM06GWT4TVFWAW/22861908/3.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://live-content.xumo.com/",
+            "Origin": "https://live-content.xumo.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Claro Sports (HLS)",
       "url": "https://pistream.ddns.net/hls/stream.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -24,20 +38,6 @@
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
             "Referer": "https://streamtv.onliv3.online:1936/",
             "Origin": "https://streamtv.onliv3.online:1936"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Claro Sports (HLS)",
-      "url": "https://live-content.xumo.com/2592/content/XM06GWT4TVFWAW/22861908/3.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://live-content.xumo.com/",
-            "Origin": "https://live-content.xumo.com"
           }
         }
       }

@@ -3,62 +3,6 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Canal 4 (M3U8)",
-      "url": "https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://stream.arcast.com.ar/",
-            "Origin": "https://stream.arcast.com.ar"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Canal 4 (M3U8)",
-      "url": "https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://nd106.republicaservers.com:4433/",
-            "Origin": "https://nd106.republicaservers.com:4433"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Canal 4 (M3U8)",
-      "url": "https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://videoserver.tmcreativos.com:19360/",
-            "Origin": "https://videoserver.tmcreativos.com:19360"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Canal 4 (M3U8)",
-      "url": "https://vid.canal1cr.com:3424/multi_live/play_720.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://vid.canal1cr.com:3424/",
-            "Origin": "https://vid.canal1cr.com:3424"
-          }
-        }
-      }
-    },
-    {
-      "name": "LISTAG [LISTA] • SD/AUTO",
-      "title": "Canal 4 (M3U8)",
       "url": "http://181.78.49.113:9999/play/a068/index.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
@@ -87,13 +31,27 @@
     {
       "name": "LISTAG [LISTA] • SD/AUTO",
       "title": "Canal 4 (M3U8)",
-      "url": "https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8",
+      "url": "https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8",
       "behaviorHints": {
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "https://jmp2.uk/",
-            "Origin": "https://jmp2.uk"
+            "Referer": "https://stream.arcast.com.ar/",
+            "Origin": "https://stream.arcast.com.ar"
+          }
+        }
+      }
+    },
+    {
+      "name": "LISTAG [LISTA] • SD/AUTO",
+      "title": "Canal 4 (M3U8)",
+      "url": "https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://videoserver.tmcreativos.com:19360/",
+            "Origin": "https://videoserver.tmcreativos.com:19360"
           }
         }
       }
