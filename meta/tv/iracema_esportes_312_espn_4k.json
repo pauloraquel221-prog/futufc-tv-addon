@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_312_espn_4k",
+    "type": "tv",
+    "name": "ESPN 4K",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "CANAIS 4K • 4K UHD",
+    "genres": [
+      "CANAIS 4K"
+    ]
+  }
+}

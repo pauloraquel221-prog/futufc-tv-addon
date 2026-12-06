@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_198_band_sports_fhd",
+    "type": "tv",
+    "name": "BAND SPORTS FHD",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "ESPORTES • FHD 1080p",
+    "genres": [
+      "ESPORTES"
+    ]
+  }
+}

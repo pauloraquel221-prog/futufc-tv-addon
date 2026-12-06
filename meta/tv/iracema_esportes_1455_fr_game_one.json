@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1455_fr_game_one",
+    "type": "tv",
+    "name": "[FR] Game One",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Canais | França • SD/AUTO",
+    "genres": [
+      "Canais | França"
+    ]
+  }
+}

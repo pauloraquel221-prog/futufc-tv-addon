@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1116_eurosport_2_turkiye",
+    "type": "tv",
+    "name": "Eurosport 2 Turkiye",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "Sports • SD/AUTO",
+    "genres": [
+      "Sports"
+    ]
+  }
+}

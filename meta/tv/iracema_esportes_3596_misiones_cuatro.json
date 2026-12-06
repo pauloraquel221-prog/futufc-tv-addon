@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3596_misiones_cuatro",
+    "type": "tv",
+    "name": "Misiones Cuatro",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "LISTA_ARGENTINA [LISTA] • HD 720p",
+    "genres": [
+      "LISTA_ARGENTINA [LISTA]"
+    ]
+  }
+}

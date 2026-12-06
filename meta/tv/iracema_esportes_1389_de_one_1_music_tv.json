@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1389_de_one_1_music_tv",
+    "type": "tv",
+    "name": "[DE] One 1 Music TV",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Canais | Alemanha • SD/AUTO",
+    "genres": [
+      "Canais | Alemanha"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_692_de_eurosport_1_fhd",
+    "type": "tv",
+    "name": "[DE] Eurosport 1 FHD",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "Canais | Alemanha • FHD 1080p",
+    "genres": [
+      "Canais | Alemanha"
+    ]
+  }
+}

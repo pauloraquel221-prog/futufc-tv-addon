@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_549_sportv_2_fhd_h265",
+    "type": "tv",
+    "name": "SPORTV 2 [FHD][H265]",
+    "poster": "./assets/logos/logo_sportv.svg",
+    "background": "./assets/logos/logo_sportv.svg",
+    "logo": "./assets/logos/logo_sportv.svg",
+    "posterShape": "square",
+    "description": "Canais | SporTV • FHD 1080p",
+    "genres": [
+      "Canais | SporTV"
+    ]
+  }
+}

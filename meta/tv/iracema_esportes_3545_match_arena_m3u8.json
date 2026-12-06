@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3545_match_arena_m3u8",
+    "type": "tv",
+    "name": "Match! Arena (M3U8)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

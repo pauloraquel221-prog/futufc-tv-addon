@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_974_dazn_1_m3u",
+    "type": "tv",
+    "name": "DAZN 1 (M3U)",
+    "poster": "./assets/logos/logo_dazn.svg",
+    "background": "./assets/logos/logo_dazn.svg",
+    "logo": "./assets/logos/logo_dazn.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

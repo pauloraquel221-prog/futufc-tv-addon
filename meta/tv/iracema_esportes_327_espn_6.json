@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_327_espn_6",
+    "type": "tv",
+    "name": "ESPN 6",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Deportes • SD/AUTO",
+    "genres": [
+      "Deportes"
+    ]
+  }
+}

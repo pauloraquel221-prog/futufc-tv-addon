@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_333_espn_6_fhd_h265",
+    "type": "tv",
+    "name": "ESPN 6 FHD [H265]",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Canais | ESPN • FHD 1080p",
+    "genres": [
+      "Canais | ESPN"
+    ]
+  }
+}

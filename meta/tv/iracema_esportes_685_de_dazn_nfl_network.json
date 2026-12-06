@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_685_de_dazn_nfl_network",
+    "type": "tv",
+    "name": "[DE] DAZN NFL NETWORK",
+    "poster": "./assets/logos/logo_dazn.svg",
+    "background": "./assets/logos/logo_dazn.svg",
+    "logo": "./assets/logos/logo_dazn.svg",
+    "posterShape": "square",
+    "description": "Canais | Alemanha • SD/AUTO",
+    "genres": [
+      "Canais | Alemanha"
+    ]
+  }
+}

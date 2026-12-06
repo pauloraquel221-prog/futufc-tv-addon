@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_359_espn_hd",
+    "type": "tv",
+    "name": "ESPN HD",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "SPORTS • HD 720p",
+    "genres": [
+      "SPORTS"
+    ]
+  }
+}

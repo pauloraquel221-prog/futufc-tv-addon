@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_138_band_barriga_verde_sc_fhd",
+    "type": "tv",
+    "name": "BAND BARRIGA VERDE SC FHD",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "BAND • FHD 1080p",
+    "genres": [
+      "BAND"
+    ]
+  }
+}

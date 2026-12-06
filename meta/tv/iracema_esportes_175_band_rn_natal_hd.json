@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_175_band_rn_natal_hd",
+    "type": "tv",
+    "name": "BAND RN - NATAL HD",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "BAND • HD 720p",
+    "genres": [
+      "BAND"
+    ]
+  }
+}

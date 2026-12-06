@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1470_il_one",
+    "type": "tv",
+    "name": "[IL] one",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Canais | Israel • SD/AUTO",
+    "genres": [
+      "Canais | Israel"
+    ]
+  }
+}

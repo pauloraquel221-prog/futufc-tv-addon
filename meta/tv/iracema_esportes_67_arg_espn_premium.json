@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_67_arg_espn_premium",
+    "type": "tv",
+    "name": "[ARG] ESPN Premium",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Canais | Argentina • SD/AUTO",
+    "genres": [
+      "Canais | Argentina"
+    ]
+  }
+}

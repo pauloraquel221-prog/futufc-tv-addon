@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_87_fr_bip_tv_berry_issoudun_premier",
+    "type": "tv",
+    "name": "[FR] BIP TV (Berry Issoudun Premiere)",
+    "poster": "./assets/logos/logo_premiere.svg",
+    "background": "./assets/logos/logo_premiere.svg",
+    "logo": "./assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "Canais | França • SD/AUTO",
+    "genres": [
+      "Canais | França"
+    ]
+  }
+}

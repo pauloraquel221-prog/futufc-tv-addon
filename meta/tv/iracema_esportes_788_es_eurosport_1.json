@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_788_es_eurosport_1",
+    "type": "tv",
+    "name": "[ES] Eurosport 1",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "Canais | Espanha • SD/AUTO",
+    "genres": [
+      "Canais | Espanha"
+    ]
+  }
+}

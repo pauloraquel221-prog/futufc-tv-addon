@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1336_tsn_5_hls",
+    "type": "tv",
+    "name": "TSN 5 (HLS)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "TSN 5 • SD/AUTO",
+    "genres": [
+      "TSN 5"
+    ]
+  }
+}

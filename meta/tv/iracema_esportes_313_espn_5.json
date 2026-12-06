@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_313_espn_5",
+    "type": "tv",
+    "name": "ESPN 5",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Deportes • SD/AUTO",
+    "genres": [
+      "Deportes"
+    ]
+  }
+}

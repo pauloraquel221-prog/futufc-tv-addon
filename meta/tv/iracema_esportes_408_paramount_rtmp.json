@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_408_paramount_rtmp",
+    "type": "tv",
+    "name": "Paramount+ (RTMP)",
+    "poster": "./assets/logos/logo_paramount.svg",
+    "background": "./assets/logos/logo_paramount.svg",
+    "logo": "./assets/logos/logo_paramount.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1099_eurosport_01_fhd",
+    "type": "tv",
+    "name": "Eurosport 01 FHD",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "PORTUGAL | ESPORTES • FHD 1080p",
+    "genres": [
+      "PORTUGAL | ESPORTES"
+    ]
+  }
+}

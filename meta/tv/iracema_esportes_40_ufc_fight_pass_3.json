@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_40_ufc_fight_pass_3",
+    "type": "tv",
+    "name": "UFC FIGHT PASS 3",
+    "poster": "./assets/logos/logo_ufc.svg",
+    "background": "./assets/logos/logo_ufc.svg",
+    "logo": "./assets/logos/logo_ufc.svg",
+    "posterShape": "square",
+    "description": "Canais | Esportes • SD/AUTO",
+    "genres": [
+      "Canais | Esportes"
+    ]
+  }
+}

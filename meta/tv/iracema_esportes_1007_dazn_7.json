@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1007_dazn_7",
+    "type": "tv",
+    "name": "DAZN 7",
+    "poster": "./assets/logos/logo_dazn.svg",
+    "background": "./assets/logos/logo_dazn.svg",
+    "logo": "./assets/logos/logo_dazn.svg",
+    "posterShape": "square",
+    "description": "FUTEBOL_RAW [LISTA] • SD/AUTO",
+    "genres": [
+      "FUTEBOL_RAW [LISTA]"
+    ]
+  }
+}

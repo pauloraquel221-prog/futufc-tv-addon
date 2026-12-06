@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1117_eurosport_3_polska",
+    "type": "tv",
+    "name": "Eurosport 3 Polska",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "Sports • SD/AUTO",
+    "genres": [
+      "Sports"
+    ]
+  }
+}

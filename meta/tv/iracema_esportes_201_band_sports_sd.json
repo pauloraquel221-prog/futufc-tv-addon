@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_201_band_sports_sd",
+    "type": "tv",
+    "name": "BAND SPORTS SD",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "ESPORTES • SD/AUTO",
+    "genres": [
+      "ESPORTES"
+    ]
+  }
+}

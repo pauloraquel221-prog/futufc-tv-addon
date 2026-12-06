@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_269_espn_2_m3u8",
+    "type": "tv",
+    "name": "ESPN 2 (M3U8)",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

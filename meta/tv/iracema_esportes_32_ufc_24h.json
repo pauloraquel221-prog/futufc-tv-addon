@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_32_ufc_24h",
+    "type": "tv",
+    "name": "UFC 24H",
+    "poster": "./assets/logos/logo_ufc.svg",
+    "background": "./assets/logos/logo_ufc.svg",
+    "logo": "./assets/logos/logo_ufc.svg",
+    "posterShape": "square",
+    "description": "Canais | 24 Horas • SD/AUTO",
+    "genres": [
+      "Canais | 24 Horas"
+    ]
+  }
+}

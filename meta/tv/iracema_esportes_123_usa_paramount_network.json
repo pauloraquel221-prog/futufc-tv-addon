@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_123_usa_paramount_network",
+    "type": "tv",
+    "name": "[USA] Paramount Network",
+    "poster": "./assets/logos/logo_paramount.svg",
+    "background": "./assets/logos/logo_paramount.svg",
+    "logo": "./assets/logos/logo_paramount.svg",
+    "posterShape": "square",
+    "description": "Canais | Estados Unidos • SD/AUTO",
+    "genres": [
+      "Canais | Estados Unidos"
+    ]
+  }
+}

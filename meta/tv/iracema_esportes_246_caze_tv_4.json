@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_246_caze_tv_4",
+    "type": "tv",
+    "name": "CAZE TV 4",
+    "poster": "./assets/logos/logo_caze.svg",
+    "background": "./assets/logos/logo_caze.svg",
+    "logo": "./assets/logos/logo_caze.svg",
+    "posterShape": "square",
+    "description": "COPA/CAMPEONATO • SD/AUTO",
+    "genres": [
+      "COPA/CAMPEONATO"
+    ]
+  }
+}

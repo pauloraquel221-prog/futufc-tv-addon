@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_506_premiere_clubes_sd",
+    "type": "tv",
+    "name": "PREMIERE CLUBES SD",
+    "poster": "./assets/logos/logo_premiere.svg",
+    "background": "./assets/logos/logo_premiere.svg",
+    "logo": "./assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "PREMIERE • SD/AUTO",
+    "genres": [
+      "PREMIERE"
+    ]
+  }
+}

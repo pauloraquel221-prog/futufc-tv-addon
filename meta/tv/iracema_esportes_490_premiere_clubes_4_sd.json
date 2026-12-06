@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_490_premiere_clubes_4_sd",
+    "type": "tv",
+    "name": "Premiere Clubes 4 SD",
+    "poster": "./assets/logos/logo_premiere.svg",
+    "background": "./assets/logos/logo_premiere.svg",
+    "logo": "./assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "FUTEBOL_RAW [LISTA] • SD/AUTO",
+    "genres": [
+      "FUTEBOL_RAW [LISTA]"
+    ]
+  }
+}

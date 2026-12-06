@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_4532_strongman_champions_league_720p",
+    "type": "tv",
+    "name": "Strongman Champions League (720p)",
+    "poster": "./assets/logos/logo_laliga.svg",
+    "background": "./assets/logos/logo_laliga.svg",
+    "logo": "./assets/logos/logo_laliga.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_65_arg_espn_3",
+    "type": "tv",
+    "name": "[ARG] ESPN 3",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Canais | Argentina • SD/AUTO",
+    "genres": [
+      "Canais | Argentina"
+    ]
+  }
+}

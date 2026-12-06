@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3420_itv_hls",
+    "type": "tv",
+    "name": "ITV (HLS)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • HD 720p",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

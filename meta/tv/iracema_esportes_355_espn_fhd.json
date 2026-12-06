@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_355_espn_fhd",
+    "type": "tv",
+    "name": "ESPN FHD",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "SPORTS • FHD 1080p",
+    "genres": [
+      "SPORTS"
+    ]
+  }
+}

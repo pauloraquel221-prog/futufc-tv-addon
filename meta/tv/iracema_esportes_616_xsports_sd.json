@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_616_xsports_sd",
+    "type": "tv",
+    "name": "XSPORTS SD",
+    "poster": "./assets/logos/logo_xsport.svg",
+    "background": "./assets/logos/logo_xsport.svg",
+    "logo": "./assets/logos/logo_xsport.svg",
+    "posterShape": "square",
+    "description": "ESPORTES • SD/AUTO",
+    "genres": [
+      "ESPORTES"
+    ]
+  }
+}

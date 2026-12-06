@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_876_pt_eurosport_2_fhd",
+    "type": "tv",
+    "name": "[PT] Eurosport 2 FHD",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "Canais | Portugal • FHD 1080p",
+    "genres": [
+      "Canais | Portugal"
+    ]
+  }
+}

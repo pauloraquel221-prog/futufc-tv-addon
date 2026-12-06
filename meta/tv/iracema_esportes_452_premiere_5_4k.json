@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_452_premiere_5_4k",
+    "type": "tv",
+    "name": "Premiere 5 4K",
+    "poster": "./assets/logos/logo_premiere.svg",
+    "background": "./assets/logos/logo_premiere.svg",
+    "logo": "./assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "Canais | Premiere • 4K UHD",
+    "genres": [
+      "Canais | Premiere"
+    ]
+  }
+}

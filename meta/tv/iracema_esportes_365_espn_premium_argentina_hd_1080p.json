@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_365_espn_premium_argentina_hd_1080p",
+    "type": "tv",
+    "name": "ESPN Premium (Argentina) HD (1080p)",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Sports • FHD 1080p",
+    "genres": [
+      "Sports"
+    ]
+  }
+}

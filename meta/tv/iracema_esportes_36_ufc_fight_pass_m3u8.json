@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_36_ufc_fight_pass_m3u8",
+    "type": "tv",
+    "name": "UFC Fight Pass (M3U8)",
+    "poster": "./assets/logos/logo_ufc.svg",
+    "background": "./assets/logos/logo_ufc.svg",
+    "logo": "./assets/logos/logo_ufc.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_353_espn_extra_sd",
+    "type": "tv",
+    "name": "ESPN EXTRA [SD]",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Canais | ESPN • SD/AUTO",
+    "genres": [
+      "Canais | ESPN"
+    ]
+  }
+}

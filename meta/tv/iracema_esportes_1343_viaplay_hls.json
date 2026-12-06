@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1343_viaplay_hls",
+    "type": "tv",
+    "name": "Viaplay (HLS)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

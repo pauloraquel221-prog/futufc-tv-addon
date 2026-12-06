@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_265_espn_1_uhd",
+    "type": "tv",
+    "name": "ESPN 1 UHD",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "ESPN • 4K UHD",
+    "genres": [
+      "ESPN"
+    ]
+  }
+}

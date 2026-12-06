@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_42_ufc_fight_pass_hd",
+    "type": "tv",
+    "name": "UFC FIGHT PASS HD",
+    "poster": "./assets/logos/logo_ufc.svg",
+    "background": "./assets/logos/logo_ufc.svg",
+    "logo": "./assets/logos/logo_ufc.svg",
+    "posterShape": "square",
+    "description": "SPORTS • HD 720p",
+    "genres": [
+      "SPORTS"
+    ]
+  }
+}

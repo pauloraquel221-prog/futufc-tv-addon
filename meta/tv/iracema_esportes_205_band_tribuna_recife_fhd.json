@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_205_band_tribuna_recife_fhd",
+    "type": "tv",
+    "name": "BAND TRIBUNA RECIFE FHD",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "BAND • FHD 1080p",
+    "genres": [
+      "BAND"
+    ]
+  }
+}

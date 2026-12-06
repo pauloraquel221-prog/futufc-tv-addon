@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_212_band_tv_taroba_curitiba_fhd",
+    "type": "tv",
+    "name": "BAND TV TAROBA CURITIBA [FHD]",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "Canais | Band • FHD 1080p",
+    "genres": [
+      "Canais | Band"
+    ]
+  }
+}

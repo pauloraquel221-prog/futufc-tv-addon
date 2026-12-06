@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_613_xsports_fhd",
+    "type": "tv",
+    "name": "XSPORTS FHD",
+    "poster": "./assets/logos/logo_xsport.svg",
+    "background": "./assets/logos/logo_xsport.svg",
+    "logo": "./assets/logos/logo_xsport.svg",
+    "posterShape": "square",
+    "description": "ESPORTES • FHD 1080p",
+    "genres": [
+      "ESPORTES"
+    ]
+  }
+}

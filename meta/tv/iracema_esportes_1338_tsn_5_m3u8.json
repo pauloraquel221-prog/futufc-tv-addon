@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1338_tsn_5_m3u8",
+    "type": "tv",
+    "name": "TSN 5 (M3U8)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "TSN 5 • SD/AUTO",
+    "genres": [
+      "TSN 5"
+    ]
+  }
+}

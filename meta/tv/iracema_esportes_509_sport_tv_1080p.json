@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_509_sport_tv_1080p",
+    "type": "tv",
+    "name": "Sport TV (1080p)",
+    "poster": "https://www.beltelecom.by/sites/default/files/styles/200200/public/tv-channels/2025-10/sporttv.png",
+    "background": "https://www.beltelecom.by/sites/default/files/styles/200200/public/tv-channels/2025-10/sporttv.png",
+    "logo": "https://www.beltelecom.by/sites/default/files/styles/200200/public/tv-channels/2025-10/sporttv.png",
+    "posterShape": "square",
+    "description": "Sports • FHD 1080p",
+    "genres": [
+      "Sports"
+    ]
+  }
+}

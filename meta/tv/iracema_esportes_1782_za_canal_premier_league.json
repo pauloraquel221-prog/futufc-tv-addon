@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1782_za_canal_premier_league",
+    "type": "tv",
+    "name": "[ZA] CANAL+ Premier League",
+    "poster": "./assets/logos/logo_laliga.svg",
+    "background": "./assets/logos/logo_laliga.svg",
+    "logo": "./assets/logos/logo_laliga.svg",
+    "posterShape": "square",
+    "description": "Canais | Africa do Sul • SD/AUTO",
+    "genres": [
+      "Canais | Africa do Sul"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3547_match_boets_m3u",
+    "type": "tv",
+    "name": "Match! Boets (M3U)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

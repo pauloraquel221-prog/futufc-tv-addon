@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_100_sp_band_fm_96_1_fm",
+    "type": "tv",
+    "name": "[SP] Band FM - 96.1 FM",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "RADIOS • SD/AUTO",
+    "genres": [
+      "RADIOS"
+    ]
+  }
+}

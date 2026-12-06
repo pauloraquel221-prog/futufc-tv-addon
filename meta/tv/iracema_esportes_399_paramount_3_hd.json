@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_399_paramount_3_hd",
+    "type": "tv",
+    "name": "Paramount + 3 HD",
+    "poster": "./assets/logos/logo_paramount.svg",
+    "background": "./assets/logos/logo_paramount.svg",
+    "logo": "./assets/logos/logo_paramount.svg",
+    "posterShape": "square",
+    "description": "Canais | Paramount + • HD 720p",
+    "genres": [
+      "Canais | Paramount +"
+    ]
+  }
+}

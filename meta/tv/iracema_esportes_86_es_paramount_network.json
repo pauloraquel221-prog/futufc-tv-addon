@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_86_es_paramount_network",
+    "type": "tv",
+    "name": "[ES] Paramount Network",
+    "poster": "./assets/logos/logo_paramount.svg",
+    "background": "./assets/logos/logo_paramount.svg",
+    "logo": "./assets/logos/logo_paramount.svg",
+    "posterShape": "square",
+    "description": "Canais | Espanha • SD/AUTO",
+    "genres": [
+      "Canais | Espanha"
+    ]
+  }
+}

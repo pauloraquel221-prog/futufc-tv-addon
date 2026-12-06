@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_493_premiere_clubes_5_hd",
+    "type": "tv",
+    "name": "Premiere Clubes 5 HD",
+    "poster": "./assets/logos/logo_premiere.svg",
+    "background": "./assets/logos/logo_premiere.svg",
+    "logo": "./assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "FUTEBOL_RAW [LISTA] • HD 720p",
+    "genres": [
+      "FUTEBOL_RAW [LISTA]"
+    ]
+  }
+}

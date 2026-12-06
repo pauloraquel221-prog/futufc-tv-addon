@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_148_band_goiania_hd",
+    "type": "tv",
+    "name": "BAND GOIÂNIA HD",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "BAND • HD 720p",
+    "genres": [
+      "BAND"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3449_kanal_d_drama_1080p",
+    "type": "tv",
+    "name": "Kanal D Drama (1080p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • FHD 1080p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

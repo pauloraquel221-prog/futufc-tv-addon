@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_574_sportv_h265_hevc",
+    "type": "tv",
+    "name": "Sportv H265/HEVC",
+    "poster": "./assets/logos/logo_sportv.svg",
+    "background": "./assets/logos/logo_sportv.svg",
+    "logo": "./assets/logos/logo_sportv.svg",
+    "posterShape": "square",
+    "description": "FUTEBOL_RAW [LISTA] • SD/AUTO",
+    "genres": [
+      "FUTEBOL_RAW [LISTA]"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_856_fr_eurosport_1",
+    "type": "tv",
+    "name": "[FR] Eurosport 1",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "Canais | França • SD/AUTO",
+    "genres": [
+      "Canais | França"
+    ]
+  }
+}

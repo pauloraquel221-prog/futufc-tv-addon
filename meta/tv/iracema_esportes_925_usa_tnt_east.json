@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_925_usa_tnt_east",
+    "type": "tv",
+    "name": "[USA] TNT East",
+    "poster": "./assets/logos/logo_tnt.svg",
+    "background": "./assets/logos/logo_tnt.svg",
+    "logo": "./assets/logos/logo_tnt.svg",
+    "posterShape": "square",
+    "description": "Canais | Estados Unidos • SD/AUTO",
+    "genres": [
+      "Canais | Estados Unidos"
+    ]
+  }
+}

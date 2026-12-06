@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_18_mma_tv_576p",
+    "type": "tv",
+    "name": "MMA TV (576p)",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Sports • SD/AUTO",
+    "genres": [
+      "Sports"
+    ]
+  }
+}

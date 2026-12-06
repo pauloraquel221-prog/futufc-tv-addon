@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_4559_tarima_tv_720p",
+    "type": "tv",
+    "name": "Tarima TV (720p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_192_band_sp_4k",
+    "type": "tv",
+    "name": "BAND SP 4K",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "CANAIS 4K • 4K UHD",
+    "genres": [
+      "CANAIS 4K"
+    ]
+  }
+}

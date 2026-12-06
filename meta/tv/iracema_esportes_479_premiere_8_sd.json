@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_479_premiere_8_sd",
+    "type": "tv",
+    "name": "PREMIERE 8 SD",
+    "poster": "./assets/logos/logo_premiere.svg",
+    "background": "./assets/logos/logo_premiere.svg",
+    "logo": "./assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "PREMIERE • SD/AUTO",
+    "genres": [
+      "PREMIERE"
+    ]
+  }
+}

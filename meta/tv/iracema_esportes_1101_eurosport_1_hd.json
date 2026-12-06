@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1101_eurosport_1_hd",
+    "type": "tv",
+    "name": "EUROSPORT 1 HD",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "ESPORTES • HD 720p",
+    "genres": [
+      "ESPORTES"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1401_es_m_laliga",
+    "type": "tv",
+    "name": "[ES] M+ LaLiga",
+    "poster": "./assets/logos/logo_laliga.svg",
+    "background": "./assets/logos/logo_laliga.svg",
+    "logo": "./assets/logos/logo_laliga.svg",
+    "posterShape": "square",
+    "description": "Canais | Espanha • SD/AUTO",
+    "genres": [
+      "Canais | Espanha"
+    ]
+  }
+}

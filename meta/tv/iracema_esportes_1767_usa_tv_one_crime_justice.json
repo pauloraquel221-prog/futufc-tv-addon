@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1767_usa_tv_one_crime_justice",
+    "type": "tv",
+    "name": "[USA] TV One Crime & Justice",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Canais | Estados Unidos • SD/AUTO",
+    "genres": [
+      "Canais | Estados Unidos"
+    ]
+  }
+}

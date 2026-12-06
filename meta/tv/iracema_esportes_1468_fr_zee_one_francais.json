@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1468_fr_zee_one_francais",
+    "type": "tv",
+    "name": "[FR] Zee One Français",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Canais | França • SD/AUTO",
+    "genres": [
+      "Canais | França"
+    ]
+  }
+}

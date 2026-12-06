@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_875_pt_eurosport_1",
+    "type": "tv",
+    "name": "[PT] Eurosport 1",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "Canais | Portugal • SD/AUTO",
+    "genres": [
+      "Canais | Portugal"
+    ]
+  }
+}

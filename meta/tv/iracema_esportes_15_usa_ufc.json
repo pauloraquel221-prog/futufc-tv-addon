@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_15_usa_ufc",
+    "type": "tv",
+    "name": "[USA] UFC",
+    "poster": "./assets/logos/logo_ufc.svg",
+    "background": "./assets/logos/logo_ufc.svg",
+    "logo": "./assets/logos/logo_ufc.svg",
+    "posterShape": "square",
+    "description": "Canais | Estados Unidos • SD/AUTO",
+    "genres": [
+      "Canais | Estados Unidos"
+    ]
+  }
+}

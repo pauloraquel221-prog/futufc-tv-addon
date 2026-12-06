@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1258_space",
+    "type": "tv",
+    "name": "Space",
+    "poster": "./assets/logos/logo_tnt.svg",
+    "background": "./assets/logos/logo_tnt.svg",
+    "logo": "./assets/logos/logo_tnt.svg",
+    "posterShape": "square",
+    "description": "Cine • SD/AUTO",
+    "genres": [
+      "Cine"
+    ]
+  }
+}

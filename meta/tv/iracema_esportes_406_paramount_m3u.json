@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_406_paramount_m3u",
+    "type": "tv",
+    "name": "Paramount+ (M3U)",
+    "poster": "./assets/logos/logo_paramount.svg",
+    "background": "./assets/logos/logo_paramount.svg",
+    "logo": "./assets/logos/logo_paramount.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

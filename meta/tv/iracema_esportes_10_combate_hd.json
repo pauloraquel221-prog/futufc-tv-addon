@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_10_combate_hd",
+    "type": "tv",
+    "name": "COMBATE HD",
+    "poster": "./assets/logos/logo_combate.svg",
+    "background": "./assets/logos/logo_combate.svg",
+    "logo": "./assets/logos/logo_combate.svg",
+    "posterShape": "square",
+    "description": "COMBATE | UFC • HD 720p",
+    "genres": [
+      "COMBATE | UFC"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_152_band_news_fhd_h265",
+    "type": "tv",
+    "name": "BAND NEWS [FHD][H265]",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "Canais | Notícias • FHD 1080p",
+    "genres": [
+      "Canais | Notícias"
+    ]
+  }
+}

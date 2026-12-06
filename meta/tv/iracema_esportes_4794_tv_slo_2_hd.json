@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_4794_tv_slo_2_hd",
+    "type": "tv",
+    "name": "TV SLO 2 HD",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

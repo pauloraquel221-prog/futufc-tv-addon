@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1977_canal_2_misiones_1080p",
+    "type": "tv",
+    "name": "Canal 2 Misiones (1080p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "LISTA_ARGENTINA [LISTA] • FHD 1080p",
+    "genres": [
+      "LISTA_ARGENTINA [LISTA]"
+    ]
+  }
+}

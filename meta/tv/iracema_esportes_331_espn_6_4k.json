@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_331_espn_6_4k",
+    "type": "tv",
+    "name": "ESPN 6 4K",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Canais | ESPN • 4K UHD",
+    "genres": [
+      "Canais | ESPN"
+    ]
+  }
+}

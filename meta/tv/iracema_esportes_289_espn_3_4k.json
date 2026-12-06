@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_289_espn_3_4k",
+    "type": "tv",
+    "name": "ESPN 3 4K",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Canais | ESPN • 4K UHD",
+    "genres": [
+      "Canais | ESPN"
+    ]
+  }
+}

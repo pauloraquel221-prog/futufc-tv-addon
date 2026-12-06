@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_84_es_espn_3",
+    "type": "tv",
+    "name": "[ES] ESPN 3",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Canais | Espanha • SD/AUTO",
+    "genres": [
+      "Canais | Espanha"
+    ]
+  }
+}

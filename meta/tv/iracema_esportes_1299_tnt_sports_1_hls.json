@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1299_tnt_sports_1_hls",
+    "type": "tv",
+    "name": "TNT Sports 1 (HLS)",
+    "poster": "./assets/logos/logo_tnt.svg",
+    "background": "./assets/logos/logo_tnt.svg",
+    "logo": "./assets/logos/logo_tnt.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

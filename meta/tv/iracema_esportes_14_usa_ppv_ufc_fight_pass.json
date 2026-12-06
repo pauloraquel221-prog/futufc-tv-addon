@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_14_usa_ppv_ufc_fight_pass",
+    "type": "tv",
+    "name": "[USA] PPV UFC FIGHT PASS",
+    "poster": "./assets/logos/logo_ufc.svg",
+    "background": "./assets/logos/logo_ufc.svg",
+    "logo": "./assets/logos/logo_ufc.svg",
+    "posterShape": "square",
+    "description": "Canais | Estados Unidos • SD/AUTO",
+    "genres": [
+      "Canais | Estados Unidos"
+    ]
+  }
+}

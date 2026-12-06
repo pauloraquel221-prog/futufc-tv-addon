@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_982_dazn_2",
+    "type": "tv",
+    "name": "DAZN 2",
+    "poster": "./assets/logos/logo_dazn.svg",
+    "background": "./assets/logos/logo_dazn.svg",
+    "logo": "./assets/logos/logo_dazn.svg",
+    "posterShape": "square",
+    "description": "FUTEBOL_RAW [LISTA] • SD/AUTO",
+    "genres": [
+      "FUTEBOL_RAW [LISTA]"
+    ]
+  }
+}

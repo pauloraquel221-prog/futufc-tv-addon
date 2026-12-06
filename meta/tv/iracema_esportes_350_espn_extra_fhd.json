@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_350_espn_extra_fhd",
+    "type": "tv",
+    "name": "ESPN EXTRA [FHD]",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Canais | ESPN • FHD 1080p",
+    "genres": [
+      "Canais | ESPN"
+    ]
+  }
+}

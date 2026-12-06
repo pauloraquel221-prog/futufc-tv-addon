@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_984_dazn_02_fhd",
+    "type": "tv",
+    "name": "DAZN 02 [FHD]",
+    "poster": "./assets/logos/logo_dazn.svg",
+    "background": "./assets/logos/logo_dazn.svg",
+    "logo": "./assets/logos/logo_dazn.svg",
+    "posterShape": "square",
+    "description": "Canais | DAZN • FHD 1080p",
+    "genres": [
+      "Canais | DAZN"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_708_de_eurosport_360_15",
+    "type": "tv",
+    "name": "[DE] EUROSPORT 360 15",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "Canais | Alemanha • SD/AUTO",
+    "genres": [
+      "Canais | Alemanha"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_383_paramount_conmebol_2",
+    "type": "tv",
+    "name": "PARAMOUNT / CONMEBOL 2",
+    "poster": "./assets/logos/logo_paramount.svg",
+    "background": "./assets/logos/logo_paramount.svg",
+    "logo": "./assets/logos/logo_paramount.svg",
+    "posterShape": "square",
+    "description": "PARAMOUNT/CONMEBOL TV • SD/AUTO",
+    "genres": [
+      "PARAMOUNT/CONMEBOL TV"
+    ]
+  }
+}

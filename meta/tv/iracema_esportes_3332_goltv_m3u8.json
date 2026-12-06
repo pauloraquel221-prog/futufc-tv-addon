@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3332_goltv_m3u8",
+    "type": "tv",
+    "name": "GolTV (M3U8)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

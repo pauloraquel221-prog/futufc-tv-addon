@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_26_ufc_720p",
+    "type": "tv",
+    "name": "UFC (720p)",
+    "poster": "./assets/logos/logo_ufc.svg",
+    "background": "./assets/logos/logo_ufc.svg",
+    "logo": "./assets/logos/logo_ufc.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • HD 720p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

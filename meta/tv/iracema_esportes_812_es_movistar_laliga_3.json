@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_812_es_movistar_laliga_3",
+    "type": "tv",
+    "name": "[ES] Movistar LaLiga 3",
+    "poster": "./assets/logos/logo_laliga.svg",
+    "background": "./assets/logos/logo_laliga.svg",
+    "logo": "./assets/logos/logo_laliga.svg",
+    "posterShape": "square",
+    "description": "Canais | Espanha • SD/AUTO",
+    "genres": [
+      "Canais | Espanha"
+    ]
+  }
+}

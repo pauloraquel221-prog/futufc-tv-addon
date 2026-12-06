@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1281_sportsnet_west_hls",
+    "type": "tv",
+    "name": "Sportsnet West (HLS)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_421_paramount_06_hd",
+    "type": "tv",
+    "name": "PARAMOUNT+ 06 HD",
+    "poster": "./assets/logos/logo_paramount.svg",
+    "background": "./assets/logos/logo_paramount.svg",
+    "logo": "./assets/logos/logo_paramount.svg",
+    "posterShape": "square",
+    "description": "PARAMOUNT+ • HD 720p",
+    "genres": [
+      "PARAMOUNT+"
+    ]
+  }
+}

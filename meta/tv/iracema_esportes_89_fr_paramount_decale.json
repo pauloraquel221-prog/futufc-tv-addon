@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_89_fr_paramount_decale",
+    "type": "tv",
+    "name": "[FR] Paramount Decale",
+    "poster": "./assets/logos/logo_paramount.svg",
+    "background": "./assets/logos/logo_paramount.svg",
+    "logo": "./assets/logos/logo_paramount.svg",
+    "posterShape": "square",
+    "description": "Canais | França • SD/AUTO",
+    "genres": [
+      "Canais | França"
+    ]
+  }
+}

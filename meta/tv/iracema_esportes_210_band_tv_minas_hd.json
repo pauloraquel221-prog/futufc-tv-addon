@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_210_band_tv_minas_hd",
+    "type": "tv",
+    "name": "BAND TV MINAS [HD]",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "Canais | Band • HD 720p",
+    "genres": [
+      "Canais | Band"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_458_premiere_6",
+    "type": "tv",
+    "name": "Premiere 6",
+    "poster": "./assets/logos/logo_premiere.svg",
+    "background": "./assets/logos/logo_premiere.svg",
+    "logo": "./assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "futebol • SD/AUTO",
+    "genres": [
+      "futebol"
+    ]
+  }
+}

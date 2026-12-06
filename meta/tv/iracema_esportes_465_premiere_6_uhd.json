@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_465_premiere_6_uhd",
+    "type": "tv",
+    "name": "PREMIERE 6 UHD",
+    "poster": "./assets/logos/logo_premiere.svg",
+    "background": "./assets/logos/logo_premiere.svg",
+    "logo": "./assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "PREMIERE • 4K UHD",
+    "genres": [
+      "PREMIERE"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_169_band_ribeirao_preto_hd",
+    "type": "tv",
+    "name": "Band Ribeirao Preto HD",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "Canais | Abertos • HD 720p",
+    "genres": [
+      "Canais | Abertos"
+    ]
+  }
+}

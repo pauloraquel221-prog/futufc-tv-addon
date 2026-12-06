@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_219_canal_goat_jogo_5",
+    "type": "tv",
+    "name": "CANAL GOAT (JOGO 5)",
+    "poster": "./assets/logos/logo_caze.svg",
+    "background": "./assets/logos/logo_caze.svg",
+    "logo": "./assets/logos/logo_caze.svg",
+    "posterShape": "square",
+    "description": "Canais | GOAT • SD/AUTO",
+    "genres": [
+      "Canais | GOAT"
+    ]
+  }
+}

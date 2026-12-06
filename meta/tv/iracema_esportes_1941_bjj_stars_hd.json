@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1941_bjj_stars_hd",
+    "type": "tv",
+    "name": "BJJ STARS HD",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | PPV • HD 720p",
+    "genres": [
+      "Canais | PPV"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_870_pt_dazn_5",
+    "type": "tv",
+    "name": "[PT] DAZN 5",
+    "poster": "./assets/logos/logo_dazn.svg",
+    "background": "./assets/logos/logo_dazn.svg",
+    "logo": "./assets/logos/logo_dazn.svg",
+    "posterShape": "square",
+    "description": "Canais | Portugal • SD/AUTO",
+    "genres": [
+      "Canais | Portugal"
+    ]
+  }
+}

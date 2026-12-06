@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2548_geb_tv_kbpx_ld5_1080p",
+    "type": "tv",
+    "name": "Geb Tv (KBPX LD5) (1080p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • FHD 1080p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

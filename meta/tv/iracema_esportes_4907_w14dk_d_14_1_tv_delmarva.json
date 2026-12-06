@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_4907_w14dk_d_14_1_tv_delmarva",
+    "type": "tv",
+    "name": "W14DK-D 14.1 TV Delmarva",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • SD/AUTO",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

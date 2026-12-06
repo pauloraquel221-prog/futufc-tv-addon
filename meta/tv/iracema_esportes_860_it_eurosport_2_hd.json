@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_860_it_eurosport_2_hd",
+    "type": "tv",
+    "name": "[IT] EuroSport 2 HD",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "Canais | Italia • HD 720p",
+    "genres": [
+      "Canais | Italia"
+    ]
+  }
+}

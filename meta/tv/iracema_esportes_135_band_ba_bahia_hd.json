@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_135_band_ba_bahia_hd",
+    "type": "tv",
+    "name": "BAND BA - BAHIA HD",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "BAND • HD 720p",
+    "genres": [
+      "BAND"
+    ]
+  }
+}

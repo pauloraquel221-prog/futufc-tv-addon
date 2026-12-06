@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_4982_fztv_1080p",
+    "type": "tv",
+    "name": "福州电视台少儿频道 (FZTV-少儿) (1080p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • FHD 1080p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

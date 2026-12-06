@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1113_eurosport_2_polska_1080p",
+    "type": "tv",
+    "name": "Eurosport 2 Polska (1080p)",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "Sports • FHD 1080p",
+    "genres": [
+      "Sports"
+    ]
+  }
+}

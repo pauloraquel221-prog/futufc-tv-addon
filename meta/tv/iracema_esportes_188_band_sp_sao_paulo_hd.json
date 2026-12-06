@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_188_band_sp_sao_paulo_hd",
+    "type": "tv",
+    "name": "BAND SP - SAO PAULO HD",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "BAND • HD 720p",
+    "genres": [
+      "BAND"
+    ]
+  }
+}

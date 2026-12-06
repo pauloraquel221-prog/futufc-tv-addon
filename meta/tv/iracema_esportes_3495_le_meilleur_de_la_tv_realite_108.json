@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3495_le_meilleur_de_la_tv_realite_108",
+    "type": "tv",
+    "name": "Le Meilleur de la TV Realite (1080p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • FHD 1080p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_789_es_eurosport_2",
+    "type": "tv",
+    "name": "[ES] Eurosport 2",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "Canais | Espanha • SD/AUTO",
+    "genres": [
+      "Canais | Espanha"
+    ]
+  }
+}

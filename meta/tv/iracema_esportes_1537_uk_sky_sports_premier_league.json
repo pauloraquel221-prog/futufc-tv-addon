@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1537_uk_sky_sports_premier_league",
+    "type": "tv",
+    "name": "[UK] Sky Sports Premier League",
+    "poster": "./assets/logos/logo_laliga.svg",
+    "background": "./assets/logos/logo_laliga.svg",
+    "logo": "./assets/logos/logo_laliga.svg",
+    "posterShape": "square",
+    "description": "Canais | Reino Unido • SD/AUTO",
+    "genres": [
+      "Canais | Reino Unido"
+    ]
+  }
+}

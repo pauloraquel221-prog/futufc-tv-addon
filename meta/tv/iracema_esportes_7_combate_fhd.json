@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_7_combate_fhd",
+    "type": "tv",
+    "name": "COMBATE FHD",
+    "poster": "./assets/logos/logo_combate.svg",
+    "background": "./assets/logos/logo_combate.svg",
+    "logo": "./assets/logos/logo_combate.svg",
+    "posterShape": "square",
+    "description": "COMBATE | UFC • FHD 1080p",
+    "genres": [
+      "COMBATE | UFC"
+    ]
+  }
+}

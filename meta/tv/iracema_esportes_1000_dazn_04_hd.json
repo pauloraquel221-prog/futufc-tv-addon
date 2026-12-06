@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1000_dazn_04_hd",
+    "type": "tv",
+    "name": "DAZN 04 HD",
+    "poster": "./assets/logos/logo_dazn.svg",
+    "background": "./assets/logos/logo_dazn.svg",
+    "logo": "./assets/logos/logo_dazn.svg",
+    "posterShape": "square",
+    "description": "ESPORTES • HD 720p",
+    "genres": [
+      "ESPORTES"
+    ]
+  }
+}

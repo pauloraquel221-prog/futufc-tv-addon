@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1983_canal_5_tv_cozumel_1080p",
+    "type": "tv",
+    "name": "Canal 5 TV Cozumel (1080p)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Esportes e Lutas • FHD 1080p",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}

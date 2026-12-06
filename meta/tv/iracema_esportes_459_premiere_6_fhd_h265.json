@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_459_premiere_6_fhd_h265",
+    "type": "tv",
+    "name": "PREMIERE 6 [FHD][H265]",
+    "poster": "./assets/logos/logo_premiere.svg",
+    "background": "./assets/logos/logo_premiere.svg",
+    "logo": "./assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "Canais | Premiere • FHD 1080p",
+    "genres": [
+      "Canais | Premiere"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_550_sportv_2_4k",
+    "type": "tv",
+    "name": "SPORTV 2 4K",
+    "poster": "./assets/logos/logo_sportv.svg",
+    "background": "./assets/logos/logo_sportv.svg",
+    "logo": "./assets/logos/logo_sportv.svg",
+    "posterShape": "square",
+    "description": "SPORTS • 4K UHD",
+    "genres": [
+      "SPORTS"
+    ]
+  }
+}

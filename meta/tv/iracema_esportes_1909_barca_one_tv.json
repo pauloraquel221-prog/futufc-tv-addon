@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1909_barca_one_tv",
+    "type": "tv",
+    "name": "Barça ONE TV",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Canais | Jogos & Eventos • SD/AUTO",
+    "genres": [
+      "Canais | Jogos & Eventos"
+    ]
+  }
+}

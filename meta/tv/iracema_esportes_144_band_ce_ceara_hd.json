@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_144_band_ce_ceara_hd",
+    "type": "tv",
+    "name": "BAND CE - CEARÁ HD",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "BAND • HD 720p",
+    "genres": [
+      "BAND"
+    ]
+  }
+}

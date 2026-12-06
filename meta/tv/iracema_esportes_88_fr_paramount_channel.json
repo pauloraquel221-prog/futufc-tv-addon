@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_88_fr_paramount_channel",
+    "type": "tv",
+    "name": "[FR] Paramount Channel",
+    "poster": "./assets/logos/logo_paramount.svg",
+    "background": "./assets/logos/logo_paramount.svg",
+    "logo": "./assets/logos/logo_paramount.svg",
+    "posterShape": "square",
+    "description": "Canais | França • SD/AUTO",
+    "genres": [
+      "Canais | França"
+    ]
+  }
+}

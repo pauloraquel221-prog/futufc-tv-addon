@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1239_setanta_sports_hls",
+    "type": "tv",
+    "name": "Setanta Sports (HLS)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • HD 720p",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_311_espn_4_uhd_4k",
+    "type": "tv",
+    "name": "ESPN 4 UHD 4K",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "FUTEBOL_RAW [LISTA] • 4K UHD",
+    "genres": [
+      "FUTEBOL_RAW [LISTA]"
+    ]
+  }
+}

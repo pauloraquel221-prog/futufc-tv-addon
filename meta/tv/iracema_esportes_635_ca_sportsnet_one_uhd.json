@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_635_ca_sportsnet_one_uhd",
+    "type": "tv",
+    "name": "[CA] SportsNet One UHD",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Canais | Canada • 4K UHD",
+    "genres": [
+      "Canais | Canada"
+    ]
+  }
+}

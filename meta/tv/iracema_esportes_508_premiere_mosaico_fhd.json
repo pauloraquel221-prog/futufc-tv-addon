@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_508_premiere_mosaico_fhd",
+    "type": "tv",
+    "name": "PREMIERE MOSAICO [FHD]",
+    "poster": "./assets/logos/logo_premiere.svg",
+    "background": "./assets/logos/logo_premiere.svg",
+    "logo": "./assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "Canais | Premiere • FHD 1080p",
+    "genres": [
+      "Canais | Premiere"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_151_band_mg_minas_gerais_hd",
+    "type": "tv",
+    "name": "BAND MG - MINAS GERAIS HD",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "BAND • HD 720p",
+    "genres": [
+      "BAND"
+    ]
+  }
+}

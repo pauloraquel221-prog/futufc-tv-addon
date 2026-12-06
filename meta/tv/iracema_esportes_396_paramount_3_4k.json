@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_396_paramount_3_4k",
+    "type": "tv",
+    "name": "Paramount + 3 4K",
+    "poster": "./assets/logos/logo_paramount.svg",
+    "background": "./assets/logos/logo_paramount.svg",
+    "logo": "./assets/logos/logo_paramount.svg",
+    "posterShape": "square",
+    "description": "Canais | Paramount + • 4K UHD",
+    "genres": [
+      "Canais | Paramount +"
+    ]
+  }
+}

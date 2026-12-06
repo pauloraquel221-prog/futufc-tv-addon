@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2063_claro_sports_2_rtmp",
+    "type": "tv",
+    "name": "Claro Sports 2 (RTMP)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

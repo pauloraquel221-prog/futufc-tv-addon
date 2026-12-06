@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2453_fight_channel_rtmp",
+    "type": "tv",
+    "name": "Fight Channel (RTMP)",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

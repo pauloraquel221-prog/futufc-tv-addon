@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_4855_tvmatic_fight_720p",
+    "type": "tv",
+    "name": "TVMatic Fight (720p)",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Sports • HD 720p",
+    "genres": [
+      "Sports"
+    ]
+  }
+}

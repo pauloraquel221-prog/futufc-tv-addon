@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_122_usa_espn_u",
+    "type": "tv",
+    "name": "[USA] ESPN U",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Canais | Estados Unidos • SD/AUTO",
+    "genres": [
+      "Canais | Estados Unidos"
+    ]
+  }
+}

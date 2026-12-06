@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1273_sportsnet_one_rtmp",
+    "type": "tv",
+    "name": "Sportsnet One (RTMP)",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

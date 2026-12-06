@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3714_nosso_futebol_01",
+    "type": "tv",
+    "name": "NOSSO FUTEBOL 01",
+    "poster": "./assets/logos/logo_laliga.svg",
+    "background": "./assets/logos/logo_laliga.svg",
+    "logo": "./assets/logos/logo_laliga.svg",
+    "posterShape": "square",
+    "description": "COPA/CAMPEONATO • SD/AUTO",
+    "genres": [
+      "COPA/CAMPEONATO"
+    ]
+  }
+}

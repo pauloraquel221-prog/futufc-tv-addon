@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_324_espn_5_sd",
+    "type": "tv",
+    "name": "ESPN 5 SD",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "ESPN • SD/AUTO",
+    "genres": [
+      "ESPN"
+    ]
+  }
+}

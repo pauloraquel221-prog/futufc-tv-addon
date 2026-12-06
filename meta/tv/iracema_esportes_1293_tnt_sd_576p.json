@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1293_tnt_sd_576p",
+    "type": "tv",
+    "name": "TNT SD (576p)",
+    "poster": "./assets/logos/logo_tnt.svg",
+    "background": "./assets/logos/logo_tnt.svg",
+    "logo": "./assets/logos/logo_tnt.svg",
+    "posterShape": "square",
+    "description": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO",
+    "genres": [
+      "M3U_TOTALMENTE_CONSOLIDADA [LISTA]"
+    ]
+  }
+}

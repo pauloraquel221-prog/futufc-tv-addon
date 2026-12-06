@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_623_ca_dazn_4",
+    "type": "tv",
+    "name": "[CA] DAZN 4",
+    "poster": "./assets/logos/logo_dazn.svg",
+    "background": "./assets/logos/logo_dazn.svg",
+    "logo": "./assets/logos/logo_dazn.svg",
+    "posterShape": "square",
+    "description": "Canais | Canada • SD/AUTO",
+    "genres": [
+      "Canais | Canada"
+    ]
+  }
+}

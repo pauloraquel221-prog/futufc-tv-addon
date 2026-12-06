@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1397_es_laliga_tv_bar",
+    "type": "tv",
+    "name": "[ES] LaLiga TV Bar",
+    "poster": "./assets/logos/logo_laliga.svg",
+    "background": "./assets/logos/logo_laliga.svg",
+    "logo": "./assets/logos/logo_laliga.svg",
+    "posterShape": "square",
+    "description": "Canais | Espanha • SD/AUTO",
+    "genres": [
+      "Canais | Espanha"
+    ]
+  }
+}

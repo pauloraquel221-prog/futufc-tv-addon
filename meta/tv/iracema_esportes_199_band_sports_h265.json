@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_199_band_sports_h265",
+    "type": "tv",
+    "name": "BAND SPORTS H265",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "SPORTS • SD/AUTO",
+    "genres": [
+      "SPORTS"
+    ]
+  }
+}

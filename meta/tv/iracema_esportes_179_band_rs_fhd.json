@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_179_band_rs_fhd",
+    "type": "tv",
+    "name": "Band RS [FHD]",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "Canais | Band • FHD 1080p",
+    "genres": [
+      "Canais | Band"
+    ]
+  }
+}

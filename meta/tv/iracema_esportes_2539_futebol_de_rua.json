@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2539_futebol_de_rua",
+    "type": "tv",
+    "name": "Futebol de Rua",
+    "poster": "./assets/logos/logo_laliga.svg",
+    "background": "./assets/logos/logo_laliga.svg",
+    "logo": "./assets/logos/logo_laliga.svg",
+    "posterShape": "square",
+    "description": "Canais | 24 Horas • SD/AUTO",
+    "genres": [
+      "Canais | 24 Horas"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_507_premiere_clubes_uhd_4k",
+    "type": "tv",
+    "name": "Premiere Clubes UHD 4K",
+    "poster": "./assets/logos/logo_premiere.svg",
+    "background": "./assets/logos/logo_premiere.svg",
+    "logo": "./assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "FUTEBOL_RAW [LISTA] • 4K UHD",
+    "genres": [
+      "FUTEBOL_RAW [LISTA]"
+    ]
+  }
+}

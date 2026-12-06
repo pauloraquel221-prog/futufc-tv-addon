@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_308_espn_4_latin_america_1080p",
+    "type": "tv",
+    "name": "ESPN 4 Latin America (1080p)",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Sports • FHD 1080p",
+    "genres": [
+      "Sports"
+    ]
+  }
+}

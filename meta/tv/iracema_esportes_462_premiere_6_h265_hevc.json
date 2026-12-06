@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_462_premiere_6_h265_hevc",
+    "type": "tv",
+    "name": "Premiere 6 H265/HEVC",
+    "poster": "./assets/logos/logo_premiere.svg",
+    "background": "./assets/logos/logo_premiere.svg",
+    "logo": "./assets/logos/logo_premiere.svg",
+    "posterShape": "square",
+    "description": "FUTEBOL_RAW [LISTA] • SD/AUTO",
+    "genres": [
+      "FUTEBOL_RAW [LISTA]"
+    ]
+  }
+}

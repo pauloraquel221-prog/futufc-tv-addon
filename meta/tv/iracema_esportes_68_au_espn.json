@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_68_au_espn",
+    "type": "tv",
+    "name": "[AU] ESPN",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "Canais | Australia • SD/AUTO",
+    "genres": [
+      "Canais | Australia"
+    ]
+  }
+}

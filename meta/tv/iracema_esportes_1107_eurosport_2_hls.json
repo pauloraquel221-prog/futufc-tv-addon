@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1107_eurosport_2_hls",
+    "type": "tv",
+    "name": "Eurosport 2 (HLS)",
+    "poster": "./assets/logos/logo_eurosport.svg",
+    "background": "./assets/logos/logo_eurosport.svg",
+    "logo": "./assets/logos/logo_eurosport.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

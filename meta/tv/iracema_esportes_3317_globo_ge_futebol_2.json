@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3317_globo_ge_futebol_2",
+    "type": "tv",
+    "name": "Globo+ GE Futebol 2",
+    "poster": "./assets/logos/logo_laliga.svg",
+    "background": "./assets/logos/logo_laliga.svg",
+    "logo": "./assets/logos/logo_laliga.svg",
+    "posterShape": "square",
+    "description": "Canais | Jogos & Eventos • SD/AUTO",
+    "genres": [
+      "Canais | Jogos & Eventos"
+    ]
+  }
+}

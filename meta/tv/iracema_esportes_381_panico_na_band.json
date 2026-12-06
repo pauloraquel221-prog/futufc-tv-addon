@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_381_panico_na_band",
+    "type": "tv",
+    "name": "Pânico na Band",
+    "poster": "./assets/logos/logo_band.svg",
+    "background": "./assets/logos/logo_band.svg",
+    "logo": "./assets/logos/logo_band.svg",
+    "posterShape": "square",
+    "description": "COMEDIA 24H • SD/AUTO",
+    "genres": [
+      "COMEDIA 24H"
+    ]
+  }
+}

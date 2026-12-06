@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_328_espn_6_hls",
+    "type": "tv",
+    "name": "ESPN 6 (HLS)",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

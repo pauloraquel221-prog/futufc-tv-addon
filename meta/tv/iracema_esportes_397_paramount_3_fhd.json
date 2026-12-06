@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_397_paramount_3_fhd",
+    "type": "tv",
+    "name": "Paramount + 3 FHD",
+    "poster": "./assets/logos/logo_paramount.svg",
+    "background": "./assets/logos/logo_paramount.svg",
+    "logo": "./assets/logos/logo_paramount.svg",
+    "posterShape": "square",
+    "description": "Canais | Paramount + • FHD 1080p",
+    "genres": [
+      "Canais | Paramount +"
+    ]
+  }
+}

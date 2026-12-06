@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1474_pt_fight_network",
+    "type": "tv",
+    "name": "[PT] Fight Network",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Canais | Portugal • SD/AUTO",
+    "genres": [
+      "Canais | Portugal"
+    ]
+  }
+}

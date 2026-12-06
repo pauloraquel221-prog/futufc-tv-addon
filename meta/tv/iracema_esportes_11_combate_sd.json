@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_11_combate_sd",
+    "type": "tv",
+    "name": "COMBATE SD",
+    "poster": "./assets/logos/logo_combate.svg",
+    "background": "./assets/logos/logo_combate.svg",
+    "logo": "./assets/logos/logo_combate.svg",
+    "posterShape": "square",
+    "description": "COMBATE | UFC • SD/AUTO",
+    "genres": [
+      "COMBATE | UFC"
+    ]
+  }
+}

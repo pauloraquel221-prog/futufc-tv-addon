@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3422_itv_rtmp",
+    "type": "tv",
+    "name": "ITV (RTMP)",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "UFC • SD/AUTO",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

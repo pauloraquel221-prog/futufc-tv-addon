@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_276_espn_2_hd",
+    "type": "tv",
+    "name": "ESPN 2 HD",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "ESPN • HD 720p",
+    "genres": [
+      "ESPN"
+    ]
+  }
+}

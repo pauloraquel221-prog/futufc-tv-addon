@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1090_estadio_tnt_sports_4",
+    "type": "tv",
+    "name": "ESTADIO TNT SPORTS 4",
+    "poster": "./assets/logos/logo_tnt.svg",
+    "background": "./assets/logos/logo_tnt.svg",
+    "logo": "./assets/logos/logo_tnt.svg",
+    "posterShape": "square",
+    "description": "SPORTS • SD/AUTO",
+    "genres": [
+      "SPORTS"
+    ]
+  }
+}

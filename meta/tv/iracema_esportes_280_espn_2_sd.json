@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_280_espn_2_sd",
+    "type": "tv",
+    "name": "ESPN 2 SD",
+    "poster": "./assets/logos/logo_espn.svg",
+    "background": "./assets/logos/logo_espn.svg",
+    "logo": "./assets/logos/logo_espn.svg",
+    "posterShape": "square",
+    "description": "ESPN • SD/AUTO",
+    "genres": [
+      "ESPN"
+    ]
+  }
+}

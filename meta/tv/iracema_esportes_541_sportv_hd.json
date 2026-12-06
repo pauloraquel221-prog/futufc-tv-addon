@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_541_sportv_hd",
+    "type": "tv",
+    "name": "SPORTV [HD]",
+    "poster": "./assets/logos/logo_sportv.svg",
+    "background": "./assets/logos/logo_sportv.svg",
+    "logo": "./assets/logos/logo_sportv.svg",
+    "posterShape": "square",
+    "description": "Canais | SporTV • HD 720p",
+    "genres": [
+      "Canais | SporTV"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_920_usa_sportsnet_one",
+    "type": "tv",
+    "name": "[USA] SportsNet One",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Canais | Estados Unidos • SD/AUTO",
+    "genres": [
+      "Canais | Estados Unidos"
+    ]
+  }
+}

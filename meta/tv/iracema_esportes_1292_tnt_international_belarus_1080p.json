@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1292_tnt_international_belarus_1080p",
+    "type": "tv",
+    "name": "TNT International Belarus (1080p)",
+    "poster": "./assets/logos/logo_tnt.svg",
+    "background": "./assets/logos/logo_tnt.svg",
+    "logo": "./assets/logos/logo_tnt.svg",
+    "posterShape": "square",
+    "description": "ESPORTES_UNIFICADO [LISTA] • FHD 1080p",
+    "genres": [
+      "ESPORTES_UNIFICADO [LISTA]"
+    ]
+  }
+}

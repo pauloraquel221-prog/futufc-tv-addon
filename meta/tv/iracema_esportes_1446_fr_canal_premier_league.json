@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1446_fr_canal_premier_league",
+    "type": "tv",
+    "name": "[FR] CANAL+ Premier League",
+    "poster": "./assets/logos/logo_laliga.svg",
+    "background": "./assets/logos/logo_laliga.svg",
+    "logo": "./assets/logos/logo_laliga.svg",
+    "posterShape": "square",
+    "description": "Canais | França • SD/AUTO",
+    "genres": [
+      "Canais | França"
+    ]
+  }
+}

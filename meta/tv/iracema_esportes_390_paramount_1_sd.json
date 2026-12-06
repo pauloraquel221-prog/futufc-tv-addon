@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_390_paramount_1_sd",
+    "type": "tv",
+    "name": "Paramount + 1 SD",
+    "poster": "./assets/logos/logo_paramount.svg",
+    "background": "./assets/logos/logo_paramount.svg",
+    "logo": "./assets/logos/logo_paramount.svg",
+    "posterShape": "square",
+    "description": "Canais | Paramount + • SD/AUTO",
+    "genres": [
+      "Canais | Paramount +"
+    ]
+  }
+}

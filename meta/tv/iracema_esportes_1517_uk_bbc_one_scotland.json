@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1517_uk_bbc_one_scotland",
+    "type": "tv",
+    "name": "[UK] BBC One Scotland",
+    "poster": "./assets/logos/logo_mma.svg",
+    "background": "./assets/logos/logo_mma.svg",
+    "logo": "./assets/logos/logo_mma.svg",
+    "posterShape": "square",
+    "description": "Canais | Reino Unido • SD/AUTO",
+    "genres": [
+      "Canais | Reino Unido"
+    ]
+  }
+}

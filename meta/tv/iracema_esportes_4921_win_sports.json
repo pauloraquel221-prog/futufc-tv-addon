@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_4921_win_sports",
+    "type": "tv",
+    "name": "Win sports",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "DEPORTES • SD/AUTO",
+    "genres": [
+      "DEPORTES"
+    ]
+  }
+}

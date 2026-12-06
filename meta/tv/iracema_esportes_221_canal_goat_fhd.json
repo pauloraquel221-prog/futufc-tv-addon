@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_221_canal_goat_fhd",
+    "type": "tv",
+    "name": "Canal Goat [FHD]",
+    "poster": "./assets/logos/logo_caze.svg",
+    "background": "./assets/logos/logo_caze.svg",
+    "logo": "./assets/logos/logo_caze.svg",
+    "posterShape": "square",
+    "description": "Canais | GOAT • FHD 1080p",
+    "genres": [
+      "Canais | GOAT"
+    ]
+  }
+}
