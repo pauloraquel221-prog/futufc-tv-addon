@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_2509_mr_olympia_tv_fhd",
+    "type": "tv",
+    "name": "Mr. Olympia TV FHD",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | PPV • Ao vivo • FHD 1080p",
+    "genres": [
+      "Canais | PPV"
+    ]
+  }
+}

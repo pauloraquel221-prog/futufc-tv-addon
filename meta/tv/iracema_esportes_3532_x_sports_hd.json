@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_3532_x_sports_hd",
+    "type": "tv",
+    "name": "X Sports HD",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | Esportes • Ao vivo • HD 720p",
+    "genres": [
+      "Canais | Esportes"
+    ]
+  }
+}

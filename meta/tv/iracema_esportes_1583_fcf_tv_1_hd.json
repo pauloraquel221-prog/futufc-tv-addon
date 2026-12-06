@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_1583_fcf_tv_1_hd",
+    "type": "tv",
+    "name": "FCF TV 1 HD",
+    "poster": "./assets/logos/logo_esportes.svg",
+    "background": "./assets/logos/logo_esportes.svg",
+    "logo": "./assets/logos/logo_esportes.svg",
+    "posterShape": "square",
+    "description": "Canais | PPV • Ao vivo • HD 720p",
+    "genres": [
+      "Canais | PPV"
+    ]
+  }
+}

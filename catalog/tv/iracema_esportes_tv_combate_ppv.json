@@ -1,7 +1,7 @@
 {
   "metas": [
     {
-      "id": "futufc_50_24h_ufc_24h",
+      "id": "iracema_esportes_50_24h_ufc_24h",
       "type": "tv",
       "name": "[24H] UFC 24H",
       "poster": "http://lgfp.one/OOK7",
@@ -14,7 +14,7 @@
       ]
     },
     {
-      "id": "futufc_91_ca_fight_network",
+      "id": "iracema_esportes_91_ca_fight_network",
       "type": "tv",
       "name": "[CA] Fight Network",
       "poster": "http://lgfp.one/WMS7",
@@ -27,7 +27,7 @@
       ]
     },
     {
-      "id": "futufc_97_ca_one_soccer",
+      "id": "iracema_esportes_97_ca_one_soccer",
       "type": "tv",
       "name": "[CA] One Soccer",
       "poster": "http://lgfp.one/WNB7",
@@ -40,7 +40,7 @@
       ]
     },
     {
-      "id": "futufc_112_ca_sportsnet_one",
+      "id": "iracema_esportes_112_ca_sportsnet_one",
       "type": "tv",
       "name": "[CA] SportsNet One",
       "poster": "http://lgfp.one/WNE8",
@@ -53,7 +53,7 @@
       ]
     },
     {
-      "id": "futufc_113_ca_sportsnet_one_uhd",
+      "id": "iracema_esportes_113_ca_sportsnet_one_uhd",
       "type": "tv",
       "name": "[CA] SportsNet One UHD",
       "poster": "http://lgfp.one/WNE9",
@@ -66,7 +66,7 @@
       ]
     },
     {
-      "id": "futufc_129_ca_wwe_network",
+      "id": "iracema_esportes_129_ca_wwe_network",
       "type": "tv",
       "name": "[CA] WWE Network",
       "poster": "http://lgfp.one/WNK4",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "id": "futufc_294_de_one_1_music_tv",
+      "id": "iracema_esportes_294_de_one_1_music_tv",
       "type": "tv",
       "name": "[DE] One 1 Music TV",
       "poster": "http://lgfp.one/WPJ6",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "id": "futufc_620_pt_combate",
+      "id": "iracema_esportes_620_pt_combate",
       "type": "tv",
       "name": "[PT] Combate",
       "poster": "http://lgfp.one/WNO5",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "id": "futufc_633_pt_fight_network",
+      "id": "iracema_esportes_633_pt_fight_network",
       "type": "tv",
       "name": "[PT] Fight Network",
       "poster": "http://lgfp.one/WNP8",
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "id": "futufc_764_uk_fight_network",
+      "id": "iracema_esportes_764_uk_fight_network",
       "type": "tv",
       "name": "[UK] Fight Network",
       "poster": "http://lgfp.one/WWU3",
@@ -131,7 +131,7 @@
       ]
     },
     {
-      "id": "futufc_888_usa_fight_network",
+      "id": "iracema_esportes_888_usa_fight_network",
       "type": "tv",
       "name": "[USA] Fight Network",
       "poster": "http://lgfp.one/WDH7",
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "id": "futufc_889_usa_fight_network_mma_networ",
+      "id": "iracema_esportes_889_usa_fight_network_mma_networ",
       "type": "tv",
       "name": "[USA] Fight Network / MMA Network",
       "poster": "http://lgfp.one/WDH8",
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "id": "futufc_890_usa_fight_or_flight",
+      "id": "iracema_esportes_890_usa_fight_or_flight",
       "type": "tv",
       "name": "[USA] Fight or Flight",
       "poster": "http://lgfp.one/WLF3",
@@ -170,7 +170,7 @@
       ]
     },
     {
-      "id": "futufc_891_usa_fight_sport_hd",
+      "id": "iracema_esportes_891_usa_fight_sport_hd",
       "type": "tv",
       "name": "[USA] Fight Sport HD",
       "poster": "http://lgfp.one/WET4",
@@ -183,7 +183,7 @@
       ]
     },
     {
-      "id": "futufc_1107_usa_pfl_mma",
+      "id": "iracema_esportes_1107_usa_pfl_mma",
       "type": "tv",
       "name": "[USA] PFL MMA",
       "poster": "http://lgfp.one/WHK0",
@@ -196,7 +196,7 @@
       ]
     },
     {
-      "id": "futufc_1124_usa_ppv_ufc_fight_pass",
+      "id": "iracema_esportes_1124_usa_ppv_ufc_fight_pass",
       "type": "tv",
       "name": "[USA] PPV UFC FIGHT PASS",
       "poster": "http://lgfp.one/WHB0",
@@ -209,7 +209,7 @@
       ]
     },
     {
-      "id": "futufc_1137_usa_sportsnet_one",
+      "id": "iracema_esportes_1137_usa_sportsnet_one",
       "type": "tv",
       "name": "[USA] SportsNet One",
       "poster": "http://lgfp.one/WCW6",
@@ -222,7 +222,7 @@
       ]
     },
     {
-      "id": "futufc_1169_usa_ufc",
+      "id": "iracema_esportes_1169_usa_ufc",
       "type": "tv",
       "name": "[USA] UFC",
       "poster": "http://lgfp.one/WHN6",
@@ -235,7 +235,7 @@
       ]
     },
     {
-      "id": "futufc_1170_usa_ufc_fight_pass",
+      "id": "iracema_esportes_1170_usa_ufc_fight_pass",
       "type": "tv",
       "name": "[USA] UFC Fight Pass",
       "poster": "http://lgfp.one/WET8",
@@ -248,7 +248,7 @@
       ]
     },
     {
-      "id": "futufc_1183_usa_wwe",
+      "id": "iracema_esportes_1183_usa_wwe",
       "type": "tv",
       "name": "[USA] WWE",
       "poster": "http://lgfp.one/WES6",
@@ -261,7 +261,7 @@
       ]
     },
     {
-      "id": "futufc_1208_za_supersport_wwe",
+      "id": "iracema_esportes_1208_za_supersport_wwe",
       "type": "tv",
       "name": "[ZA] SuperSport WWE",
       "poster": "http://lgfp.one/WOK9",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "futufc_1383_combate_fhd_h265",
+      "id": "iracema_esportes_1383_combate_fhd_h265",
       "type": "tv",
       "name": "COMBATE [FHD][H265]",
       "poster": "http://lgfp.one/WJZ",
@@ -287,7 +287,7 @@
       ]
     },
     {
-      "id": "futufc_1384_combate_4k",
+      "id": "iracema_esportes_1384_combate_4k",
       "type": "tv",
       "name": "COMBATE 4K",
       "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
@@ -300,7 +300,7 @@
       ]
     },
     {
-      "id": "futufc_1385_combate_fhd",
+      "id": "iracema_esportes_1385_combate_fhd",
       "type": "tv",
       "name": "COMBATE FHD",
       "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
@@ -313,7 +313,7 @@
       ]
     },
     {
-      "id": "futufc_1386_combate_h265",
+      "id": "iracema_esportes_1386_combate_h265",
       "type": "tv",
       "name": "COMBATE H265",
       "poster": "https://lh3.googleusercontent.com/-p-mKcW0upVg/YG3ykNgTxxI/AAAAAAAAKNc/LOlaEXCTG24HHBEF8iq6_W4jSN1uA8mywCLcBGAsYHQ/COMBATE%2BFHD%2BDUAL%2BAUDIO%2BH265.png",
@@ -326,7 +326,7 @@
       ]
     },
     {
-      "id": "futufc_1387_combate_hd",
+      "id": "iracema_esportes_1387_combate_hd",
       "type": "tv",
       "name": "COMBATE HD",
       "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
@@ -339,7 +339,7 @@
       ]
     },
     {
-      "id": "futufc_1388_combate_sd",
+      "id": "iracema_esportes_1388_combate_sd",
       "type": "tv",
       "name": "COMBATE SD",
       "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
@@ -352,7 +352,7 @@
       ]
     },
     {
-      "id": "futufc_1389_combate_uhd",
+      "id": "iracema_esportes_1389_combate_uhd",
       "type": "tv",
       "name": "COMBATE UHD",
       "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
@@ -365,7 +365,7 @@
       ]
     },
     {
-      "id": "futufc_1588_fight_box_hd",
+      "id": "iracema_esportes_1588_fight_box_hd",
       "type": "tv",
       "name": "FIGHT BOX [HD]",
       "poster": "./assets/logos/logo_mma.svg",
@@ -378,7 +378,7 @@
       ]
     },
     {
-      "id": "futufc_1589_fight_network_hd",
+      "id": "iracema_esportes_1589_fight_network_hd",
       "type": "tv",
       "name": "Fight Network HD",
       "poster": "http://top-logos.xyz/pt/fightnetwork.png",
@@ -391,7 +391,7 @@
       ]
     },
     {
-      "id": "futufc_3499_ufc_fight_pass",
+      "id": "iracema_esportes_3499_ufc_fight_pass",
       "type": "tv",
       "name": "UFC FIGHT PASS",
       "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
@@ -404,7 +404,7 @@
       ]
     },
     {
-      "id": "futufc_3500_ufc_fight_pass_1",
+      "id": "iracema_esportes_3500_ufc_fight_pass_1",
       "type": "tv",
       "name": "UFC FIGHT PASS 1",
       "poster": "http://lgfp.one/XRL",
@@ -417,7 +417,7 @@
       ]
     },
     {
-      "id": "futufc_3501_ufc_fight_pass_2",
+      "id": "iracema_esportes_3501_ufc_fight_pass_2",
       "type": "tv",
       "name": "UFC Fight Pass 2",
       "poster": "http://lgfp.one/DYS4",
@@ -430,7 +430,7 @@
       ]
     },
     {
-      "id": "futufc_3502_ufc_fight_pass_3",
+      "id": "iracema_esportes_3502_ufc_fight_pass_3",
       "type": "tv",
       "name": "UFC FIGHT PASS 3",
       "poster": "http://lgfp.one/XRK",
@@ -443,7 +443,7 @@
       ]
     },
     {
-      "id": "futufc_3503_ufc_fight_pass_fhd",
+      "id": "iracema_esportes_3503_ufc_fight_pass_fhd",
       "type": "tv",
       "name": "UFC FIGHT PASS FHD",
       "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
@@ -456,7 +456,7 @@
       ]
     },
     {
-      "id": "futufc_3504_ufc_fight_pass_hd",
+      "id": "iracema_esportes_3504_ufc_fight_pass_hd",
       "type": "tv",
       "name": "UFC FIGHT PASS HD",
       "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
@@ -469,7 +469,7 @@
       ]
     },
     {
-      "id": "futufc_3505_ufc_fight_pass_sd",
+      "id": "iracema_esportes_3505_ufc_fight_pass_sd",
       "type": "tv",
       "name": "UFC Fight Pass SD",
       "poster": "./assets/logos/logo_ufc.svg",
@@ -482,7 +482,7 @@
       ]
     },
     {
-      "id": "futufc_3506_ufc_paramount_1_hd",
+      "id": "iracema_esportes_3506_ufc_paramount_1_hd",
       "type": "tv",
       "name": "UFC PARAMOUNT+ 1 HD",
       "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
@@ -495,7 +495,7 @@
       ]
     },
     {
-      "id": "futufc_3530_wwe_network_hd",
+      "id": "iracema_esportes_3530_wwe_network_hd",
       "type": "tv",
       "name": "Wwe Network HD",
       "poster": "http://top-logos.xyz/pt/wwe.png",
