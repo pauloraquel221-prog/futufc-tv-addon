@@ -3,9 +3,9 @@
     "id": "iracema_esportes_2041_channel_one_576p",
     "type": "tv",
     "name": "Channel One (576p)",
-    "poster": "./assets/logos/logo_mma.svg",
-    "background": "./assets/logos/logo_mma.svg",
-    "logo": "./assets/logos/logo_mma.svg",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
     "posterShape": "square",
     "description": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO",
     "genres": [

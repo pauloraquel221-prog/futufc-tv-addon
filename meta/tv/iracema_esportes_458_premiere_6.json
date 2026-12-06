@@ -3,9 +3,9 @@
     "id": "iracema_esportes_458_premiere_6",
     "type": "tv",
     "name": "Premiere 6",
-    "poster": "./assets/logos/logo_premiere.svg",
-    "background": "./assets/logos/logo_premiere.svg",
-    "logo": "./assets/logos/logo_premiere.svg",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_premiere.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_premiere.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_premiere.svg",
     "posterShape": "square",
     "description": "futebol • SD/AUTO",
     "genres": [

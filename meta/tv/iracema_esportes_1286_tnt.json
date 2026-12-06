@@ -3,9 +3,9 @@
     "id": "iracema_esportes_1286_tnt",
     "type": "tv",
     "name": "TNT",
-    "poster": "./assets/logos/logo_tnt.svg",
-    "background": "./assets/logos/logo_tnt.svg",
-    "logo": "./assets/logos/logo_tnt.svg",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_tnt.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_tnt.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_tnt.svg",
     "posterShape": "square",
     "description": "Cine • SD/AUTO",
     "genres": [

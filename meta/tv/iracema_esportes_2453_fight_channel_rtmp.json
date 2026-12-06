@@ -3,9 +3,9 @@
     "id": "iracema_esportes_2453_fight_channel_rtmp",
     "type": "tv",
     "name": "Fight Channel (RTMP)",
-    "poster": "./assets/logos/logo_mma.svg",
-    "background": "./assets/logos/logo_mma.svg",
-    "logo": "./assets/logos/logo_mma.svg",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
     "posterShape": "square",
     "description": "UFC • SD/AUTO",
     "genres": [

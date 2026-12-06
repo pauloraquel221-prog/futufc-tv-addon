@@ -3,9 +3,9 @@
     "id": "iracema_esportes_440_premiere_3_sd",
     "type": "tv",
     "name": "PREMIERE 3 SD",
-    "poster": "./assets/logos/logo_premiere.svg",
-    "background": "./assets/logos/logo_premiere.svg",
-    "logo": "./assets/logos/logo_premiere.svg",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_premiere.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_premiere.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_premiere.svg",
     "posterShape": "square",
     "description": "PREMIERE • SD/AUTO",
     "genres": [

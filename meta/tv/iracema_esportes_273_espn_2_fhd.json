@@ -3,9 +3,9 @@
     "id": "iracema_esportes_273_espn_2_fhd",
     "type": "tv",
     "name": "ESPN 2 FHD",
-    "poster": "./assets/logos/logo_espn.svg",
-    "background": "./assets/logos/logo_espn.svg",
-    "logo": "./assets/logos/logo_espn.svg",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_espn.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_espn.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_espn.svg",
     "posterShape": "square",
     "description": "ESPN • FHD 1080p",
     "genres": [

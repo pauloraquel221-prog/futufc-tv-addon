@@ -3,9 +3,9 @@
     "id": "iracema_esportes_193_band_sp_fhd_h265",
     "type": "tv",
     "name": "Band SP FHD [H265]",
-    "poster": "./assets/logos/logo_band.svg",
-    "background": "./assets/logos/logo_band.svg",
-    "logo": "./assets/logos/logo_band.svg",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_band.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_band.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_band.svg",
     "posterShape": "square",
     "description": "Canais | Abertos • FHD 1080p",
     "genres": [

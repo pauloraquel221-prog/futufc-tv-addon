@@ -3,9 +3,9 @@
     "id": "iracema_esportes_783_es_dazn_laliga_1_fhd",
     "type": "tv",
     "name": "[ES] DAZN LaLiga 1 FHD",
-    "poster": "./assets/logos/logo_dazn.svg",
-    "background": "./assets/logos/logo_dazn.svg",
-    "logo": "./assets/logos/logo_dazn.svg",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_dazn.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_dazn.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_dazn.svg",
     "posterShape": "square",
     "description": "Canais | Espanha • FHD 1080p",
     "genres": [

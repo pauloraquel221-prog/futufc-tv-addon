@@ -3,9 +3,9 @@
     "id": "iracema_esportes_857_fr_eurosport_2",
     "type": "tv",
     "name": "[FR] Eurosport 2",
-    "poster": "./assets/logos/logo_eurosport.svg",
-    "background": "./assets/logos/logo_eurosport.svg",
-    "logo": "./assets/logos/logo_eurosport.svg",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_eurosport.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_eurosport.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_eurosport.svg",
     "posterShape": "square",
     "description": "Canais | França • SD/AUTO",
     "genres": [

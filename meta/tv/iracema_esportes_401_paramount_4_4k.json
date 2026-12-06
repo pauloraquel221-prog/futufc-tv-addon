@@ -3,9 +3,9 @@
     "id": "iracema_esportes_401_paramount_4_4k",
     "type": "tv",
     "name": "Paramount + 4 4K",
-    "poster": "./assets/logos/logo_paramount.svg",
-    "background": "./assets/logos/logo_paramount.svg",
-    "logo": "./assets/logos/logo_paramount.svg",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_paramount.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_paramount.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_paramount.svg",
     "posterShape": "square",
     "description": "Canais | Paramount + • 4K UHD",
     "genres": [
