@@ -1,8 +1,8 @@
 {
   "streams": [
     {
-      "name": "ONLINE • HBO 4K [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/231490.m3u8",
+      "name": "RESERVA • MAX 1 HD¹ [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1740921.m3u8",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
@@ -15,8 +15,8 @@
       }
     },
     {
-      "name": "ONLINE • HBO + FHD LEGENDADO [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/235841.m3u8",
+      "name": "ONLINE • MAX 1 HD² [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1773377.m3u8",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
@@ -29,8 +29,8 @@
       }
     },
     {
-      "name": "ONLINE • HBO + HD LEGENDADO [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/235840.m3u8",
+      "name": "ONLINE • MAX 1 HD³ [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1773399.m3u8",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
@@ -43,8 +43,8 @@
       }
     },
     {
-      "name": "ONLINE • HBO + SD LEGENDADO [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/235839.m3u8",
+      "name": "ONLINE • MAX 1 HD⁴ [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1773417.m3u8",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {

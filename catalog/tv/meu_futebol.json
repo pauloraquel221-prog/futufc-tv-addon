@@ -4,9 +4,9 @@
       "id": "meu_futebol_espn",
       "type": "tv",
       "name": "ESPN",
-      "poster": "https://img.faz-o-eli.online/espn.png",
-      "background": "https://img.faz-o-eli.online/espn.png",
-      "logo": "https://img.faz-o-eli.online/espn.png",
+      "poster": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
       "genres": [
         "Meu Futebol",
         "Esportes"
@@ -16,9 +16,9 @@
       "id": "meu_futebol_premiere",
       "type": "tv",
       "name": "Premiere",
-      "poster": "https://img.faz-o-eli.online/premiere.png",
-      "background": "https://img.faz-o-eli.online/premiere.png",
-      "logo": "https://img.faz-o-eli.online/premiere.png",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
       "genres": [
         "Meu Futebol",
         "Esportes"
@@ -28,9 +28,9 @@
       "id": "meu_futebol_disney",
       "type": "tv",
       "name": "Disney+",
-      "poster": "https://img.faz-o-eli.online/disney.png",
-      "background": "https://img.faz-o-eli.online/disney.png",
-      "logo": "https://img.faz-o-eli.online/disney.png",
+      "poster": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
       "genres": [
         "Meu Futebol",
         "Esportes"
@@ -76,6 +76,18 @@
       "id": "meu_futebol_sportv",
       "type": "tv",
       "name": "SporTV",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "genres": [
+        "Meu Futebol",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_sportv_portugal",
+      "type": "tv",
+      "name": "SporTV Portugal",
       "poster": "https://img.faz-o-eli.online/sportv.png",
       "background": "https://img.faz-o-eli.online/sportv.png",
       "logo": "https://img.faz-o-eli.online/sportv.png",
@@ -88,33 +100,33 @@
       "id": "meu_futebol_getv",
       "type": "tv",
       "name": "ge tv",
-      "poster": "https://img.faz-o-eli.online/globo.png",
-      "background": "https://img.faz-o-eli.online/globo.png",
-      "logo": "https://img.faz-o-eli.online/globo.png",
+      "poster": "https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png",
+      "background": "https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png",
+      "logo": "https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png",
       "genres": [
         "Meu Futebol",
         "Esportes"
       ]
     },
     {
-      "id": "meu_futebol_globopay_getv",
+      "id": "meu_futebol_globoplay_getv",
       "type": "tv",
-      "name": "Globopay +getv",
-      "poster": "https://img.faz-o-eli.online/globo.png",
-      "background": "https://img.faz-o-eli.online/globo.png",
-      "logo": "https://img.faz-o-eli.online/globo.png",
+      "name": "Globoplay + ge tv",
+      "poster": "http://lgfp.one/RNW8",
+      "background": "http://lgfp.one/RNW8",
+      "logo": "http://lgfp.one/RNW8",
       "genres": [
         "Meu Futebol",
         "Esportes"
       ]
     },
     {
-      "id": "meu_futebol_tnt",
+      "id": "meu_futebol_tnt_esportes",
       "type": "tv",
-      "name": "TNT",
-      "poster": "https://img.faz-o-eli.online/tnt.png",
-      "background": "https://img.faz-o-eli.online/tnt.png",
-      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "name": "TNT Esportes",
+      "poster": "http://lgfp.one/XIR5",
+      "background": "http://lgfp.one/XIR5",
+      "logo": "http://lgfp.one/XIR5",
       "genres": [
         "Meu Futebol",
         "Esportes"
@@ -136,9 +148,9 @@
       "id": "meu_futebol_max",
       "type": "tv",
       "name": "Max",
-      "poster": "https://img.onetv.plus/icones_channels/MAX_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/MAX_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/MAX_HD.png",
+      "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
       "genres": [
         "Meu Futebol",
         "Esportes"
@@ -159,7 +171,7 @@
     {
       "id": "meu_futebol_globo_esportes",
       "type": "tv",
-      "name": "Globo esportes",
+      "name": "Globo Esportes",
       "poster": "https://img.faz-o-eli.online/globo.png",
       "background": "https://img.faz-o-eli.online/globo.png",
       "logo": "https://img.faz-o-eli.online/globo.png",
@@ -171,10 +183,10 @@
     {
       "id": "meu_futebol_band_sports",
       "type": "tv",
-      "name": "Band sportes",
-      "poster": "https://img.faz-o-eli.online/bandsports.png",
-      "background": "https://img.faz-o-eli.online/bandsports.png",
-      "logo": "https://img.faz-o-eli.online/bandsports.png",
+      "name": "Band Sports",
+      "poster": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
       "genres": [
         "Meu Futebol",
         "Esportes"
