@@ -85,7 +85,7 @@
       ]
     },
     {
-      "id": "meu_futebol_ge_tv",
+      "id": "meu_futebol_getv",
       "type": "tv",
       "name": "ge tv",
       "poster": "https://img.faz-o-eli.online/globo.png",
@@ -136,16 +136,16 @@
       "id": "meu_futebol_max",
       "type": "tv",
       "name": "Max",
-      "poster": "https://img.faz-o-eli.online/combate.png",
-      "background": "https://img.faz-o-eli.online/combate.png",
-      "logo": "https://img.faz-o-eli.online/combate.png",
+      "poster": "https://img.onetv.plus/icones_channels/MAX_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/MAX_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/MAX_HD.png",
       "genres": [
         "Meu Futebol",
         "Esportes"
       ]
     },
     {
-      "id": "meu_futebol_amazon_prime_video",
+      "id": "meu_futebol_prime_video",
       "type": "tv",
       "name": "Amazon Prime Video",
       "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
@@ -169,7 +169,7 @@
       ]
     },
     {
-      "id": "meu_futebol_band_sportes",
+      "id": "meu_futebol_band_sports",
       "type": "tv",
       "name": "Band sportes",
       "poster": "https://img.faz-o-eli.online/bandsports.png",
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "id": "meu_futebol_caz_tv",
+      "id": "meu_futebol_caze_tv",
       "type": "tv",
       "name": "CazéTV",
       "poster": "http://32q0d.xyz/images/caze.png",

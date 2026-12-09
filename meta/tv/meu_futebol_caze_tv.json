@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "meu_futebol_caze_tv",
+    "type": "tv",
+    "name": "CazéTV",
+    "poster": "http://32q0d.xyz/images/caze.png",
+    "background": "http://32q0d.xyz/images/caze.png",
+    "logo": "http://32q0d.xyz/images/caze.png",
+    "genres": [
+      "Meu Futebol",
+      "Esportes"
+    ]
+  }
+}
