@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "meu_futebol_globo_esportes",
+    "type": "tv",
+    "name": "Globo esportes",
+    "poster": "https://img.faz-o-eli.online/globo.png",
+    "background": "https://img.faz-o-eli.online/globo.png",
+    "logo": "https://img.faz-o-eli.online/globo.png",
+    "genres": [
+      "Meu Futebol",
+      "Esportes"
+    ]
+  }
+}

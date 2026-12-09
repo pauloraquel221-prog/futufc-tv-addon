@@ -16,6 +16,11 @@
   ],
   "catalogs": [
     {
+      "id": "meu_futebol",
+      "type": "tv",
+      "name": "Meu Futebol"
+    },
+    {
       "type": "tv",
       "id": "iracema_esportes_tv",
       "name": "FUTUFC Canais"

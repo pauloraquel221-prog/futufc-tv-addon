@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "live_sportv_4_fhd",
+    "type": "tv",
+    "name": "SporTV 4 FHD",
+    "poster": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+    "background": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ]
+  }
+}

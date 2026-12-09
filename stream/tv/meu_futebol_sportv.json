@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "ONLINE • SPORTV 4K [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/231470.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SPORTV 1 SD [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/236288.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SPORTV 1 HD [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/236286.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SPORTV 1 FHD [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/236284.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    }
+  ]
+}

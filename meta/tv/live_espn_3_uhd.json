@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "live_espn_3_uhd",
+    "type": "tv",
+    "name": "ESPN 3 UHD",
+    "poster": "https://img.faz-o-eli.online/espn.png",
+    "background": "https://img.faz-o-eli.online/espn.png",
+    "logo": "https://img.faz-o-eli.online/espn.png",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ]
+  }
+}

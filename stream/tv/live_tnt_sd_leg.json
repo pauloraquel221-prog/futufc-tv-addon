@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "TNT SD [LEG] [afg154]",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/171354.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://afg154.life/",
+            "Origin": "http://afg154.life"
+          }
+        }
+      }
+    },
+    {
+      "name": "TNT SD [LEG] [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/90672.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip/",
+            "Origin": "http://vaiagora.vip"
+          }
+        }
+      }
+    }
+  ]
+}

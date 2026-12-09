@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "meu_futebol_max",
+    "type": "tv",
+    "name": "Max",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
+    "genres": [
+      "Meu Futebol",
+      "Esportes"
+    ]
+  }
+}

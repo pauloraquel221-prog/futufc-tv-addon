@@ -6655,6 +6655,3582 @@
       "genres": [
         "M3U_TOTALMENTE_CONSOLIDADA [LISTA]"
       ]
+    },
+    {
+      "id": "iracema_tnt_tnt_sports_hd",
+      "type": "tv",
+      "name": "TNT SPORTS [HD]",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "TNT Sports"
+      ]
+    },
+    {
+      "id": "iracema_tnt_uk_tnt_sports_1",
+      "type": "tv",
+      "name": "[UK] TNT Sports 1",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "TNT Sports"
+      ]
+    },
+    {
+      "id": "iracema_tnt_uk_tnt_sports_2",
+      "type": "tv",
+      "name": "[UK] TNT Sports 2",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "TNT Sports"
+      ]
+    },
+    {
+      "id": "iracema_tnt_uk_tnt_sports_3",
+      "type": "tv",
+      "name": "[UK] TNT Sports 3",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "TNT Sports"
+      ]
+    },
+    {
+      "id": "iracema_tnt_uk_tnt_sports_4",
+      "type": "tv",
+      "name": "[UK] TNT Sports 4",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "TNT Sports"
+      ]
+    },
+    {
+      "id": "iracema_tnt_uk_tnt_sports_5",
+      "type": "tv",
+      "name": "[UK] TNT Sports 5",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "TNT Sports"
+      ]
+    },
+    {
+      "id": "iracema_tnt_uk_tnt_sports_9",
+      "type": "tv",
+      "name": "[UK] TNT Sports 9",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "TNT Sports"
+      ]
+    },
+    {
+      "id": "iracema_tnt_estadio_tnt_sports_1",
+      "type": "tv",
+      "name": "ESTADIO TNT SPORTS 1",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "TNT Sports"
+      ]
+    },
+    {
+      "id": "iracema_tnt_estadio_tnt_sports_4",
+      "type": "tv",
+      "name": "ESTADIO TNT SPORTS 4",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "TNT Sports"
+      ]
+    },
+    {
+      "id": "iracema_tnt_estadio_tnt_sports_hd",
+      "type": "tv",
+      "name": "ESTADIO TNT SPORTS HD",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "TNT Sports"
+      ]
+    },
+    {
+      "id": "live_combate_4k",
+      "type": "tv",
+      "name": "COMBATE 4K",
+      "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_4k",
+      "type": "tv",
+      "name": "ESPN 4K",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_clubes_4k",
+      "type": "tv",
+      "name": "PREMIERE CLUBES 4K",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_4k",
+      "type": "tv",
+      "name": "SPORTV 4K",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_4k",
+      "type": "tv",
+      "name": "TNT 4K",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_series_4k",
+      "type": "tv",
+      "name": "TNT SERIES 4K",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_fhd_legendado",
+      "type": "tv",
+      "name": "TNT FHD LEGENDADO",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_hd_legendado",
+      "type": "tv",
+      "name": "TNT HD LEGENDADO",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_sd_legendado",
+      "type": "tv",
+      "name": "TNT SD LEGENDADO",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_series_fhd_legendado",
+      "type": "tv",
+      "name": "TNT SERIES FHD LEGENDADO",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_series_hd_legendado",
+      "type": "tv",
+      "name": "TNT SERIES HD LEGENDADO",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_series_sd_legendado",
+      "type": "tv",
+      "name": "TNT SERIES SD LEGENDADO",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_band_sports_sd",
+      "type": "tv",
+      "name": "BAND SPORTS SD",
+      "poster": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_band_sports_hd",
+      "type": "tv",
+      "name": "BAND SPORTS HD",
+      "poster": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_band_sports_fhd",
+      "type": "tv",
+      "name": "BAND SPORTS FHD",
+      "poster": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_1_sd",
+      "type": "tv",
+      "name": "SPORTV 1 SD",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_1_hd",
+      "type": "tv",
+      "name": "SPORTV 1 HD",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_1_fhd",
+      "type": "tv",
+      "name": "SPORTV 1 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_1_uhd",
+      "type": "tv",
+      "name": "SPORTV 1 UHD",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_2_sd",
+      "type": "tv",
+      "name": "SPORTV 2 SD",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_2_hd",
+      "type": "tv",
+      "name": "SPORTV 2 HD",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_2_fhd",
+      "type": "tv",
+      "name": "SPORTV 2 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_2_uhd",
+      "type": "tv",
+      "name": "SPORTV 2 UHD",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_3_sd",
+      "type": "tv",
+      "name": "SPORTV 3 SD",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV3_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV3_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV3_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_3_hd",
+      "type": "tv",
+      "name": "SPORTV 3 HD",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV3_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV3_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV3_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_3_fhd",
+      "type": "tv",
+      "name": "SPORTV 3 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV3_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV3_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV3_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_3_uhd",
+      "type": "tv",
+      "name": "SPORTV 3 UHD",
+      "poster": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/SporTV2_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_1_sd",
+      "type": "tv",
+      "name": "ESPN 1 SD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_1_hd",
+      "type": "tv",
+      "name": "ESPN 1 HD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_1_fhd",
+      "type": "tv",
+      "name": "ESPN 1 FHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_1_uhd",
+      "type": "tv",
+      "name": "ESPN 1 UHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_2_sd",
+      "type": "tv",
+      "name": "ESPN 2 SD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_2_hd",
+      "type": "tv",
+      "name": "ESPN 2 HD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_2_fhd",
+      "type": "tv",
+      "name": "ESPN 2 FHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_2_uhd",
+      "type": "tv",
+      "name": "ESPN 2 UHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_3_sd",
+      "type": "tv",
+      "name": "ESPN 3 SD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_3_hd",
+      "type": "tv",
+      "name": "ESPN 3 HD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_3_fhd",
+      "type": "tv",
+      "name": "ESPN 3 FHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_3_uhd",
+      "type": "tv",
+      "name": "ESPN 3 UHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_4_sd",
+      "type": "tv",
+      "name": "ESPN 4 SD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_4_hd",
+      "type": "tv",
+      "name": "ESPN 4 HD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_4_fhd",
+      "type": "tv",
+      "name": "ESPN 4 FHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_4_uhd",
+      "type": "tv",
+      "name": "ESPN 4 UHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_5_sd",
+      "type": "tv",
+      "name": "ESPN 5 SD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_5_hd",
+      "type": "tv",
+      "name": "ESPN 5 HD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_5_fhd",
+      "type": "tv",
+      "name": "ESPN 5 FHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_5_uhd",
+      "type": "tv",
+      "name": "ESPN 5 UHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_6_sd",
+      "type": "tv",
+      "name": "ESPN 6 SD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_6_hd",
+      "type": "tv",
+      "name": "ESPN 6 HD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_6_fhd",
+      "type": "tv",
+      "name": "ESPN 6 FHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_6_uhd",
+      "type": "tv",
+      "name": "ESPN 6 UHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_clubes_sd",
+      "type": "tv",
+      "name": "PREMIERE CLUBES SD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_clubes_hd",
+      "type": "tv",
+      "name": "PREMIERE CLUBES HD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_clubes_fhd",
+      "type": "tv",
+      "name": "PREMIERE CLUBES FHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_2_sd",
+      "type": "tv",
+      "name": "PREMIERE 2 SD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_2_hd",
+      "type": "tv",
+      "name": "PREMIERE 2 HD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_2_fhd",
+      "type": "tv",
+      "name": "PREMIERE 2 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_2_uhd",
+      "type": "tv",
+      "name": "PREMIERE 2 UHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_3_sd",
+      "type": "tv",
+      "name": "PREMIERE 3 SD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_3_hd",
+      "type": "tv",
+      "name": "PREMIERE 3 HD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_3_fhd",
+      "type": "tv",
+      "name": "PREMIERE 3 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_3_uhd",
+      "type": "tv",
+      "name": "PREMIERE 3 UHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_4_sd",
+      "type": "tv",
+      "name": "PREMIERE 4 SD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_4_hd",
+      "type": "tv",
+      "name": "PREMIERE 4 HD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_4_fhd",
+      "type": "tv",
+      "name": "PREMIERE 4 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_4_uhd",
+      "type": "tv",
+      "name": "PREMIERE 4 UHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_5_sd",
+      "type": "tv",
+      "name": "PREMIERE 5 SD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_5_hd",
+      "type": "tv",
+      "name": "PREMIERE 5 HD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_5_fhd",
+      "type": "tv",
+      "name": "PREMIERE 5 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_5_uhd",
+      "type": "tv",
+      "name": "PREMIERE 5 UHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_6_sd",
+      "type": "tv",
+      "name": "PREMIERE 6 SD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_6_hd",
+      "type": "tv",
+      "name": "PREMIERE 6 HD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_6_fhd",
+      "type": "tv",
+      "name": "PREMIERE 6 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_6_uhd",
+      "type": "tv",
+      "name": "PREMIERE 6 UHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_7_sd",
+      "type": "tv",
+      "name": "PREMIERE 7 SD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_7_hd",
+      "type": "tv",
+      "name": "PREMIERE 7 HD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_7_fhd",
+      "type": "tv",
+      "name": "PREMIERE 7 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_7_uhd",
+      "type": "tv",
+      "name": "PREMIERE 7 UHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_dazn_01_hd",
+      "type": "tv",
+      "name": "DAZN 01 HD",
+      "poster": "https://img.onetv.plus/icones_channels/DAZN.png",
+      "background": "https://img.onetv.plus/icones_channels/DAZN.png",
+      "logo": "https://img.onetv.plus/icones_channels/DAZN.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_dazn_02_hd",
+      "type": "tv",
+      "name": "DAZN 02 HD",
+      "poster": "https://img.onetv.plus/icones_channels/DAZN_2.png",
+      "background": "https://img.onetv.plus/icones_channels/DAZN_2.png",
+      "logo": "https://img.onetv.plus/icones_channels/DAZN_2.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_dazn_03_hd",
+      "type": "tv",
+      "name": "DAZN 03 HD",
+      "poster": "https://img.onetv.plus/icones_channels/DAZN3.png",
+      "background": "https://img.onetv.plus/icones_channels/DAZN3.png",
+      "logo": "https://img.onetv.plus/icones_channels/DAZN3.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_dazn_04_hd",
+      "type": "tv",
+      "name": "DAZN 04 HD",
+      "poster": "https://img.onetv.plus/icones_channels/DAZN_4.png",
+      "background": "https://img.onetv.plus/icones_channels/DAZN_4.png",
+      "logo": "https://img.onetv.plus/icones_channels/DAZN_4.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_dazn_05_hd",
+      "type": "tv",
+      "name": "DAZN 05 HD",
+      "poster": "https://img.onetv.plus/icones_channels/DAZN_5.png",
+      "background": "https://img.onetv.plus/icones_channels/DAZN_5.png",
+      "logo": "https://img.onetv.plus/icones_channels/DAZN_5.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_combate_sd",
+      "type": "tv",
+      "name": "COMBATE SD",
+      "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_combate_hd",
+      "type": "tv",
+      "name": "COMBATE HD",
+      "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_combate_fhd",
+      "type": "tv",
+      "name": "COMBATE FHD",
+      "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_combate_uhd",
+      "type": "tv",
+      "name": "COMBATE UHD",
+      "poster": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/COMBATE_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_ufc_paramount_1_hd",
+      "type": "tv",
+      "name": "UFC PARAMOUNT+ 1 HD¹",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_sd",
+      "type": "tv",
+      "name": "TNT SD",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_hd",
+      "type": "tv",
+      "name": "TNT HD",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_fhd",
+      "type": "tv",
+      "name": "TNT FHD",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_series_sd",
+      "type": "tv",
+      "name": "TNT SÉRIES SD",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_series_hd",
+      "type": "tv",
+      "name": "TNT SÉRIES HD",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_series_fhd",
+      "type": "tv",
+      "name": "TNT SÉRIES FHD",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_universal_premiere_sd",
+      "type": "tv",
+      "name": "UNIVERSAL PREMIERE SD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_universal_premiere_hd",
+      "type": "tv",
+      "name": "UNIVERSAL PREMIERE HD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_universal_premiere_fhd",
+      "type": "tv",
+      "name": "UNIVERSAL PREMIERE FHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_channel_sd",
+      "type": "tv",
+      "name": "PARAMOUNT CHANNEL SD",
+      "poster": "https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_channel_hd",
+      "type": "tv",
+      "name": "PARAMOUNT CHANNEL HD",
+      "poster": "https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_channel_fhd",
+      "type": "tv",
+      "name": "PARAMOUNT CHANNEL FHD",
+      "poster": "https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PARAMOUNT_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_novela_sd",
+      "type": "tv",
+      "name": "TNT NOVELA SD",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_novelas_hd",
+      "type": "tv",
+      "name": "TNT NOVELAS HD",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_novelas_fhd",
+      "type": "tv",
+      "name": "TNT NOVELAS FHD",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_8_sd",
+      "type": "tv",
+      "name": "PREMIERE 8 SD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_8_hd",
+      "type": "tv",
+      "name": "PREMIERE 8 HD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_8_fhd",
+      "type": "tv",
+      "name": "PREMIERE 8 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_8_uhd",
+      "type": "tv",
+      "name": "PREMIERE 8 UHD",
+      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_01_hd",
+      "type": "tv",
+      "name": "PARAMOUNT+ 01 HD¹",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_02_hd",
+      "type": "tv",
+      "name": "PARAMOUNT+ 02 HD¹",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_03_hd",
+      "type": "tv",
+      "name": "PARAMOUNT+ 03 HD¹",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_04_hd",
+      "type": "tv",
+      "name": "PARAMOUNT+ 04 HD¹",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_05_hd",
+      "type": "tv",
+      "name": "PARAMOUNT+ 05 HD¹",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_06_hd",
+      "type": "tv",
+      "name": "PARAMOUNT+ 06 HD¹",
+      "poster": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "background": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/Paramount+_1.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_fight_network_hd",
+      "type": "tv",
+      "name": "Fight Network HD",
+      "poster": "http://top-logos.xyz/pt/fightnetwork.png",
+      "background": "http://top-logos.xyz/pt/fightnetwork.png",
+      "logo": "http://top-logos.xyz/pt/fightnetwork.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_street_fighter_ii_victory",
+      "type": "tv",
+      "name": "Street Fighter II Victory",
+      "poster": "https://image.tmdb.org/t/p/w500/wFugPFAwYNUSU2sNi4ASCudhEko.png",
+      "background": "https://image.tmdb.org/t/p/w500/wFugPFAwYNUSU2sNi4ASCudhEko.png",
+      "logo": "https://image.tmdb.org/t/p/w500/wFugPFAwYNUSU2sNi4ASCudhEko.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_dra_emma_uma_questao_de_pele",
+      "type": "tv",
+      "name": "Dra Emma Uma Questao de Pele",
+      "poster": "https://image.tmdb.org/t/p/w500/unP8o1JDa6xFJ3W16CRcYVbBknn.png",
+      "background": "https://image.tmdb.org/t/p/w500/unP8o1JDa6xFJ3W16CRcYVbBknn.png",
+      "logo": "https://image.tmdb.org/t/p/w500/unP8o1JDa6xFJ3W16CRcYVbBknn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_cristiano_araujo_in_the_cities_ao_vivo_em_cuiaba_2014",
+      "type": "tv",
+      "name": "24H-Cristiano Araújo - In The Cities - Ao Vivo Em Cuiabá 2014",
+      "poster": "https://m.media-amazon.com/images/I/61I-d1v68CL._UXNaN_FMjpg_QL85_.jpg",
+      "background": "https://m.media-amazon.com/images/I/61I-d1v68CL._UXNaN_FMjpg_QL85_.jpg",
+      "logo": "https://m.media-amazon.com/images/I/61I-d1v68CL._UXNaN_FMjpg_QL85_.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_henrique_juliano_ao_vivo_em_brasilia_2014",
+      "type": "tv",
+      "name": "24H-Henrique & Juliano Ao Vivo Em Brasília -2014",
+      "poster": "https://d3alv7ekdacjys.cloudfront.net/Custom/Content/Products/11/00/1100326_henrique-e-juliano-ao-vivo-em-brasilia-cd-sertanejo-ms_z1_637383496054658786.jpg",
+      "background": "https://d3alv7ekdacjys.cloudfront.net/Custom/Content/Products/11/00/1100326_henrique-e-juliano-ao-vivo-em-brasilia-cd-sertanejo-ms_z1_637383496054658786.jpg",
+      "logo": "https://d3alv7ekdacjys.cloudfront.net/Custom/Content/Products/11/00/1100326_henrique-e-juliano-ao-vivo-em-brasilia-cd-sertanejo-ms_z1_637383496054658786.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_linkin_park_living_things_world_ao_vivo_sao_paulo_2012",
+      "type": "tv",
+      "name": "24H-Linkin Park - Living Things World Ao Vivo São Paulo -2012",
+      "poster": "https://3.bp.blogspot.com/-BpC7iCrg4IY/T--PjBAGPnI/AAAAAAAAAGQ/Cwnin1K2jr8/s1600/newversioncoverLP.jpg",
+      "background": "https://3.bp.blogspot.com/-BpC7iCrg4IY/T--PjBAGPnI/AAAAAAAAAGQ/Cwnin1K2jr8/s1600/newversioncoverLP.jpg",
+      "logo": "https://3.bp.blogspot.com/-BpC7iCrg4IY/T--PjBAGPnI/AAAAAAAAAGQ/Cwnin1K2jr8/s1600/newversioncoverLP.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_marilia_mendonca_ao_vivo_2016",
+      "type": "tv",
+      "name": "24H-Marília Mendonça  Ao Vivo -2016",
+      "poster": "https://is5-ssl.mzstatic.com/image/thumb/Music114/v4/1e/68/40/1e684061-025d-60a4-28d6-16cb4e0b37b7/7891430399023.jpg/1200x1200bf-60.jpg",
+      "background": "https://is5-ssl.mzstatic.com/image/thumb/Music114/v4/1e/68/40/1e684061-025d-60a4-28d6-16cb4e0b37b7/7891430399023.jpg/1200x1200bf-60.jpg",
+      "logo": "https://is5-ssl.mzstatic.com/image/thumb/Music114/v4/1e/68/40/1e684061-025d-60a4-28d6-16cb4e0b37b7/7891430399023.jpg/1200x1200bf-60.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_as_minhas_e_as_nossas_ao_vivo_2023",
+      "type": "tv",
+      "name": "As Minhas e As Nossas Ao Vivo -2023",
+      "poster": "https://akamai.sscdn.co/uploadfile/letras/albuns/a/f/3/e/1507381683829461.jpg",
+      "background": "https://akamai.sscdn.co/uploadfile/letras/albuns/a/f/3/e/1507381683829461.jpg",
+      "logo": "https://akamai.sscdn.co/uploadfile/letras/albuns/a/f/3/e/1507381683829461.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_band_sports_h265",
+      "type": "tv",
+      "name": "BAND SPORTS H265",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhV-Sb3kxeoPdejIBRi-rcEYrkvBNCUSVtf2pkLTzB6yatNRRuwKFXw3hamKWWdSjmdODzQmiB7aSyjI-EbZCDQRCYonXRbKVnw9vZ9atm1BeNnaTozHkkDe_Y2NJNHftEU2p5Z95xPSUQPfyx80rV-16ea2WL_OFMxcaR70foJEITyszni9Ll-JvIn",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhV-Sb3kxeoPdejIBRi-rcEYrkvBNCUSVtf2pkLTzB6yatNRRuwKFXw3hamKWWdSjmdODzQmiB7aSyjI-EbZCDQRCYonXRbKVnw9vZ9atm1BeNnaTozHkkDe_Y2NJNHftEU2p5Z95xPSUQPfyx80rV-16ea2WL_OFMxcaR70foJEITyszni9Ll-JvIn",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhV-Sb3kxeoPdejIBRi-rcEYrkvBNCUSVtf2pkLTzB6yatNRRuwKFXw3hamKWWdSjmdODzQmiB7aSyjI-EbZCDQRCYonXRbKVnw9vZ9atm1BeNnaTozHkkDe_Y2NJNHftEU2p5Z95xPSUQPfyx80rV-16ea2WL_OFMxcaR70foJEITyszni9Ll-JvIn",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirao_serie_c_1_hd",
+      "type": "tv",
+      "name": "Brasileirao Serie C 1 HD",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirao_serie_c_1_sd",
+      "type": "tv",
+      "name": "Brasileirao Serie C 1 SD",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirao_serie_c_2_hd",
+      "type": "tv",
+      "name": "Brasileirao Serie C 2 HD",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirao_serie_c_2_sd",
+      "type": "tv",
+      "name": "Brasileirao Serie C 2 SD",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirao_serie_c_3_hd",
+      "type": "tv",
+      "name": "Brasileirao Serie C 3 HD",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirao_serie_c_3_sd",
+      "type": "tv",
+      "name": "Brasileirao Serie C 3 SD",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEjBrgrcvAQ9co63yT_j28L7EDiTlzi4tKdYU_1KuNFO-zeHsNqJ4uZ78YT4mRKmOfSeqlmNBbvHRuUag9c78xwnW85dg37zZWqlvyg6taHNd6Vb9yHCPDBM6KewKuQ50ye5-WeL0gubaL-WuwBbjocw5aEHsZJBXUe_7mw3bKDiilBCRrTJb5mm3Xfg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_combate_h265",
+      "type": "tv",
+      "name": "COMBATE H265",
+      "poster": "https://lh3.googleusercontent.com/-p-mKcW0upVg/YG3ykNgTxxI/AAAAAAAAKNc/LOlaEXCTG24HHBEF8iq6_W4jSN1uA8mywCLcBGAsYHQ/COMBATE%2BFHD%2BDUAL%2BAUDIO%2BH265.png",
+      "background": "https://lh3.googleusercontent.com/-p-mKcW0upVg/YG3ykNgTxxI/AAAAAAAAKNc/LOlaEXCTG24HHBEF8iq6_W4jSN1uA8mywCLcBGAsYHQ/COMBATE%2BFHD%2BDUAL%2BAUDIO%2BH265.png",
+      "logo": "https://lh3.googleusercontent.com/-p-mKcW0upVg/YG3ykNgTxxI/AAAAAAAAKNc/LOlaEXCTG24HHBEF8iq6_W4jSN1uA8mywCLcBGAsYHQ/COMBATE%2BFHD%2BDUAL%2BAUDIO%2BH265.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_catarinense_01",
+      "type": "tv",
+      "name": "COPA CATARINENSE 01",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_catarinense_02",
+      "type": "tv",
+      "name": "COPA CATARINENSE 02",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_catarinense_03",
+      "type": "tv",
+      "name": "COPA CATARINENSE 03",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_catarinense_04",
+      "type": "tv",
+      "name": "COPA CATARINENSE 04",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_catarinense_05",
+      "type": "tv",
+      "name": "COPA CATARINENSE 05",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_2_h265",
+      "type": "tv",
+      "name": "ESPN 2 H265",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_3_h265",
+      "type": "tv",
+      "name": "ESPN 3 H265",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_4_4k",
+      "type": "tv",
+      "name": "ESPN 4 4K",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_4_h265",
+      "type": "tv",
+      "name": "ESPN 4 H265",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_extra_fhd",
+      "type": "tv",
+      "name": "ESPN Extra FHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_extra_h265",
+      "type": "tv",
+      "name": "ESPN EXTRA H265",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_extra_hd",
+      "type": "tv",
+      "name": "ESPN EXTRA HD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_extra_sd",
+      "type": "tv",
+      "name": "ESPN EXTRA SD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_h265",
+      "type": "tv",
+      "name": "ESPN H265",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_hd",
+      "type": "tv",
+      "name": "ESPN HD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_sd",
+      "type": "tv",
+      "name": "ESPN SD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_estadio_tnt_sports_1",
+      "type": "tv",
+      "name": "ESTADIO TNT SPORTS 1",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_estadio_tnt_sports_4",
+      "type": "tv",
+      "name": "ESTADIO TNT SPORTS 4",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_estadio_tnt_sports_hd",
+      "type": "tv",
+      "name": "ESTADIO TNT SPORTS HD",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_nosso_futebol_01",
+      "type": "tv",
+      "name": "NOSSO FUTEBOL 01",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEg4WF5dO7BOBc32zHorr5gOSjQNB4ZCL36Qd9Gb_u5F58v9sXibvd9wDc3nirf3dJy4NL8-W02YM-t_fN8N5_1k0Z-2f_yI6KBBqZ6qBfBNT-FAMKRgaX9hC6oSWkToUbPbCEo7p3mOAg4N1ZaljnXktRmgo4Mj9fUP1BdL3IWBOcqIGIeXOh59DrNc",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEg4WF5dO7BOBc32zHorr5gOSjQNB4ZCL36Qd9Gb_u5F58v9sXibvd9wDc3nirf3dJy4NL8-W02YM-t_fN8N5_1k0Z-2f_yI6KBBqZ6qBfBNT-FAMKRgaX9hC6oSWkToUbPbCEo7p3mOAg4N1ZaljnXktRmgo4Mj9fUP1BdL3IWBOcqIGIeXOh59DrNc",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEg4WF5dO7BOBc32zHorr5gOSjQNB4ZCL36Qd9Gb_u5F58v9sXibvd9wDc3nirf3dJy4NL8-W02YM-t_fN8N5_1k0Z-2f_yI6KBBqZ6qBfBNT-FAMKRgaX9hC6oSWkToUbPbCEo7p3mOAg4N1ZaljnXktRmgo4Mj9fUP1BdL3IWBOcqIGIeXOh59DrNc",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_nosso_futebol_02",
+      "type": "tv",
+      "name": "NOSSO FUTEBOL 02",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEg4WF5dO7BOBc32zHorr5gOSjQNB4ZCL36Qd9Gb_u5F58v9sXibvd9wDc3nirf3dJy4NL8-W02YM-t_fN8N5_1k0Z-2f_yI6KBBqZ6qBfBNT-FAMKRgaX9hC6oSWkToUbPbCEo7p3mOAg4N1ZaljnXktRmgo4Mj9fUP1BdL3IWBOcqIGIeXOh59DrNc",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEg4WF5dO7BOBc32zHorr5gOSjQNB4ZCL36Qd9Gb_u5F58v9sXibvd9wDc3nirf3dJy4NL8-W02YM-t_fN8N5_1k0Z-2f_yI6KBBqZ6qBfBNT-FAMKRgaX9hC6oSWkToUbPbCEo7p3mOAg4N1ZaljnXktRmgo4Mj9fUP1BdL3IWBOcqIGIeXOh59DrNc",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEg4WF5dO7BOBc32zHorr5gOSjQNB4ZCL36Qd9Gb_u5F58v9sXibvd9wDc3nirf3dJy4NL8-W02YM-t_fN8N5_1k0Z-2f_yI6KBBqZ6qBfBNT-FAMKRgaX9hC6oSWkToUbPbCEo7p3mOAg4N1ZaljnXktRmgo4Mj9fUP1BdL3IWBOcqIGIeXOh59DrNc",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_nosso_futebol_03",
+      "type": "tv",
+      "name": "NOSSO FUTEBOL 03",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEg4WF5dO7BOBc32zHorr5gOSjQNB4ZCL36Qd9Gb_u5F58v9sXibvd9wDc3nirf3dJy4NL8-W02YM-t_fN8N5_1k0Z-2f_yI6KBBqZ6qBfBNT-FAMKRgaX9hC6oSWkToUbPbCEo7p3mOAg4N1ZaljnXktRmgo4Mj9fUP1BdL3IWBOcqIGIeXOh59DrNc",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEg4WF5dO7BOBc32zHorr5gOSjQNB4ZCL36Qd9Gb_u5F58v9sXibvd9wDc3nirf3dJy4NL8-W02YM-t_fN8N5_1k0Z-2f_yI6KBBqZ6qBfBNT-FAMKRgaX9hC6oSWkToUbPbCEo7p3mOAg4N1ZaljnXktRmgo4Mj9fUP1BdL3IWBOcqIGIeXOh59DrNc",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEg4WF5dO7BOBc32zHorr5gOSjQNB4ZCL36Qd9Gb_u5F58v9sXibvd9wDc3nirf3dJy4NL8-W02YM-t_fN8N5_1k0Z-2f_yI6KBBqZ6qBfBNT-FAMKRgaX9hC6oSWkToUbPbCEo7p3mOAg4N1ZaljnXktRmgo4Mj9fUP1BdL3IWBOcqIGIeXOh59DrNc",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_nosso_futebol_04",
+      "type": "tv",
+      "name": "NOSSO FUTEBOL 04",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEg4WF5dO7BOBc32zHorr5gOSjQNB4ZCL36Qd9Gb_u5F58v9sXibvd9wDc3nirf3dJy4NL8-W02YM-t_fN8N5_1k0Z-2f_yI6KBBqZ6qBfBNT-FAMKRgaX9hC6oSWkToUbPbCEo7p3mOAg4N1ZaljnXktRmgo4Mj9fUP1BdL3IWBOcqIGIeXOh59DrNc",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEg4WF5dO7BOBc32zHorr5gOSjQNB4ZCL36Qd9Gb_u5F58v9sXibvd9wDc3nirf3dJy4NL8-W02YM-t_fN8N5_1k0Z-2f_yI6KBBqZ6qBfBNT-FAMKRgaX9hC6oSWkToUbPbCEo7p3mOAg4N1ZaljnXktRmgo4Mj9fUP1BdL3IWBOcqIGIeXOh59DrNc",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEg4WF5dO7BOBc32zHorr5gOSjQNB4ZCL36Qd9Gb_u5F58v9sXibvd9wDc3nirf3dJy4NL8-W02YM-t_fN8N5_1k0Z-2f_yI6KBBqZ6qBfBNT-FAMKRgaX9hC6oSWkToUbPbCEo7p3mOAg4N1ZaljnXktRmgo4Mj9fUP1BdL3IWBOcqIGIeXOh59DrNc",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_conmebol_1",
+      "type": "tv",
+      "name": "PARAMOUNT / CONMEBOL 1",
+      "poster": "https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png",
+      "background": "https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png",
+      "logo": "https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_conmebol_2",
+      "type": "tv",
+      "name": "PARAMOUNT / CONMEBOL 2",
+      "poster": "https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png",
+      "background": "https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png",
+      "logo": "https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_conmebol_3",
+      "type": "tv",
+      "name": "PARAMOUNT / CONMEBOL 3",
+      "poster": "https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png",
+      "background": "https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png",
+      "logo": "https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_conmebol_4",
+      "type": "tv",
+      "name": "PARAMOUNT / CONMEBOL 4",
+      "poster": "https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png",
+      "background": "https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png",
+      "logo": "https://1.bp.blogspot.com/-uaVZMS5rFCE/YBxY0wiB3aI/AAAAAAAAJxk/bSIQHCt71P0NbHEWtSbd27y5qKvk4p7mgCLcBGAsYHQ/s0/Conmebol%2Btv.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_fhd",
+      "type": "tv",
+      "name": "PARAMOUNT FHD",
+      "poster": "https://lh3.googleusercontent.com/-wx074iTBA_E/YBx1cb6OYKI/AAAAAAAAJ3o/P0kEcJzTKwIuHqMr1IblJchbgdVPNXfLgCLcBGAsYHQ/PARAMOUNT.png",
+      "background": "https://lh3.googleusercontent.com/-wx074iTBA_E/YBx1cb6OYKI/AAAAAAAAJ3o/P0kEcJzTKwIuHqMr1IblJchbgdVPNXfLgCLcBGAsYHQ/PARAMOUNT.png",
+      "logo": "https://lh3.googleusercontent.com/-wx074iTBA_E/YBx1cb6OYKI/AAAAAAAAJ3o/P0kEcJzTKwIuHqMr1IblJchbgdVPNXfLgCLcBGAsYHQ/PARAMOUNT.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_h265",
+      "type": "tv",
+      "name": "PARAMOUNT H265",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEi6JxSlvwxyqXYZA8KZShEJz7H1GCOubA5r9Fkctr8hDn-mDBT6pNyqYvtYs_3ERYpqel00WuN9cSVJYTq6pqpitXHzk7Vncfu42c-6BH4OhHpPuoHrElJRDPQHwz5CB3g33kV-es4Tf7uzgDU_5c16CClFv5AOLjxlfred-0YSKLSeAqs9Xs3enozI",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEi6JxSlvwxyqXYZA8KZShEJz7H1GCOubA5r9Fkctr8hDn-mDBT6pNyqYvtYs_3ERYpqel00WuN9cSVJYTq6pqpitXHzk7Vncfu42c-6BH4OhHpPuoHrElJRDPQHwz5CB3g33kV-es4Tf7uzgDU_5c16CClFv5AOLjxlfred-0YSKLSeAqs9Xs3enozI",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEi6JxSlvwxyqXYZA8KZShEJz7H1GCOubA5r9Fkctr8hDn-mDBT6pNyqYvtYs_3ERYpqel00WuN9cSVJYTq6pqpitXHzk7Vncfu42c-6BH4OhHpPuoHrElJRDPQHwz5CB3g33kV-es4Tf7uzgDU_5c16CClFv5AOLjxlfred-0YSKLSeAqs9Xs3enozI",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_hd",
+      "type": "tv",
+      "name": "PARAMOUNT HD",
+      "poster": "https://lh3.googleusercontent.com/-wx074iTBA_E/YBx1cb6OYKI/AAAAAAAAJ3o/P0kEcJzTKwIuHqMr1IblJchbgdVPNXfLgCLcBGAsYHQ/PARAMOUNT.png",
+      "background": "https://lh3.googleusercontent.com/-wx074iTBA_E/YBx1cb6OYKI/AAAAAAAAJ3o/P0kEcJzTKwIuHqMr1IblJchbgdVPNXfLgCLcBGAsYHQ/PARAMOUNT.png",
+      "logo": "https://lh3.googleusercontent.com/-wx074iTBA_E/YBx1cb6OYKI/AAAAAAAAJ3o/P0kEcJzTKwIuHqMr1IblJchbgdVPNXfLgCLcBGAsYHQ/PARAMOUNT.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_sd",
+      "type": "tv",
+      "name": "PARAMOUNT SD",
+      "poster": "https://lh3.googleusercontent.com/-wx074iTBA_E/YBx1cb6OYKI/AAAAAAAAJ3o/P0kEcJzTKwIuHqMr1IblJchbgdVPNXfLgCLcBGAsYHQ/PARAMOUNT.png",
+      "background": "https://lh3.googleusercontent.com/-wx074iTBA_E/YBx1cb6OYKI/AAAAAAAAJ3o/P0kEcJzTKwIuHqMr1IblJchbgdVPNXfLgCLcBGAsYHQ/PARAMOUNT.png",
+      "logo": "https://lh3.googleusercontent.com/-wx074iTBA_E/YBx1cb6OYKI/AAAAAAAAJ3o/P0kEcJzTKwIuHqMr1IblJchbgdVPNXfLgCLcBGAsYHQ/PARAMOUNT.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_2_4k",
+      "type": "tv",
+      "name": "SPORTV 2 4K",
+      "poster": "https://img.faz-o-eli.online/sportv.png",
+      "background": "https://img.faz-o-eli.online/sportv.png",
+      "logo": "https://img.faz-o-eli.online/sportv.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_2_h265",
+      "type": "tv",
+      "name": "SPORTV 2 H265",
+      "poster": "https://img.faz-o-eli.online/sportv.png",
+      "background": "https://img.faz-o-eli.online/sportv.png",
+      "logo": "https://img.faz-o-eli.online/sportv.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_3_h265",
+      "type": "tv",
+      "name": "SPORTV 3 H265",
+      "poster": "https://lh3.googleusercontent.com/-ntH6fnvr980/YG30ZmzbkrI/AAAAAAAAKOg/kWmJqWQVUu4lrkZ46HRlo5iF-JHVHRx3gCLcBGAsYHQ/Sportv%2BFHD%2B3%2BH.265.png",
+      "background": "https://lh3.googleusercontent.com/-ntH6fnvr980/YG30ZmzbkrI/AAAAAAAAKOg/kWmJqWQVUu4lrkZ46HRlo5iF-JHVHRx3gCLcBGAsYHQ/Sportv%2BFHD%2B3%2BH.265.png",
+      "logo": "https://lh3.googleusercontent.com/-ntH6fnvr980/YG30ZmzbkrI/AAAAAAAAKOg/kWmJqWQVUu4lrkZ46HRlo5iF-JHVHRx3gCLcBGAsYHQ/Sportv%2BFHD%2B3%2BH.265.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_fhd",
+      "type": "tv",
+      "name": "SPORTV FHD",
+      "poster": "https://lh3.googleusercontent.com/-0sRUj9WounA/YB6fB_a5ZyI/AAAAAAAAJ9w/cVHJ8v9mS00I5xP0PGtkf9hzkzgfPjU3ACLcBGAsYHQ/SPORTV.png",
+      "background": "https://lh3.googleusercontent.com/-0sRUj9WounA/YB6fB_a5ZyI/AAAAAAAAJ9w/cVHJ8v9mS00I5xP0PGtkf9hzkzgfPjU3ACLcBGAsYHQ/SPORTV.png",
+      "logo": "https://lh3.googleusercontent.com/-0sRUj9WounA/YB6fB_a5ZyI/AAAAAAAAJ9w/cVHJ8v9mS00I5xP0PGtkf9hzkzgfPjU3ACLcBGAsYHQ/SPORTV.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_h265",
+      "type": "tv",
+      "name": "SPORTV H265",
+      "poster": "https://lh3.googleusercontent.com/-oGuL7zzH_20/YG3yiBiQgHI/AAAAAAAAKNM/9_H3Eg0hUJA5wkH4RiUfodBum9vY_wNHgCLcBGAsYHQ/SPORTV%2BFHD%2BH.265.png",
+      "background": "https://lh3.googleusercontent.com/-oGuL7zzH_20/YG3yiBiQgHI/AAAAAAAAKNM/9_H3Eg0hUJA5wkH4RiUfodBum9vY_wNHgCLcBGAsYHQ/SPORTV%2BFHD%2BH.265.png",
+      "logo": "https://lh3.googleusercontent.com/-oGuL7zzH_20/YG3yiBiQgHI/AAAAAAAAKNM/9_H3Eg0hUJA5wkH4RiUfodBum9vY_wNHgCLcBGAsYHQ/SPORTV%2BFHD%2BH.265.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_hd",
+      "type": "tv",
+      "name": "SPORTV HD",
+      "poster": "https://lh3.googleusercontent.com/-0sRUj9WounA/YB6fB_a5ZyI/AAAAAAAAJ9w/cVHJ8v9mS00I5xP0PGtkf9hzkzgfPjU3ACLcBGAsYHQ/SPORTV.png",
+      "background": "https://lh3.googleusercontent.com/-0sRUj9WounA/YB6fB_a5ZyI/AAAAAAAAJ9w/cVHJ8v9mS00I5xP0PGtkf9hzkzgfPjU3ACLcBGAsYHQ/SPORTV.png",
+      "logo": "https://lh3.googleusercontent.com/-0sRUj9WounA/YB6fB_a5ZyI/AAAAAAAAJ9w/cVHJ8v9mS00I5xP0PGtkf9hzkzgfPjU3ACLcBGAsYHQ/SPORTV.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_sd",
+      "type": "tv",
+      "name": "SPORTV SD",
+      "poster": "https://lh3.googleusercontent.com/-0sRUj9WounA/YB6fB_a5ZyI/AAAAAAAAJ9w/cVHJ8v9mS00I5xP0PGtkf9hzkzgfPjU3ACLcBGAsYHQ/SPORTV.png",
+      "background": "https://lh3.googleusercontent.com/-0sRUj9WounA/YB6fB_a5ZyI/AAAAAAAAJ9w/cVHJ8v9mS00I5xP0PGtkf9hzkzgfPjU3ACLcBGAsYHQ/SPORTV.png",
+      "logo": "https://lh3.googleusercontent.com/-0sRUj9WounA/YB6fB_a5ZyI/AAAAAAAAJ9w/cVHJ8v9mS00I5xP0PGtkf9hzkzgfPjU3ACLcBGAsYHQ/SPORTV.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_street_fighter_victory",
+      "type": "tv",
+      "name": "Street Fighter Victory",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEjdjv236EIhUWp5qnQfcVGhQH6nCBY5dERlp-1UVrxyHNH9Tt6Aq7_CYVw-hV4JjKPHdpsCrinkheQNu-80bXj5qGaIzh7C6qELfhICVllQalcAlit7Df6nUe4sM0R6laH2ZOpUZPjbznPBpGxAypARAGXOTFEVvItjBxg2uJc3-GTDLFJFHzEtRywB",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEjdjv236EIhUWp5qnQfcVGhQH6nCBY5dERlp-1UVrxyHNH9Tt6Aq7_CYVw-hV4JjKPHdpsCrinkheQNu-80bXj5qGaIzh7C6qELfhICVllQalcAlit7Df6nUe4sM0R6laH2ZOpUZPjbznPBpGxAypARAGXOTFEVvItjBxg2uJc3-GTDLFJFHzEtRywB",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEjdjv236EIhUWp5qnQfcVGhQH6nCBY5dERlp-1UVrxyHNH9Tt6Aq7_CYVw-hV4JjKPHdpsCrinkheQNu-80bXj5qGaIzh7C6qELfhICVllQalcAlit7Df6nUe4sM0R6laH2ZOpUZPjbznPBpGxAypARAGXOTFEVvItjBxg2uJc3-GTDLFJFHzEtRywB",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_fhd_leg",
+      "type": "tv",
+      "name": "TNT FHD [LEG]",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_h265",
+      "type": "tv",
+      "name": "TNT H265",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_hd_leg",
+      "type": "tv",
+      "name": "TNT HD [LEG]",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_sd_leg",
+      "type": "tv",
+      "name": "TNT SD [LEG]",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_series_fhd_leg",
+      "type": "tv",
+      "name": "TNT SERIES FHD [LEG]",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_series_h265",
+      "type": "tv",
+      "name": "TNT SERIES H265",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_series_hd_leg",
+      "type": "tv",
+      "name": "TNT SERIES HD [LEG]",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_series_sd_leg",
+      "type": "tv",
+      "name": "TNT SERIES SD [LEG]",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_ufc_fight_pass",
+      "type": "tv",
+      "name": "UFC FIGHT PASS",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_ufc_fight_pass_fhd",
+      "type": "tv",
+      "name": "UFC FIGHT PASS FHD",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_ufc_fight_pass_hd",
+      "type": "tv",
+      "name": "UFC FIGHT PASS HD",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhpkHjz8Y2Mes0_ffpiNxZ6zz8yxinYYP-_nOrjGh4mH6eND50LWaMD2QfPp6i3OjZAtreh-UDVesBFfngZWvxkppaesWX1KaKi8PcTYsrBfp_cNxbHLmX8LKOU8rLQ_nHgP5p2x8LsqMMBV3-HViiv-oHoGG6b9DscQVszGcfIH8DClh6e74gHmb2-",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_4_sd",
+      "type": "tv",
+      "name": "SPORTV 4 SD",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEjf4H8Cw2_XYv-kxT8VZytRU9aLl5Uf3J9HFCuyK7pCM46xgtDSwSSqUMyRfBMRunjVICDlYl5gLZckhUIGdnbENCltHQUFtGLJ1VXqVHI1EYHPhhIW_T8qZpgIWamd4COUw-5Z7ZnSllZzAWZPGZMZhyOzcKe1ib7jtEEKsAs7yAQvRz8rorpT_ki-KK8",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEjf4H8Cw2_XYv-kxT8VZytRU9aLl5Uf3J9HFCuyK7pCM46xgtDSwSSqUMyRfBMRunjVICDlYl5gLZckhUIGdnbENCltHQUFtGLJ1VXqVHI1EYHPhhIW_T8qZpgIWamd4COUw-5Z7ZnSllZzAWZPGZMZhyOzcKe1ib7jtEEKsAs7yAQvRz8rorpT_ki-KK8",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEjf4H8Cw2_XYv-kxT8VZytRU9aLl5Uf3J9HFCuyK7pCM46xgtDSwSSqUMyRfBMRunjVICDlYl5gLZckhUIGdnbENCltHQUFtGLJ1VXqVHI1EYHPhhIW_T8qZpgIWamd4COUw-5Z7ZnSllZzAWZPGZMZhyOzcKe1ib7jtEEKsAs7yAQvRz8rorpT_ki-KK8",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_fhd",
+      "type": "tv",
+      "name": "ESPN FHD",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_as_brasileirinhas_1",
+      "type": "tv",
+      "name": "As Brasileirinhas 1",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_as_brasileirinhas_2",
+      "type": "tv",
+      "name": "As Brasileirinhas 2",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_as_brasileirinhas_3",
+      "type": "tv",
+      "name": "As Brasileirinhas 3",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_as_brasileirinhas_4",
+      "type": "tv",
+      "name": "As Brasileirinhas 4",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_as_brasileirinhas_5",
+      "type": "tv",
+      "name": "As Brasileirinhas 5",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirinhas_cam_1",
+      "type": "tv",
+      "name": "BRASILEIRINHAS CAM 1",
+      "poster": "https://64.media.tumblr.com/d90bad3f67f670bdbbbf04591e56430c/tumblr_o4tlhbNSJV1swfrk6o1_250.gifv",
+      "background": "https://64.media.tumblr.com/d90bad3f67f670bdbbbf04591e56430c/tumblr_o4tlhbNSJV1swfrk6o1_250.gifv",
+      "logo": "https://64.media.tumblr.com/d90bad3f67f670bdbbbf04591e56430c/tumblr_o4tlhbNSJV1swfrk6o1_250.gifv",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirinhas_kid",
+      "type": "tv",
+      "name": "Brasileirinhas kid",
+      "poster": "https://1.bp.blogspot.com/-yD8JbgzvUSU/XzQajuHx2_I/AAAAAAAAG6g/5RJsVK1N_7QJ_RM9xutvo2SPAK77jd0CACLcBGAsYHQ/s1600/neon-square-png-5.png",
+      "background": "https://1.bp.blogspot.com/-yD8JbgzvUSU/XzQajuHx2_I/AAAAAAAAG6g/5RJsVK1N_7QJ_RM9xutvo2SPAK77jd0CACLcBGAsYHQ/s1600/neon-square-png-5.png",
+      "logo": "https://1.bp.blogspot.com/-yD8JbgzvUSU/XzQajuHx2_I/AAAAAAAAG6g/5RJsVK1N_7QJ_RM9xutvo2SPAK77jd0CACLcBGAsYHQ/s1600/neon-square-png-5.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_a_casa_das_brasileirinhas",
+      "type": "tv",
+      "name": "A Casa das Brasileirinhas",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEj0Gc-taPrl8CIWwlsaUFWY0Q6lPoJSkOZBZxvXAioRfI2wnaYQ1Fh2LAnk1MWnJxP26inQsAqytATFveEcbcpV6eYaEArmLEW2fFkr7QZZrwQB2KZrn1KJwejnLWz3UrG4PbK6O8SNMNWjXwPeJadBIUAdX35skSP1AmAviBKWbk3_Ux2nJNoZimq2",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_emmanuelle",
+      "type": "tv",
+      "name": "Emmanuelle",
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhG-ookn9gUANnkh75iD-i_ZD50pF-F-N3EdCuS1CEJMTSE9VufOxhSL48llrwyZ5rJncQbf7nmyMBAeGZgPLgV_w5SVAdiCKfnHAC7L6GLz-nmO55Cp9LVP3naMDY-JHWLpAx4VBIuGUvX2JfHrHz0TBPq93-ka_HRFquOnRIoIxQjLPHPumffLvcYc0Y",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhG-ookn9gUANnkh75iD-i_ZD50pF-F-N3EdCuS1CEJMTSE9VufOxhSL48llrwyZ5rJncQbf7nmyMBAeGZgPLgV_w5SVAdiCKfnHAC7L6GLz-nmO55Cp9LVP3naMDY-JHWLpAx4VBIuGUvX2JfHrHz0TBPq93-ka_HRFquOnRIoIxQjLPHPumffLvcYc0Y",
+      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhG-ookn9gUANnkh75iD-i_ZD50pF-F-N3EdCuS1CEJMTSE9VufOxhSL48llrwyZ5rJncQbf7nmyMBAeGZgPLgV_w5SVAdiCKfnHAC7L6GLz-nmO55Cp9LVP3naMDY-JHWLpAx4VBIuGUvX2JfHrHz0TBPq93-ka_HRFquOnRIoIxQjLPHPumffLvcYc0Y",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_band_sports_4k",
+      "type": "tv",
+      "name": "Band Sports 4K",
+      "poster": "http://vaiagora.vip/static/logos/canais/bandsports.png",
+      "background": "http://vaiagora.vip/static/logos/canais/bandsports.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/bandsports.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_band_sports_fhd_h265",
+      "type": "tv",
+      "name": "Band Sports FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/bandsports.png",
+      "background": "http://vaiagora.vip/static/logos/canais/bandsports.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/bandsports.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirao_serie_c_1_fhd",
+      "type": "tv",
+      "name": "Brasileirao Serie C 1 FHD",
+      "poster": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "background": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "logo": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirao_serie_c_2_fhd",
+      "type": "tv",
+      "name": "Brasileirao Serie C 2 FHD",
+      "poster": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "background": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "logo": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirao_serie_c_3_fhd",
+      "type": "tv",
+      "name": "Brasileirao Serie C 3 FHD",
+      "poster": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "background": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "logo": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_combate_fhd_h265",
+      "type": "tv",
+      "name": "Combate FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/combate.png",
+      "background": "http://vaiagora.vip/static/logos/canais/combate.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/combate.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_do_brasil_1_fhd",
+      "type": "tv",
+      "name": "Copa do Brasil 1 FHD",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_do_brasil_1_hd",
+      "type": "tv",
+      "name": "Copa do Brasil 1 HD",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_do_brasil_1_sd",
+      "type": "tv",
+      "name": "Copa do Brasil 1 SD",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_do_brasil_2_fhd",
+      "type": "tv",
+      "name": "Copa do Brasil 2 FHD",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_do_brasil_2_hd",
+      "type": "tv",
+      "name": "Copa do Brasil 2 HD",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_do_brasil_2_sd",
+      "type": "tv",
+      "name": "Copa do Brasil 2 SD",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_dazn_1_fhd",
+      "type": "tv",
+      "name": "DAZN 1 FHD",
+      "poster": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "background": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_dazn_1_hd",
+      "type": "tv",
+      "name": "DAZN 1 HD",
+      "poster": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "background": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_dazn_1_sd",
+      "type": "tv",
+      "name": "DAZN 1 SD",
+      "poster": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "background": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_dazn_2_fhd",
+      "type": "tv",
+      "name": "DAZN 2 FHD",
+      "poster": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "background": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_dazn_2_hd",
+      "type": "tv",
+      "name": "DAZN 2 HD",
+      "poster": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "background": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_dazn_2_sd",
+      "type": "tv",
+      "name": "DAZN 2 SD",
+      "poster": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "background": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/dazn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_2_4k",
+      "type": "tv",
+      "name": "ESPN 2 4K",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_2_fhd_h265",
+      "type": "tv",
+      "name": "ESPN 2 FHD [H265]",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_3_4k",
+      "type": "tv",
+      "name": "ESPN 3 4K",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_3_fhd_h265",
+      "type": "tv",
+      "name": "ESPN 3 FHD [H265]",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_4_fhd_h265",
+      "type": "tv",
+      "name": "ESPN 4 FHD [H265]",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_6_4k",
+      "type": "tv",
+      "name": "ESPN 6 4K",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_6_fhd_h265",
+      "type": "tv",
+      "name": "ESPN 6 FHD [H265]",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_fhd_h265",
+      "type": "tv",
+      "name": "ESPN FHD [H265]",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_5_4k",
+      "type": "tv",
+      "name": "ESPN 5 4K",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_espn_5_h265",
+      "type": "tv",
+      "name": "ESPN 5 [H265]",
+      "poster": "https://img.faz-o-eli.online/espn.png",
+      "background": "https://img.faz-o-eli.online/espn.png",
+      "logo": "https://img.faz-o-eli.online/espn.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_do_brasil_3_fhd",
+      "type": "tv",
+      "name": "Copa do Brasil 3 FHD",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_do_brasil_3_hd",
+      "type": "tv",
+      "name": "Copa do Brasil 3 HD",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_do_brasil_3_sd",
+      "type": "tv",
+      "name": "Copa do Brasil 3 SD",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_1_4k",
+      "type": "tv",
+      "name": "Paramount + 1 4K",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_1_fhd",
+      "type": "tv",
+      "name": "Paramount + 1 FHD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_1_fhd_h265",
+      "type": "tv",
+      "name": "Paramount + 1 FHD [H265]",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_1_hd",
+      "type": "tv",
+      "name": "Paramount + 1 HD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_1_sd",
+      "type": "tv",
+      "name": "Paramount + 1 SD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_2_4k",
+      "type": "tv",
+      "name": "Paramount + 2 4K",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_2_fhd",
+      "type": "tv",
+      "name": "Paramount + 2 FHD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_2_fhd_h265",
+      "type": "tv",
+      "name": "Paramount + 2 FHD [H265]",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_2_hd",
+      "type": "tv",
+      "name": "Paramount + 2 HD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_2_sd",
+      "type": "tv",
+      "name": "Paramount + 2 SD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_3_4k",
+      "type": "tv",
+      "name": "Paramount + 3 4K",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_3_fhd",
+      "type": "tv",
+      "name": "Paramount + 3 FHD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_3_fhd_h265",
+      "type": "tv",
+      "name": "Paramount + 3 FHD [H265]",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_3_hd",
+      "type": "tv",
+      "name": "Paramount + 3 HD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_3_sd",
+      "type": "tv",
+      "name": "Paramount + 3 SD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_4_4k",
+      "type": "tv",
+      "name": "Paramount + 4 4K",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_4_fhd",
+      "type": "tv",
+      "name": "Paramount + 4 FHD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_4_fhd_h265",
+      "type": "tv",
+      "name": "Paramount + 4 FHD [H265]",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_4_hd",
+      "type": "tv",
+      "name": "Paramount + 4 HD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_4_sd",
+      "type": "tv",
+      "name": "Paramount + 4 SD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_channel_4k",
+      "type": "tv",
+      "name": "Paramount Channel 4K",
+      "poster": "http://vaiagora.vip/static/logos/canais/paramount.png",
+      "background": "http://vaiagora.vip/static/logos/canais/paramount.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/paramount.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_paramount_channel_fhd_h265",
+      "type": "tv",
+      "name": "Paramount Channel FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/paramount.png",
+      "background": "http://vaiagora.vip/static/logos/canais/paramount.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/paramount.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_2_4k",
+      "type": "tv",
+      "name": "Premiere 2 4K",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_2_fhd_h265",
+      "type": "tv",
+      "name": "Premiere 2 FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_3_4k",
+      "type": "tv",
+      "name": "Premiere 3 4K",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_3_fhd_h265",
+      "type": "tv",
+      "name": "Premiere 3 FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_4_4k",
+      "type": "tv",
+      "name": "Premiere 4 4K",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_4_fhd_h265",
+      "type": "tv",
+      "name": "Premiere 4 FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_5_4k",
+      "type": "tv",
+      "name": "Premiere 5 4K",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_5_fhd_h265",
+      "type": "tv",
+      "name": "Premiere 5 FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_6_4k",
+      "type": "tv",
+      "name": "Premiere 6 4K",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_6_fhd_h265",
+      "type": "tv",
+      "name": "Premiere 6 FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_7_4k",
+      "type": "tv",
+      "name": "Premiere 7 4K",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_7_fhd_h265",
+      "type": "tv",
+      "name": "Premiere 7 FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_8_4k",
+      "type": "tv",
+      "name": "Premiere 8 4K",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_8_fhd_h265",
+      "type": "tv",
+      "name": "Premiere 8 FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_premiere_clubes_fhd_h265",
+      "type": "tv",
+      "name": "Premiere Clubes FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "background": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/premiere.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_2_fhd_h265",
+      "type": "tv",
+      "name": "SporTV 2 FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_3_fhd_h265",
+      "type": "tv",
+      "name": "SporTV 3 FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_fhd_h265",
+      "type": "tv",
+      "name": "SporTV FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv3_4k",
+      "type": "tv",
+      "name": "SporTV3 4K",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_novelas_4k",
+      "type": "tv",
+      "name": "TNT Novelas 4K",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_novelas_fhd_h265",
+      "type": "tv",
+      "name": "TNT Novelas FHD [H265]",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_novelas_sd",
+      "type": "tv",
+      "name": "TNT Novelas SD",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_fhd_h265",
+      "type": "tv",
+      "name": "TNT FHD [H265]",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_tnt_series_fhd_h265",
+      "type": "tv",
+      "name": "TNT Series FHD [H265]",
+      "poster": "https://img.faz-o-eli.online/tnt.png",
+      "background": "https://img.faz-o-eli.online/tnt.png",
+      "logo": "https://img.faz-o-eli.online/tnt.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_ufc_fight_pass_sd",
+      "type": "tv",
+      "name": "UFC Fight Pass SD",
+      "poster": "https://img.faz-o-eli.online/ufc.png",
+      "background": "https://img.faz-o-eli.online/ufc.png",
+      "logo": "https://img.faz-o-eli.online/ufc.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_bleach_arrankar_a_luta_feroz_s08",
+      "type": "tv",
+      "name": "[24H] Bleach - Arrankar A Luta Feroz [S08]",
+      "poster": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+      "background": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+      "logo": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_do_brasil_4_fhd",
+      "type": "tv",
+      "name": "Copa do Brasil 4 FHD",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_do_brasil_4_hd",
+      "type": "tv",
+      "name": "Copa do Brasil 4 HD",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_copa_do_brasil_4_sd",
+      "type": "tv",
+      "name": "Copa do Brasil 4 SD",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_ufc_24h",
+      "type": "tv",
+      "name": "[24H] UFC 24H",
+      "poster": "https://img.faz-o-eli.online/ufc.png",
+      "background": "https://img.faz-o-eli.online/ufc.png",
+      "logo": "https://img.faz-o-eli.online/ufc.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_street_fighter_ii_victory",
+      "type": "tv",
+      "name": "[24H] Street Fighter II Victory",
+      "poster": "http://24horas.cc:80/images/611af159afd78bdca20d965c8ca9400b.jpg",
+      "background": "http://24horas.cc:80/images/611af159afd78bdca20d965c8ca9400b.jpg",
+      "logo": "http://24horas.cc:80/images/611af159afd78bdca20d965c8ca9400b.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_dra_emma_uma_questao_de_pele",
+      "type": "tv",
+      "name": "[24H] Dra. Emma Uma Questao de Pele",
+      "poster": "http://24horas.cc:80/images/6437af1eaba38bf3b18f63b3695eaebc.jpg",
+      "background": "http://24horas.cc:80/images/6437af1eaba38bf3b18f63b3695eaebc.jpg",
+      "logo": "http://24horas.cc:80/images/6437af1eaba38bf3b18f63b3695eaebc.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_4_fhd",
+      "type": "tv",
+      "name": "SporTV 4 FHD",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_4_hd",
+      "type": "tv",
+      "name": "SporTV 4 HD",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_4_fhd_h265",
+      "type": "tv",
+      "name": "SporTV 4 FHD [H265]",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_sportv_4_4k",
+      "type": "tv",
+      "name": "SporTV 4 4K",
+      "poster": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "background": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/sportv2.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_futebol_de_rua",
+      "type": "tv",
+      "name": "[24H] Futebol de Rua",
+      "poster": "http://24horas.cc:80/images/9ddd1c9d9c63b8fda8b5abc8b979832b.jpg",
+      "background": "http://24horas.cc:80/images/9ddd1c9d9c63b8fda8b5abc8b979832b.jpg",
+      "logo": "http://24horas.cc:80/images/9ddd1c9d9c63b8fda8b5abc8b979832b.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirao_serie_a_fhd",
+      "type": "tv",
+      "name": "Brasileirao Serie A FHD",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirao_serie_a_hd",
+      "type": "tv",
+      "name": "Brasileirao Serie A HD",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_brasileirao_serie_a_sd",
+      "type": "tv",
+      "name": "Brasileirao Serie A SD",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_18_a_casa_das_brasileirinhas_pack_01",
+      "type": "tv",
+      "name": "[24H] [+18] A Casa das Brasileirinhas [Pack 01]",
+      "poster": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "background": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "logo": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_18_a_casa_das_brasileirinhas_pack_02",
+      "type": "tv",
+      "name": "[24H] [+18] A Casa das Brasileirinhas [Pack 02]",
+      "poster": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "background": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "logo": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_18_a_casa_das_brasileirinhas_pack_03",
+      "type": "tv",
+      "name": "[24H] [+18] A Casa das Brasileirinhas [Pack 03]",
+      "poster": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "background": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "logo": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_18_a_casa_das_brasileirinhas_pack_04",
+      "type": "tv",
+      "name": "[24H] [+18] A Casa das Brasileirinhas [Pack 04]",
+      "poster": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "background": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "logo": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
+    },
+    {
+      "id": "live_24h_18_a_casa_das_brasileirinhas_pack_05",
+      "type": "tv",
+      "name": "[24H] [+18] A Casa das Brasileirinhas [Pack 05]",
+      "poster": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "background": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "logo": "http://24horas.cc:80/images/508f0d666609e140b531f552b60c3478.jpg",
+      "genres": [
+        "Esportes",
+        "Ao Vivo"
+      ]
     }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "meu_futebol_sportynet",
+    "type": "tv",
+    "name": "SportyNet",
+    "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "genres": [
+      "Meu Futebol",
+      "Esportes"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "live_sportv_fhd",
+    "type": "tv",
+    "name": "SPORTV FHD",
+    "poster": "https://lh3.googleusercontent.com/-0sRUj9WounA/YB6fB_a5ZyI/AAAAAAAAJ9w/cVHJ8v9mS00I5xP0PGtkf9hzkzgfPjU3ACLcBGAsYHQ/SPORTV.png",
+    "background": "https://lh3.googleusercontent.com/-0sRUj9WounA/YB6fB_a5ZyI/AAAAAAAAJ9w/cVHJ8v9mS00I5xP0PGtkf9hzkzgfPjU3ACLcBGAsYHQ/SPORTV.png",
+    "logo": "https://lh3.googleusercontent.com/-0sRUj9WounA/YB6fB_a5ZyI/AAAAAAAAJ9w/cVHJ8v9mS00I5xP0PGtkf9hzkzgfPjU3ACLcBGAsYHQ/SPORTV.png",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ]
+  }
+}

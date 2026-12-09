@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "ONLINE • ESPN 4K [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/231459.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 1 SD [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/437922.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 1 HD [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/437920.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 1 FHD [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/437918.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    }
+  ]
+}

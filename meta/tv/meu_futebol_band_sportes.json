@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "meu_futebol_band_sportes",
+    "type": "tv",
+    "name": "Band sportes",
+    "poster": "https://img.faz-o-eli.online/bandsports.png",
+    "background": "https://img.faz-o-eli.online/bandsports.png",
+    "logo": "https://img.faz-o-eli.online/bandsports.png",
+    "genres": [
+      "Meu Futebol",
+      "Esportes"
+    ]
+  }
+}

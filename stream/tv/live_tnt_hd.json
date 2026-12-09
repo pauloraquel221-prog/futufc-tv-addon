@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "TNT HD [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/438214.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "TNT HD [afg154]",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/71393.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://afg154.life/",
+            "Origin": "http://afg154.life"
+          }
+        }
+      }
+    },
+    {
+      "name": "TNT HD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72378.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip/",
+            "Origin": "http://vaiagora.vip"
+          }
+        }
+      }
+    }
+  ]
+}

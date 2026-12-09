@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "ONLINE • SPACE FHD LEGENDADO [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235817.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SPACE HD LEGENDADO [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235816.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SPACE SD LEGENDADO [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/235815.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SPACE SD [env-novomundo]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/438191.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://novomundo.live/",
+            "Origin": "http://novomundo.live"
+          }
+        }
+      }
+    }
+  ]
+}

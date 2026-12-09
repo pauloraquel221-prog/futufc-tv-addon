@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "meu_futebol_disney",
+    "type": "tv",
+    "name": "Disney+",
+    "poster": "https://img.faz-o-eli.online/disney.png",
+    "background": "https://img.faz-o-eli.online/disney.png",
+    "logo": "https://img.faz-o-eli.online/disney.png",
+    "genres": [
+      "Meu Futebol",
+      "Esportes"
+    ]
+  }
+}

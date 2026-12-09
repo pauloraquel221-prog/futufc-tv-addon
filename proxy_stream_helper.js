@@ -33,7 +33,7 @@ function prepararUrlStream(rawUrl, headers = null) {
     if (PROXY_KEY) qs.set('k', PROXY_KEY);
     if (hs) qs.set('h', JSON.stringify(hs));
     qs.set('u', u);
-    return `${PROXY_URL}/?${qs.toString()}`;
+    return `${PROXY_URL}/px?${qs.toString()}`;
   }
   return u;
 }

@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "live_espn_4_h265",
+    "type": "tv",
+    "name": "ESPN 4 H265",
+    "poster": "https://img.faz-o-eli.online/espn.png",
+    "background": "https://img.faz-o-eli.online/espn.png",
+    "logo": "https://img.faz-o-eli.online/espn.png",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ]
+  }
+}
