@@ -1,0 +1,2887 @@
+{
+  "atualizado_em": "2026-12-10T23:27:06.812Z",
+  "servidor": "CLBTW (http://clbtw.net)",
+  "total": 288,
+  "canais": [
+    {
+      "numero": 1,
+      "codigo": "001",
+      "id": "clbtw-152015",
+      "stream_id": 152015,
+      "nome_original": "[24H] Formula 1 Dirigir Para Viver",
+      "nome_numerado": "001 • [24H] Formula 1 Dirigir Para Viver",
+      "logo": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/nS7zz9clFz4WfXCvffMEbDLFIvC.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/152015.ts"
+    },
+    {
+      "numero": 2,
+      "codigo": "002",
+      "id": "clbtw-306847",
+      "stream_id": 306847,
+      "nome_original": "[24H] Futebol de Rua",
+      "nome_numerado": "002 • [24H] Futebol de Rua",
+      "logo": "http://24horas.cc:80/images/9ddd1c9d9c63b8fda8b5abc8b979832b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306847.ts"
+    },
+    {
+      "numero": 3,
+      "codigo": "003",
+      "id": "clbtw-149551",
+      "stream_id": 149551,
+      "nome_original": "[24H] Liga da Justica [S01]",
+      "nome_numerado": "003 • [24H] Liga da Justica [S01]",
+      "logo": "http://gstaticontent.com/images/2494d056a9fca8ef02f578e8153ea7ec.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/149551.ts"
+    },
+    {
+      "numero": 4,
+      "codigo": "004",
+      "id": "clbtw-149552",
+      "stream_id": 149552,
+      "nome_original": "[24H] Liga da Justica [S02]",
+      "nome_numerado": "004 • [24H] Liga da Justica [S02]",
+      "logo": "http://gstaticontent.com/images/2494d056a9fca8ef02f578e8153ea7ec.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/149552.ts"
+    },
+    {
+      "numero": 5,
+      "codigo": "005",
+      "id": "clbtw-138950",
+      "stream_id": 138950,
+      "nome_original": "[24H] Liga da Justica Sem Limites",
+      "nome_numerado": "005 • [24H] Liga da Justica Sem Limites",
+      "logo": "http://24horas.cc:80/images/72b7a023e6476367adb2bae9b50969c5.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138950.ts"
+    },
+    {
+      "numero": 6,
+      "codigo": "006",
+      "id": "clbtw-223831",
+      "stream_id": 223831,
+      "nome_original": "[24H] UFC 24H",
+      "nome_numerado": "006 • [24H] UFC 24H",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/223831.ts"
+    },
+    {
+      "numero": 7,
+      "codigo": "007",
+      "id": "clbtw-103525",
+      "stream_id": 103525,
+      "nome_original": "Band Sports 4K",
+      "nome_numerado": "007 • Band Sports 4K",
+      "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103525.ts"
+    },
+    {
+      "numero": 8,
+      "codigo": "008",
+      "id": "clbtw-71801",
+      "stream_id": 71801,
+      "nome_original": "Band Sports FHD",
+      "nome_numerado": "008 • Band Sports FHD",
+      "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71801.ts"
+    },
+    {
+      "numero": 9,
+      "codigo": "009",
+      "id": "clbtw-71802",
+      "stream_id": 71802,
+      "nome_original": "Band Sports FHD [H265]",
+      "nome_numerado": "009 • Band Sports FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71802.ts"
+    },
+    {
+      "numero": 10,
+      "codigo": "010",
+      "id": "clbtw-71803",
+      "stream_id": 71803,
+      "nome_original": "Band Sports HD",
+      "nome_numerado": "010 • Band Sports HD",
+      "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71803.ts"
+    },
+    {
+      "numero": 11,
+      "codigo": "011",
+      "id": "clbtw-71804",
+      "stream_id": 71804,
+      "nome_original": "Band Sports SD",
+      "nome_numerado": "011 • Band Sports SD",
+      "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71804.ts"
+    },
+    {
+      "numero": 12,
+      "codigo": "012",
+      "id": "clbtw-393722",
+      "stream_id": 393722,
+      "nome_original": "Barretos 2026 FHD",
+      "nome_numerado": "012 • Barretos 2026 FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/393722.ts"
+    },
+    {
+      "numero": 13,
+      "codigo": "013",
+      "id": "clbtw-393723",
+      "stream_id": 393723,
+      "nome_original": "Barretos 2026 HD",
+      "nome_numerado": "013 • Barretos 2026 HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/393723.ts"
+    },
+    {
+      "numero": 14,
+      "codigo": "014",
+      "id": "clbtw-393724",
+      "stream_id": 393724,
+      "nome_original": "Barretos 2026 SD",
+      "nome_numerado": "014 • Barretos 2026 SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/393724.ts"
+    },
+    {
+      "numero": 15,
+      "codigo": "015",
+      "id": "clbtw-159276",
+      "stream_id": 159276,
+      "nome_original": "BJJ STARS FHD",
+      "nome_numerado": "015 • BJJ STARS FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/159276.ts"
+    },
+    {
+      "numero": 16,
+      "codigo": "016",
+      "id": "clbtw-159277",
+      "stream_id": 159277,
+      "nome_original": "BJJ STARS HD",
+      "nome_numerado": "016 • BJJ STARS HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/159277.ts"
+    },
+    {
+      "numero": 17,
+      "codigo": "017",
+      "id": "clbtw-159278",
+      "stream_id": 159278,
+      "nome_original": "BJJ STARS SD",
+      "nome_numerado": "017 • BJJ STARS SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/159278.ts"
+    },
+    {
+      "numero": 18,
+      "codigo": "018",
+      "id": "clbtw-242172",
+      "stream_id": 242172,
+      "nome_original": "Canal Goat 2 FHD",
+      "nome_numerado": "018 • Canal Goat 2 FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/242172.ts"
+    },
+    {
+      "numero": 19,
+      "codigo": "019",
+      "id": "clbtw-242173",
+      "stream_id": 242173,
+      "nome_original": "Canal Goat 2 HD",
+      "nome_numerado": "019 • Canal Goat 2 HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/242173.ts"
+    },
+    {
+      "numero": 20,
+      "codigo": "020",
+      "id": "clbtw-242174",
+      "stream_id": 242174,
+      "nome_original": "Canal Goat 2 SD",
+      "nome_numerado": "020 • Canal Goat 2 SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/242174.ts"
+    },
+    {
+      "numero": 21,
+      "codigo": "021",
+      "id": "clbtw-218845",
+      "stream_id": 218845,
+      "nome_original": "Canal Goat FHD",
+      "nome_numerado": "021 • Canal Goat FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218845.ts"
+    },
+    {
+      "numero": 22,
+      "codigo": "022",
+      "id": "clbtw-218846",
+      "stream_id": 218846,
+      "nome_original": "Canal Goat HD",
+      "nome_numerado": "022 • Canal Goat HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218846.ts"
+    },
+    {
+      "numero": 23,
+      "codigo": "023",
+      "id": "clbtw-218847",
+      "stream_id": 218847,
+      "nome_original": "Canal Goat SD",
+      "nome_numerado": "023 • Canal Goat SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218847.ts"
+    },
+    {
+      "numero": 24,
+      "codigo": "024",
+      "id": "clbtw-384463",
+      "stream_id": 384463,
+      "nome_original": "Caze TV 2 FHD",
+      "nome_numerado": "024 • Caze TV 2 FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/384463.ts"
+    },
+    {
+      "numero": 25,
+      "codigo": "025",
+      "id": "clbtw-76671",
+      "stream_id": 76671,
+      "nome_original": "Caze TV FHD",
+      "nome_numerado": "025 • Caze TV FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/76671.ts"
+    },
+    {
+      "numero": 26,
+      "codigo": "026",
+      "id": "clbtw-71844",
+      "stream_id": 71844,
+      "nome_original": "Combate 4K",
+      "nome_numerado": "026 • Combate 4K",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71844.ts"
+    },
+    {
+      "numero": 27,
+      "codigo": "027",
+      "id": "clbtw-71842",
+      "stream_id": 71842,
+      "nome_original": "Combate FHD",
+      "nome_numerado": "027 • Combate FHD",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71842.ts"
+    },
+    {
+      "numero": 28,
+      "codigo": "028",
+      "id": "clbtw-71843",
+      "stream_id": 71843,
+      "nome_original": "Combate FHD [H265]",
+      "nome_numerado": "028 • Combate FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71843.ts"
+    },
+    {
+      "numero": 29,
+      "codigo": "029",
+      "id": "clbtw-71845",
+      "stream_id": 71845,
+      "nome_original": "Combate HD",
+      "nome_numerado": "029 • Combate HD",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71845.ts"
+    },
+    {
+      "numero": 30,
+      "codigo": "030",
+      "id": "clbtw-71846",
+      "stream_id": 71846,
+      "nome_original": "Combate SD",
+      "nome_numerado": "030 • Combate SD",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71846.ts"
+    },
+    {
+      "numero": 31,
+      "codigo": "031",
+      "id": "clbtw-150498",
+      "stream_id": 150498,
+      "nome_original": "Copa do Brasil 1 FHD",
+      "nome_numerado": "031 • Copa do Brasil 1 FHD",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150498.ts"
+    },
+    {
+      "numero": 32,
+      "codigo": "032",
+      "id": "clbtw-150499",
+      "stream_id": 150499,
+      "nome_original": "Copa do Brasil 1 HD",
+      "nome_numerado": "032 • Copa do Brasil 1 HD",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150499.ts"
+    },
+    {
+      "numero": 33,
+      "codigo": "033",
+      "id": "clbtw-150500",
+      "stream_id": 150500,
+      "nome_original": "Copa do Brasil 1 SD",
+      "nome_numerado": "033 • Copa do Brasil 1 SD",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150500.ts"
+    },
+    {
+      "numero": 34,
+      "codigo": "034",
+      "id": "clbtw-150501",
+      "stream_id": 150501,
+      "nome_original": "Copa do Brasil 2 FHD",
+      "nome_numerado": "034 • Copa do Brasil 2 FHD",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150501.ts"
+    },
+    {
+      "numero": 35,
+      "codigo": "035",
+      "id": "clbtw-150502",
+      "stream_id": 150502,
+      "nome_original": "Copa do Brasil 2 HD",
+      "nome_numerado": "035 • Copa do Brasil 2 HD",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150502.ts"
+    },
+    {
+      "numero": 36,
+      "codigo": "036",
+      "id": "clbtw-150503",
+      "stream_id": 150503,
+      "nome_original": "Copa do Brasil 2 SD",
+      "nome_numerado": "036 • Copa do Brasil 2 SD",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150503.ts"
+    },
+    {
+      "numero": 37,
+      "codigo": "037",
+      "id": "clbtw-142040",
+      "stream_id": 142040,
+      "nome_original": "Copa do Brasil 3 FHD",
+      "nome_numerado": "037 • Copa do Brasil 3 FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142040.ts"
+    },
+    {
+      "numero": 38,
+      "codigo": "038",
+      "id": "clbtw-105789",
+      "stream_id": 105789,
+      "nome_original": "Copa do Brasil 3 HD",
+      "nome_numerado": "038 • Copa do Brasil 3 HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/105789.ts"
+    },
+    {
+      "numero": 39,
+      "codigo": "039",
+      "id": "clbtw-142041",
+      "stream_id": 142041,
+      "nome_original": "Copa do Brasil 3 SD",
+      "nome_numerado": "039 • Copa do Brasil 3 SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142041.ts"
+    },
+    {
+      "numero": 40,
+      "codigo": "040",
+      "id": "clbtw-193253",
+      "stream_id": 193253,
+      "nome_original": "Copa do Brasil 4 FHD",
+      "nome_numerado": "040 • Copa do Brasil 4 FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/193253.ts"
+    },
+    {
+      "numero": 41,
+      "codigo": "041",
+      "id": "clbtw-193254",
+      "stream_id": 193254,
+      "nome_original": "Copa do Brasil 4 HD",
+      "nome_numerado": "041 • Copa do Brasil 4 HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/193254.ts"
+    },
+    {
+      "numero": 42,
+      "codigo": "042",
+      "id": "clbtw-193255",
+      "stream_id": 193255,
+      "nome_original": "Copa do Brasil 4 SD",
+      "nome_numerado": "042 • Copa do Brasil 4 SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/193255.ts"
+    },
+    {
+      "numero": 43,
+      "codigo": "043",
+      "id": "clbtw-184550",
+      "stream_id": 184550,
+      "nome_original": "DAZN 1 FHD",
+      "nome_numerado": "043 • DAZN 1 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184550.ts"
+    },
+    {
+      "numero": 44,
+      "codigo": "044",
+      "id": "clbtw-184551",
+      "stream_id": 184551,
+      "nome_original": "DAZN 1 HD",
+      "nome_numerado": "044 • DAZN 1 HD",
+      "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184551.ts"
+    },
+    {
+      "numero": 45,
+      "codigo": "045",
+      "id": "clbtw-184552",
+      "stream_id": 184552,
+      "nome_original": "DAZN 1 SD",
+      "nome_numerado": "045 • DAZN 1 SD",
+      "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184552.ts"
+    },
+    {
+      "numero": 46,
+      "codigo": "046",
+      "id": "clbtw-184553",
+      "stream_id": 184553,
+      "nome_original": "DAZN 2 FHD",
+      "nome_numerado": "046 • DAZN 2 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184553.ts"
+    },
+    {
+      "numero": 47,
+      "codigo": "047",
+      "id": "clbtw-184554",
+      "stream_id": 184554,
+      "nome_original": "DAZN 2 HD",
+      "nome_numerado": "047 • DAZN 2 HD",
+      "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184554.ts"
+    },
+    {
+      "numero": 48,
+      "codigo": "048",
+      "id": "clbtw-184555",
+      "stream_id": 184555,
+      "nome_original": "DAZN 2 SD",
+      "nome_numerado": "048 • DAZN 2 SD",
+      "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184555.ts"
+    },
+    {
+      "numero": 49,
+      "codigo": "049",
+      "id": "clbtw-142032",
+      "stream_id": 142032,
+      "nome_original": "Disney + 1 FHD",
+      "nome_numerado": "049 • Disney + 1 FHD",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142032.ts"
+    },
+    {
+      "numero": 50,
+      "codigo": "050",
+      "id": "clbtw-128347",
+      "stream_id": 128347,
+      "nome_original": "Disney + 1 HD",
+      "nome_numerado": "050 • Disney + 1 HD",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/128347.ts"
+    },
+    {
+      "numero": 51,
+      "codigo": "051",
+      "id": "clbtw-142033",
+      "stream_id": 142033,
+      "nome_original": "Disney + 1 SD",
+      "nome_numerado": "051 • Disney + 1 SD",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142033.ts"
+    },
+    {
+      "numero": 52,
+      "codigo": "052",
+      "id": "clbtw-142034",
+      "stream_id": 142034,
+      "nome_original": "Disney + 2 FHD",
+      "nome_numerado": "052 • Disney + 2 FHD",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142034.ts"
+    },
+    {
+      "numero": 53,
+      "codigo": "053",
+      "id": "clbtw-129345",
+      "stream_id": 129345,
+      "nome_original": "Disney + 2 HD",
+      "nome_numerado": "053 • Disney + 2 HD",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/129345.ts"
+    },
+    {
+      "numero": 54,
+      "codigo": "054",
+      "id": "clbtw-142035",
+      "stream_id": 142035,
+      "nome_original": "Disney + 2 SD",
+      "nome_numerado": "054 • Disney + 2 SD",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142035.ts"
+    },
+    {
+      "numero": 55,
+      "codigo": "055",
+      "id": "clbtw-142036",
+      "stream_id": 142036,
+      "nome_original": "Disney + 3 FHD",
+      "nome_numerado": "055 • Disney + 3 FHD",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142036.ts"
+    },
+    {
+      "numero": 56,
+      "codigo": "056",
+      "id": "clbtw-129346",
+      "stream_id": 129346,
+      "nome_original": "Disney + 3 HD",
+      "nome_numerado": "056 • Disney + 3 HD",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/129346.ts"
+    },
+    {
+      "numero": 57,
+      "codigo": "057",
+      "id": "clbtw-142037",
+      "stream_id": 142037,
+      "nome_original": "Disney + 3 SD",
+      "nome_numerado": "057 • Disney + 3 SD",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142037.ts"
+    },
+    {
+      "numero": 58,
+      "codigo": "058",
+      "id": "clbtw-142038",
+      "stream_id": 142038,
+      "nome_original": "Disney + 4 FHD",
+      "nome_numerado": "058 • Disney + 4 FHD",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142038.ts"
+    },
+    {
+      "numero": 59,
+      "codigo": "059",
+      "id": "clbtw-129347",
+      "stream_id": 129347,
+      "nome_original": "Disney + 4 HD",
+      "nome_numerado": "059 • Disney + 4 HD",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/129347.ts"
+    },
+    {
+      "numero": 60,
+      "codigo": "060",
+      "id": "clbtw-142039",
+      "stream_id": 142039,
+      "nome_original": "Disney + 4 SD",
+      "nome_numerado": "060 • Disney + 4 SD",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142039.ts"
+    },
+    {
+      "numero": 61,
+      "codigo": "061",
+      "id": "clbtw-71921",
+      "stream_id": 71921,
+      "nome_original": "ESPN 2 4K",
+      "nome_numerado": "061 • ESPN 2 4K",
+      "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71921.ts"
+    },
+    {
+      "numero": 62,
+      "codigo": "062",
+      "id": "clbtw-71919",
+      "stream_id": 71919,
+      "nome_original": "ESPN 2 FHD",
+      "nome_numerado": "062 • ESPN 2 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71919.ts"
+    },
+    {
+      "numero": 63,
+      "codigo": "063",
+      "id": "clbtw-71920",
+      "stream_id": 71920,
+      "nome_original": "ESPN 2 FHD [H265]",
+      "nome_numerado": "063 • ESPN 2 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71920.ts"
+    },
+    {
+      "numero": 64,
+      "codigo": "064",
+      "id": "clbtw-71922",
+      "stream_id": 71922,
+      "nome_original": "ESPN 2 HD",
+      "nome_numerado": "064 • ESPN 2 HD",
+      "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71922.ts"
+    },
+    {
+      "numero": 65,
+      "codigo": "065",
+      "id": "clbtw-71923",
+      "stream_id": 71923,
+      "nome_original": "ESPN 2 SD",
+      "nome_numerado": "065 • ESPN 2 SD",
+      "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71923.ts"
+    },
+    {
+      "numero": 66,
+      "codigo": "066",
+      "id": "clbtw-103504",
+      "stream_id": 103504,
+      "nome_original": "ESPN 3 4K",
+      "nome_numerado": "066 • ESPN 3 4K",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103504.ts"
+    },
+    {
+      "numero": 67,
+      "codigo": "067",
+      "id": "clbtw-71907",
+      "stream_id": 71907,
+      "nome_original": "ESPN 3 FHD",
+      "nome_numerado": "067 • ESPN 3 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71907.ts"
+    },
+    {
+      "numero": 68,
+      "codigo": "068",
+      "id": "clbtw-71908",
+      "stream_id": 71908,
+      "nome_original": "ESPN 3 FHD [H265]",
+      "nome_numerado": "068 • ESPN 3 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71908.ts"
+    },
+    {
+      "numero": 69,
+      "codigo": "069",
+      "id": "clbtw-71909",
+      "stream_id": 71909,
+      "nome_original": "ESPN 3 HD",
+      "nome_numerado": "069 • ESPN 3 HD",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71909.ts"
+    },
+    {
+      "numero": 70,
+      "codigo": "070",
+      "id": "clbtw-71910",
+      "stream_id": 71910,
+      "nome_original": "ESPN 3 SD",
+      "nome_numerado": "070 • ESPN 3 SD",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71910.ts"
+    },
+    {
+      "numero": 71,
+      "codigo": "071",
+      "id": "clbtw-71959",
+      "stream_id": 71959,
+      "nome_original": "ESPN 4 4K",
+      "nome_numerado": "071 • ESPN 4 4K",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71959.ts"
+    },
+    {
+      "numero": 72,
+      "codigo": "072",
+      "id": "clbtw-71957",
+      "stream_id": 71957,
+      "nome_original": "ESPN 4 FHD",
+      "nome_numerado": "072 • ESPN 4 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71957.ts"
+    },
+    {
+      "numero": 73,
+      "codigo": "073",
+      "id": "clbtw-71958",
+      "stream_id": 71958,
+      "nome_original": "ESPN 4 FHD [H265]",
+      "nome_numerado": "073 • ESPN 4 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71958.ts"
+    },
+    {
+      "numero": 74,
+      "codigo": "074",
+      "id": "clbtw-71960",
+      "stream_id": 71960,
+      "nome_original": "ESPN 4 HD",
+      "nome_numerado": "074 • ESPN 4 HD",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71960.ts"
+    },
+    {
+      "numero": 75,
+      "codigo": "075",
+      "id": "clbtw-71961",
+      "stream_id": 71961,
+      "nome_original": "ESPN 4 SD",
+      "nome_numerado": "075 • ESPN 4 SD",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71961.ts"
+    },
+    {
+      "numero": 76,
+      "codigo": "076",
+      "id": "clbtw-90640",
+      "stream_id": 90640,
+      "nome_original": "ESPN 4K",
+      "nome_numerado": "076 • ESPN 4K",
+      "logo": "http://clbtw.net/static/logos/canais/espnbrasil.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90640.ts"
+    },
+    {
+      "numero": 77,
+      "codigo": "077",
+      "id": "clbtw-71953",
+      "stream_id": 71953,
+      "nome_original": "ESPN 5 [H265]",
+      "nome_numerado": "077 • ESPN 5 [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71953.ts"
+    },
+    {
+      "numero": 78,
+      "codigo": "078",
+      "id": "clbtw-71954",
+      "stream_id": 71954,
+      "nome_original": "ESPN 5 4K",
+      "nome_numerado": "078 • ESPN 5 4K",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71954.ts"
+    },
+    {
+      "numero": 79,
+      "codigo": "079",
+      "id": "clbtw-71952",
+      "stream_id": 71952,
+      "nome_original": "ESPN 5 FHD",
+      "nome_numerado": "079 • ESPN 5 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71952.ts"
+    },
+    {
+      "numero": 80,
+      "codigo": "080",
+      "id": "clbtw-71955",
+      "stream_id": 71955,
+      "nome_original": "ESPN 5 HD",
+      "nome_numerado": "080 • ESPN 5 HD",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71955.ts"
+    },
+    {
+      "numero": 81,
+      "codigo": "081",
+      "id": "clbtw-71956",
+      "stream_id": 71956,
+      "nome_original": "ESPN 5 SD",
+      "nome_numerado": "081 • ESPN 5 SD",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71956.ts"
+    },
+    {
+      "numero": 82,
+      "codigo": "082",
+      "id": "clbtw-103505",
+      "stream_id": 103505,
+      "nome_original": "ESPN 6 4K",
+      "nome_numerado": "082 • ESPN 6 4K",
+      "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103505.ts"
+    },
+    {
+      "numero": 83,
+      "codigo": "083",
+      "id": "clbtw-71915",
+      "stream_id": 71915,
+      "nome_original": "ESPN 6 FHD",
+      "nome_numerado": "083 • ESPN 6 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71915.ts"
+    },
+    {
+      "numero": 84,
+      "codigo": "084",
+      "id": "clbtw-71916",
+      "stream_id": 71916,
+      "nome_original": "ESPN 6 FHD [H265]",
+      "nome_numerado": "084 • ESPN 6 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71916.ts"
+    },
+    {
+      "numero": 85,
+      "codigo": "085",
+      "id": "clbtw-71917",
+      "stream_id": 71917,
+      "nome_original": "ESPN 6 HD",
+      "nome_numerado": "085 • ESPN 6 HD",
+      "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71917.ts"
+    },
+    {
+      "numero": 86,
+      "codigo": "086",
+      "id": "clbtw-71918",
+      "stream_id": 71918,
+      "nome_original": "ESPN 6 SD",
+      "nome_numerado": "086 • ESPN 6 SD",
+      "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71918.ts"
+    },
+    {
+      "numero": 87,
+      "codigo": "087",
+      "id": "clbtw-71911",
+      "stream_id": 71911,
+      "nome_original": "ESPN FHD",
+      "nome_numerado": "087 • ESPN FHD",
+      "logo": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71911.ts"
+    },
+    {
+      "numero": 88,
+      "codigo": "088",
+      "id": "clbtw-71912",
+      "stream_id": 71912,
+      "nome_original": "ESPN FHD [H265]",
+      "nome_numerado": "088 • ESPN FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71912.ts"
+    },
+    {
+      "numero": 89,
+      "codigo": "089",
+      "id": "clbtw-71913",
+      "stream_id": 71913,
+      "nome_original": "ESPN HD",
+      "nome_numerado": "089 • ESPN HD",
+      "logo": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71913.ts"
+    },
+    {
+      "numero": 90,
+      "codigo": "090",
+      "id": "clbtw-71914",
+      "stream_id": 71914,
+      "nome_original": "ESPN SD",
+      "nome_numerado": "090 • ESPN SD",
+      "logo": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71914.ts"
+    },
+    {
+      "numero": 91,
+      "codigo": "091",
+      "id": "clbtw-247976",
+      "stream_id": 247976,
+      "nome_original": "FCF TV 1 FHD",
+      "nome_numerado": "091 • FCF TV 1 FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/247976.ts"
+    },
+    {
+      "numero": 92,
+      "codigo": "092",
+      "id": "clbtw-247977",
+      "stream_id": 247977,
+      "nome_original": "FCF TV 1 HD",
+      "nome_numerado": "092 • FCF TV 1 HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/247977.ts"
+    },
+    {
+      "numero": 93,
+      "codigo": "093",
+      "id": "clbtw-247978",
+      "stream_id": 247978,
+      "nome_original": "FCF TV 1 SD",
+      "nome_numerado": "093 • FCF TV 1 SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/247978.ts"
+    },
+    {
+      "numero": 94,
+      "codigo": "094",
+      "id": "clbtw-247979",
+      "stream_id": 247979,
+      "nome_original": "FCF TV 2 FHD",
+      "nome_numerado": "094 • FCF TV 2 FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/247979.ts"
+    },
+    {
+      "numero": 95,
+      "codigo": "095",
+      "id": "clbtw-247980",
+      "stream_id": 247980,
+      "nome_original": "FCF TV 2 HD",
+      "nome_numerado": "095 • FCF TV 2 HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/247980.ts"
+    },
+    {
+      "numero": 96,
+      "codigo": "096",
+      "id": "clbtw-247981",
+      "stream_id": 247981,
+      "nome_original": "FCF TV 2 SD",
+      "nome_numerado": "096 • FCF TV 2 SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/247981.ts"
+    },
+    {
+      "numero": 97,
+      "codigo": "097",
+      "id": "clbtw-71947",
+      "stream_id": 71947,
+      "nome_original": "Formula 1 TV FHD",
+      "nome_numerado": "097 • Formula 1 TV FHD",
+      "logo": "https://imgur.com/a/jyyyawL",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71947.ts"
+    },
+    {
+      "numero": 98,
+      "codigo": "098",
+      "id": "clbtw-71949",
+      "stream_id": 71949,
+      "nome_original": "Formula 1 TV HD",
+      "nome_numerado": "098 • Formula 1 TV HD",
+      "logo": "https://imgur.com/a/jyyyawL",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71949.ts"
+    },
+    {
+      "numero": 99,
+      "codigo": "099",
+      "id": "clbtw-71950",
+      "stream_id": 71950,
+      "nome_original": "Formula 1 TV SD",
+      "nome_numerado": "099 • Formula 1 TV SD",
+      "logo": "https://imgur.com/a/jyyyawL",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71950.ts"
+    },
+    {
+      "numero": 100,
+      "codigo": "100",
+      "id": "clbtw-192079",
+      "stream_id": 192079,
+      "nome_original": "Furacao Live FHD",
+      "nome_numerado": "100 • Furacao Live FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/192079.ts"
+    },
+    {
+      "numero": 101,
+      "codigo": "101",
+      "id": "clbtw-192080",
+      "stream_id": 192080,
+      "nome_original": "Furacao Live HD",
+      "nome_numerado": "101 • Furacao Live HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/192080.ts"
+    },
+    {
+      "numero": 102,
+      "codigo": "102",
+      "id": "clbtw-192081",
+      "stream_id": 192081,
+      "nome_original": "Furacao Live SD",
+      "nome_numerado": "102 • Furacao Live SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/192081.ts"
+    },
+    {
+      "numero": 103,
+      "codigo": "103",
+      "id": "clbtw-317686",
+      "stream_id": 317686,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "103 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317686.ts"
+    },
+    {
+      "numero": 104,
+      "codigo": "104",
+      "id": "clbtw-317687",
+      "stream_id": 317687,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "104 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317687.ts"
+    },
+    {
+      "numero": 105,
+      "codigo": "105",
+      "id": "clbtw-317688",
+      "stream_id": 317688,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "105 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317688.ts"
+    },
+    {
+      "numero": 106,
+      "codigo": "106",
+      "id": "clbtw-317689",
+      "stream_id": 317689,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "106 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317689.ts"
+    },
+    {
+      "numero": 107,
+      "codigo": "107",
+      "id": "clbtw-317690",
+      "stream_id": 317690,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "107 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317690.ts"
+    },
+    {
+      "numero": 108,
+      "codigo": "108",
+      "id": "clbtw-317691",
+      "stream_id": 317691,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "108 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317691.ts"
+    },
+    {
+      "numero": 109,
+      "codigo": "109",
+      "id": "clbtw-317692",
+      "stream_id": 317692,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "109 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317692.ts"
+    },
+    {
+      "numero": 110,
+      "codigo": "110",
+      "id": "clbtw-317693",
+      "stream_id": 317693,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "110 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317693.ts"
+    },
+    {
+      "numero": 111,
+      "codigo": "111",
+      "id": "clbtw-317694",
+      "stream_id": 317694,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "111 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317694.ts"
+    },
+    {
+      "numero": 112,
+      "codigo": "112",
+      "id": "clbtw-317695",
+      "stream_id": 317695,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "112 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317695.ts"
+    },
+    {
+      "numero": 113,
+      "codigo": "113",
+      "id": "clbtw-317696",
+      "stream_id": 317696,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "113 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317696.ts"
+    },
+    {
+      "numero": 114,
+      "codigo": "114",
+      "id": "clbtw-318080",
+      "stream_id": 318080,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "114 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318080.ts"
+    },
+    {
+      "numero": 115,
+      "codigo": "115",
+      "id": "clbtw-318081",
+      "stream_id": 318081,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "115 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318081.ts"
+    },
+    {
+      "numero": 116,
+      "codigo": "116",
+      "id": "clbtw-318082",
+      "stream_id": 318082,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "116 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318082.ts"
+    },
+    {
+      "numero": 117,
+      "codigo": "117",
+      "id": "clbtw-318083",
+      "stream_id": 318083,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "117 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318083.ts"
+    },
+    {
+      "numero": 118,
+      "codigo": "118",
+      "id": "clbtw-318084",
+      "stream_id": 318084,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "118 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318084.ts"
+    },
+    {
+      "numero": 119,
+      "codigo": "119",
+      "id": "clbtw-318085",
+      "stream_id": 318085,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "119 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318085.ts"
+    },
+    {
+      "numero": 120,
+      "codigo": "120",
+      "id": "clbtw-318086",
+      "stream_id": 318086,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "120 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318086.ts"
+    },
+    {
+      "numero": 121,
+      "codigo": "121",
+      "id": "clbtw-318606",
+      "stream_id": 318606,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "121 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318606.ts"
+    },
+    {
+      "numero": 122,
+      "codigo": "122",
+      "id": "clbtw-318607",
+      "stream_id": 318607,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "122 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318607.ts"
+    },
+    {
+      "numero": 123,
+      "codigo": "123",
+      "id": "clbtw-318608",
+      "stream_id": 318608,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "123 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318608.ts"
+    },
+    {
+      "numero": 124,
+      "codigo": "124",
+      "id": "clbtw-318609",
+      "stream_id": 318609,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "124 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318609.ts"
+    },
+    {
+      "numero": 125,
+      "codigo": "125",
+      "id": "clbtw-318610",
+      "stream_id": 318610,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "125 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318610.ts"
+    },
+    {
+      "numero": 126,
+      "codigo": "126",
+      "id": "clbtw-318611",
+      "stream_id": 318611,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "126 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318611.ts"
+    },
+    {
+      "numero": 127,
+      "codigo": "127",
+      "id": "clbtw-318612",
+      "stream_id": 318612,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "127 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318612.ts"
+    },
+    {
+      "numero": 128,
+      "codigo": "128",
+      "id": "clbtw-318613",
+      "stream_id": 318613,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "128 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318613.ts"
+    },
+    {
+      "numero": 129,
+      "codigo": "129",
+      "id": "clbtw-361372",
+      "stream_id": 361372,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "129 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/361372.ts"
+    },
+    {
+      "numero": 130,
+      "codigo": "130",
+      "id": "clbtw-361373",
+      "stream_id": 361373,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "130 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/361373.ts"
+    },
+    {
+      "numero": 131,
+      "codigo": "131",
+      "id": "clbtw-361374",
+      "stream_id": 361374,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "131 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/361374.ts"
+    },
+    {
+      "numero": 132,
+      "codigo": "132",
+      "id": "clbtw-362685",
+      "stream_id": 362685,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "132 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/362685.ts"
+    },
+    {
+      "numero": 133,
+      "codigo": "133",
+      "id": "clbtw-362686",
+      "stream_id": 362686,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "133 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/362686.ts"
+    },
+    {
+      "numero": 134,
+      "codigo": "134",
+      "id": "clbtw-362687",
+      "stream_id": 362687,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "134 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/362687.ts"
+    },
+    {
+      "numero": 135,
+      "codigo": "135",
+      "id": "clbtw-362688",
+      "stream_id": 362688,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "135 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/362688.ts"
+    },
+    {
+      "numero": 136,
+      "codigo": "136",
+      "id": "clbtw-362826",
+      "stream_id": 362826,
+      "nome_original": "Informações em Breve",
+      "nome_numerado": "136 • Informações em Breve",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/362826.ts"
+    },
+    {
+      "numero": 137,
+      "codigo": "137",
+      "id": "clbtw-203509",
+      "stream_id": 203509,
+      "nome_original": "League Cup FHD",
+      "nome_numerado": "137 • League Cup FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/203509.ts"
+    },
+    {
+      "numero": 138,
+      "codigo": "138",
+      "id": "clbtw-203510",
+      "stream_id": 203510,
+      "nome_original": "League Cup HD",
+      "nome_numerado": "138 • League Cup HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/203510.ts"
+    },
+    {
+      "numero": 139,
+      "codigo": "139",
+      "id": "clbtw-203511",
+      "stream_id": 203511,
+      "nome_original": "League Cup SD",
+      "nome_numerado": "139 • League Cup SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/203511.ts"
+    },
+    {
+      "numero": 140,
+      "codigo": "140",
+      "id": "clbtw-73006",
+      "stream_id": 73006,
+      "nome_original": "Liga Futsal 1 FHD",
+      "nome_numerado": "140 • Liga Futsal 1 FHD",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/73006.ts"
+    },
+    {
+      "numero": 141,
+      "codigo": "141",
+      "id": "clbtw-109225",
+      "stream_id": 109225,
+      "nome_original": "Liga Futsal 1 HD",
+      "nome_numerado": "141 • Liga Futsal 1 HD",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/109225.ts"
+    },
+    {
+      "numero": 142,
+      "codigo": "142",
+      "id": "clbtw-155741",
+      "stream_id": 155741,
+      "nome_original": "Liga Futsal 1 SD",
+      "nome_numerado": "142 • Liga Futsal 1 SD",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/155741.ts"
+    },
+    {
+      "numero": 143,
+      "codigo": "143",
+      "id": "clbtw-155742",
+      "stream_id": 155742,
+      "nome_original": "Liga Futsal 2 FHD",
+      "nome_numerado": "143 • Liga Futsal 2 FHD",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/155742.ts"
+    },
+    {
+      "numero": 144,
+      "codigo": "144",
+      "id": "clbtw-155743",
+      "stream_id": 155743,
+      "nome_original": "Liga Futsal 2 HD",
+      "nome_numerado": "144 • Liga Futsal 2 HD",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/155743.ts"
+    },
+    {
+      "numero": 145,
+      "codigo": "145",
+      "id": "clbtw-155744",
+      "stream_id": 155744,
+      "nome_original": "Liga Futsal 2 SD",
+      "nome_numerado": "145 • Liga Futsal 2 SD",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/155744.ts"
+    },
+    {
+      "numero": 146,
+      "codigo": "146",
+      "id": "clbtw-156663",
+      "stream_id": 156663,
+      "nome_original": "Liga Futsal 3 FHD",
+      "nome_numerado": "146 • Liga Futsal 3 FHD",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/156663.ts"
+    },
+    {
+      "numero": 147,
+      "codigo": "147",
+      "id": "clbtw-156664",
+      "stream_id": 156664,
+      "nome_original": "Liga Futsal 3 HD",
+      "nome_numerado": "147 • Liga Futsal 3 HD",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/156664.ts"
+    },
+    {
+      "numero": 148,
+      "codigo": "148",
+      "id": "clbtw-156665",
+      "stream_id": 156665,
+      "nome_original": "Liga Futsal 3 SD",
+      "nome_numerado": "148 • Liga Futsal 3 SD",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/156665.ts"
+    },
+    {
+      "numero": 149,
+      "codigo": "149",
+      "id": "clbtw-156666",
+      "stream_id": 156666,
+      "nome_original": "Liga Futsal 4 FHD",
+      "nome_numerado": "149 • Liga Futsal 4 FHD",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/156666.ts"
+    },
+    {
+      "numero": 150,
+      "codigo": "150",
+      "id": "clbtw-156667",
+      "stream_id": 156667,
+      "nome_original": "Liga Futsal 4 HD",
+      "nome_numerado": "150 • Liga Futsal 4 HD",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/156667.ts"
+    },
+    {
+      "numero": 151,
+      "codigo": "151",
+      "id": "clbtw-156668",
+      "stream_id": 156668,
+      "nome_original": "Liga Futsal 4 SD",
+      "nome_numerado": "151 • Liga Futsal 4 SD",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/156668.ts"
+    },
+    {
+      "numero": 152,
+      "codigo": "152",
+      "id": "clbtw-289535",
+      "stream_id": 289535,
+      "nome_original": "Mr. Olympia TV FHD",
+      "nome_numerado": "152 • Mr. Olympia TV FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/289535.ts"
+    },
+    {
+      "numero": 153,
+      "codigo": "153",
+      "id": "clbtw-289536",
+      "stream_id": 289536,
+      "nome_original": "Mr. Olympia TV HD",
+      "nome_numerado": "153 • Mr. Olympia TV HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/289536.ts"
+    },
+    {
+      "numero": 154,
+      "codigo": "154",
+      "id": "clbtw-289537",
+      "stream_id": 289537,
+      "nome_original": "Mr. Olympia TV SD",
+      "nome_numerado": "154 • Mr. Olympia TV SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/289537.ts"
+    },
+    {
+      "numero": 155,
+      "codigo": "155",
+      "id": "clbtw-140516",
+      "stream_id": 140516,
+      "nome_original": "NBA League Pass 1 FHD",
+      "nome_numerado": "155 • NBA League Pass 1 FHD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140516.ts"
+    },
+    {
+      "numero": 156,
+      "codigo": "156",
+      "id": "clbtw-140517",
+      "stream_id": 140517,
+      "nome_original": "NBA League Pass 1 HD",
+      "nome_numerado": "156 • NBA League Pass 1 HD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140517.ts"
+    },
+    {
+      "numero": 157,
+      "codigo": "157",
+      "id": "clbtw-140518",
+      "stream_id": 140518,
+      "nome_original": "NBA League Pass 1 SD",
+      "nome_numerado": "157 • NBA League Pass 1 SD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140518.ts"
+    },
+    {
+      "numero": 158,
+      "codigo": "158",
+      "id": "clbtw-140519",
+      "stream_id": 140519,
+      "nome_original": "NBA League Pass 2 FHD",
+      "nome_numerado": "158 • NBA League Pass 2 FHD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140519.ts"
+    },
+    {
+      "numero": 159,
+      "codigo": "159",
+      "id": "clbtw-140520",
+      "stream_id": 140520,
+      "nome_original": "NBA League Pass 2 HD",
+      "nome_numerado": "159 • NBA League Pass 2 HD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140520.ts"
+    },
+    {
+      "numero": 160,
+      "codigo": "160",
+      "id": "clbtw-140521",
+      "stream_id": 140521,
+      "nome_original": "NBA League Pass 2 SD",
+      "nome_numerado": "160 • NBA League Pass 2 SD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140521.ts"
+    },
+    {
+      "numero": 161,
+      "codigo": "161",
+      "id": "clbtw-140522",
+      "stream_id": 140522,
+      "nome_original": "NBA League Pass 3 FHD",
+      "nome_numerado": "161 • NBA League Pass 3 FHD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140522.ts"
+    },
+    {
+      "numero": 162,
+      "codigo": "162",
+      "id": "clbtw-140523",
+      "stream_id": 140523,
+      "nome_original": "NBA League Pass 3 HD",
+      "nome_numerado": "162 • NBA League Pass 3 HD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140523.ts"
+    },
+    {
+      "numero": 163,
+      "codigo": "163",
+      "id": "clbtw-140524",
+      "stream_id": 140524,
+      "nome_original": "NBA League Pass 3 SD",
+      "nome_numerado": "163 • NBA League Pass 3 SD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140524.ts"
+    },
+    {
+      "numero": 164,
+      "codigo": "164",
+      "id": "clbtw-140525",
+      "stream_id": 140525,
+      "nome_original": "NBA League Pass 4 FHD",
+      "nome_numerado": "164 • NBA League Pass 4 FHD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140525.ts"
+    },
+    {
+      "numero": 165,
+      "codigo": "165",
+      "id": "clbtw-140526",
+      "stream_id": 140526,
+      "nome_original": "NBA League Pass 4 HD",
+      "nome_numerado": "165 • NBA League Pass 4 HD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140526.ts"
+    },
+    {
+      "numero": 166,
+      "codigo": "166",
+      "id": "clbtw-140527",
+      "stream_id": 140527,
+      "nome_original": "NBA League Pass 4 SD",
+      "nome_numerado": "166 • NBA League Pass 4 SD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140527.ts"
+    },
+    {
+      "numero": 167,
+      "codigo": "167",
+      "id": "clbtw-141487",
+      "stream_id": 141487,
+      "nome_original": "NBA League Pass 5 FHD",
+      "nome_numerado": "167 • NBA League Pass 5 FHD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141487.ts"
+    },
+    {
+      "numero": 168,
+      "codigo": "168",
+      "id": "clbtw-141488",
+      "stream_id": 141488,
+      "nome_original": "NBA League Pass 5 HD",
+      "nome_numerado": "168 • NBA League Pass 5 HD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141488.ts"
+    },
+    {
+      "numero": 169,
+      "codigo": "169",
+      "id": "clbtw-141489",
+      "stream_id": 141489,
+      "nome_original": "NBA League Pass 5 SD",
+      "nome_numerado": "169 • NBA League Pass 5 SD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141489.ts"
+    },
+    {
+      "numero": 170,
+      "codigo": "170",
+      "id": "clbtw-141490",
+      "stream_id": 141490,
+      "nome_original": "NBA League Pass 6 FHD",
+      "nome_numerado": "170 • NBA League Pass 6 FHD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141490.ts"
+    },
+    {
+      "numero": 171,
+      "codigo": "171",
+      "id": "clbtw-141491",
+      "stream_id": 141491,
+      "nome_original": "NBA League Pass 6 HD",
+      "nome_numerado": "171 • NBA League Pass 6 HD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141491.ts"
+    },
+    {
+      "numero": 172,
+      "codigo": "172",
+      "id": "clbtw-141492",
+      "stream_id": 141492,
+      "nome_original": "NBA League Pass 6 SD",
+      "nome_numerado": "172 • NBA League Pass 6 SD",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141492.ts"
+    },
+    {
+      "numero": 173,
+      "codigo": "173",
+      "id": "clbtw-185800",
+      "stream_id": 185800,
+      "nome_original": "OneFootball 1 FHD",
+      "nome_numerado": "173 • OneFootball 1 FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/185800.ts"
+    },
+    {
+      "numero": 174,
+      "codigo": "174",
+      "id": "clbtw-185801",
+      "stream_id": 185801,
+      "nome_original": "OneFootball 1 HD",
+      "nome_numerado": "174 • OneFootball 1 HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/185801.ts"
+    },
+    {
+      "numero": 175,
+      "codigo": "175",
+      "id": "clbtw-185802",
+      "stream_id": 185802,
+      "nome_original": "OneFootball 1 SD",
+      "nome_numerado": "175 • OneFootball 1 SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/185802.ts"
+    },
+    {
+      "numero": 176,
+      "codigo": "176",
+      "id": "clbtw-103524",
+      "stream_id": 103524,
+      "nome_original": "Paramount + 1 4K",
+      "nome_numerado": "176 • Paramount + 1 4K",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103524.ts"
+    },
+    {
+      "numero": 177,
+      "codigo": "177",
+      "id": "clbtw-72977",
+      "stream_id": 72977,
+      "nome_original": "Paramount + 1 FHD",
+      "nome_numerado": "177 • Paramount + 1 FHD",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72977.ts"
+    },
+    {
+      "numero": 178,
+      "codigo": "178",
+      "id": "clbtw-72978",
+      "stream_id": 72978,
+      "nome_original": "Paramount + 1 FHD [H265]",
+      "nome_numerado": "178 • Paramount + 1 FHD [H265]",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72978.ts"
+    },
+    {
+      "numero": 179,
+      "codigo": "179",
+      "id": "clbtw-72979",
+      "stream_id": 72979,
+      "nome_original": "Paramount + 1 HD",
+      "nome_numerado": "179 • Paramount + 1 HD",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72979.ts"
+    },
+    {
+      "numero": 180,
+      "codigo": "180",
+      "id": "clbtw-72980",
+      "stream_id": 72980,
+      "nome_original": "Paramount + 1 SD",
+      "nome_numerado": "180 • Paramount + 1 SD",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72980.ts"
+    },
+    {
+      "numero": 181,
+      "codigo": "181",
+      "id": "clbtw-103523",
+      "stream_id": 103523,
+      "nome_original": "Paramount + 2 4K",
+      "nome_numerado": "181 • Paramount + 2 4K",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103523.ts"
+    },
+    {
+      "numero": 182,
+      "codigo": "182",
+      "id": "clbtw-72981",
+      "stream_id": 72981,
+      "nome_original": "Paramount + 2 FHD",
+      "nome_numerado": "182 • Paramount + 2 FHD",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72981.ts"
+    },
+    {
+      "numero": 183,
+      "codigo": "183",
+      "id": "clbtw-72982",
+      "stream_id": 72982,
+      "nome_original": "Paramount + 2 FHD [H265]",
+      "nome_numerado": "183 • Paramount + 2 FHD [H265]",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72982.ts"
+    },
+    {
+      "numero": 184,
+      "codigo": "184",
+      "id": "clbtw-72983",
+      "stream_id": 72983,
+      "nome_original": "Paramount + 2 HD",
+      "nome_numerado": "184 • Paramount + 2 HD",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72983.ts"
+    },
+    {
+      "numero": 185,
+      "codigo": "185",
+      "id": "clbtw-72984",
+      "stream_id": 72984,
+      "nome_original": "Paramount + 2 SD",
+      "nome_numerado": "185 • Paramount + 2 SD",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72984.ts"
+    },
+    {
+      "numero": 186,
+      "codigo": "186",
+      "id": "clbtw-103522",
+      "stream_id": 103522,
+      "nome_original": "Paramount + 3 4K",
+      "nome_numerado": "186 • Paramount + 3 4K",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103522.ts"
+    },
+    {
+      "numero": 187,
+      "codigo": "187",
+      "id": "clbtw-72985",
+      "stream_id": 72985,
+      "nome_original": "Paramount + 3 FHD",
+      "nome_numerado": "187 • Paramount + 3 FHD",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72985.ts"
+    },
+    {
+      "numero": 188,
+      "codigo": "188",
+      "id": "clbtw-72986",
+      "stream_id": 72986,
+      "nome_original": "Paramount + 3 FHD [H265]",
+      "nome_numerado": "188 • Paramount + 3 FHD [H265]",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72986.ts"
+    },
+    {
+      "numero": 189,
+      "codigo": "189",
+      "id": "clbtw-72987",
+      "stream_id": 72987,
+      "nome_original": "Paramount + 3 HD",
+      "nome_numerado": "189 • Paramount + 3 HD",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72987.ts"
+    },
+    {
+      "numero": 190,
+      "codigo": "190",
+      "id": "clbtw-72988",
+      "stream_id": 72988,
+      "nome_original": "Paramount + 3 SD",
+      "nome_numerado": "190 • Paramount + 3 SD",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72988.ts"
+    },
+    {
+      "numero": 191,
+      "codigo": "191",
+      "id": "clbtw-103521",
+      "stream_id": 103521,
+      "nome_original": "Paramount + 4 4K",
+      "nome_numerado": "191 • Paramount + 4 4K",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103521.ts"
+    },
+    {
+      "numero": 192,
+      "codigo": "192",
+      "id": "clbtw-72989",
+      "stream_id": 72989,
+      "nome_original": "Paramount + 4 FHD",
+      "nome_numerado": "192 • Paramount + 4 FHD",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72989.ts"
+    },
+    {
+      "numero": 193,
+      "codigo": "193",
+      "id": "clbtw-72990",
+      "stream_id": 72990,
+      "nome_original": "Paramount + 4 FHD [H265]",
+      "nome_numerado": "193 • Paramount + 4 FHD [H265]",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72990.ts"
+    },
+    {
+      "numero": 194,
+      "codigo": "194",
+      "id": "clbtw-72991",
+      "stream_id": 72991,
+      "nome_original": "Paramount + 4 HD",
+      "nome_numerado": "194 • Paramount + 4 HD",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72991.ts"
+    },
+    {
+      "numero": 195,
+      "codigo": "195",
+      "id": "clbtw-72992",
+      "stream_id": 72992,
+      "nome_original": "Paramount + 4 SD",
+      "nome_numerado": "195 • Paramount + 4 SD",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72992.ts"
+    },
+    {
+      "numero": 196,
+      "codigo": "196",
+      "id": "clbtw-90634",
+      "stream_id": 90634,
+      "nome_original": "Paramount Channel 4K",
+      "nome_numerado": "196 • Paramount Channel 4K",
+      "logo": "http://clbtw.net/static/logos/canais/paramount.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90634.ts"
+    },
+    {
+      "numero": 197,
+      "codigo": "197",
+      "id": "clbtw-72217",
+      "stream_id": 72217,
+      "nome_original": "Paramount Channel FHD",
+      "nome_numerado": "197 • Paramount Channel FHD",
+      "logo": "http://clbtw.net/static/logos/canais/paramount.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72217.ts"
+    },
+    {
+      "numero": 198,
+      "codigo": "198",
+      "id": "clbtw-72218",
+      "stream_id": 72218,
+      "nome_original": "Paramount Channel FHD [H265]",
+      "nome_numerado": "198 • Paramount Channel FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/paramount.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72218.ts"
+    },
+    {
+      "numero": 199,
+      "codigo": "199",
+      "id": "clbtw-72219",
+      "stream_id": 72219,
+      "nome_original": "Paramount Channel HD",
+      "nome_numerado": "199 • Paramount Channel HD",
+      "logo": "http://clbtw.net/static/logos/canais/paramount.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72219.ts"
+    },
+    {
+      "numero": 200,
+      "codigo": "200",
+      "id": "clbtw-72220",
+      "stream_id": 72220,
+      "nome_original": "Paramount Channel SD",
+      "nome_numerado": "200 • Paramount Channel SD",
+      "logo": "http://clbtw.net/static/logos/canais/paramount.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72220.ts"
+    },
+    {
+      "numero": 201,
+      "codigo": "201",
+      "id": "clbtw-103482",
+      "stream_id": 103482,
+      "nome_original": "Premiere 2 4K",
+      "nome_numerado": "201 • Premiere 2 4K",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103482.ts"
+    },
+    {
+      "numero": 202,
+      "codigo": "202",
+      "id": "clbtw-72237",
+      "stream_id": 72237,
+      "nome_original": "Premiere 2 FHD",
+      "nome_numerado": "202 • Premiere 2 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72237.ts"
+    },
+    {
+      "numero": 203,
+      "codigo": "203",
+      "id": "clbtw-72238",
+      "stream_id": 72238,
+      "nome_original": "Premiere 2 FHD [H265]",
+      "nome_numerado": "203 • Premiere 2 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72238.ts"
+    },
+    {
+      "numero": 204,
+      "codigo": "204",
+      "id": "clbtw-72239",
+      "stream_id": 72239,
+      "nome_original": "Premiere 2 HD",
+      "nome_numerado": "204 • Premiere 2 HD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72239.ts"
+    },
+    {
+      "numero": 205,
+      "codigo": "205",
+      "id": "clbtw-72240",
+      "stream_id": 72240,
+      "nome_original": "Premiere 2 SD",
+      "nome_numerado": "205 • Premiere 2 SD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72240.ts"
+    },
+    {
+      "numero": 206,
+      "codigo": "206",
+      "id": "clbtw-103481",
+      "stream_id": 103481,
+      "nome_original": "Premiere 3 4K",
+      "nome_numerado": "206 • Premiere 3 4K",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103481.ts"
+    },
+    {
+      "numero": 207,
+      "codigo": "207",
+      "id": "clbtw-72241",
+      "stream_id": 72241,
+      "nome_original": "Premiere 3 FHD",
+      "nome_numerado": "207 • Premiere 3 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72241.ts"
+    },
+    {
+      "numero": 208,
+      "codigo": "208",
+      "id": "clbtw-72242",
+      "stream_id": 72242,
+      "nome_original": "Premiere 3 FHD [H265]",
+      "nome_numerado": "208 • Premiere 3 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72242.ts"
+    },
+    {
+      "numero": 209,
+      "codigo": "209",
+      "id": "clbtw-72243",
+      "stream_id": 72243,
+      "nome_original": "Premiere 3 HD",
+      "nome_numerado": "209 • Premiere 3 HD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72243.ts"
+    },
+    {
+      "numero": 210,
+      "codigo": "210",
+      "id": "clbtw-72244",
+      "stream_id": 72244,
+      "nome_original": "Premiere 3 SD",
+      "nome_numerado": "210 • Premiere 3 SD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72244.ts"
+    },
+    {
+      "numero": 211,
+      "codigo": "211",
+      "id": "clbtw-103480",
+      "stream_id": 103480,
+      "nome_original": "Premiere 4 4K",
+      "nome_numerado": "211 • Premiere 4 4K",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103480.ts"
+    },
+    {
+      "numero": 212,
+      "codigo": "212",
+      "id": "clbtw-72245",
+      "stream_id": 72245,
+      "nome_original": "Premiere 4 FHD",
+      "nome_numerado": "212 • Premiere 4 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72245.ts"
+    },
+    {
+      "numero": 213,
+      "codigo": "213",
+      "id": "clbtw-72246",
+      "stream_id": 72246,
+      "nome_original": "Premiere 4 FHD [H265]",
+      "nome_numerado": "213 • Premiere 4 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72246.ts"
+    },
+    {
+      "numero": 214,
+      "codigo": "214",
+      "id": "clbtw-72247",
+      "stream_id": 72247,
+      "nome_original": "Premiere 4 HD",
+      "nome_numerado": "214 • Premiere 4 HD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72247.ts"
+    },
+    {
+      "numero": 215,
+      "codigo": "215",
+      "id": "clbtw-72248",
+      "stream_id": 72248,
+      "nome_original": "Premiere 4 SD",
+      "nome_numerado": "215 • Premiere 4 SD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72248.ts"
+    },
+    {
+      "numero": 216,
+      "codigo": "216",
+      "id": "clbtw-103479",
+      "stream_id": 103479,
+      "nome_original": "Premiere 5 4K",
+      "nome_numerado": "216 • Premiere 5 4K",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103479.ts"
+    },
+    {
+      "numero": 217,
+      "codigo": "217",
+      "id": "clbtw-72249",
+      "stream_id": 72249,
+      "nome_original": "Premiere 5 FHD",
+      "nome_numerado": "217 • Premiere 5 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72249.ts"
+    },
+    {
+      "numero": 218,
+      "codigo": "218",
+      "id": "clbtw-72250",
+      "stream_id": 72250,
+      "nome_original": "Premiere 5 FHD [H265]",
+      "nome_numerado": "218 • Premiere 5 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72250.ts"
+    },
+    {
+      "numero": 219,
+      "codigo": "219",
+      "id": "clbtw-72251",
+      "stream_id": 72251,
+      "nome_original": "Premiere 5 HD",
+      "nome_numerado": "219 • Premiere 5 HD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72251.ts"
+    },
+    {
+      "numero": 220,
+      "codigo": "220",
+      "id": "clbtw-72252",
+      "stream_id": 72252,
+      "nome_original": "Premiere 5 SD",
+      "nome_numerado": "220 • Premiere 5 SD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72252.ts"
+    },
+    {
+      "numero": 221,
+      "codigo": "221",
+      "id": "clbtw-103478",
+      "stream_id": 103478,
+      "nome_original": "Premiere 6 4K",
+      "nome_numerado": "221 • Premiere 6 4K",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103478.ts"
+    },
+    {
+      "numero": 222,
+      "codigo": "222",
+      "id": "clbtw-72253",
+      "stream_id": 72253,
+      "nome_original": "Premiere 6 FHD",
+      "nome_numerado": "222 • Premiere 6 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72253.ts"
+    },
+    {
+      "numero": 223,
+      "codigo": "223",
+      "id": "clbtw-72254",
+      "stream_id": 72254,
+      "nome_original": "Premiere 6 FHD [H265]",
+      "nome_numerado": "223 • Premiere 6 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72254.ts"
+    },
+    {
+      "numero": 224,
+      "codigo": "224",
+      "id": "clbtw-72255",
+      "stream_id": 72255,
+      "nome_original": "Premiere 6 HD",
+      "nome_numerado": "224 • Premiere 6 HD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72255.ts"
+    },
+    {
+      "numero": 225,
+      "codigo": "225",
+      "id": "clbtw-72256",
+      "stream_id": 72256,
+      "nome_original": "Premiere 6 SD",
+      "nome_numerado": "225 • Premiere 6 SD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72256.ts"
+    },
+    {
+      "numero": 226,
+      "codigo": "226",
+      "id": "clbtw-103477",
+      "stream_id": 103477,
+      "nome_original": "Premiere 7 4K",
+      "nome_numerado": "226 • Premiere 7 4K",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103477.ts"
+    },
+    {
+      "numero": 227,
+      "codigo": "227",
+      "id": "clbtw-72257",
+      "stream_id": 72257,
+      "nome_original": "Premiere 7 FHD",
+      "nome_numerado": "227 • Premiere 7 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72257.ts"
+    },
+    {
+      "numero": 228,
+      "codigo": "228",
+      "id": "clbtw-72258",
+      "stream_id": 72258,
+      "nome_original": "Premiere 7 FHD [H265]",
+      "nome_numerado": "228 • Premiere 7 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72258.ts"
+    },
+    {
+      "numero": 229,
+      "codigo": "229",
+      "id": "clbtw-72259",
+      "stream_id": 72259,
+      "nome_original": "Premiere 7 HD",
+      "nome_numerado": "229 • Premiere 7 HD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72259.ts"
+    },
+    {
+      "numero": 230,
+      "codigo": "230",
+      "id": "clbtw-72260",
+      "stream_id": 72260,
+      "nome_original": "Premiere 7 SD",
+      "nome_numerado": "230 • Premiere 7 SD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72260.ts"
+    },
+    {
+      "numero": 231,
+      "codigo": "231",
+      "id": "clbtw-180162",
+      "stream_id": 180162,
+      "nome_original": "Premiere 8 4K",
+      "nome_numerado": "231 • Premiere 8 4K",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/180162.ts"
+    },
+    {
+      "numero": 232,
+      "codigo": "232",
+      "id": "clbtw-180158",
+      "stream_id": 180158,
+      "nome_original": "Premiere 8 FHD",
+      "nome_numerado": "232 • Premiere 8 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/180158.ts"
+    },
+    {
+      "numero": 233,
+      "codigo": "233",
+      "id": "clbtw-180161",
+      "stream_id": 180161,
+      "nome_original": "Premiere 8 FHD [H265]",
+      "nome_numerado": "233 • Premiere 8 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/180161.ts"
+    },
+    {
+      "numero": 234,
+      "codigo": "234",
+      "id": "clbtw-180159",
+      "stream_id": 180159,
+      "nome_original": "Premiere 8 HD",
+      "nome_numerado": "234 • Premiere 8 HD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/180159.ts"
+    },
+    {
+      "numero": 235,
+      "codigo": "235",
+      "id": "clbtw-180160",
+      "stream_id": 180160,
+      "nome_original": "Premiere 8 SD",
+      "nome_numerado": "235 • Premiere 8 SD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/180160.ts"
+    },
+    {
+      "numero": 236,
+      "codigo": "236",
+      "id": "clbtw-72264",
+      "stream_id": 72264,
+      "nome_original": "Premiere Clubes 4K",
+      "nome_numerado": "236 • Premiere Clubes 4K",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72264.ts"
+    },
+    {
+      "numero": 237,
+      "codigo": "237",
+      "id": "clbtw-72262",
+      "stream_id": 72262,
+      "nome_original": "Premiere Clubes FHD",
+      "nome_numerado": "237 • Premiere Clubes FHD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72262.ts"
+    },
+    {
+      "numero": 238,
+      "codigo": "238",
+      "id": "clbtw-72263",
+      "stream_id": 72263,
+      "nome_original": "Premiere Clubes FHD [H265]",
+      "nome_numerado": "238 • Premiere Clubes FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72263.ts"
+    },
+    {
+      "numero": 239,
+      "codigo": "239",
+      "id": "clbtw-72265",
+      "stream_id": 72265,
+      "nome_original": "Premiere Clubes HD",
+      "nome_numerado": "239 • Premiere Clubes HD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72265.ts"
+    },
+    {
+      "numero": 240,
+      "codigo": "240",
+      "id": "clbtw-72266",
+      "stream_id": 72266,
+      "nome_original": "Premiere Clubes SD",
+      "nome_numerado": "240 • Premiere Clubes SD",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72266.ts"
+    },
+    {
+      "numero": 241,
+      "codigo": "241",
+      "id": "clbtw-103472",
+      "stream_id": 103472,
+      "nome_original": "SporTV 2 4K",
+      "nome_numerado": "241 • SporTV 2 4K",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103472.ts"
+    },
+    {
+      "numero": 242,
+      "codigo": "242",
+      "id": "clbtw-72321",
+      "stream_id": 72321,
+      "nome_original": "SporTV 2 FHD",
+      "nome_numerado": "242 • SporTV 2 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72321.ts"
+    },
+    {
+      "numero": 243,
+      "codigo": "243",
+      "id": "clbtw-131147",
+      "stream_id": 131147,
+      "nome_original": "SporTV 2 FHD [H265]",
+      "nome_numerado": "243 • SporTV 2 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131147.ts"
+    },
+    {
+      "numero": 244,
+      "codigo": "244",
+      "id": "clbtw-131176",
+      "stream_id": 131176,
+      "nome_original": "SporTV 2 HD",
+      "nome_numerado": "244 • SporTV 2 HD",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131176.ts"
+    },
+    {
+      "numero": 245,
+      "codigo": "245",
+      "id": "clbtw-72324",
+      "stream_id": 72324,
+      "nome_original": "SporTV 2 SD",
+      "nome_numerado": "245 • SporTV 2 SD",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72324.ts"
+    },
+    {
+      "numero": 246,
+      "codigo": "246",
+      "id": "clbtw-72325",
+      "stream_id": 72325,
+      "nome_original": "SporTV 3 FHD",
+      "nome_numerado": "246 • SporTV 3 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72325.ts"
+    },
+    {
+      "numero": 247,
+      "codigo": "247",
+      "id": "clbtw-72326",
+      "stream_id": 72326,
+      "nome_original": "SporTV 3 FHD [H265]",
+      "nome_numerado": "247 • SporTV 3 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72326.ts"
+    },
+    {
+      "numero": 248,
+      "codigo": "248",
+      "id": "clbtw-131113",
+      "stream_id": 131113,
+      "nome_original": "SporTV 3 HD",
+      "nome_numerado": "248 • SporTV 3 HD",
+      "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131113.ts"
+    },
+    {
+      "numero": 249,
+      "codigo": "249",
+      "id": "clbtw-131108",
+      "stream_id": 131108,
+      "nome_original": "SporTV 3 SD",
+      "nome_numerado": "249 • SporTV 3 SD",
+      "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131108.ts"
+    },
+    {
+      "numero": 250,
+      "codigo": "250",
+      "id": "clbtw-276093",
+      "stream_id": 276093,
+      "nome_original": "SporTV 4 4K",
+      "nome_numerado": "250 • SporTV 4 4K",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276093.ts"
+    },
+    {
+      "numero": 251,
+      "codigo": "251",
+      "id": "clbtw-276089",
+      "stream_id": 276089,
+      "nome_original": "SporTV 4 FHD",
+      "nome_numerado": "251 • SporTV 4 FHD",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276089.ts"
+    },
+    {
+      "numero": 252,
+      "codigo": "252",
+      "id": "clbtw-276092",
+      "stream_id": 276092,
+      "nome_original": "SporTV 4 FHD [H265]",
+      "nome_numerado": "252 • SporTV 4 FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276092.ts"
+    },
+    {
+      "numero": 253,
+      "codigo": "253",
+      "id": "clbtw-276090",
+      "stream_id": 276090,
+      "nome_original": "SporTV 4 HD",
+      "nome_numerado": "253 • SporTV 4 HD",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276090.ts"
+    },
+    {
+      "numero": 254,
+      "codigo": "254",
+      "id": "clbtw-276091",
+      "stream_id": 276091,
+      "nome_original": "SporTV 4 SD",
+      "nome_numerado": "254 • SporTV 4 SD",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276091.ts"
+    },
+    {
+      "numero": 255,
+      "codigo": "255",
+      "id": "clbtw-131188",
+      "stream_id": 131188,
+      "nome_original": "SporTV 4K",
+      "nome_numerado": "255 • SporTV 4K",
+      "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131188.ts"
+    },
+    {
+      "numero": 256,
+      "codigo": "256",
+      "id": "clbtw-72329",
+      "stream_id": 72329,
+      "nome_original": "SporTV FHD",
+      "nome_numerado": "256 • SporTV FHD",
+      "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72329.ts"
+    },
+    {
+      "numero": 257,
+      "codigo": "257",
+      "id": "clbtw-72330",
+      "stream_id": 72330,
+      "nome_original": "SporTV FHD [H265]",
+      "nome_numerado": "257 • SporTV FHD [H265]",
+      "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72330.ts"
+    },
+    {
+      "numero": 258,
+      "codigo": "258",
+      "id": "clbtw-72332",
+      "stream_id": 72332,
+      "nome_original": "SporTV HD",
+      "nome_numerado": "258 • SporTV HD",
+      "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72332.ts"
+    },
+    {
+      "numero": 259,
+      "codigo": "259",
+      "id": "clbtw-131132",
+      "stream_id": 131132,
+      "nome_original": "SporTV SD",
+      "nome_numerado": "259 • SporTV SD",
+      "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131132.ts"
+    },
+    {
+      "numero": 260,
+      "codigo": "260",
+      "id": "clbtw-103471",
+      "stream_id": 103471,
+      "nome_original": "SporTV3 4K",
+      "nome_numerado": "260 • SporTV3 4K",
+      "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103471.ts"
+    },
+    {
+      "numero": 261,
+      "codigo": "261",
+      "id": "clbtw-184572",
+      "stream_id": 184572,
+      "nome_original": "SportyNet 1 4K",
+      "nome_numerado": "261 • SportyNet 1 4K",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184572.ts"
+    },
+    {
+      "numero": 262,
+      "codigo": "262",
+      "id": "clbtw-184569",
+      "stream_id": 184569,
+      "nome_original": "SportyNet 1 FHD",
+      "nome_numerado": "262 • SportyNet 1 FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184569.ts"
+    },
+    {
+      "numero": 263,
+      "codigo": "263",
+      "id": "clbtw-184573",
+      "stream_id": 184573,
+      "nome_original": "SportyNet 1 FHD [H265]",
+      "nome_numerado": "263 • SportyNet 1 FHD [H265]",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184573.ts"
+    },
+    {
+      "numero": 264,
+      "codigo": "264",
+      "id": "clbtw-184570",
+      "stream_id": 184570,
+      "nome_original": "SportyNet 1 HD",
+      "nome_numerado": "264 • SportyNet 1 HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184570.ts"
+    },
+    {
+      "numero": 265,
+      "codigo": "265",
+      "id": "clbtw-184571",
+      "stream_id": 184571,
+      "nome_original": "SportyNet 1 SD",
+      "nome_numerado": "265 • SportyNet 1 SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184571.ts"
+    },
+    {
+      "numero": 266,
+      "codigo": "266",
+      "id": "clbtw-184577",
+      "stream_id": 184577,
+      "nome_original": "SportyNet 2 4K",
+      "nome_numerado": "266 • SportyNet 2 4K",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184577.ts"
+    },
+    {
+      "numero": 267,
+      "codigo": "267",
+      "id": "clbtw-184574",
+      "stream_id": 184574,
+      "nome_original": "SportyNet 2 FHD",
+      "nome_numerado": "267 • SportyNet 2 FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184574.ts"
+    },
+    {
+      "numero": 268,
+      "codigo": "268",
+      "id": "clbtw-184578",
+      "stream_id": 184578,
+      "nome_original": "SportyNet 2 FHD [H265]",
+      "nome_numerado": "268 • SportyNet 2 FHD [H265]",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184578.ts"
+    },
+    {
+      "numero": 269,
+      "codigo": "269",
+      "id": "clbtw-184575",
+      "stream_id": 184575,
+      "nome_original": "SportyNet 2 HD",
+      "nome_numerado": "269 • SportyNet 2 HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184575.ts"
+    },
+    {
+      "numero": 270,
+      "codigo": "270",
+      "id": "clbtw-184576",
+      "stream_id": 184576,
+      "nome_original": "SportyNet 2 SD",
+      "nome_numerado": "270 • SportyNet 2 SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184576.ts"
+    },
+    {
+      "numero": 271,
+      "codigo": "271",
+      "id": "clbtw-184582",
+      "stream_id": 184582,
+      "nome_original": "SportyNet 3 4K",
+      "nome_numerado": "271 • SportyNet 3 4K",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184582.ts"
+    },
+    {
+      "numero": 272,
+      "codigo": "272",
+      "id": "clbtw-184579",
+      "stream_id": 184579,
+      "nome_original": "SportyNet 3 FHD",
+      "nome_numerado": "272 • SportyNet 3 FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184579.ts"
+    },
+    {
+      "numero": 273,
+      "codigo": "273",
+      "id": "clbtw-184583",
+      "stream_id": 184583,
+      "nome_original": "SportyNet 3 FHD [H265]",
+      "nome_numerado": "273 • SportyNet 3 FHD [H265]",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184583.ts"
+    },
+    {
+      "numero": 274,
+      "codigo": "274",
+      "id": "clbtw-184580",
+      "stream_id": 184580,
+      "nome_original": "SportyNet 3 HD",
+      "nome_numerado": "274 • SportyNet 3 HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184580.ts"
+    },
+    {
+      "numero": 275,
+      "codigo": "275",
+      "id": "clbtw-184581",
+      "stream_id": 184581,
+      "nome_original": "SportyNet 3 SD",
+      "nome_numerado": "275 • SportyNet 3 SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184581.ts"
+    },
+    {
+      "numero": 276,
+      "codigo": "276",
+      "id": "clbtw-184584",
+      "stream_id": 184584,
+      "nome_original": "SportyNet 4 FHD",
+      "nome_numerado": "276 • SportyNet 4 FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184584.ts"
+    },
+    {
+      "numero": 277,
+      "codigo": "277",
+      "id": "clbtw-184585",
+      "stream_id": 184585,
+      "nome_original": "SportyNet 4 HD",
+      "nome_numerado": "277 • SportyNet 4 HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184585.ts"
+    },
+    {
+      "numero": 278,
+      "codigo": "278",
+      "id": "clbtw-184586",
+      "stream_id": 184586,
+      "nome_original": "SportyNet 4 SD",
+      "nome_numerado": "278 • SportyNet 4 SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184586.ts"
+    },
+    {
+      "numero": 279,
+      "codigo": "279",
+      "id": "clbtw-184587",
+      "stream_id": 184587,
+      "nome_original": "SportyNet FHD [H265]",
+      "nome_numerado": "279 • SportyNet FHD [H265]",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184587.ts"
+    },
+    {
+      "numero": 280,
+      "codigo": "280",
+      "id": "clbtw-241551",
+      "stream_id": 241551,
+      "nome_original": "TVE Bahia FHD",
+      "nome_numerado": "280 • TVE Bahia FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/241551.ts"
+    },
+    {
+      "numero": 281,
+      "codigo": "281",
+      "id": "clbtw-241552",
+      "stream_id": 241552,
+      "nome_original": "TVE Bahia HD",
+      "nome_numerado": "281 • TVE Bahia HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/241552.ts"
+    },
+    {
+      "numero": 282,
+      "codigo": "282",
+      "id": "clbtw-241553",
+      "stream_id": 241553,
+      "nome_original": "TVE Bahia SD",
+      "nome_numerado": "282 • TVE Bahia SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/241553.ts"
+    },
+    {
+      "numero": 283,
+      "codigo": "283",
+      "id": "clbtw-184046",
+      "stream_id": 184046,
+      "nome_original": "UFC Fight Pass FHD",
+      "nome_numerado": "283 • UFC Fight Pass FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184046.ts"
+    },
+    {
+      "numero": 284,
+      "codigo": "284",
+      "id": "clbtw-184047",
+      "stream_id": 184047,
+      "nome_original": "UFC Fight Pass HD",
+      "nome_numerado": "284 • UFC Fight Pass HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184047.ts"
+    },
+    {
+      "numero": 285,
+      "codigo": "285",
+      "id": "clbtw-184048",
+      "stream_id": 184048,
+      "nome_original": "UFC Fight Pass SD",
+      "nome_numerado": "285 • UFC Fight Pass SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184048.ts"
+    },
+    {
+      "numero": 286,
+      "codigo": "286",
+      "id": "clbtw-340449",
+      "stream_id": 340449,
+      "nome_original": "X Sports FHD",
+      "nome_numerado": "286 • X Sports FHD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/340449.ts"
+    },
+    {
+      "numero": 287,
+      "codigo": "287",
+      "id": "clbtw-340450",
+      "stream_id": 340450,
+      "nome_original": "X Sports HD",
+      "nome_numerado": "287 • X Sports HD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/340450.ts"
+    },
+    {
+      "numero": 288,
+      "codigo": "288",
+      "id": "clbtw-340451",
+      "stream_id": 340451,
+      "nome_original": "X Sports SD",
+      "nome_numerado": "288 • X Sports SD",
+      "logo": "",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/340451.ts"
+    }
+  ]
+}
