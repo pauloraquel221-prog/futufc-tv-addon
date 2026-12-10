@@ -1,48 +1,6 @@
 {
   "streams": [
     {
-      "name": "ONLINE • BAND SPORTS SD [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/232865.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
-      "name": "ONLINE • BAND SPORTS HD [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/232866.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
-      "name": "ONLINE • BAND SPORTS FHD [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/232867.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
       "name": "ONLINE • BAND SPORTS [FHD] [oneplayfastpro]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/247.m3u8",
       "behaviorHints": {

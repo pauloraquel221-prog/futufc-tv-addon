@@ -1,0 +1,4036 @@
+{
+  "streams": [
+    {
+      "name": "ONLINE • [24H] Formula 1 Dirigir Para Viver [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/152015.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • [24H] Futebol de Rua [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306847.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • [24H] Liga da Justica [S01] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/149551.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • [24H] Liga da Justica [S02] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/149552.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • [24H] Liga da Justica Sem Limites [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138950.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • [24H] UFC 24H [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/223831.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Band Sports 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103525.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Band Sports FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71801.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Band Sports FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71802.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Band Sports HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71803.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Band Sports SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71804.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Barretos 2026 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/393722.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Barretos 2026 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/393723.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Barretos 2026 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/393724.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • BJJ STARS FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/159276.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • BJJ STARS HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/159277.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • BJJ STARS SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/159278.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Canal Goat 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/242172.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Canal Goat 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/242173.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Canal Goat 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/242174.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Canal Goat FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218845.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Canal Goat HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218846.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Canal Goat SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218847.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Caze TV 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/384463.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Caze TV FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/76671.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Combate 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71844.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Combate FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71842.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Combate FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71843.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Combate HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71845.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Combate SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71846.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Copa do Brasil 1 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150498.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Copa do Brasil 1 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150499.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Copa do Brasil 1 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150500.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Copa do Brasil 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150501.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Copa do Brasil 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150502.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Copa do Brasil 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150503.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Copa do Brasil 3 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142040.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Copa do Brasil 3 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/105789.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Copa do Brasil 3 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142041.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Copa do Brasil 4 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/193253.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Copa do Brasil 4 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/193254.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Copa do Brasil 4 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/193255.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • DAZN 1 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184550.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • DAZN 1 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184551.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • DAZN 1 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184552.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • DAZN 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184553.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • DAZN 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184554.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • DAZN 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184555.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 1 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142032.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 1 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/128347.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 1 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142033.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142034.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/129345.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142035.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 3 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142036.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 3 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/129346.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 3 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142037.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 4 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142038.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 4 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/129347.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 4 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142039.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 2 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71921.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71919.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 2 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71920.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71922.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71923.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 3 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103504.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 3 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71907.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 3 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71908.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 3 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71909.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 3 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71910.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 4 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71959.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 4 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71957.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 4 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71958.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 4 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71960.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 4 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71961.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90640.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 5 [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71953.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 5 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71954.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 5 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71952.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 5 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71955.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 5 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71956.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 6 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103505.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 6 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71915.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 6 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71916.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 6 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71917.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN 6 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71918.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71911.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71912.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71913.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • ESPN SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71914.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • FCF TV 1 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/247976.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • FCF TV 1 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/247977.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • FCF TV 1 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/247978.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • FCF TV 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/247979.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • FCF TV 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/247980.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • FCF TV 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/247981.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Formula 1 TV FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71947.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Formula 1 TV HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71949.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Formula 1 TV SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71950.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Furacao Live FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/192079.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Furacao Live HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/192080.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Furacao Live SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/192081.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317686.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317687.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317688.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317689.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317690.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317691.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317692.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317693.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317694.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317695.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317696.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318080.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318081.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318082.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318083.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318084.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318085.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318086.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318606.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318607.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318608.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318609.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318610.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318611.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318612.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/318613.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/361372.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/361373.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/361374.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/362685.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/362686.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/362687.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/362688.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Informações em Breve [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/362826.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • League Cup FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/203509.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • League Cup HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/203510.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • League Cup SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/203511.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Liga Futsal 1 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/73006.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Liga Futsal 1 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/109225.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Liga Futsal 1 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/155741.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Liga Futsal 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/155742.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Liga Futsal 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/155743.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Liga Futsal 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/155744.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Liga Futsal 3 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/156663.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Liga Futsal 3 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/156664.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Liga Futsal 3 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/156665.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Liga Futsal 4 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/156666.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Liga Futsal 4 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/156667.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Liga Futsal 4 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/156668.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Mr. Olympia TV FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/289535.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Mr. Olympia TV HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/289536.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Mr. Olympia TV SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/289537.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 1 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140516.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 1 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140517.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 1 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140518.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140519.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140520.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140521.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 3 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140522.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 3 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140523.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 3 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140524.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 4 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140525.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 4 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140526.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 4 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140527.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 5 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141487.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 5 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141488.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 5 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141489.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 6 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141490.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 6 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141491.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • NBA League Pass 6 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141492.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • OneFootball 1 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/185800.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • OneFootball 1 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/185801.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • OneFootball 1 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/185802.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 1 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103524.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 1 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72977.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 1 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72978.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 1 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72979.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 1 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72980.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 2 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103523.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72981.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 2 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72982.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72983.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72984.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 3 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103522.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 3 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72985.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 3 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72986.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 3 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72987.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 3 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72988.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 4 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103521.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 4 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72989.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 4 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72990.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 4 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72991.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount + 4 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72992.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount Channel 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90634.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount Channel FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72217.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount Channel FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72218.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount Channel HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72219.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Paramount Channel SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72220.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 2 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103482.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72237.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 2 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72238.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72239.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72240.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 3 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103481.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 3 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72241.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 3 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72242.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 3 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72243.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 3 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72244.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 4 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103480.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 4 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72245.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 4 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72246.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 4 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72247.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 4 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72248.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 5 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103479.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 5 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72249.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 5 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72250.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 5 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72251.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 5 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72252.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 6 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103478.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 6 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72253.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 6 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72254.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 6 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72255.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 6 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72256.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 7 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103477.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 7 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72257.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 7 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72258.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 7 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72259.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 7 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72260.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 8 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/180162.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 8 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/180158.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 8 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/180161.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 8 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/180159.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere 8 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/180160.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere Clubes 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72264.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere Clubes FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72262.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere Clubes FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72263.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere Clubes HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72265.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Premiere Clubes SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72266.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 2 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103472.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72321.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 2 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131147.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131176.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72324.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 3 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72325.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 3 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72326.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 3 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131113.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 3 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131108.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 4 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276093.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 4 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276089.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 4 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276092.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 4 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276090.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 4 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276091.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131188.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72329.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72330.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72332.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131132.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SporTV3 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103471.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 1 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184572.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 1 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184569.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 1 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184573.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 1 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184570.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 1 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184571.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 2 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184577.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184574.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 2 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184578.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184575.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184576.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 3 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184582.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 3 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184579.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 3 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184583.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 3 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184580.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 3 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184581.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 4 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184584.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 4 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184585.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet 4 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184586.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • SportyNet FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184587.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • TVE Bahia FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/241551.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • TVE Bahia HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/241552.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • TVE Bahia SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/241553.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • UFC Fight Pass FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184046.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • UFC Fight Pass HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184047.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • UFC Fight Pass SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184048.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • X Sports FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/340449.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • X Sports HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/340450.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • X Sports SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/340451.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -17,7 +17,7 @@ const CAT_DIR = path.join(ADDON_DIR, 'catalog', 'tv');
 
 // Cada catalogo recebe EXATAMENTE 1 fonte (provedor Xtream ou arquivo local)
 const CATALOGOS_EXCLUSIVOS = [
-  { file: 'iracema_esportes_tv.json', title: 'FUTUFC Canais', fonteChave: 'novomundo' },
+  { file: 'iracema_esportes_tv.json', title: 'FUTUFC Canais', fonteChave: 'clbtw' },
   { file: 'iracema_esportes_tv_top_br.json', title: 'FUTUFC TV Top BR', fonteChave: 'oneplayfastpro' },
   { file: 'iracema_esportes_tv_combate_ppv.json', title: 'FUTUFC TV Combate & PPV', fonteChave: 'vaiagora' },
   { file: 'iracema_esportes_tv_ultra_4k.json', title: 'FUTUFC TV Ultra 4K', fonteChave: '4kplay' },

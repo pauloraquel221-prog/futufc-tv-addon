@@ -1,48 +1,6 @@
 {
   "streams": [
     {
-      "name": "ONLINE • SPACE SD [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/438191.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
-      "name": "ONLINE • SPACE HD [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/438190.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
-      "name": "ONLINE • SPACE FHD [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/438188.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
       "name": "ONLINE • SPACE [FHD] [oneplayfastpro]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/282.m3u8",
       "behaviorHints": {

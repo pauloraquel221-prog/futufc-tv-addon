@@ -1,57 +1,85 @@
 {
   "streams": [
     {
-      "name": "ONLINE • CANAL GOAT 01 HD¹ [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1774549.m3u8",
+      "name": "ONLINE • Canal Goat 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/242172.ts",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
           }
         }
       }
     },
     {
-      "name": "RESERVA • CANAL GOAT 01 HD² [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1774550.m3u8",
+      "name": "ONLINE • Canal Goat 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/242173.ts",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
           }
         }
       }
     },
     {
-      "name": "ONLINE • CANAL GOAT 01 HD³ [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1774551.m3u8",
+      "name": "ONLINE • Canal Goat 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/242174.ts",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
           }
         }
       }
     },
     {
-      "name": "ONLINE • CANAL GOAT 01 HD⁴ [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1774552.m3u8",
+      "name": "ONLINE • Canal Goat FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218845.ts",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Canal Goat HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218846.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Canal Goat SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218847.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
           }
         }
       }

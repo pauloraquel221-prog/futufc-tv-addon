@@ -1,57 +1,29 @@
 {
   "streams": [
     {
-      "name": "RESERVA • CAZE TV 1 HD¹ [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1773445.m3u8",
+      "name": "ONLINE • Caze TV 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/384463.ts",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
           }
         }
       }
     },
     {
-      "name": "ONLINE • CAZE TV 1 HD² [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1773446.m3u8",
+      "name": "ONLINE • Caze TV FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/76671.ts",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
-      "name": "ONLINE • CAZE TV 1 HD³ [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1773447.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
-      "name": "ONLINE • CAZE TV 1 HD⁴ [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1773448.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
           }
         }
       }

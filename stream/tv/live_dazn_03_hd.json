@@ -1,34 +1,6 @@
 {
   "streams": [
     {
-      "name": "DAZN 03 HD [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/234501.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
-      "name": "Dazn 03 HD [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/2341281.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
       "name": "DAZN 03 HD [afg154]",
       "url": "http://afg154.life/live/2517196817962/1854172424814/71483.m3u8",
       "behaviorHints": {

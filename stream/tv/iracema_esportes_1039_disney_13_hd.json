@@ -1,20 +1,6 @@
 {
   "streams": [
     {
-      "name": "NOVO MUNDO [XTREAM] • HD 720p",
-      "title": "DISNEY + 13 HD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1773366.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
       "name": "4KPLAY [XTREAM] • HD 720p",
       "title": "DISNEY+ 13 [HD]",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/376699.m3u8",

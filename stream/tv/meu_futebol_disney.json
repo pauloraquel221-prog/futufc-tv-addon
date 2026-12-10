@@ -1,57 +1,169 @@
 {
   "streams": [
     {
-      "name": "RESERVA • DISNEY + 1 HD¹ [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1603262.m3u8",
+      "name": "ONLINE • Disney + 1 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142032.ts",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
           }
         }
       }
     },
     {
-      "name": "RESERVA • DISNEY + 1 HD² [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1603263.m3u8",
+      "name": "ONLINE • Disney + 1 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/128347.ts",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
           }
         }
       }
     },
     {
-      "name": "ONLINE • DISNEY + 1 HD³ [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1603261.m3u8",
+      "name": "ONLINE • Disney + 1 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142033.ts",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
           }
         }
       }
     },
     {
-      "name": "ONLINE • DISNEY+ 1 HD⁴ [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1774212.m3u8",
+      "name": "ONLINE • Disney + 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142034.ts",
       "behaviorHints": {
         "notWebReady": true,
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/129345.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142035.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 3 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142036.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 3 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/129346.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 3 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142037.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 4 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142038.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 4 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/129347.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "ONLINE • Disney + 4 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142039.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
           }
         }
       }

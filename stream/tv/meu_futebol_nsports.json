@@ -1,48 +1,6 @@
 {
   "streams": [
     {
-      "name": "ONLINE • NSPORTS SD [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/1772685.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
-      "name": "ONLINE • NSPORTS HD [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/233152.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
-      "name": "ONLINE • NSPORTS FHD [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/232892.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
       "name": "ONLINE • NSPORTS 24HRS [FHD] [oneplayfastpro]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/371453.m3u8",
       "behaviorHints": {

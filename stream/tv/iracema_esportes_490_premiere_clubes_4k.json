@@ -1,34 +1,6 @@
 {
   "streams": [
     {
-      "name": "NOVO MUNDO [XTREAM] • 4K UHD",
-      "title": "PREMIERE CLUBES 4K",
-      "url": "http://novomundo.live:80/live/41625496/52949419/231467.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
-      "name": "NOVO MUNDO [XTREAM] • 4K UHD",
-      "title": "PREMIERE CLUBES 4K",
-      "url": "http://novomundo.live:80/live/41625496/52949419/809143.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
       "name": "ONEPLAYFASTPRO [XTREAM] • 4K UHD",
       "title": "Premiere Clubes [4K]",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/300477.m3u8",

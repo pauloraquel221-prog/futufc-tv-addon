@@ -1,18 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "NOVO MUNDO [XTREAM] • HD 720p",
-      "title": "RECORD SJR.PRETO HD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/2335170.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    }
-  ]
+  "streams": []
 }

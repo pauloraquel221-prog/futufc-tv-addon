@@ -1,34 +1,6 @@
 {
   "streams": [
     {
-      "name": "NOVO MUNDO [XTREAM] • HD 720p",
-      "title": "DAZN 04 HD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/234503.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
-      "name": "NOVO MUNDO [XTREAM] • HD 720p",
-      "title": "Dazn 04 HD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/2341282.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
       "name": "AFG154 [XTREAM] • HD 720p",
       "title": "DAZN 04 HD",
       "url": "http://afg154.life/live/2517196817962/1854172424814/71446.m3u8",

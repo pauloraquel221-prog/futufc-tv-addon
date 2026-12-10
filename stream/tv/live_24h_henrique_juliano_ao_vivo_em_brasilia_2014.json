@@ -1,18 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "24H-Henrique & Juliano Ao Vivo Em Brasília -2014 [env-novomundo]",
-      "url": "http://novomundo.live:80/live/41625496/52949419/2386553.m3u8",
-      "behaviorHints": {
-        "notWebReady": true,
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    }
-  ]
+  "streams": []
 }

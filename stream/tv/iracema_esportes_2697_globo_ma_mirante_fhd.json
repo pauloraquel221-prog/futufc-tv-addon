@@ -1,18 +1,3 @@
 {
-  "streams": [
-    {
-      "name": "NOVO MUNDO [XTREAM] • FHD 1080p",
-      "title": "GLOBO MA - MIRANTE FHD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/234220.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    }
-  ]
+  "streams": []
 }

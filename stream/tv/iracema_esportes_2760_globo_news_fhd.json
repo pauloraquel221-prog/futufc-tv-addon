@@ -1,20 +1,6 @@
 {
   "streams": [
     {
-      "name": "NOVO MUNDO [XTREAM] • FHD 1080p",
-      "title": "GLOBO NEWS FHD",
-      "url": "http://novomundo.live:80/live/41625496/52949419/234179.m3u8",
-      "behaviorHints": {
-        "proxyHeaders": {
-          "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://novomundo.live/",
-            "Origin": "http://novomundo.live"
-          }
-        }
-      }
-    },
-    {
       "name": "4KPLAY [XTREAM] • FHD 1080p",
       "title": "GLOBO NEWS [FHD]",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/512.m3u8",
