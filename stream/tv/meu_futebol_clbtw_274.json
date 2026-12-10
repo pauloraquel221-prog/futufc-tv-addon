@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "274 • SportyNet 3 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184580.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    }
+  ]
+}

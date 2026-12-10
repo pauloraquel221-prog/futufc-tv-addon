@@ -1,218 +1,3746 @@
 {
   "metas": [
     {
-      "id": "meu_futebol_espn",
+      "id": "meu_futebol_clbtw_001",
       "type": "tv",
-      "name": "ESPN",
-      "poster": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+      "name": "001 • [24H] Formula 1 Dirigir Para Viver",
+      "poster": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/nS7zz9clFz4WfXCvffMEbDLFIvC.jpg",
+      "background": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/nS7zz9clFz4WfXCvffMEbDLFIvC.jpg",
+      "logo": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/nS7zz9clFz4WfXCvffMEbDLFIvC.jpg",
       "genres": [
         "Meu Futebol",
+        "CLBTW",
         "Esportes"
       ]
     },
     {
-      "id": "meu_futebol_premiere",
+      "id": "meu_futebol_clbtw_002",
       "type": "tv",
-      "name": "Premiere",
-      "poster": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png",
+      "name": "002 • [24H] Futebol de Rua",
+      "poster": "http://24horas.cc:80/images/9ddd1c9d9c63b8fda8b5abc8b979832b.jpg",
+      "background": "http://24horas.cc:80/images/9ddd1c9d9c63b8fda8b5abc8b979832b.jpg",
+      "logo": "http://24horas.cc:80/images/9ddd1c9d9c63b8fda8b5abc8b979832b.jpg",
       "genres": [
         "Meu Futebol",
+        "CLBTW",
         "Esportes"
       ]
     },
     {
-      "id": "meu_futebol_disney",
+      "id": "meu_futebol_clbtw_003",
       "type": "tv",
-      "name": "Disney+",
-      "poster": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+      "name": "003 • [24H] Liga da Justica [S01]",
+      "poster": "http://gstaticontent.com/images/2494d056a9fca8ef02f578e8153ea7ec.jpg",
+      "background": "http://gstaticontent.com/images/2494d056a9fca8ef02f578e8153ea7ec.jpg",
+      "logo": "http://gstaticontent.com/images/2494d056a9fca8ef02f578e8153ea7ec.jpg",
       "genres": [
         "Meu Futebol",
+        "CLBTW",
         "Esportes"
       ]
     },
     {
-      "id": "meu_futebol_sportynet",
+      "id": "meu_futebol_clbtw_004",
       "type": "tv",
-      "name": "SportyNet",
-      "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-      "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+      "name": "004 • [24H] Liga da Justica [S02]",
+      "poster": "http://gstaticontent.com/images/2494d056a9fca8ef02f578e8153ea7ec.jpg",
+      "background": "http://gstaticontent.com/images/2494d056a9fca8ef02f578e8153ea7ec.jpg",
+      "logo": "http://gstaticontent.com/images/2494d056a9fca8ef02f578e8153ea7ec.jpg",
       "genres": [
         "Meu Futebol",
+        "CLBTW",
         "Esportes"
       ]
     },
     {
-      "id": "meu_futebol_nsports",
+      "id": "meu_futebol_clbtw_005",
       "type": "tv",
-      "name": "NSports",
-      "poster": "https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png",
-      "background": "https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png",
-      "logo": "https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png",
+      "name": "005 • [24H] Liga da Justica Sem Limites",
+      "poster": "http://24horas.cc:80/images/72b7a023e6476367adb2bae9b50969c5.jpg",
+      "background": "http://24horas.cc:80/images/72b7a023e6476367adb2bae9b50969c5.jpg",
+      "logo": "http://24horas.cc:80/images/72b7a023e6476367adb2bae9b50969c5.jpg",
       "genres": [
         "Meu Futebol",
+        "CLBTW",
         "Esportes"
       ]
     },
     {
-      "id": "meu_futebol_xsports",
+      "id": "meu_futebol_clbtw_006",
       "type": "tv",
-      "name": "Xsports",
-      "poster": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
-      "background": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
-      "logo": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
-      "genres": [
-        "Meu Futebol",
-        "Esportes"
-      ]
-    },
-    {
-      "id": "meu_futebol_sportv",
-      "type": "tv",
-      "name": "SporTV",
-      "poster": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
-      "genres": [
-        "Meu Futebol",
-        "Esportes"
-      ]
-    },
-    {
-      "id": "meu_futebol_sportv_portugal",
-      "type": "tv",
-      "name": "SporTV Portugal",
-      "poster": "https://img.faz-o-eli.online/sportv.png",
-      "background": "https://img.faz-o-eli.online/sportv.png",
-      "logo": "https://img.faz-o-eli.online/sportv.png",
-      "genres": [
-        "Meu Futebol",
-        "Esportes"
-      ]
-    },
-    {
-      "id": "meu_futebol_getv",
-      "type": "tv",
-      "name": "ge tv",
-      "poster": "https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png",
-      "background": "https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png",
-      "logo": "https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png",
-      "genres": [
-        "Meu Futebol",
-        "Esportes"
-      ]
-    },
-    {
-      "id": "meu_futebol_globoplay_getv",
-      "type": "tv",
-      "name": "Globoplay + ge tv",
-      "poster": "http://lgfp.one/RNW8",
-      "background": "http://lgfp.one/RNW8",
-      "logo": "http://lgfp.one/RNW8",
-      "genres": [
-        "Meu Futebol",
-        "Esportes"
-      ]
-    },
-    {
-      "id": "meu_futebol_tnt_esportes",
-      "type": "tv",
-      "name": "TNT Esportes",
-      "poster": "http://lgfp.one/XIR5",
-      "background": "http://lgfp.one/XIR5",
-      "logo": "http://lgfp.one/XIR5",
-      "genres": [
-        "Meu Futebol",
-        "Esportes"
-      ]
-    },
-    {
-      "id": "meu_futebol_space",
-      "type": "tv",
-      "name": "Space",
-      "poster": "https://img.onetv.plus/icones_channels/SPACE_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/SPACE_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/SPACE_HD.png",
-      "genres": [
-        "Meu Futebol",
-        "Esportes"
-      ]
-    },
-    {
-      "id": "meu_futebol_max",
-      "type": "tv",
-      "name": "Max",
-      "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-      "genres": [
-        "Meu Futebol",
-        "Esportes"
-      ]
-    },
-    {
-      "id": "meu_futebol_prime_video",
-      "type": "tv",
-      "name": "Amazon Prime Video",
+      "name": "006 • [24H] UFC 24H",
       "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
       "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
       "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
       "genres": [
         "Meu Futebol",
+        "CLBTW",
         "Esportes"
       ]
     },
     {
-      "id": "meu_futebol_globo_esportes",
+      "id": "meu_futebol_clbtw_007",
       "type": "tv",
-      "name": "Globo Esportes",
-      "poster": "https://img.faz-o-eli.online/globo.png",
-      "background": "https://img.faz-o-eli.online/globo.png",
-      "logo": "https://img.faz-o-eli.online/globo.png",
+      "name": "007 • Band Sports 4K",
+      "poster": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "background": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
       "genres": [
         "Meu Futebol",
+        "CLBTW",
         "Esportes"
       ]
     },
     {
-      "id": "meu_futebol_band_sports",
+      "id": "meu_futebol_clbtw_008",
       "type": "tv",
-      "name": "Band Sports",
-      "poster": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+      "name": "008 • Band Sports FHD",
+      "poster": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "background": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
       "genres": [
         "Meu Futebol",
+        "CLBTW",
         "Esportes"
       ]
     },
     {
-      "id": "meu_futebol_caze_tv",
+      "id": "meu_futebol_clbtw_009",
       "type": "tv",
-      "name": "CazéTV",
-      "poster": "http://32q0d.xyz/images/caze.png",
-      "background": "http://32q0d.xyz/images/caze.png",
-      "logo": "http://32q0d.xyz/images/caze.png",
+      "name": "009 • Band Sports FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "background": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
       "genres": [
         "Meu Futebol",
+        "CLBTW",
         "Esportes"
       ]
     },
     {
-      "id": "meu_futebol_canal_goat",
+      "id": "meu_futebol_clbtw_010",
       "type": "tv",
-      "name": "Canal GOAT",
-      "poster": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
-      "background": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
-      "logo": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
+      "name": "010 • Band Sports HD",
+      "poster": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "background": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
       "genres": [
         "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_011",
+      "type": "tv",
+      "name": "011 • Band Sports SD",
+      "poster": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "background": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_012",
+      "type": "tv",
+      "name": "012 • Barretos 2026 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_013",
+      "type": "tv",
+      "name": "013 • Barretos 2026 HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_014",
+      "type": "tv",
+      "name": "014 • Barretos 2026 SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_015",
+      "type": "tv",
+      "name": "015 • BJJ STARS FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_016",
+      "type": "tv",
+      "name": "016 • BJJ STARS HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_017",
+      "type": "tv",
+      "name": "017 • BJJ STARS SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_018",
+      "type": "tv",
+      "name": "018 • Canal Goat 2 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_019",
+      "type": "tv",
+      "name": "019 • Canal Goat 2 HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_020",
+      "type": "tv",
+      "name": "020 • Canal Goat 2 SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_021",
+      "type": "tv",
+      "name": "021 • Canal Goat FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_022",
+      "type": "tv",
+      "name": "022 • Canal Goat HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_023",
+      "type": "tv",
+      "name": "023 • Canal Goat SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_024",
+      "type": "tv",
+      "name": "024 • Caze TV 2 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_025",
+      "type": "tv",
+      "name": "025 • Caze TV FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_026",
+      "type": "tv",
+      "name": "026 • Combate 4K",
+      "poster": "http://clbtw.net/static/logos/canais/combate.png",
+      "background": "http://clbtw.net/static/logos/canais/combate.png",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_027",
+      "type": "tv",
+      "name": "027 • Combate FHD",
+      "poster": "http://clbtw.net/static/logos/canais/combate.png",
+      "background": "http://clbtw.net/static/logos/canais/combate.png",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_028",
+      "type": "tv",
+      "name": "028 • Combate FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/combate.png",
+      "background": "http://clbtw.net/static/logos/canais/combate.png",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_029",
+      "type": "tv",
+      "name": "029 • Combate HD",
+      "poster": "http://clbtw.net/static/logos/canais/combate.png",
+      "background": "http://clbtw.net/static/logos/canais/combate.png",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_030",
+      "type": "tv",
+      "name": "030 • Combate SD",
+      "poster": "http://clbtw.net/static/logos/canais/combate.png",
+      "background": "http://clbtw.net/static/logos/canais/combate.png",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_031",
+      "type": "tv",
+      "name": "031 • Copa do Brasil 1 FHD",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_032",
+      "type": "tv",
+      "name": "032 • Copa do Brasil 1 HD",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_033",
+      "type": "tv",
+      "name": "033 • Copa do Brasil 1 SD",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_034",
+      "type": "tv",
+      "name": "034 • Copa do Brasil 2 FHD",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_035",
+      "type": "tv",
+      "name": "035 • Copa do Brasil 2 HD",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_036",
+      "type": "tv",
+      "name": "036 • Copa do Brasil 2 SD",
+      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_037",
+      "type": "tv",
+      "name": "037 • Copa do Brasil 3 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_038",
+      "type": "tv",
+      "name": "038 • Copa do Brasil 3 HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_039",
+      "type": "tv",
+      "name": "039 • Copa do Brasil 3 SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_040",
+      "type": "tv",
+      "name": "040 • Copa do Brasil 4 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_041",
+      "type": "tv",
+      "name": "041 • Copa do Brasil 4 HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_042",
+      "type": "tv",
+      "name": "042 • Copa do Brasil 4 SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_043",
+      "type": "tv",
+      "name": "043 • DAZN 1 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/dazn.png",
+      "background": "http://clbtw.net/static/logos/canais/dazn.png",
+      "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_044",
+      "type": "tv",
+      "name": "044 • DAZN 1 HD",
+      "poster": "http://clbtw.net/static/logos/canais/dazn.png",
+      "background": "http://clbtw.net/static/logos/canais/dazn.png",
+      "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_045",
+      "type": "tv",
+      "name": "045 • DAZN 1 SD",
+      "poster": "http://clbtw.net/static/logos/canais/dazn.png",
+      "background": "http://clbtw.net/static/logos/canais/dazn.png",
+      "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_046",
+      "type": "tv",
+      "name": "046 • DAZN 2 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/dazn.png",
+      "background": "http://clbtw.net/static/logos/canais/dazn.png",
+      "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_047",
+      "type": "tv",
+      "name": "047 • DAZN 2 HD",
+      "poster": "http://clbtw.net/static/logos/canais/dazn.png",
+      "background": "http://clbtw.net/static/logos/canais/dazn.png",
+      "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_048",
+      "type": "tv",
+      "name": "048 • DAZN 2 SD",
+      "poster": "http://clbtw.net/static/logos/canais/dazn.png",
+      "background": "http://clbtw.net/static/logos/canais/dazn.png",
+      "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_049",
+      "type": "tv",
+      "name": "049 • Disney + 1 FHD",
+      "poster": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "background": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_050",
+      "type": "tv",
+      "name": "050 • Disney + 1 HD",
+      "poster": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "background": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_051",
+      "type": "tv",
+      "name": "051 • Disney + 1 SD",
+      "poster": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "background": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_052",
+      "type": "tv",
+      "name": "052 • Disney + 2 FHD",
+      "poster": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "background": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_053",
+      "type": "tv",
+      "name": "053 • Disney + 2 HD",
+      "poster": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "background": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_054",
+      "type": "tv",
+      "name": "054 • Disney + 2 SD",
+      "poster": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "background": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_055",
+      "type": "tv",
+      "name": "055 • Disney + 3 FHD",
+      "poster": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "background": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_056",
+      "type": "tv",
+      "name": "056 • Disney + 3 HD",
+      "poster": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "background": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_057",
+      "type": "tv",
+      "name": "057 • Disney + 3 SD",
+      "poster": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "background": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_058",
+      "type": "tv",
+      "name": "058 • Disney + 4 FHD",
+      "poster": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "background": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_059",
+      "type": "tv",
+      "name": "059 • Disney + 4 HD",
+      "poster": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "background": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_060",
+      "type": "tv",
+      "name": "060 • Disney + 4 SD",
+      "poster": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "background": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "logo": "http://gstaticontent.com/images/a295a62fc1c80d9e3eeb6e105a8348bb.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_061",
+      "type": "tv",
+      "name": "061 • ESPN 2 4K",
+      "poster": "http://clbtw.net/static/logos/canais/espn2.png",
+      "background": "http://clbtw.net/static/logos/canais/espn2.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_062",
+      "type": "tv",
+      "name": "062 • ESPN 2 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/espn2.png",
+      "background": "http://clbtw.net/static/logos/canais/espn2.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_063",
+      "type": "tv",
+      "name": "063 • ESPN 2 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/espn2.png",
+      "background": "http://clbtw.net/static/logos/canais/espn2.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_064",
+      "type": "tv",
+      "name": "064 • ESPN 2 HD",
+      "poster": "http://clbtw.net/static/logos/canais/espn2.png",
+      "background": "http://clbtw.net/static/logos/canais/espn2.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_065",
+      "type": "tv",
+      "name": "065 • ESPN 2 SD",
+      "poster": "http://clbtw.net/static/logos/canais/espn2.png",
+      "background": "http://clbtw.net/static/logos/canais/espn2.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_066",
+      "type": "tv",
+      "name": "066 • ESPN 3 4K",
+      "poster": "http://clbtw.net/static/logos/canais/espn.png",
+      "background": "http://clbtw.net/static/logos/canais/espn.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_067",
+      "type": "tv",
+      "name": "067 • ESPN 3 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/espn.png",
+      "background": "http://clbtw.net/static/logos/canais/espn.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_068",
+      "type": "tv",
+      "name": "068 • ESPN 3 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/espn.png",
+      "background": "http://clbtw.net/static/logos/canais/espn.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_069",
+      "type": "tv",
+      "name": "069 • ESPN 3 HD",
+      "poster": "http://clbtw.net/static/logos/canais/espn.png",
+      "background": "http://clbtw.net/static/logos/canais/espn.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_070",
+      "type": "tv",
+      "name": "070 • ESPN 3 SD",
+      "poster": "http://clbtw.net/static/logos/canais/espn.png",
+      "background": "http://clbtw.net/static/logos/canais/espn.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_071",
+      "type": "tv",
+      "name": "071 • ESPN 4 4K",
+      "poster": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "background": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_072",
+      "type": "tv",
+      "name": "072 • ESPN 4 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "background": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_073",
+      "type": "tv",
+      "name": "073 • ESPN 4 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "background": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_074",
+      "type": "tv",
+      "name": "074 • ESPN 4 HD",
+      "poster": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "background": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_075",
+      "type": "tv",
+      "name": "075 • ESPN 4 SD",
+      "poster": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "background": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_076",
+      "type": "tv",
+      "name": "076 • ESPN 4K",
+      "poster": "http://clbtw.net/static/logos/canais/espnbrasil.png",
+      "background": "http://clbtw.net/static/logos/canais/espnbrasil.png",
+      "logo": "http://clbtw.net/static/logos/canais/espnbrasil.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_077",
+      "type": "tv",
+      "name": "077 • ESPN 5 [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "background": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_078",
+      "type": "tv",
+      "name": "078 • ESPN 5 4K",
+      "poster": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "background": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_079",
+      "type": "tv",
+      "name": "079 • ESPN 5 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "background": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_080",
+      "type": "tv",
+      "name": "080 • ESPN 5 HD",
+      "poster": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "background": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_081",
+      "type": "tv",
+      "name": "081 • ESPN 5 SD",
+      "poster": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "background": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_082",
+      "type": "tv",
+      "name": "082 • ESPN 6 4K",
+      "poster": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "background": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_083",
+      "type": "tv",
+      "name": "083 • ESPN 6 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "background": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_084",
+      "type": "tv",
+      "name": "084 • ESPN 6 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "background": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_085",
+      "type": "tv",
+      "name": "085 • ESPN 6 HD",
+      "poster": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "background": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_086",
+      "type": "tv",
+      "name": "086 • ESPN 6 SD",
+      "poster": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "background": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_087",
+      "type": "tv",
+      "name": "087 • ESPN FHD",
+      "poster": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+      "background": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+      "logo": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_088",
+      "type": "tv",
+      "name": "088 • ESPN FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/espn.png",
+      "background": "http://clbtw.net/static/logos/canais/espn.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_089",
+      "type": "tv",
+      "name": "089 • ESPN HD",
+      "poster": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+      "background": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+      "logo": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_090",
+      "type": "tv",
+      "name": "090 • ESPN SD",
+      "poster": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+      "background": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+      "logo": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_091",
+      "type": "tv",
+      "name": "091 • FCF TV 1 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_092",
+      "type": "tv",
+      "name": "092 • FCF TV 1 HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_093",
+      "type": "tv",
+      "name": "093 • FCF TV 1 SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_094",
+      "type": "tv",
+      "name": "094 • FCF TV 2 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_095",
+      "type": "tv",
+      "name": "095 • FCF TV 2 HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_096",
+      "type": "tv",
+      "name": "096 • FCF TV 2 SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_097",
+      "type": "tv",
+      "name": "097 • Formula 1 TV FHD",
+      "poster": "https://imgur.com/a/jyyyawL",
+      "background": "https://imgur.com/a/jyyyawL",
+      "logo": "https://imgur.com/a/jyyyawL",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_098",
+      "type": "tv",
+      "name": "098 • Formula 1 TV HD",
+      "poster": "https://imgur.com/a/jyyyawL",
+      "background": "https://imgur.com/a/jyyyawL",
+      "logo": "https://imgur.com/a/jyyyawL",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_099",
+      "type": "tv",
+      "name": "099 • Formula 1 TV SD",
+      "poster": "https://imgur.com/a/jyyyawL",
+      "background": "https://imgur.com/a/jyyyawL",
+      "logo": "https://imgur.com/a/jyyyawL",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_100",
+      "type": "tv",
+      "name": "100 • Furacao Live FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_101",
+      "type": "tv",
+      "name": "101 • Furacao Live HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_102",
+      "type": "tv",
+      "name": "102 • Furacao Live SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_103",
+      "type": "tv",
+      "name": "103 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_104",
+      "type": "tv",
+      "name": "104 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_105",
+      "type": "tv",
+      "name": "105 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_106",
+      "type": "tv",
+      "name": "106 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_107",
+      "type": "tv",
+      "name": "107 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_108",
+      "type": "tv",
+      "name": "108 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_109",
+      "type": "tv",
+      "name": "109 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_110",
+      "type": "tv",
+      "name": "110 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_111",
+      "type": "tv",
+      "name": "111 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_112",
+      "type": "tv",
+      "name": "112 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_113",
+      "type": "tv",
+      "name": "113 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_114",
+      "type": "tv",
+      "name": "114 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_115",
+      "type": "tv",
+      "name": "115 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_116",
+      "type": "tv",
+      "name": "116 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_117",
+      "type": "tv",
+      "name": "117 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_118",
+      "type": "tv",
+      "name": "118 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_119",
+      "type": "tv",
+      "name": "119 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_120",
+      "type": "tv",
+      "name": "120 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_121",
+      "type": "tv",
+      "name": "121 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_122",
+      "type": "tv",
+      "name": "122 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_123",
+      "type": "tv",
+      "name": "123 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_124",
+      "type": "tv",
+      "name": "124 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_125",
+      "type": "tv",
+      "name": "125 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_126",
+      "type": "tv",
+      "name": "126 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_127",
+      "type": "tv",
+      "name": "127 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_128",
+      "type": "tv",
+      "name": "128 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_129",
+      "type": "tv",
+      "name": "129 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_130",
+      "type": "tv",
+      "name": "130 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_131",
+      "type": "tv",
+      "name": "131 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_132",
+      "type": "tv",
+      "name": "132 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_133",
+      "type": "tv",
+      "name": "133 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_134",
+      "type": "tv",
+      "name": "134 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_135",
+      "type": "tv",
+      "name": "135 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_136",
+      "type": "tv",
+      "name": "136 • Informações em Breve",
+      "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+      "background": "http://clbtw.net/static/logos/canais/jogos.png",
+      "logo": "http://clbtw.net/static/logos/canais/jogos.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_137",
+      "type": "tv",
+      "name": "137 • League Cup FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_138",
+      "type": "tv",
+      "name": "138 • League Cup HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_139",
+      "type": "tv",
+      "name": "139 • League Cup SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_140",
+      "type": "tv",
+      "name": "140 • Liga Futsal 1 FHD",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_141",
+      "type": "tv",
+      "name": "141 • Liga Futsal 1 HD",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_142",
+      "type": "tv",
+      "name": "142 • Liga Futsal 1 SD",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_143",
+      "type": "tv",
+      "name": "143 • Liga Futsal 2 FHD",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_144",
+      "type": "tv",
+      "name": "144 • Liga Futsal 2 HD",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_145",
+      "type": "tv",
+      "name": "145 • Liga Futsal 2 SD",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_146",
+      "type": "tv",
+      "name": "146 • Liga Futsal 3 FHD",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_147",
+      "type": "tv",
+      "name": "147 • Liga Futsal 3 HD",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_148",
+      "type": "tv",
+      "name": "148 • Liga Futsal 3 SD",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_149",
+      "type": "tv",
+      "name": "149 • Liga Futsal 4 FHD",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_150",
+      "type": "tv",
+      "name": "150 • Liga Futsal 4 HD",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_151",
+      "type": "tv",
+      "name": "151 • Liga Futsal 4 SD",
+      "poster": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "background": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "logo": "http://gstaticontent.com/images/96c7b35001b7a7a692e26d0331429b2b.jpg",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_152",
+      "type": "tv",
+      "name": "152 • Mr. Olympia TV FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_153",
+      "type": "tv",
+      "name": "153 • Mr. Olympia TV HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_154",
+      "type": "tv",
+      "name": "154 • Mr. Olympia TV SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_155",
+      "type": "tv",
+      "name": "155 • NBA League Pass 1 FHD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_156",
+      "type": "tv",
+      "name": "156 • NBA League Pass 1 HD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_157",
+      "type": "tv",
+      "name": "157 • NBA League Pass 1 SD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_158",
+      "type": "tv",
+      "name": "158 • NBA League Pass 2 FHD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_159",
+      "type": "tv",
+      "name": "159 • NBA League Pass 2 HD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_160",
+      "type": "tv",
+      "name": "160 • NBA League Pass 2 SD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_161",
+      "type": "tv",
+      "name": "161 • NBA League Pass 3 FHD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_162",
+      "type": "tv",
+      "name": "162 • NBA League Pass 3 HD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_163",
+      "type": "tv",
+      "name": "163 • NBA League Pass 3 SD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_164",
+      "type": "tv",
+      "name": "164 • NBA League Pass 4 FHD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_165",
+      "type": "tv",
+      "name": "165 • NBA League Pass 4 HD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_166",
+      "type": "tv",
+      "name": "166 • NBA League Pass 4 SD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_167",
+      "type": "tv",
+      "name": "167 • NBA League Pass 5 FHD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_168",
+      "type": "tv",
+      "name": "168 • NBA League Pass 5 HD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_169",
+      "type": "tv",
+      "name": "169 • NBA League Pass 5 SD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_170",
+      "type": "tv",
+      "name": "170 • NBA League Pass 6 FHD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_171",
+      "type": "tv",
+      "name": "171 • NBA League Pass 6 HD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_172",
+      "type": "tv",
+      "name": "172 • NBA League Pass 6 SD",
+      "poster": "https://i.imgur.com/ynW8fZF.png",
+      "background": "https://i.imgur.com/ynW8fZF.png",
+      "logo": "https://i.imgur.com/ynW8fZF.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_173",
+      "type": "tv",
+      "name": "173 • OneFootball 1 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_174",
+      "type": "tv",
+      "name": "174 • OneFootball 1 HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_175",
+      "type": "tv",
+      "name": "175 • OneFootball 1 SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_176",
+      "type": "tv",
+      "name": "176 • Paramount + 1 4K",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_177",
+      "type": "tv",
+      "name": "177 • Paramount + 1 FHD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_178",
+      "type": "tv",
+      "name": "178 • Paramount + 1 FHD [H265]",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_179",
+      "type": "tv",
+      "name": "179 • Paramount + 1 HD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_180",
+      "type": "tv",
+      "name": "180 • Paramount + 1 SD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_181",
+      "type": "tv",
+      "name": "181 • Paramount + 2 4K",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_182",
+      "type": "tv",
+      "name": "182 • Paramount + 2 FHD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_183",
+      "type": "tv",
+      "name": "183 • Paramount + 2 FHD [H265]",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_184",
+      "type": "tv",
+      "name": "184 • Paramount + 2 HD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_185",
+      "type": "tv",
+      "name": "185 • Paramount + 2 SD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_186",
+      "type": "tv",
+      "name": "186 • Paramount + 3 4K",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_187",
+      "type": "tv",
+      "name": "187 • Paramount + 3 FHD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_188",
+      "type": "tv",
+      "name": "188 • Paramount + 3 FHD [H265]",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_189",
+      "type": "tv",
+      "name": "189 • Paramount + 3 HD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_190",
+      "type": "tv",
+      "name": "190 • Paramount + 3 SD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_191",
+      "type": "tv",
+      "name": "191 • Paramount + 4 4K",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_192",
+      "type": "tv",
+      "name": "192 • Paramount + 4 FHD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_193",
+      "type": "tv",
+      "name": "193 • Paramount + 4 FHD [H265]",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_194",
+      "type": "tv",
+      "name": "194 • Paramount + 4 HD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_195",
+      "type": "tv",
+      "name": "195 • Paramount + 4 SD",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_196",
+      "type": "tv",
+      "name": "196 • Paramount Channel 4K",
+      "poster": "http://clbtw.net/static/logos/canais/paramount.png",
+      "background": "http://clbtw.net/static/logos/canais/paramount.png",
+      "logo": "http://clbtw.net/static/logos/canais/paramount.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_197",
+      "type": "tv",
+      "name": "197 • Paramount Channel FHD",
+      "poster": "http://clbtw.net/static/logos/canais/paramount.png",
+      "background": "http://clbtw.net/static/logos/canais/paramount.png",
+      "logo": "http://clbtw.net/static/logos/canais/paramount.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_198",
+      "type": "tv",
+      "name": "198 • Paramount Channel FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/paramount.png",
+      "background": "http://clbtw.net/static/logos/canais/paramount.png",
+      "logo": "http://clbtw.net/static/logos/canais/paramount.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_199",
+      "type": "tv",
+      "name": "199 • Paramount Channel HD",
+      "poster": "http://clbtw.net/static/logos/canais/paramount.png",
+      "background": "http://clbtw.net/static/logos/canais/paramount.png",
+      "logo": "http://clbtw.net/static/logos/canais/paramount.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_200",
+      "type": "tv",
+      "name": "200 • Paramount Channel SD",
+      "poster": "http://clbtw.net/static/logos/canais/paramount.png",
+      "background": "http://clbtw.net/static/logos/canais/paramount.png",
+      "logo": "http://clbtw.net/static/logos/canais/paramount.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_201",
+      "type": "tv",
+      "name": "201 • Premiere 2 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_202",
+      "type": "tv",
+      "name": "202 • Premiere 2 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_203",
+      "type": "tv",
+      "name": "203 • Premiere 2 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_204",
+      "type": "tv",
+      "name": "204 • Premiere 2 HD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_205",
+      "type": "tv",
+      "name": "205 • Premiere 2 SD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_206",
+      "type": "tv",
+      "name": "206 • Premiere 3 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_207",
+      "type": "tv",
+      "name": "207 • Premiere 3 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_208",
+      "type": "tv",
+      "name": "208 • Premiere 3 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_209",
+      "type": "tv",
+      "name": "209 • Premiere 3 HD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_210",
+      "type": "tv",
+      "name": "210 • Premiere 3 SD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_211",
+      "type": "tv",
+      "name": "211 • Premiere 4 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_212",
+      "type": "tv",
+      "name": "212 • Premiere 4 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_213",
+      "type": "tv",
+      "name": "213 • Premiere 4 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_214",
+      "type": "tv",
+      "name": "214 • Premiere 4 HD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_215",
+      "type": "tv",
+      "name": "215 • Premiere 4 SD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_216",
+      "type": "tv",
+      "name": "216 • Premiere 5 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_217",
+      "type": "tv",
+      "name": "217 • Premiere 5 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_218",
+      "type": "tv",
+      "name": "218 • Premiere 5 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_219",
+      "type": "tv",
+      "name": "219 • Premiere 5 HD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_220",
+      "type": "tv",
+      "name": "220 • Premiere 5 SD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_221",
+      "type": "tv",
+      "name": "221 • Premiere 6 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_222",
+      "type": "tv",
+      "name": "222 • Premiere 6 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_223",
+      "type": "tv",
+      "name": "223 • Premiere 6 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_224",
+      "type": "tv",
+      "name": "224 • Premiere 6 HD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_225",
+      "type": "tv",
+      "name": "225 • Premiere 6 SD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_226",
+      "type": "tv",
+      "name": "226 • Premiere 7 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_227",
+      "type": "tv",
+      "name": "227 • Premiere 7 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_228",
+      "type": "tv",
+      "name": "228 • Premiere 7 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_229",
+      "type": "tv",
+      "name": "229 • Premiere 7 HD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_230",
+      "type": "tv",
+      "name": "230 • Premiere 7 SD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_231",
+      "type": "tv",
+      "name": "231 • Premiere 8 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_232",
+      "type": "tv",
+      "name": "232 • Premiere 8 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_233",
+      "type": "tv",
+      "name": "233 • Premiere 8 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_234",
+      "type": "tv",
+      "name": "234 • Premiere 8 HD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_235",
+      "type": "tv",
+      "name": "235 • Premiere 8 SD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_236",
+      "type": "tv",
+      "name": "236 • Premiere Clubes 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_237",
+      "type": "tv",
+      "name": "237 • Premiere Clubes FHD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_238",
+      "type": "tv",
+      "name": "238 • Premiere Clubes FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_239",
+      "type": "tv",
+      "name": "239 • Premiere Clubes HD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_240",
+      "type": "tv",
+      "name": "240 • Premiere Clubes SD",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_241",
+      "type": "tv",
+      "name": "241 • SporTV 2 4K",
+      "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_242",
+      "type": "tv",
+      "name": "242 • SporTV 2 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_243",
+      "type": "tv",
+      "name": "243 • SporTV 2 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_244",
+      "type": "tv",
+      "name": "244 • SporTV 2 HD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_245",
+      "type": "tv",
+      "name": "245 • SporTV 2 SD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_246",
+      "type": "tv",
+      "name": "246 • SporTV 3 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_247",
+      "type": "tv",
+      "name": "247 • SporTV 3 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_248",
+      "type": "tv",
+      "name": "248 • SporTV 3 HD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_249",
+      "type": "tv",
+      "name": "249 • SporTV 3 SD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_250",
+      "type": "tv",
+      "name": "250 • SporTV 4 4K",
+      "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_251",
+      "type": "tv",
+      "name": "251 • SporTV 4 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_252",
+      "type": "tv",
+      "name": "252 • SporTV 4 FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_253",
+      "type": "tv",
+      "name": "253 • SporTV 4 HD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_254",
+      "type": "tv",
+      "name": "254 • SporTV 4 SD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_255",
+      "type": "tv",
+      "name": "255 • SporTV 4K",
+      "poster": "http://clbtw.net/static/logos/canais/sportv.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_256",
+      "type": "tv",
+      "name": "256 • SporTV FHD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_257",
+      "type": "tv",
+      "name": "257 • SporTV FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/sportv.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_258",
+      "type": "tv",
+      "name": "258 • SporTV HD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_259",
+      "type": "tv",
+      "name": "259 • SporTV SD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_260",
+      "type": "tv",
+      "name": "260 • SporTV3 4K",
+      "poster": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_261",
+      "type": "tv",
+      "name": "261 • SportyNet 1 4K",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_262",
+      "type": "tv",
+      "name": "262 • SportyNet 1 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_263",
+      "type": "tv",
+      "name": "263 • SportyNet 1 FHD [H265]",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_264",
+      "type": "tv",
+      "name": "264 • SportyNet 1 HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_265",
+      "type": "tv",
+      "name": "265 • SportyNet 1 SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_266",
+      "type": "tv",
+      "name": "266 • SportyNet 2 4K",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_267",
+      "type": "tv",
+      "name": "267 • SportyNet 2 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_268",
+      "type": "tv",
+      "name": "268 • SportyNet 2 FHD [H265]",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_269",
+      "type": "tv",
+      "name": "269 • SportyNet 2 HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_270",
+      "type": "tv",
+      "name": "270 • SportyNet 2 SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_271",
+      "type": "tv",
+      "name": "271 • SportyNet 3 4K",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_272",
+      "type": "tv",
+      "name": "272 • SportyNet 3 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_273",
+      "type": "tv",
+      "name": "273 • SportyNet 3 FHD [H265]",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_274",
+      "type": "tv",
+      "name": "274 • SportyNet 3 HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_275",
+      "type": "tv",
+      "name": "275 • SportyNet 3 SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_276",
+      "type": "tv",
+      "name": "276 • SportyNet 4 FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_277",
+      "type": "tv",
+      "name": "277 • SportyNet 4 HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_278",
+      "type": "tv",
+      "name": "278 • SportyNet 4 SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_279",
+      "type": "tv",
+      "name": "279 • SportyNet FHD [H265]",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_280",
+      "type": "tv",
+      "name": "280 • TVE Bahia FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_281",
+      "type": "tv",
+      "name": "281 • TVE Bahia HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_282",
+      "type": "tv",
+      "name": "282 • TVE Bahia SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_283",
+      "type": "tv",
+      "name": "283 • UFC Fight Pass FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_284",
+      "type": "tv",
+      "name": "284 • UFC Fight Pass HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_285",
+      "type": "tv",
+      "name": "285 • UFC Fight Pass SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_286",
+      "type": "tv",
+      "name": "286 • X Sports FHD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_287",
+      "type": "tv",
+      "name": "287 • X Sports HD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
+        "Esportes"
+      ]
+    },
+    {
+      "id": "meu_futebol_clbtw_288",
+      "type": "tv",
+      "name": "288 • X Sports SD",
+      "poster": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "background": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "logo": "https://img.onetv.plus/icones_channels/Amazon_Prime_Video.png",
+      "genres": [
+        "Meu Futebol",
+        "CLBTW",
         "Esportes"
       ]
     }
