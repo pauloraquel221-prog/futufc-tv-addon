@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] Marquee Sports Plus HD",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431537.m3u8",
+      "title": "[USA] FOX SPORTS SOUTH",
+      "url": "http://178.134.1.158:8081/eurosport/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

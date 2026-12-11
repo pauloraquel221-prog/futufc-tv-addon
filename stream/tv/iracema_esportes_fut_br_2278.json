@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[TR] beINSPORTS MAX 1",
-      "url": "http://187.245.231.226:8000/play/a0us/index.m3u8",
+      "title": "[TR] beIN Sports 2",
+      "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/56340779a738201b4ccfeac9/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=56340779a738201b4ccfeac9&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=725&terminate=false&userId=",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

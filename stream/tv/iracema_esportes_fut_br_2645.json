@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Setanta Sports (HLS)",
-      "url": "http://85.117.61.84/setanta3/index.m3u8",
+      "title": "Arena Sport 1 (M3U8)",
+      "url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

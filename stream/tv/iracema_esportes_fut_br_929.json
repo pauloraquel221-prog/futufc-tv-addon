@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "DAZN 8",
-      "url": "http://191.97.49.82:8001/play/a00m/index.m3u8",
+      "title": "DAZN 9",
+      "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

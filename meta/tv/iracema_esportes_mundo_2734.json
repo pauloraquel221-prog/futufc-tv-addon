@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2734",
     "type": "tv",
-    "name": "[USA] PPV 04",
-    "poster": "http://lgfp.one/WGZ7",
-    "background": "http://lgfp.one/WGZ7",
-    "logo": "http://lgfp.one/WGZ7",
+    "name": "Sbt TV Serra Dourada",
+    "poster": "https://img.faz-o-eli.online/sbt.png",
+    "background": "https://img.faz-o-eli.online/sbt.png",
+    "logo": "https://img.faz-o-eli.online/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] PPV 04 — meu_futebol.json",
-    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+    "description": "Sbt TV Serra Dourada — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434287.m3u8"
   }
 }

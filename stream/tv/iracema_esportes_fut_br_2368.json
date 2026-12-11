@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] BALLY SPORTS NORTH",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435718.m3u8",
+      "title": "[UK] Sky Sports NFL",
+      "url": "http://88.212.7.14/live/esp2_hun/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

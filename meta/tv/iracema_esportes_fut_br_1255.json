@@ -2,7 +2,7 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1255",
     "type": "tv",
-    "name": "[CA] SportsNet World",
+    "name": "[CA] TSN 1",
     "poster": "https://img.faz-o-eli.online/combate.png",
     "background": "https://img.faz-o-eli.online/combate.png",
     "logo": "https://img.faz-o-eli.online/combate.png",
@@ -11,7 +11,7 @@
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[CA] SportsNet World — meu_futebol.json",
-    "url": "https://tvpi.travny.workers.dev/tvphistoria.m3u"
+    "description": "[CA] TSN 1 — meu_futebol.json",
+    "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
   }
 }

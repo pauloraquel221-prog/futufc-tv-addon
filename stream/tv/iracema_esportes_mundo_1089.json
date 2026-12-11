@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[24H] UFC 24H",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435725.m3u8",
+      "title": "TNT Sports UK (M3U)",
+      "url": "https://dearbulut.github.io/iptv/playlists/category/sports.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

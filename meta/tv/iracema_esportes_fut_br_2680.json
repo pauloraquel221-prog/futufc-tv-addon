@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2680",
     "type": "tv",
-    "name": "[ES] LaLiga TV Hypermotion",
-    "poster": "http://lgfp.one/WSF9",
-    "background": "http://lgfp.one/WSF9",
-    "logo": "http://lgfp.one/WSF9",
+    "name": "Eurosport (M3U)",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ES] LaLiga TV Hypermotion — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434509.m3u8"
+    "description": "Eurosport (M3U) — iracema_esportes_tv.json",
+    "url": "https://linear-80.frequency.stream/dist/localnow/80/hls/master/playlist.m3u8"
   }
 }

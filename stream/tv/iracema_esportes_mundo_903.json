@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] FOX Sport 2",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431001.m3u8",
+      "title": "[USA] CBS SPORTS NETWORK VIP",
+      "url": "http://190.108.91.206:9050/play/a0bb/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

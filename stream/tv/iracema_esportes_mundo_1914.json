@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Setanta Sports Ukraine (M3U)",
-      "url": "http://217.174.225.146/hls/ch004_720/index.m3u8?checkedby:iptvcat.com",
+      "title": "RMC Sport 1 (RTMP)",
+      "url": "http://37.27.111.214:8080/live/7/hls.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

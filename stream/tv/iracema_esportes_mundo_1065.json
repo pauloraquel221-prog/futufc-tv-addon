@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Eurosport 2 Hungary",
-      "url": "http://88.212.7.14/live/esp2_hun/index.m3u8",
+      "title": "Eurosport 1 (M3U8)",
+      "url": "http://178.134.1.158:8081/eurosport/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

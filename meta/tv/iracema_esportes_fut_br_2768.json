@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2768",
     "type": "tv",
-    "name": "[ES] Movistar Liga De Campeones 7",
-    "poster": "http://lgfp.one/WSI1",
-    "background": "http://lgfp.one/WSI1",
-    "logo": "http://lgfp.one/WSI1",
+    "name": "Unique Sports",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar Liga De Campeones 7 — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434250.m3u8"
+    "description": "Unique Sports — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/381.m3u8"
   }
 }

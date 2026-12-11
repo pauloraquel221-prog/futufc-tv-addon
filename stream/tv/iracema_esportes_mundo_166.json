@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DAZN EVENT 16",
-      "url": "http://191.97.49.82:8001/play/a00m/index.m3u8",
+      "title": "[DE] DAZN EVENT 18",
+      "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[FR] RMC Sport 7",
-      "url": "http://45.170.130.224:8000/play/a020/index.m3u8",
+      "title": "[FR] RMC Sport 5",
+      "url": "http://45.225.95.154:8081/mcg/chileinforma/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

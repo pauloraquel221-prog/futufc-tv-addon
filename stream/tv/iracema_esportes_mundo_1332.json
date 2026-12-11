@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Auto Motor Sport",
-      "url": "http://181.118.156.46:8000/play/a04g/index.m3u8",
+      "title": "[DE] Amazon Prime Sport",
+      "url": "http://181.78.49.113:9999/play/a01i/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

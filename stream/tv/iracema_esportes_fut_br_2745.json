@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[ZA] SuperSport Maximo 2",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/433436.m3u8",
+      "title": "RMC Sport 1 (RTMP)",
+      "url": "http://37.27.111.214:8080/live/7/hls.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

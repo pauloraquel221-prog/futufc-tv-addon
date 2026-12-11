@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "RMC Sport 1 (RTMP)",
-      "url": "http://37.27.111.214:8080/live/7/hls.m3u8",
+      "title": "Polsat Sport 1 (M3U)",
+      "url": "https://tvpi.travny.workers.dev/tvphistoria.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

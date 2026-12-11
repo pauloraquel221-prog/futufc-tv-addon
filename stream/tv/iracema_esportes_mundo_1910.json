@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Setanta Sports (HLS)",
-      "url": "http://85.117.61.84/setanta3/index.m3u8",
+      "title": "Polsat Sport Premium 1 (M3U)",
+      "url": "https://tvpi.travny.workers.dev/tvp2.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

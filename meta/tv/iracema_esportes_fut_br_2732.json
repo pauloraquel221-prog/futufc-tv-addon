@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2732",
     "type": "tv",
-    "name": "[ES] Movistar LaLiga 2",
-    "poster": "http://lgfp.one/WSH3",
-    "background": "http://lgfp.one/WSH3",
-    "logo": "http://lgfp.one/WSH3",
+    "name": "MLS",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar LaLiga 2 — futufc_all.json",
-    "url": ""
+    "description": "MLS — iracema_esportes_tv_td.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/289592.m3u8"
   }
 }

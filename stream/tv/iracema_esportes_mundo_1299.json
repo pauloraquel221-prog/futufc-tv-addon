@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Universal Premiere",
-      "url": "http://88.212.7.14/live/fishing_hun/index.m3u8",
+      "title": "UFC Fight Pass FHD",
+      "url": "http://217.174.225.146/legacyhls/ch004_720/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "ESPN 6 (M3U)",
-      "url": "https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8",
+      "title": "ESPN 5 4K",
+      "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

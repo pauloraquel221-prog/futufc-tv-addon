@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[CA] Fight Network",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433077.m3u8",
+      "title": "Win sports",
+      "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

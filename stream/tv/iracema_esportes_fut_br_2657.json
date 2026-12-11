@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Sportsnet (M3U)",
-      "url": "http://45.225.95.154:8081/mcg/chileinforma/playlist.m3u8",
+      "title": "BR: Grande Premio F1 TV",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/326751.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2702",
     "type": "tv",
-    "name": "[USA] F1",
-    "poster": "http://lgfp.one/WLE1",
-    "background": "http://lgfp.one/WLE1",
-    "logo": "http://lgfp.one/WLE1",
+    "name": "SBT SP",
+    "poster": "https://img.faz-o-eli.online/sbt.png",
+    "background": "https://img.faz-o-eli.online/sbt.png",
+    "logo": "https://img.faz-o-eli.online/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] F1 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331653.m3u8"
+    "description": "SBT SP — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/46.m3u8"
   }
 }

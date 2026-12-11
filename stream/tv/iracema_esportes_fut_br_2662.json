@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Tigo Sports (RTMP)",
-      "url": "https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8",
+      "title": "Claro Sports 1 (HLS)",
+      "url": "http://181.119.215.61:8000/play/a07o/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

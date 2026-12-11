@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "UFC FIGHT PASS 1",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430923.m3u8",
+      "title": "UFC Fight Pass (RTMP)",
+      "url": "http://61.221.215.25:8800/hls/9/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

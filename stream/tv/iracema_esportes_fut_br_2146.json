@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[FR] TRACE Sport Stars",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430920.m3u8",
+      "title": "[FR] RMC Sport News",
+      "url": "http://176.122.99.7:7000/ch118/video.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

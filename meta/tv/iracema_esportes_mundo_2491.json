@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2491",
     "type": "tv",
-    "name": "SBT Capixaba",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "NBA TV",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SBT Capixaba — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433231.m3u8"
+    "description": "NBA TV — iracema_esportes_tv_td.json",
+    "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8"
   }
 }

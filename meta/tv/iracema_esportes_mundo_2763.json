@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2763",
     "type": "tv",
-    "name": "[USA] PPV 16",
-    "poster": "http://lgfp.one/WHA8",
-    "background": "http://lgfp.one/WHA8",
-    "logo": "http://lgfp.one/WHA8",
+    "name": "SPORTYNET 6",
+    "poster": "https://img.faz-o-eli.online/sportynet.png",
+    "background": "https://img.faz-o-eli.online/sportynet.png",
+    "logo": "https://img.faz-o-eli.online/sportynet.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] PPV 16 — meu_futebol.json",
-    "url": "http://190.108.93.180:8000/play/a032/index.m3u8"
+    "description": "SPORTYNET 6 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/375049.m3u8"
   }
 }

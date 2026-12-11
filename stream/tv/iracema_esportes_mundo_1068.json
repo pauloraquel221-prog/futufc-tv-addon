@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Fox Sports (RTMP)",
-      "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
+      "title": "Eurosport 2 (M3U8)",
+      "url": "https://linear-253.frequency.stream/dist/xumo/253/hls/master/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

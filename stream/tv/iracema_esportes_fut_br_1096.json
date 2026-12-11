@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Combate 4K",
-      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
+      "title": "Combate FHD [H265]",
+      "url": "http://181.78.49.113:9999/play/a01i/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

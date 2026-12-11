@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Eleven Sports (HLS)",
-      "url": "http://92.114.85.87:8016/play/a005/index.m3u8",
+      "title": "Claro Sports 2 (M3U8)",
+      "url": "http://181.78.49.113:9999/play/a06h/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

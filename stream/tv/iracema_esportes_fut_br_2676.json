@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[ES] FOX SPORTS 3",
-      "url": "http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8",
+      "title": "Eleven Sports 2 (M3U)",
+      "url": "http://92.114.85.87:8014/play/a004/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

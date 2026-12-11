@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "DAZN 01",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435329.m3u8",
+      "title": "DAZN (HLS)",
+      "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

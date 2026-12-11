@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Claro Sports 1 (M3U8)",
-      "url": "http://181.78.49.113:9999/play/a01i/index.m3u8",
+      "title": "Claro Sports (1080p)",
+      "url": "http://45.171.64.30:6060/play/a00w/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

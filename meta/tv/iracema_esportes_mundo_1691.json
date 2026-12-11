@@ -2,7 +2,7 @@
   "meta": {
     "id": "iracema_esportes_mundo_1691",
     "type": "tv",
-    "name": "[FR] TRACE Sport Stars",
+    "name": "[FR] RMC Sport News",
     "poster": "https://img.faz-o-eli.online/combate.png",
     "background": "https://img.faz-o-eli.online/combate.png",
     "logo": "https://img.faz-o-eli.online/combate.png",
@@ -11,7 +11,7 @@
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] TRACE Sport Stars — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/364546.m3u8"
+    "description": "[FR] RMC Sport News — meu_futebol.json",
+    "url": "http://176.122.99.7:7000/ch118/video.m3u8"
   }
 }

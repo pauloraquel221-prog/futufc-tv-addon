@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[PT] SPORT TV 2 FHD",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433419.m3u8",
+      "title": "[PT] Record TV",
+      "url": "http://181.78.49.113:9999/play/a01i/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

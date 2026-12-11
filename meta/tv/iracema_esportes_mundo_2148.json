@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2148",
     "type": "tv",
-    "name": "BAND [FHD]",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "name": "[USA] NFL Dallas Cowboys",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "BAND [FHD] — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/113588.m3u8"
+    "description": "[USA] NFL Dallas Cowboys — iracema_esportes_tv_td.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431081.m3u8"
   }
 }

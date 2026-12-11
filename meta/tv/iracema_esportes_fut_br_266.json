@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_266",
     "type": "tv",
-    "name": "BAND BARRIGA VERDE SC FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "name": "[USA] Off the Record",
+    "poster": "https://img.faz-o-eli.online/record.png",
+    "background": "https://img.faz-o-eli.online/record.png",
+    "logo": "https://img.faz-o-eli.online/record.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "BAND BARRIGA VERDE SC FHD — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357891.m3u8"
+    "description": "[USA] Off the Record — iracema_esportes_tv.json",
+    "url": "https://tvpi.travny.workers.dev/tvpdokument.m3u"
   }
 }

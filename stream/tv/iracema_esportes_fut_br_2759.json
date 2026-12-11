@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[ES] Movistar Liga De Campeones 6",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/435707.m3u8",
+      "title": "Sportsnet (M3U)",
+      "url": "http://45.225.95.154:8081/mcg/chileinforma/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

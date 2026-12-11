@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Amazon Prime Sport",
-      "url": "http://181.78.49.113:9999/play/a01i/index.m3u8",
+      "title": "[CA] TVA Sports 2",
+      "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

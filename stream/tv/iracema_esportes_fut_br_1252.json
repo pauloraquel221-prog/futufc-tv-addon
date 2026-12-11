@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[CA] TSN 1",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433193.m3u8",
+      "title": "[CA] SportsNet World",
+      "url": "https://tvpi.travny.workers.dev/tvphistoria.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Combate 4K",
-      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
+      "title": "[USA] UFC",
+      "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

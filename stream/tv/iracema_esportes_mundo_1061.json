@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Eurosport 1 (M3U8)",
-      "url": "http://178.134.1.158:8081/eurosport/index.m3u8",
+      "title": "Eurosport (M3U)",
+      "url": "https://linear-80.frequency.stream/dist/localnow/80/hls/master/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] UFC",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431162.m3u8",
+      "title": "[USA] PPV UFC FIGHT PASS",
+      "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

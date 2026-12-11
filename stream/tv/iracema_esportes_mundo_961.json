@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] FOX SPORTS WEST",
-      "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108829",
+      "title": "[USA] FOX SPORTS SPORTSTIME OHIO",
+      "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

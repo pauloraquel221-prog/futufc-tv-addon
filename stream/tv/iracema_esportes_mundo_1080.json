@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Sport TV 1 (HLS)",
-      "url": "https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8?checkedby:iptvcat.com",
+      "title": "Fox Sports 3 HD ARG",
+      "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108829",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

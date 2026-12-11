@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] More Than Sports TV",
-      "url": "http://190.61.101.11:7050/play/a0a9/index.m3u8?hls",
+      "title": "[DE] Magenta Sport 9",
+      "url": "http://187.245.231.226:8000/play/a0us/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

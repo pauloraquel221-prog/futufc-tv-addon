@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Magenta Sport 6",
-      "url": "http://187.245.231.226:8000/play/a0us/index.m3u8",
+      "title": "[DE] Magenta Sport 7",
+      "url": "http://176.122.99.7:7000/ch118/video.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

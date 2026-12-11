@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Eleven Sports (M3U8)",
-      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
+      "title": "Claro Sports 2 (RTMP)",
+      "url": "http://38.224.22.255:8000/play/a05d/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

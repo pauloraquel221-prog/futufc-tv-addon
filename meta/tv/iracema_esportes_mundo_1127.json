@@ -2,7 +2,7 @@
   "meta": {
     "id": "iracema_esportes_mundo_1127",
     "type": "tv",
-    "name": "[USA] ESPN U",
+    "name": "[USA] ESPN News",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
@@ -11,7 +11,7 @@
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] ESPN U — meu_futebol.json",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/430620.m3u8"
+    "description": "[USA] ESPN News — meu_futebol.json",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
   }
 }

@@ -2,7 +2,7 @@
   "meta": {
     "id": "iracema_esportes_mundo_698",
     "type": "tv",
-    "name": "[FR] BeIn Sports Max 10",
+    "name": "[FR] BeIn Sports Max 5",
     "poster": "https://img.faz-o-eli.online/combate.png",
     "background": "https://img.faz-o-eli.online/combate.png",
     "logo": "https://img.faz-o-eli.online/combate.png",
@@ -11,7 +11,7 @@
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] BeIn Sports Max 10 — meu_futebol.json",
-    "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108827"
+    "description": "[FR] BeIn Sports Max 5 — meu_futebol.json",
+    "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u"
   }
 }

@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DYN SPORT 15",
-      "url": "https://raw.githubusercontent.com/travino/tvpi/main/streams/tvp1.m3u",
+      "title": "[DE] DYN SPORT 13",
+      "url": "https://tvpi.travny.workers.dev/tvp2.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,7 +2,7 @@
   "meta": {
     "id": "iracema_esportes_mundo_1526",
     "type": "tv",
-    "name": "[DE] Magenta Sport 4",
+    "name": "[DE] Magenta Sport 3",
     "poster": "https://img.faz-o-eli.online/combate.png",
     "background": "https://img.faz-o-eli.online/combate.png",
     "logo": "https://img.faz-o-eli.online/combate.png",
@@ -11,7 +11,7 @@
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] Magenta Sport 4 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435718.m3u8"
+    "description": "[DE] Magenta Sport 3 — iracema_esportes_tv.json",
+    "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8?imafw__fw_app_bundle=%5BAPP+ID%5D&imafw__fw_did=%5Bidtype%3AdeviceID%5D&imafw__fw_is_lat=%5BLIMITED+AD+TRACKING%5D&imafw__fw_us_privacy=%5BCCPA+STRING%5D&imafw__fw_vcid2=%5Bunique_identifier%5D&imafw_csid=%5BSITE+SECTION%5D&is_lat=%5BLIMITED+AD+TRACKING%5D"
   }
 }

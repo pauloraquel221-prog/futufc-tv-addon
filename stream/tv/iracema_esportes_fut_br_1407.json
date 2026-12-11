@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DYN SPORT MIX",
-      "url": "http://198.204.228.26/live/qhws.m3u8",
+      "title": "[DE] Edge Sport",
+      "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

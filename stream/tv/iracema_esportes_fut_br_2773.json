@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[ES] Movistar Vacaciones",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434617.m3u8",
+      "title": "Viasat Sport (M3U8)",
+      "url": "http://176.122.99.7:7000/ch118/video.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

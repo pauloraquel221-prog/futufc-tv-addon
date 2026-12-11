@@ -2,7 +2,7 @@
   "meta": {
     "id": "iracema_esportes_fut_br_59",
     "type": "tv",
-    "name": "ESPN 6 4K",
+    "name": "ESPN EXTRA",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
@@ -11,7 +11,7 @@
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "ESPN 6 4K — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434362.m3u8"
+    "description": "ESPN EXTRA — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/248.m3u8"
   }
 }

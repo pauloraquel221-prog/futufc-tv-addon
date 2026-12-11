@@ -2,7 +2,7 @@
   "meta": {
     "id": "iracema_esportes_mundo_2058",
     "type": "tv",
-    "name": "[FR] CANAL+ Premier League",
+    "name": "[FR] LIGUE1+",
     "poster": "https://img.faz-o-eli.online/combate.png",
     "background": "https://img.faz-o-eli.online/combate.png",
     "logo": "https://img.faz-o-eli.online/combate.png",
@@ -11,7 +11,7 @@
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] CANAL+ Premier League — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434274.m3u8"
+    "description": "[FR] LIGUE1+ — iracema_esportes_tv_td.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435279.m3u8"
   }
 }

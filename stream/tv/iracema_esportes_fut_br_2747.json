@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[ES] Movistar Liga De Campeones 4",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434528.m3u8",
+      "title": "Setanta Sports (HLS)",
+      "url": "http://85.117.61.84/setanta3/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

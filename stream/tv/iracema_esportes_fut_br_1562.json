@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] HBO MAX EVENT 7",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436489.m3u8",
+      "title": "[DE] HBO MAX EVENT 8",
+      "url": "http://89.201.163.244:8080/hls/hdmi.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

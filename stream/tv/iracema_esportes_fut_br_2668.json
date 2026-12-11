@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Viasat Sport (HLS)",
-      "url": "http://217.174.225.146/legacyhls/ch004_720/index.m3u8",
+      "title": "Claro Sports 2 (M3U8)",
+      "url": "http://181.78.49.113:9999/play/a06h/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

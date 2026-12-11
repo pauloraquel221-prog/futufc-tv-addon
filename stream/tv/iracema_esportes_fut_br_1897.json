@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[ES] LaLiga TV Hypermotion 3",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430923.m3u8",
+      "title": "[ES] M+ LaLiga",
+      "url": "http://86.57.147.236/HLS/ctvby/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

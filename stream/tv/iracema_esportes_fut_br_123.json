@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Sportv 2",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30291.m3u8",
+      "title": "Universal Premiere",
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

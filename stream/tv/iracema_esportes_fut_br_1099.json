@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Combate FHD",
-      "url": "http://181.119.215.61:8000/play/a07o/index.m3u8",
+      "title": "Combate HD",
+      "url": "http://187.245.231.226:8000/play/a0us/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

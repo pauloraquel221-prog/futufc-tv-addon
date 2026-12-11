@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[CA] TVA Sports 2",
-      "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U",
+      "title": "[CA] TVA Sports",
+      "url": "http://45.171.64.30:6060/play/a00w/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

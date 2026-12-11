@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DYN SPORT 2",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/441262.m3u8",
+      "title": "[DE] DYN SPORT 17",
+      "url": "http://149.100.11.252:8000/play/a065/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
