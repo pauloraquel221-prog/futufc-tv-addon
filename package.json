@@ -5,7 +5,8 @@
   "main": "iracema_addon_core.js",
   "scripts": {
     "proxy": "node stream_proxy_server.js",
-    "validar": "node -e 'const fs=require(\"node:fs\"),path=require(\"node:path\");const chk=p=>{const r=fs.readFileSync(p,\"utf8\");if(/^(<<<<<<<|=======|>>>>>>>)/m.test(r))throw new Error(p);JSON.parse(r);};[\"manifest.json\",\"package.json\"].forEach(f=>fs.existsSync(f)&&chk(f));for(const d of [\"catalog/tv\",\"meta/tv\",\"stream/tv\"])if(fs.existsSync(d))for(const f of fs.readdirSync(d))if(f.endsWith(\".json\"))chk(path.join(d,f));console.log(\"JSONs OK\");'"
+    "validar": "node -e 'const fs=require(\"node:fs\"),path=require(\"node:path\");const chk=p=>{const r=fs.readFileSync(p,\"utf8\");if(/^(<<<<<<<|=======|>>>>>>>)/m.test(r))throw new Error(p);JSON.parse(r);};[\"manifest.json\",\"package.json\"].forEach(f=>fs.existsSync(f)&&chk(f));for(const d of [\"catalog/tv\",\"meta/tv\",\"stream/tv\"])if(fs.existsSync(d))for(const f of fs.readdirSync(d))if(f.endsWith(\".json\"))chk(path.join(d,f));console.log(\"JSONs OK\");'",
+    "buscar": "node -e 'const fs=require(\"node:fs\"),path=require(\"node:path\"),q=process.argv.slice(1).join(\" \").toLowerCase();if(!q){console.log(\"Uso: npm run buscar -- combate\");process.exit(0);}for(const d of [\"catalog/tv\",\"meta/tv\"]){if(!fs.existsSync(d))continue;for(const f of fs.readdirSync(d).filter(x=>x.endsWith(\".json\")).sort()){const j=JSON.parse(fs.readFileSync(path.join(d,f),\"utf8\"));const arr=Array.isArray(j.metas)?j.metas:(j.meta?[j.meta]:[]);const hit=arr.filter(m=>String(m?.name||\"\").toLowerCase().includes(q));if(hit.length){console.log(`\\n[${d}/${f}] (${hit.length})`);hit.slice(0,15).forEach(m=>console.log(`  - ${m.name} | id: ${m.id} | shape: ${m.posterShape||\"-\"}`));}}}' --"
   },
   "dependencies": {
     "express": "^4.19.2"
