@@ -1,0 +1,270 @@
+{
+  "streams": [
+    {
+      "name": "529 • CNBC Brasil FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/295477.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/295478.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/295479.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/295480.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/295481.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil [FHD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/316223.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil [FHD][H265] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/329749.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil [HD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/316224.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil [SD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/316225.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil FHD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/295477.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil HD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/295478.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil SD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/295479.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil 4K [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/295480.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil FHD [H265] [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/295481.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil FHD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/295477.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil HD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/295478.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil SD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/295479.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil 4K [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/295480.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "529 • CNBC Brasil FHD [H265] [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/295481.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    }
+  ]
+}

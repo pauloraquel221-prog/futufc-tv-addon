@@ -1,0 +1,130 @@
+{
+  "streams": [
+    {
+      "name": "719 • RecordTV Paulista FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/350063.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "719 • RecordTV Paulista HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/350064.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "719 • RecordTV Paulista SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/350065.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "719 • RecordTV Paulista FHD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/350063.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "719 • RecordTV Paulista HD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/350064.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "719 • RecordTV Paulista SD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/350065.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "719 • RecordTV Paulista FHD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/350063.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "719 • RecordTV Paulista HD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/350064.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "719 • RecordTV Paulista SD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/350065.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    }
+  ]
+}

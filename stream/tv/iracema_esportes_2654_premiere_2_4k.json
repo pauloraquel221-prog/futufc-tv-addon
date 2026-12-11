@@ -1,0 +1,270 @@
+{
+  "streams": [
+    {
+      "name": "655 • Premiere 2 4K [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103482.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72237.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 FHD [H265] [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72238.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72239.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72240.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • PREMIERE 2 [FHD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/525.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • PREMIERE 2 [FHD][H265] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30284.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • PREMIERE 2 [HD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/531.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • PREMIERE 2 [SD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/538.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 4K [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/103482.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 FHD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72237.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 FHD [H265] [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72238.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 HD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72239.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 SD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72240.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 4K [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/103482.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 FHD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/72237.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 FHD [H265] [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/72238.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 HD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/72239.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "655 • Premiere 2 SD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/72240.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    }
+  ]
+}

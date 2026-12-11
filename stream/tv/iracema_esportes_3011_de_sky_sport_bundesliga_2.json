@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "1012 • [DE] Sky Sport Bundesliga 2 [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433984.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "1012 • [DE] Sky Sport Bundesliga 2 [SPIELTAG] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433985.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    }
+  ]
+}

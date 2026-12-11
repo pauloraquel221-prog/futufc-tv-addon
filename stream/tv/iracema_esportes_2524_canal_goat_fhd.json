@@ -1,0 +1,256 @@
+{
+  "streams": [
+    {
+      "name": "525 • Canal Goat FHD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218845.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • Canal Goat HD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218846.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • Canal Goat SD [clbtw]",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218847.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://clbtw.net/",
+            "Origin": "http://clbtw.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • CANAL GOAT (JOGO 1) [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/247232.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • CANAL GOAT (JOGO 2) [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/247233.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • CANAL GOAT (JOGO 3) [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/247234.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • CANAL GOAT (JOGO 4) [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/247235.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • CANAL GOAT (JOGO 5) [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/353836.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • CANAL GOAT (JOGO 6) [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/353837.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • Canal Goat [FHD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/246835.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • Canal Goat [HD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/246834.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • Canal Goat [SD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/246833.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • Canal Goat FHD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/218845.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • Canal Goat HD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/218846.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • Canal Goat SD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/218847.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • Canal Goat FHD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/218845.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • Canal Goat HD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/218846.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "525 • Canal Goat SD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/218847.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    }
+  ]
+}

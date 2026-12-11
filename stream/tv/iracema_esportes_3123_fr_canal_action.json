@@ -1,0 +1,46 @@
+{
+  "streams": [
+    {
+      "name": "1124 • [FR] CANAL+ Action [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434918.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "1124 • [DE] CANAL+ Action [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433797.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "1124 • [ZA] Canal+ Action [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433431.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    }
+  ]
+}

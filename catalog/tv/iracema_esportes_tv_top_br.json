@@ -1769,136 +1769,6 @@
       ]
     },
     {
-      "id": "iracema_esportes_200_band_sports_hd",
-      "type": "tv",
-      "name": "BAND SPORTS HD",
-      "poster": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
-      "posterShape": "square",
-      "description": "ESPORTES • HD 720p",
-      "genres": [
-        "ESPORTES"
-      ]
-    },
-    {
-      "id": "iracema_esportes_201_band_sports_sd",
-      "type": "tv",
-      "name": "BAND SPORTS SD",
-      "poster": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
-      "background": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
-      "logo": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
-      "posterShape": "square",
-      "description": "ESPORTES • SD/AUTO",
-      "genres": [
-        "ESPORTES"
-      ]
-    },
-    {
-      "id": "iracema_esportes_202_band_taubate_hd",
-      "type": "tv",
-      "name": "BAND TAUBATÉ [HD]",
-      "poster": "http://lgfp.one/QCC5",
-      "background": "http://lgfp.one/QCC5",
-      "logo": "http://lgfp.one/QCC5",
-      "posterShape": "square",
-      "description": "Canais | Band • HD 720p",
-      "genres": [
-        "Canais | Band"
-      ]
-    },
-    {
-      "id": "iracema_esportes_203_band_to_hd",
-      "type": "tv",
-      "name": "Band TO [HD]",
-      "poster": "http://lgfp.one/RNA1",
-      "background": "http://lgfp.one/RNA1",
-      "logo": "http://lgfp.one/RNA1",
-      "posterShape": "square",
-      "description": "Canais | Band • HD 720p",
-      "genres": [
-        "Canais | Band"
-      ]
-    },
-    {
-      "id": "iracema_esportes_204_band_to_fhd",
-      "type": "tv",
-      "name": "BAND TO FHD",
-      "poster": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "background": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "logo": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "posterShape": "square",
-      "description": "BAND • FHD 1080p",
-      "genres": [
-        "BAND"
-      ]
-    },
-    {
-      "id": "iracema_esportes_205_band_tribuna_recife_fhd",
-      "type": "tv",
-      "name": "BAND TRIBUNA RECIFE FHD",
-      "poster": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "background": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "logo": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "posterShape": "square",
-      "description": "BAND • FHD 1080p",
-      "genres": [
-        "BAND"
-      ]
-    },
-    {
-      "id": "iracema_esportes_206_band_tribuna_recife_hd",
-      "type": "tv",
-      "name": "BAND TRIBUNA RECIFE HD",
-      "poster": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "background": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "logo": "https://img.onetv.plus/icones_channels/BAND_HDTV.png",
-      "posterShape": "square",
-      "description": "BAND • HD 720p",
-      "genres": [
-        "BAND"
-      ]
-    },
-    {
-      "id": "iracema_esportes_207_band_tv_goiania_fhd_h265",
-      "type": "tv",
-      "name": "BAND TV GOIANIA [FHD][H265]",
-      "poster": "http://lgfp.one/UAB",
-      "background": "http://lgfp.one/UAB",
-      "logo": "http://lgfp.one/UAB",
-      "posterShape": "square",
-      "description": "Canais | Band • FHD 1080p",
-      "genres": [
-        "Canais | Band"
-      ]
-    },
-    {
-      "id": "iracema_esportes_208_band_tv_goiania_hd",
-      "type": "tv",
-      "name": "BAND TV GOIANIA [HD]",
-      "poster": "http://lgfp.one/UAA",
-      "background": "http://lgfp.one/UAA",
-      "logo": "http://lgfp.one/UAA",
-      "posterShape": "square",
-      "description": "Canais | Band • HD 720p",
-      "genres": [
-        "Canais | Band"
-      ]
-    },
-    {
-      "id": "iracema_esportes_209_band_tv_minas_fhd",
-      "type": "tv",
-      "name": "BAND TV MINAS [FHD]",
-      "poster": "http://lgfp.one/UAH",
-      "background": "http://lgfp.one/UAH",
-      "logo": "http://lgfp.one/UAH",
-      "posterShape": "square",
-      "description": "Canais | Band • FHD 1080p",
-      "genres": [
-        "Canais | Band"
-      ]
-    },
-    {
       "id": "iracema_esportes_210_band_tv_minas_hd",
       "type": "tv",
       "name": "BAND TV MINAS [HD]",
@@ -9345,227 +9215,6 @@
       "description": "COPA/CAMPEONATO • SD/AUTO",
       "genres": [
         "COPA/CAMPEONATO"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2014_carioca_01",
-      "type": "tv",
-      "name": "CARIOCA 01",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEgzB-7hcdjYRk7tTX_p3qsBf-9tA57NaQ8knuZaSQbqfAb8hi5tBmJ24SjWQCqrks2m2MmLjwP8Wbb_8Ac8_PpTxh7zVBJtJA-cYbBMixlgooeTcmSl0HKWkc2i_eF-cnqxB06N9PsV0px6yTIlZ7ezWTz_Rff_VWm3PHh1Fm7eRv7gc1--KEGTMFDz",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEgzB-7hcdjYRk7tTX_p3qsBf-9tA57NaQ8knuZaSQbqfAb8hi5tBmJ24SjWQCqrks2m2MmLjwP8Wbb_8Ac8_PpTxh7zVBJtJA-cYbBMixlgooeTcmSl0HKWkc2i_eF-cnqxB06N9PsV0px6yTIlZ7ezWTz_Rff_VWm3PHh1Fm7eRv7gc1--KEGTMFDz",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEgzB-7hcdjYRk7tTX_p3qsBf-9tA57NaQ8knuZaSQbqfAb8hi5tBmJ24SjWQCqrks2m2MmLjwP8Wbb_8Ac8_PpTxh7zVBJtJA-cYbBMixlgooeTcmSl0HKWkc2i_eF-cnqxB06N9PsV0px6yTIlZ7ezWTz_Rff_VWm3PHh1Fm7eRv7gc1--KEGTMFDz",
-      "posterShape": "square",
-      "description": "COPA/CAMPEONATO • SD/AUTO",
-      "genres": [
-        "COPA/CAMPEONATO"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2015_carioca_02",
-      "type": "tv",
-      "name": "CARIOCA 02",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEgzB-7hcdjYRk7tTX_p3qsBf-9tA57NaQ8knuZaSQbqfAb8hi5tBmJ24SjWQCqrks2m2MmLjwP8Wbb_8Ac8_PpTxh7zVBJtJA-cYbBMixlgooeTcmSl0HKWkc2i_eF-cnqxB06N9PsV0px6yTIlZ7ezWTz_Rff_VWm3PHh1Fm7eRv7gc1--KEGTMFDz",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEgzB-7hcdjYRk7tTX_p3qsBf-9tA57NaQ8knuZaSQbqfAb8hi5tBmJ24SjWQCqrks2m2MmLjwP8Wbb_8Ac8_PpTxh7zVBJtJA-cYbBMixlgooeTcmSl0HKWkc2i_eF-cnqxB06N9PsV0px6yTIlZ7ezWTz_Rff_VWm3PHh1Fm7eRv7gc1--KEGTMFDz",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEgzB-7hcdjYRk7tTX_p3qsBf-9tA57NaQ8knuZaSQbqfAb8hi5tBmJ24SjWQCqrks2m2MmLjwP8Wbb_8Ac8_PpTxh7zVBJtJA-cYbBMixlgooeTcmSl0HKWkc2i_eF-cnqxB06N9PsV0px6yTIlZ7ezWTz_Rff_VWm3PHh1Fm7eRv7gc1--KEGTMFDz",
-      "posterShape": "square",
-      "description": "COPA/CAMPEONATO • SD/AUTO",
-      "genres": [
-        "COPA/CAMPEONATO"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2085_copa_catarinense_01",
-      "type": "tv",
-      "name": "COPA CATARINENSE 01",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "posterShape": "square",
-      "description": "COPA/CAMPEONATO • SD/AUTO",
-      "genres": [
-        "COPA/CAMPEONATO"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2086_copa_catarinense_02",
-      "type": "tv",
-      "name": "COPA CATARINENSE 02",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "posterShape": "square",
-      "description": "COPA/CAMPEONATO • SD/AUTO",
-      "genres": [
-        "COPA/CAMPEONATO"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2087_copa_catarinense_03",
-      "type": "tv",
-      "name": "COPA CATARINENSE 03",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "posterShape": "square",
-      "description": "COPA/CAMPEONATO • SD/AUTO",
-      "genres": [
-        "COPA/CAMPEONATO"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2088_copa_catarinense_04",
-      "type": "tv",
-      "name": "COPA CATARINENSE 04",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "posterShape": "square",
-      "description": "COPA/CAMPEONATO • SD/AUTO",
-      "genres": [
-        "COPA/CAMPEONATO"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2089_copa_catarinense_05",
-      "type": "tv",
-      "name": "COPA CATARINENSE 05",
-      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEhM47DgqjxDCXfZo99nXmtBH8z2H-DtcgvETI4tWCWlZc-b3P6CMAGyHQR3KYBHlkq9IkeFPSe60iCyavgGGcW9O8QqpvpbQq9A9cetCj-LPWAaACj3SQP6OLNGq3fHAGbiOOM09JOH2aTnK5rlC4_vejyXUOJALYEvF_CecSzbgY3_R0e5a9kEQvkE",
-      "posterShape": "square",
-      "description": "COPA/CAMPEONATO • SD/AUTO",
-      "genres": [
-        "COPA/CAMPEONATO"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2090_copa_do_brasil_1_fhd",
-      "type": "tv",
-      "name": "Copa do Brasil 1 FHD",
-      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "posterShape": "square",
-      "description": "Canais | Prime Video • FHD 1080p",
-      "genres": [
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2091_copa_do_brasil_1_hd",
-      "type": "tv",
-      "name": "Copa do Brasil 1 HD",
-      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "posterShape": "square",
-      "description": "Canais | Prime Video • HD 720p",
-      "genres": [
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2092_copa_do_brasil_1_sd",
-      "type": "tv",
-      "name": "Copa do Brasil 1 SD",
-      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "posterShape": "square",
-      "description": "Canais | Prime Video • SD/AUTO",
-      "genres": [
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2093_copa_do_brasil_2_fhd",
-      "type": "tv",
-      "name": "Copa do Brasil 2 FHD",
-      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "posterShape": "square",
-      "description": "Canais | Prime Video • FHD 1080p",
-      "genres": [
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2094_copa_do_brasil_2_hd",
-      "type": "tv",
-      "name": "Copa do Brasil 2 HD",
-      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "posterShape": "square",
-      "description": "Canais | Prime Video • HD 720p",
-      "genres": [
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2095_copa_do_brasil_2_sd",
-      "type": "tv",
-      "name": "Copa do Brasil 2 SD",
-      "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
-      "posterShape": "square",
-      "description": "Canais | Prime Video • SD/AUTO",
-      "genres": [
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2096_copa_do_brasil_3_fhd",
-      "type": "tv",
-      "name": "Copa do Brasil 3 FHD",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "Canais | Prime Video • FHD 1080p",
-      "genres": [
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2097_copa_do_brasil_3_hd",
-      "type": "tv",
-      "name": "Copa do Brasil 3 HD",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "Canais | Prime Video • HD 720p",
-      "genres": [
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2098_copa_do_brasil_3_sd",
-      "type": "tv",
-      "name": "Copa do Brasil 3 SD",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "Canais | Prime Video • SD/AUTO",
-      "genres": [
-        "Canais | Prime Video"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2099_copa_do_brasil_4_fhd",
-      "type": "tv",
-      "name": "Copa do Brasil 4 FHD",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "Canais | Prime Video • FHD 1080p",
-      "genres": [
-        "Canais | Prime Video"
       ]
     },
     {
@@ -31160,6 +30809,2060 @@
       "genres": [
         "Esportes",
         "Ao Vivo"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2081_arg_espn_premium",
+      "type": "tv",
+      "name": "082 • [ARG] ESPN Premium",
+      "poster": "http://lgfp.one/WRR2",
+      "background": "http://lgfp.one/WRR2",
+      "logo": "http://lgfp.one/WRR2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2259_ca_spike_tv_paramount_canada",
+      "type": "tv",
+      "name": "260 • [CA] SPIKE TV / PARAMOUNT CANADA",
+      "poster": "http://lgfp.one/WND9",
+      "background": "http://lgfp.one/WND9",
+      "logo": "http://lgfp.one/WND9",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2379_usa_off_the_record",
+      "type": "tv",
+      "name": "380 • [USA] Off the Record",
+      "poster": "http://lgfp.one/WIK4",
+      "background": "http://lgfp.one/WIK4",
+      "logo": "http://lgfp.one/WIK4",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2444_usa_tnt_east",
+      "type": "tv",
+      "name": "445 • [USA] TNT East",
+      "poster": "http://lgfp.one/WEP3",
+      "background": "http://lgfp.one/WEP3",
+      "logo": "http://lgfp.one/WEP3",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2482_br_basquete_tv_br",
+      "type": "tv",
+      "name": "483 • BR: Basquete TV BR",
+      "poster": "http://lgfp.one/XMQ2",
+      "background": "http://lgfp.one/XMQ2",
+      "logo": "http://lgfp.one/XMQ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2483_br_grande_premio_f1_tv",
+      "type": "tv",
+      "name": "484 • BR: Grande Premio F1 TV",
+      "poster": "http://lgfp.one/UZA7",
+      "background": "http://lgfp.one/UZA7",
+      "logo": "http://lgfp.one/UZA7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2484_br_metropoles_esportes_1",
+      "type": "tv",
+      "name": "485 • BR: Metropoles Esportes 1",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2485_br_metropoles_esportes_2",
+      "type": "tv",
+      "name": "486 • BR: Metropoles Esportes 2",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2486_br_metropoles_esportes_3",
+      "type": "tv",
+      "name": "487 • BR: Metropoles Esportes 3",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2487_br_metropoles_esportes_4",
+      "type": "tv",
+      "name": "488 • BR: Metropoles Esportes 4",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2488_br_nba_brasil",
+      "type": "tv",
+      "name": "489 • BR: NBA Brasil",
+      "poster": "http://lgfp.one/XHS0",
+      "background": "http://lgfp.one/XHS0",
+      "logo": "http://lgfp.one/XHS0",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2489_br_nba_pass_01",
+      "type": "tv",
+      "name": "490 • BR: NBA PASS 01",
+      "poster": "http://lgfp.one/XHS1",
+      "background": "http://lgfp.one/XHS1",
+      "logo": "http://lgfp.one/XHS1",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2491_br_nba_pass_02",
+      "type": "tv",
+      "name": "492 • BR: NBA PASS 02",
+      "poster": "http://lgfp.one/XHS2",
+      "background": "http://lgfp.one/XHS2",
+      "logo": "http://lgfp.one/XHS2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2492_br_nba_pass_03",
+      "type": "tv",
+      "name": "493 • BR: NBA PASS 03",
+      "poster": "http://lgfp.one/XHS3",
+      "background": "http://lgfp.one/XHS3",
+      "logo": "http://lgfp.one/XHS3",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2493_br_nba_pass_04",
+      "type": "tv",
+      "name": "494 • BR: NBA PASS 04",
+      "poster": "http://lgfp.one/XHS4",
+      "background": "http://lgfp.one/XHS4",
+      "logo": "http://lgfp.one/XHS4",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2494_br_nba_pass_05",
+      "type": "tv",
+      "name": "495 • BR: NBA PASS 05",
+      "poster": "http://lgfp.one/XHS5",
+      "background": "http://lgfp.one/XHS5",
+      "logo": "http://lgfp.one/XHS5",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2495_br_nba_pass_06",
+      "type": "tv",
+      "name": "496 • BR: NBA PASS 06",
+      "poster": "http://lgfp.one/XHS6",
+      "background": "http://lgfp.one/XHS6",
+      "logo": "http://lgfp.one/XHS6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2496_br_nba_pass_07",
+      "type": "tv",
+      "name": "497 • BR: NBA PASS 07",
+      "poster": "http://lgfp.one/XHS7",
+      "background": "http://lgfp.one/XHS7",
+      "logo": "http://lgfp.one/XHS7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2497_br_nba_pass_08",
+      "type": "tv",
+      "name": "498 • BR: NBA PASS 08",
+      "poster": "http://lgfp.one/XHS8",
+      "background": "http://lgfp.one/XHS8",
+      "logo": "http://lgfp.one/XHS8",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2498_br_nba_pass_09",
+      "type": "tv",
+      "name": "499 • BR: NBA PASS 09",
+      "poster": "http://lgfp.one/XHS9",
+      "background": "http://lgfp.one/XHS9",
+      "logo": "http://lgfp.one/XHS9",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2499_br_nba_pass_10",
+      "type": "tv",
+      "name": "500 • BR: NBA PASS 10",
+      "poster": "http://lgfp.one/XHT0",
+      "background": "http://lgfp.one/XHT0",
+      "logo": "http://lgfp.one/XHT0",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2500_br_nba_pass_11",
+      "type": "tv",
+      "name": "501 • BR: NBA PASS 11",
+      "poster": "http://lgfp.one/XHT1",
+      "background": "http://lgfp.one/XHT1",
+      "logo": "http://lgfp.one/XHT1",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2522_canal_goat_2_fhd",
+      "type": "tv",
+      "name": "523 • Canal Goat 2 FHD",
+      "poster": "http://lgfp.one/ORP7",
+      "background": "http://lgfp.one/ORP7",
+      "logo": "http://lgfp.one/ORP7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 12 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2524_canal_goat_fhd",
+      "type": "tv",
+      "name": "525 • Canal Goat FHD",
+      "poster": "http://lgfp.one/ORQ9",
+      "background": "http://lgfp.one/ORQ9",
+      "logo": "http://lgfp.one/ORQ9",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 18 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2526_caze_tv_2_fhd",
+      "type": "tv",
+      "name": "527 • Caze TV 2 FHD",
+      "poster": "https://img.faz-o-eli.online/cazetv.png",
+      "background": "https://img.faz-o-eli.online/cazetv.png",
+      "logo": "https://img.faz-o-eli.online/cazetv.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 3 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2527_caze_tv_fhd",
+      "type": "tv",
+      "name": "528 • Caze TV FHD",
+      "poster": "https://img.faz-o-eli.online/cazetv.png",
+      "background": "https://img.faz-o-eli.online/cazetv.png",
+      "logo": "https://img.faz-o-eli.online/cazetv.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 3 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2574_espn_1",
+      "type": "tv",
+      "name": "575 • ESPN 1",
+      "poster": "http://lgfp.one/AOA",
+      "background": "http://lgfp.one/AOA",
+      "logo": "http://lgfp.one/AOA",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 5 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2575_espn_2_4k",
+      "type": "tv",
+      "name": "576 • ESPN 2 4K",
+      "poster": "http://clbtw.net/static/logos/canais/espn2.png",
+      "background": "http://clbtw.net/static/logos/canais/espn2.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 23 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2576_espn_3_4k",
+      "type": "tv",
+      "name": "577 • ESPN 3 4K",
+      "poster": "http://clbtw.net/static/logos/canais/espn.png",
+      "background": "http://clbtw.net/static/logos/canais/espn.png",
+      "logo": "http://clbtw.net/static/logos/canais/espn.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 21 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2577_espn_4_4k",
+      "type": "tv",
+      "name": "578 • ESPN 4 4K",
+      "poster": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "background": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2579_espn_4k",
+      "type": "tv",
+      "name": "580 • ESPN 4K",
+      "poster": "http://clbtw.net/static/logos/canais/espnbrasil.png",
+      "background": "http://clbtw.net/static/logos/canais/espnbrasil.png",
+      "logo": "http://clbtw.net/static/logos/canais/espnbrasil.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 18 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2580_espn_5_4k",
+      "type": "tv",
+      "name": "581 • ESPN 5 4K",
+      "poster": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "background": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2581_espn_6_4k",
+      "type": "tv",
+      "name": "582 • ESPN 6 4K",
+      "poster": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "background": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 16 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2582_espn_extra",
+      "type": "tv",
+      "name": "583 • ESPN EXTRA",
+      "poster": "http://lgfp.one/ANY",
+      "background": "http://lgfp.one/ANY",
+      "logo": "http://lgfp.one/ANY",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 5 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2587_ge_tv",
+      "type": "tv",
+      "name": "588 • GE TV",
+      "poster": "http://lgfp.one/PXD3",
+      "background": "http://lgfp.one/PXD3",
+      "logo": "http://lgfp.one/PXD3",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 2 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2639_paramount_1_4k",
+      "type": "tv",
+      "name": "640 • Paramount + 1 4K",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 15 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2640_paramount_2_4k",
+      "type": "tv",
+      "name": "641 • Paramount + 2 4K",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 15 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2641_paramount_3_4k",
+      "type": "tv",
+      "name": "642 • Paramount + 3 4K",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 15 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2642_paramount_4_4k",
+      "type": "tv",
+      "name": "643 • Paramount + 4 4K",
+      "poster": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "background": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "logo": "http://gstaticontent.com/images/a2297e25c35601bed705a676d70e41df.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 15 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2643_paramount_channel_4k",
+      "type": "tv",
+      "name": "644 • Paramount Channel 4K",
+      "poster": "http://clbtw.net/static/logos/canais/paramount.png",
+      "background": "http://clbtw.net/static/logos/canais/paramount.png",
+      "logo": "http://clbtw.net/static/logos/canais/paramount.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2645_paramount_01",
+      "type": "tv",
+      "name": "646 • Paramount+ 01",
+      "poster": "http://lgfp.one/NOI7",
+      "background": "http://lgfp.one/NOI7",
+      "logo": "http://lgfp.one/NOI7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 2 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2646_paramount_02",
+      "type": "tv",
+      "name": "647 • Paramount+ 02",
+      "poster": "http://lgfp.one/NOI8",
+      "background": "http://lgfp.one/NOI8",
+      "logo": "http://lgfp.one/NOI8",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2647_paramount_03",
+      "type": "tv",
+      "name": "648 • Paramount+ 03",
+      "poster": "http://lgfp.one/NOI9",
+      "background": "http://lgfp.one/NOI9",
+      "logo": "http://lgfp.one/NOI9",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2648_paramount_04",
+      "type": "tv",
+      "name": "649 • Paramount+ 04",
+      "poster": "http://lgfp.one/NOJ0",
+      "background": "http://lgfp.one/NOJ0",
+      "logo": "http://lgfp.one/NOJ0",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2649_paramount_05",
+      "type": "tv",
+      "name": "650 • Paramount+ 05",
+      "poster": "http://lgfp.one/NOI7",
+      "background": "http://lgfp.one/NOI7",
+      "logo": "http://lgfp.one/NOI7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2650_paramount_06",
+      "type": "tv",
+      "name": "651 • Paramount+ 06",
+      "poster": "http://lgfp.one/NOI7",
+      "background": "http://lgfp.one/NOI7",
+      "logo": "http://lgfp.one/NOI7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2651_paramount_pltf_01",
+      "type": "tv",
+      "name": "652 • Paramount+ PLTF 01",
+      "poster": "http://lgfp.one/NOJ1",
+      "background": "http://lgfp.one/NOJ1",
+      "logo": "http://lgfp.one/NOJ1",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2652_paramount_pltf_02",
+      "type": "tv",
+      "name": "653 • Paramount+ PLTF 02",
+      "poster": "http://lgfp.one/NOJ2",
+      "background": "http://lgfp.one/NOJ2",
+      "logo": "http://lgfp.one/NOJ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2653_paramount_pltf_03",
+      "type": "tv",
+      "name": "654 • Paramount+ PLTF 03",
+      "poster": "http://lgfp.one/NOJ3",
+      "background": "http://lgfp.one/NOJ3",
+      "logo": "http://lgfp.one/NOJ3",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2654_premiere_2_4k",
+      "type": "tv",
+      "name": "655 • Premiere 2 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2656_premiere_3_4k",
+      "type": "tv",
+      "name": "657 • Premiere 3 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2657_premiere_4_4k",
+      "type": "tv",
+      "name": "658 • Premiere 4 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2658_premiere_5_4k",
+      "type": "tv",
+      "name": "659 • Premiere 5 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2659_premiere_6_4k",
+      "type": "tv",
+      "name": "660 • Premiere 6 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2660_premiere_7_4k",
+      "type": "tv",
+      "name": "661 • Premiere 7 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2661_premiere_8_4k",
+      "type": "tv",
+      "name": "662 • Premiere 8 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2662_premiere_clubes_4k",
+      "type": "tv",
+      "name": "663 • Premiere Clubes 4K",
+      "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+      "background": "http://clbtw.net/static/logos/canais/premiere.png",
+      "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 20 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2663_premiere_mosaico",
+      "type": "tv",
+      "name": "664 • PREMIERE MOSAICO",
+      "poster": "http://lgfp.one/AXJ",
+      "background": "http://lgfp.one/AXJ",
+      "logo": "http://lgfp.one/AXJ",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2675_record_news_4k",
+      "type": "tv",
+      "name": "676 • Record News 4K",
+      "poster": "http://gstaticontent.com/images/2449a2b4976db3d6d8efdbd249a40971.png",
+      "background": "http://gstaticontent.com/images/2449a2b4976db3d6d8efdbd249a40971.png",
+      "logo": "http://gstaticontent.com/images/2449a2b4976db3d6d8efdbd249a40971.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2747_sbt",
+      "type": "tv",
+      "name": "748 • SBT",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 2 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2748_sbt_alagoas",
+      "type": "tv",
+      "name": "749 • SBT Alagoas",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2749_sbt_allamanda_ro",
+      "type": "tv",
+      "name": "750 • SBT Allamanda RO",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2750_sbt_alterosa",
+      "type": "tv",
+      "name": "751 • SBT Alterosa",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 2 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2751_sbt_amazonas",
+      "type": "tv",
+      "name": "752 • SBT AMAZONAS",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2752_sbt_bahia_tv_aratu",
+      "type": "tv",
+      "name": "753 • SBT Bahia (TV ARATU)",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 2 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2753_sbt_belem",
+      "type": "tv",
+      "name": "754 • SBT BELEM",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2755_sbt_belem_para",
+      "type": "tv",
+      "name": "756 • SBT BELÉM Pará",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2756_sbt_brasilia",
+      "type": "tv",
+      "name": "757 • SBT BRASILIA",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2757_sbt_bsb",
+      "type": "tv",
+      "name": "758 • SBT BSB",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2758_sbt_campo_grande_ms",
+      "type": "tv",
+      "name": "759 • SBT Campo Grande MS",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2759_sbt_capixaba",
+      "type": "tv",
+      "name": "760 • SBT Capixaba",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2760_sbt_central",
+      "type": "tv",
+      "name": "761 • SBT CENTRAL",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2761_sbt_cidade_verde_picos_pi",
+      "type": "tv",
+      "name": "762 • SBT Cidade Verde Picos PI",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2762_sbt_cuiaba_mt",
+      "type": "tv",
+      "name": "763 • SBT Cuiaba MT",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 2 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2763_sbt_curitiba_rede_massa",
+      "type": "tv",
+      "name": "764 • SBT Curitiba Rede Massa",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2764_sbt_go",
+      "type": "tv",
+      "name": "765 • SBT GO",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2766_sbt_guajara_pa",
+      "type": "tv",
+      "name": "767 • SBT Guajará PA",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2767_sbt_interior_sp",
+      "type": "tv",
+      "name": "768 • SBT Interior SP",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2768_sbt_internacional",
+      "type": "tv",
+      "name": "769 • SBT Internacional",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2769_sbt_maranhao",
+      "type": "tv",
+      "name": "770 • SBT MARANHAO",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2770_sbt_maringa",
+      "type": "tv",
+      "name": "771 • SBT Maringá",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2771_sbt_minas",
+      "type": "tv",
+      "name": "772 • SBT Minas",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2772_sbt_nacional",
+      "type": "tv",
+      "name": "773 • SBT Nacional",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2773_sbt_naipi_foz_do_iguacu",
+      "type": "tv",
+      "name": "774 • SBT Naipi Foz do Iguaçu",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2774_sbt_news",
+      "type": "tv",
+      "name": "775 • SBT NEWS",
+      "poster": "http://lgfp.one/RCL8",
+      "background": "http://lgfp.one/RCL8",
+      "logo": "http://lgfp.one/RCL8",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 3 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2775_sbt_noroeste_mt",
+      "type": "tv",
+      "name": "776 • SBT Noroeste MT",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2777_sbt_pa",
+      "type": "tv",
+      "name": "778 • SBT PA",
+      "poster": "http://lgfp.one/RMZ8",
+      "background": "http://lgfp.one/RMZ8",
+      "logo": "http://lgfp.one/RMZ8",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2778_sbt_parana",
+      "type": "tv",
+      "name": "779 • SBT Paraná",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2779_sbt_pernambuco",
+      "type": "tv",
+      "name": "780 • SBT PERNAMBUCO",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2780_sbt_piaui",
+      "type": "tv",
+      "name": "781 • SBT PIAUI",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2781_sbt_piaui",
+      "type": "tv",
+      "name": "782 • SBT PiauÍ",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2782_sbt_ponta_verde_al",
+      "type": "tv",
+      "name": "783 • SBT Ponta Verde AL",
+      "poster": "http://lgfp.one/RMZ7",
+      "background": "http://lgfp.one/RMZ7",
+      "logo": "http://lgfp.one/RMZ7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2783_sbt_pr",
+      "type": "tv",
+      "name": "784 • SBT PR",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2784_sbt_rede_massa_pr_hd",
+      "type": "tv",
+      "name": "785 • SBT Rede Massa PR HD",
+      "poster": "http://clbtw.net/static/logos/canais/sbt.png",
+      "background": "http://clbtw.net/static/logos/canais/sbt.png",
+      "logo": "http://clbtw.net/static/logos/canais/sbt.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 3 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2785_sbt_ribeirao_preto_hd",
+      "type": "tv",
+      "name": "786 • SBT Ribeirao Preto HD",
+      "poster": "http://clbtw.net/static/logos/canais/sbt.png",
+      "background": "http://clbtw.net/static/logos/canais/sbt.png",
+      "logo": "http://clbtw.net/static/logos/canais/sbt.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 4 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2786_sbt_rj_fhd",
+      "type": "tv",
+      "name": "787 • SBT RJ FHD",
+      "poster": "http://clbtw.net/static/logos/canais/sbt.png",
+      "background": "http://clbtw.net/static/logos/canais/sbt.png",
+      "logo": "http://clbtw.net/static/logos/canais/sbt.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 12 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2788_sbt_rn",
+      "type": "tv",
+      "name": "789 • SBT RN",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2789_sbt_rs_hd",
+      "type": "tv",
+      "name": "790 • SBT RS HD",
+      "poster": "http://clbtw.net/static/logos/canais/sbt.png",
+      "background": "http://clbtw.net/static/logos/canais/sbt.png",
+      "logo": "http://clbtw.net/static/logos/canais/sbt.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 8 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2790_sbt_sc",
+      "type": "tv",
+      "name": "791 • SBT SC",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2791_sbt_sergipe_tv_aperiper",
+      "type": "tv",
+      "name": "792 • SBT Sergipe -Tv Aperiper",
+      "poster": "http://lgfp.one/SPW1",
+      "background": "http://lgfp.one/SPW1",
+      "logo": "http://lgfp.one/SPW1",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2792_sbt_sp_fhd",
+      "type": "tv",
+      "name": "793 • SBT SP FHD",
+      "poster": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+      "background": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+      "logo": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 16 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2793_sbt_tambau_pb",
+      "type": "tv",
+      "name": "794 • SBT TAMBAU PB",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2794_sbt_thathi_vale_fhd",
+      "type": "tv",
+      "name": "795 • SBT Thathi Vale FHD",
+      "poster": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+      "background": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+      "logo": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 12 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2795_sbt_to",
+      "type": "tv",
+      "name": "796 • SBT TO",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2796_sbt_tribuna_es",
+      "type": "tv",
+      "name": "797 • SBT Tribuna ES",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2797_sbt_tv_alterosa_hd",
+      "type": "tv",
+      "name": "798 • SBT TV Alterosa HD",
+      "poster": "http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png",
+      "background": "http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png",
+      "logo": "http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 6 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2799_sbt_tv_jangadeiro",
+      "type": "tv",
+      "name": "800 • SBT TV JANGADEIRO",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 2 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2800_sbt_tv_jornal_pe",
+      "type": "tv",
+      "name": "801 • SBT TV Jornal PE",
+      "poster": "http://lgfp.one/RMZ4",
+      "background": "http://lgfp.one/RMZ4",
+      "logo": "http://lgfp.one/RMZ4",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2801_sbt_tv_serra_dourada",
+      "type": "tv",
+      "name": "802 • Sbt TV Serra Dourada",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2802_sbt_tv_sim_es",
+      "type": "tv",
+      "name": "803 • SBT TV SIM ES",
+      "poster": "http://lgfp.one/SGW6",
+      "background": "http://lgfp.one/SGW6",
+      "logo": "http://lgfp.one/SGW6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2803_sbt_vtv_campinas",
+      "type": "tv",
+      "name": "804 • SBT VTV CAMPINAS",
+      "poster": "http://lgfp.one/RMZ2",
+      "background": "http://lgfp.one/RMZ2",
+      "logo": "http://lgfp.one/RMZ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2804_sbt_vtv_santos_campinas_fhd",
+      "type": "tv",
+      "name": "805 • SBT VTV Santos Campinas FHD",
+      "poster": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+      "background": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+      "logo": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 12 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2805_sportv_2_4k",
+      "type": "tv",
+      "name": "806 • SporTV 2 4K",
+      "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2806_sportv_3_fhd",
+      "type": "tv",
+      "name": "807 • SporTV 3 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 16 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2807_sportv_4_fhd",
+      "type": "tv",
+      "name": "808 • SporTV 4 FHD",
+      "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 19 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2808_sportv_4k",
+      "type": "tv",
+      "name": "809 • SporTV 4K",
+      "poster": "http://clbtw.net/static/logos/canais/sportv.png",
+      "background": "http://clbtw.net/static/logos/canais/sportv.png",
+      "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 21 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2821_tnt_fhd_leg",
+      "type": "tv",
+      "name": "822 • TNT [FHD] LEG",
+      "poster": "http://lgfp.one/QAX4",
+      "background": "http://lgfp.one/QAX4",
+      "logo": "http://lgfp.one/QAX4",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 3 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2822_tnt_4k",
+      "type": "tv",
+      "name": "823 • TNT 4K",
+      "poster": "http://clbtw.net/static/logos/canais/tnt.png",
+      "background": "http://clbtw.net/static/logos/canais/tnt.png",
+      "logo": "http://clbtw.net/static/logos/canais/tnt.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 29 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2823_tnt_novelas_4k",
+      "type": "tv",
+      "name": "824 • TNT Novelas 4K",
+      "poster": "http://clbtw.net/static/logos/canais/tbs.png",
+      "background": "http://clbtw.net/static/logos/canais/tbs.png",
+      "logo": "http://clbtw.net/static/logos/canais/tbs.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 20 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2824_tnt_sports",
+      "type": "tv",
+      "name": "825 • TNT SPORTS",
+      "poster": "http://lgfp.one/XIR5",
+      "background": "http://lgfp.one/XIR5",
+      "logo": "http://lgfp.one/XIR5",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2833_universal_premiere",
+      "type": "tv",
+      "name": "834 • Universal Premiere",
+      "poster": "http://lgfp.one/OOL2",
+      "background": "http://lgfp.one/OOL2",
+      "logo": "http://lgfp.one/OOL2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2908_de_eagle_cinema_premiere",
+      "type": "tv",
+      "name": "909 • [DE] Eagle Cinema Premiere",
+      "poster": "http://lgfp.one/WQQ5",
+      "background": "http://lgfp.one/WQQ5",
+      "logo": "http://lgfp.one/WQQ5",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2993_de_sky_select_premiere_17",
+      "type": "tv",
+      "name": "994 • [DE] Sky Select Premiere 17",
+      "poster": "http://lgfp.one/WQY6",
+      "background": "http://lgfp.one/WQY6",
+      "logo": "http://lgfp.one/WQY6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2994_de_sky_select_premiere_3",
+      "type": "tv",
+      "name": "995 • [DE] Sky Select Premiere 3",
+      "poster": "http://lgfp.one/WQY7",
+      "background": "http://lgfp.one/WQY7",
+      "logo": "http://lgfp.one/WQY7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2995_de_sky_select_premiere_4",
+      "type": "tv",
+      "name": "996 • [DE] Sky Select Premiere 4",
+      "poster": "http://lgfp.one/WQY8",
+      "background": "http://lgfp.one/WQY8",
+      "logo": "http://lgfp.one/WQY8",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2996_de_sky_select_premiere_8",
+      "type": "tv",
+      "name": "997 • [DE] Sky Select Premiere 8",
+      "poster": "http://lgfp.one/WQY9",
+      "background": "http://lgfp.one/WQY9",
+      "logo": "http://lgfp.one/WQY9",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2997_de_sky_select_premiere_9",
+      "type": "tv",
+      "name": "998 • [DE] Sky Select Premiere 9",
+      "poster": "http://lgfp.one/WQZ0",
+      "background": "http://lgfp.one/WQZ0",
+      "logo": "http://lgfp.one/WQZ0",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3073_es_espn_deportes",
+      "type": "tv",
+      "name": "1074 • [ES] ESPN Deportes",
+      "poster": "http://lgfp.one/WSF1",
+      "background": "http://lgfp.one/WSF1",
+      "logo": "http://lgfp.one/WSF1",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3095_es_paramount_network",
+      "type": "tv",
+      "name": "1096 • [ES] Paramount Network",
+      "poster": "http://lgfp.one/WSQ9",
+      "background": "http://lgfp.one/WSQ9",
+      "logo": "http://lgfp.one/WSQ9",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 3 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3119_fr_bip_tv_berry_issoudun_premiere",
+      "type": "tv",
+      "name": "1120 • [FR] BIP TV (Berry Issoudun Premiere)",
+      "poster": "http://lgfp.one/WTS8",
+      "background": "http://lgfp.one/WTS8",
+      "logo": "http://lgfp.one/WTS8",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3178_fr_paramount_decale",
+      "type": "tv",
+      "name": "1179 • [FR] Paramount Decale",
+      "poster": "http://lgfp.one/WUQ5",
+      "background": "http://lgfp.one/WUQ5",
+      "logo": "http://lgfp.one/WUQ5",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3220_pt_record_tv",
+      "type": "tv",
+      "name": "1221 • [PT] Record TV",
+      "poster": "http://lgfp.one/WNT6",
+      "background": "http://lgfp.one/WNT6",
+      "logo": "http://lgfp.one/WNT6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3242_tr_bein_movies_premiere",
+      "type": "tv",
+      "name": "1243 • [TR] beIN Movies Premiere",
+      "poster": "http://lgfp.one/WXS0",
+      "background": "http://lgfp.one/WXS0",
+      "logo": "http://lgfp.one/WXS0",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3243_tr_bein_movies_premiere_2",
+      "type": "tv",
+      "name": "1244 • [TR] beIN Movies Premiere 2",
+      "poster": "http://lgfp.one/WXS1",
+      "background": "http://lgfp.one/WXS1",
+      "logo": "http://lgfp.one/WXS1",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3326_uk_sky_select_premiere_01_4k",
+      "type": "tv",
+      "name": "1327 • [UK] Sky Select Premiere 01 4K",
+      "poster": "http://lgfp.one/WWI9",
+      "background": "http://lgfp.one/WWI9",
+      "logo": "http://lgfp.one/WWI9",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3327_uk_sky_select_premiere_02_4k",
+      "type": "tv",
+      "name": "1328 • [UK] Sky Select Premiere 02 4K",
+      "poster": "http://lgfp.one/WWJ0",
+      "background": "http://lgfp.one/WWJ0",
+      "logo": "http://lgfp.one/WWJ0",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3328_uk_sky_select_premiere_03_4k",
+      "type": "tv",
+      "name": "1329 • [UK] Sky Select Premiere 03 4K",
+      "poster": "http://lgfp.one/WWJ1",
+      "background": "http://lgfp.one/WWJ1",
+      "logo": "http://lgfp.one/WWJ1",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3329_uk_sky_select_premiere_04_4k",
+      "type": "tv",
+      "name": "1330 • [UK] Sky Select Premiere 04 4K",
+      "poster": "http://lgfp.one/WWJ2",
+      "background": "http://lgfp.one/WWJ2",
+      "logo": "http://lgfp.one/WWJ2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3330_uk_sky_select_premiere_05_4k",
+      "type": "tv",
+      "name": "1331 • [UK] Sky Select Premiere 05 4K",
+      "poster": "http://lgfp.one/WWJ3",
+      "background": "http://lgfp.one/WWJ3",
+      "logo": "http://lgfp.one/WWJ3",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3331_uk_sky_select_premiere_06_4k",
+      "type": "tv",
+      "name": "1332 • [UK] Sky Select Premiere 06 4K",
+      "poster": "http://lgfp.one/WWJ4",
+      "background": "http://lgfp.one/WWJ4",
+      "logo": "http://lgfp.one/WWJ4",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3332_uk_sky_select_premiere_07_4k",
+      "type": "tv",
+      "name": "1333 • [UK] Sky Select Premiere 07 4K",
+      "poster": "http://lgfp.one/WWJ5",
+      "background": "http://lgfp.one/WWJ5",
+      "logo": "http://lgfp.one/WWJ5",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3333_uk_sky_select_premiere_08_4k",
+      "type": "tv",
+      "name": "1334 • [UK] Sky Select Premiere 08 4K",
+      "poster": "http://lgfp.one/WWJ6",
+      "background": "http://lgfp.one/WWJ6",
+      "logo": "http://lgfp.one/WWJ6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3334_uk_sky_select_premiere_09_4k",
+      "type": "tv",
+      "name": "1335 • [UK] Sky Select Premiere 09 4K",
+      "poster": "http://lgfp.one/WWJ7",
+      "background": "http://lgfp.one/WWJ7",
+      "logo": "http://lgfp.one/WWJ7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3335_uk_sky_select_premiere_10_4k",
+      "type": "tv",
+      "name": "1336 • [UK] Sky Select Premiere 10 4K",
+      "poster": "http://lgfp.one/WWJ8",
+      "background": "http://lgfp.one/WWJ8",
+      "logo": "http://lgfp.one/WWJ8",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 2 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3336_uk_sky_select_premiere_11_4k",
+      "type": "tv",
+      "name": "1337 • [UK] Sky Select Premiere 11 4K",
+      "poster": "http://lgfp.one/WWJ9",
+      "background": "http://lgfp.one/WWJ9",
+      "logo": "http://lgfp.one/WWJ9",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 2 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3337_uk_sky_select_premiere_12_4k",
+      "type": "tv",
+      "name": "1338 • [UK] Sky Select Premiere 12 4K",
+      "poster": "http://lgfp.one/WWK0",
+      "background": "http://lgfp.one/WWK0",
+      "logo": "http://lgfp.one/WWK0",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 2 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3338_uk_sky_select_premiere_13_4k",
+      "type": "tv",
+      "name": "1339 • [UK] Sky Select Premiere 13 4K",
+      "poster": "http://lgfp.one/WWK1",
+      "background": "http://lgfp.one/WWK1",
+      "logo": "http://lgfp.one/WWK1",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 2 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3339_uk_sky_select_premiere_14_4k",
+      "type": "tv",
+      "name": "1340 • [UK] Sky Select Premiere 14 4K",
+      "poster": "http://lgfp.one/WWK2",
+      "background": "http://lgfp.one/WWK2",
+      "logo": "http://lgfp.one/WWK2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 2 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3340_uk_sky_select_premiere_15_4k",
+      "type": "tv",
+      "name": "1341 • [UK] Sky Select Premiere 15 4K",
+      "poster": "http://lgfp.one/WWK3",
+      "background": "http://lgfp.one/WWK3",
+      "logo": "http://lgfp.one/WWK3",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3341_uk_sky_select_premiere_schedule_4k",
+      "type": "tv",
+      "name": "1342 • [UK] Sky Select Premiere Schedule 4K",
+      "poster": "http://lgfp.one/WWK4",
+      "background": "http://lgfp.one/WWK4",
+      "logo": "http://lgfp.one/WWK4",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3361_uk_tnt_sports_1",
+      "type": "tv",
+      "name": "1362 • [UK] TNT Sports 1",
+      "poster": "http://lgfp.one/WWX4",
+      "background": "http://lgfp.one/WWX4",
+      "logo": "http://lgfp.one/WWX4",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3362_uk_tnt_sports_2",
+      "type": "tv",
+      "name": "1363 • [UK] TNT Sports 2",
+      "poster": "http://lgfp.one/WWX5",
+      "background": "http://lgfp.one/WWX5",
+      "logo": "http://lgfp.one/WWX5",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3363_uk_tnt_sports_3",
+      "type": "tv",
+      "name": "1364 • [UK] TNT Sports 3",
+      "poster": "http://lgfp.one/WWX6",
+      "background": "http://lgfp.one/WWX6",
+      "logo": "http://lgfp.one/WWX6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3364_uk_tnt_sports_4",
+      "type": "tv",
+      "name": "1365 • [UK] TNT Sports 4",
+      "poster": "http://lgfp.one/WWX7",
+      "background": "http://lgfp.one/WWX7",
+      "logo": "http://lgfp.one/WWX7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3365_uk_tnt_sports_5",
+      "type": "tv",
+      "name": "1366 • [UK] TNT Sports 5",
+      "poster": "http://lgfp.one/WWX8",
+      "background": "http://lgfp.one/WWX8",
+      "logo": "http://lgfp.one/WWX8",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3366_uk_tnt_sports_9",
+      "type": "tv",
+      "name": "1367 • [UK] TNT Sports 9",
+      "poster": "http://lgfp.one/WWX9",
+      "background": "http://lgfp.one/WWX9",
+      "logo": "http://lgfp.one/WWX9",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3604_usa_espn_news",
+      "type": "tv",
+      "name": "1605 • [USA] ESPN News",
+      "poster": "http://lgfp.one/WDH1",
+      "background": "http://lgfp.one/WDH1",
+      "logo": "http://lgfp.one/WDH1",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_3605_usa_espn_u",
+      "type": "tv",
+      "name": "1606 • [USA] ESPN U",
+      "poster": "http://lgfp.one/WDH2",
+      "background": "http://lgfp.one/WDH2",
+      "logo": "http://lgfp.one/WDH2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
       ]
     }
   ]

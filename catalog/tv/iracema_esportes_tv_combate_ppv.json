@@ -248,19 +248,6 @@
       ]
     },
     {
-      "id": "iracema_esportes_20_mma_tv_com",
-      "type": "tv",
-      "name": "MMA-TV.com",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "posterShape": "square",
-      "description": "Esportes e Lutas • SD/AUTO",
-      "genres": [
-        "Esportes e Lutas"
-      ]
-    },
-    {
       "id": "iracema_esportes_21_pfl_720p",
       "type": "tv",
       "name": "PFL (720p)",
@@ -3722,266 +3709,6 @@
       "id": "iracema_esportes_1980_canal_4_rtmp",
       "type": "tv",
       "name": "Canal 4 (RTMP)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2002_canale_5_hls",
-      "type": "tv",
-      "name": "Canale 5 (HLS)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2003_canale_5_m3u",
-      "type": "tv",
-      "name": "Canale 5 (M3U)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2004_canale_5_m3u8",
-      "type": "tv",
-      "name": "Canale 5 (M3U8)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2023_cbs_hls",
-      "type": "tv",
-      "name": "CBS (HLS)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2024_cbs_m3u8",
-      "type": "tv",
-      "name": "CBS (M3U8)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2025_cbs_rtmp",
-      "type": "tv",
-      "name": "CBS (RTMP)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2039_channel_fight_1080p",
-      "type": "tv",
-      "name": "Channel Fight (1080p)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "posterShape": "square",
-      "description": "Esportes e Lutas • FHD 1080p",
-      "genres": [
-        "Esportes e Lutas"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2040_channel_one_576p",
-      "type": "tv",
-      "name": "Channel One (576p)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "posterShape": "square",
-      "description": "M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO",
-      "genres": [
-        "M3U_TOTALMENTE_CONSOLIDADA [LISTA]"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2051_claro_sports_hls",
-      "type": "tv",
-      "name": "Claro Sports (HLS)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2052_claro_sports_m3u",
-      "type": "tv",
-      "name": "Claro Sports (M3U)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2053_claro_sports_m3u8",
-      "type": "tv",
-      "name": "Claro Sports (M3U8)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2054_claro_sports_rtmp",
-      "type": "tv",
-      "name": "Claro Sports (RTMP)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2055_claro_sports_1_hls",
-      "type": "tv",
-      "name": "Claro Sports 1 (HLS)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2056_claro_sports_1_m3u",
-      "type": "tv",
-      "name": "Claro Sports 1 (M3U)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2057_claro_sports_1_m3u8",
-      "type": "tv",
-      "name": "Claro Sports 1 (M3U8)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2058_claro_sports_1_rtmp",
-      "type": "tv",
-      "name": "Claro Sports 1 (RTMP)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2059_claro_sports_2_hls",
-      "type": "tv",
-      "name": "Claro Sports 2 (HLS)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2060_claro_sports_2_m3u",
-      "type": "tv",
-      "name": "Claro Sports 2 (M3U)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2061_claro_sports_2_m3u8",
-      "type": "tv",
-      "name": "Claro Sports 2 (M3U8)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "square",
-      "description": "UFC • SD/AUTO",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_2062_claro_sports_2_rtmp",
-      "type": "tv",
-      "name": "Claro Sports 2 (RTMP)",
       "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
       "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
       "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
@@ -10230,6 +9957,461 @@
       "genres": [
         "Esportes",
         "Ao Vivo"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2000_24h_ufc_24h",
+      "type": "tv",
+      "name": "001 • [24H] UFC 24H",
+      "poster": "http://lgfp.one/OOK7",
+      "background": "http://lgfp.one/OOK7",
+      "logo": "http://lgfp.one/OOK7",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 4 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2001_ca_wwe_network",
+      "type": "tv",
+      "name": "002 • [CA] WWE Network",
+      "poster": "http://lgfp.one/WNK4",
+      "background": "http://lgfp.one/WNK4",
+      "logo": "http://lgfp.one/WNK4",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 1 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2002_usa_fight_network_mma_network",
+      "type": "tv",
+      "name": "003 • [USA] Fight Network / MMA Network",
+      "poster": "http://lgfp.one/WDH8",
+      "background": "http://lgfp.one/WDH8",
+      "logo": "http://lgfp.one/WDH8",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 1 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2003_usa_fight_sport_hd",
+      "type": "tv",
+      "name": "004 • [USA] Fight Sport HD",
+      "poster": "http://lgfp.one/WET4",
+      "background": "http://lgfp.one/WET4",
+      "logo": "http://lgfp.one/WET4",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 1 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2004_usa_pfl_mma",
+      "type": "tv",
+      "name": "005 • [USA] PFL MMA",
+      "poster": "http://lgfp.one/WHK0",
+      "background": "http://lgfp.one/WHK0",
+      "logo": "http://lgfp.one/WHK0",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 1 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2005_usa_ppv_ufc_fight_pass",
+      "type": "tv",
+      "name": "006 • [USA] PPV UFC FIGHT PASS",
+      "poster": "http://lgfp.one/WHB0",
+      "background": "http://lgfp.one/WHB0",
+      "logo": "http://lgfp.one/WHB0",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 1 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2006_usa_tna_wrestling_channel",
+      "type": "tv",
+      "name": "007 • [USA] TNA Wrestling Channel",
+      "poster": "http://lgfp.one/WHL0",
+      "background": "http://lgfp.one/WHL0",
+      "logo": "http://lgfp.one/WHL0",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 1 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2007_usa_ufc",
+      "type": "tv",
+      "name": "008 • [USA] UFC",
+      "poster": "http://lgfp.one/WHN6",
+      "background": "http://lgfp.one/WHN6",
+      "logo": "http://lgfp.one/WHN6",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 1 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2008_usa_wwe",
+      "type": "tv",
+      "name": "009 • [USA] WWE",
+      "poster": "http://lgfp.one/WES6",
+      "background": "http://lgfp.one/WES6",
+      "logo": "http://lgfp.one/WES6",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 1 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2009_za_supersport_wwe",
+      "type": "tv",
+      "name": "010 • [ZA] SuperSport WWE",
+      "poster": "http://lgfp.one/WOK9",
+      "background": "http://lgfp.one/WOK9",
+      "logo": "http://lgfp.one/WOK9",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 1 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2010_combate_4k",
+      "type": "tv",
+      "name": "011 • Combate 4K",
+      "poster": "http://clbtw.net/static/logos/canais/combate.png",
+      "background": "http://clbtw.net/static/logos/canais/combate.png",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 20 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2011_fight_network",
+      "type": "tv",
+      "name": "012 • FIGHT NETWORK",
+      "poster": "http://lgfp.one/PDG6",
+      "background": "http://lgfp.one/PDG6",
+      "logo": "http://lgfp.one/PDG6",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 5 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2012_ufc_fight_pass_1",
+      "type": "tv",
+      "name": "013 • UFC FIGHT PASS 1",
+      "poster": "http://lgfp.one/XRL",
+      "background": "http://lgfp.one/XRL",
+      "logo": "http://lgfp.one/XRL",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 1 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2013_ufc_fight_pass_2",
+      "type": "tv",
+      "name": "014 • UFC Fight Pass 2",
+      "poster": "http://lgfp.one/DYS4",
+      "background": "http://lgfp.one/DYS4",
+      "logo": "http://lgfp.one/DYS4",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 1 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2014_ufc_fight_pass_3",
+      "type": "tv",
+      "name": "015 • UFC FIGHT PASS 3",
+      "poster": "http://lgfp.one/XRK",
+      "background": "http://lgfp.one/XRK",
+      "logo": "http://lgfp.one/XRK",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 1 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2015_ufc_fight_pass_fhd",
+      "type": "tv",
+      "name": "016 • UFC Fight Pass FHD",
+      "poster": "http://lgfp.one/WET8",
+      "background": "http://lgfp.one/WET8",
+      "logo": "http://lgfp.one/WET8",
+      "posterShape": "landscape",
+      "description": "Lutas / UFC / MMA • 10 servidor(es)",
+      "genres": [
+        "Lutas / UFC / MMA"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2019_usa_the_last_gunfight",
+      "type": "tv",
+      "name": "020 • [USA] The Last GunFight",
+      "poster": "http://lgfp.one/WJK7",
+      "background": "http://lgfp.one/WJK7",
+      "logo": "http://lgfp.one/WJK7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2021_fight_box",
+      "type": "tv",
+      "name": "022 • FIGHT BOX",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2325_ca_sportsnet_ppv",
+      "type": "tv",
+      "name": "326 • [CA] SportsNet PPV",
+      "poster": "http://lgfp.one/WNF3",
+      "background": "http://lgfp.one/WNF3",
+      "logo": "http://lgfp.one/WNF3",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2383_usa_ppv_01",
+      "type": "tv",
+      "name": "384 • [USA] PPV 01",
+      "poster": "http://lgfp.one/WGZ4",
+      "background": "http://lgfp.one/WGZ4",
+      "logo": "http://lgfp.one/WGZ4",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2384_usa_ppv_02",
+      "type": "tv",
+      "name": "385 • [USA] PPV 02",
+      "poster": "http://lgfp.one/WGZ5",
+      "background": "http://lgfp.one/WGZ5",
+      "logo": "http://lgfp.one/WGZ5",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2385_usa_ppv_03",
+      "type": "tv",
+      "name": "386 • [USA] PPV 03",
+      "poster": "http://lgfp.one/WGZ6",
+      "background": "http://lgfp.one/WGZ6",
+      "logo": "http://lgfp.one/WGZ6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2386_usa_ppv_04",
+      "type": "tv",
+      "name": "387 • [USA] PPV 04",
+      "poster": "http://lgfp.one/WGZ7",
+      "background": "http://lgfp.one/WGZ7",
+      "logo": "http://lgfp.one/WGZ7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2387_usa_ppv_05",
+      "type": "tv",
+      "name": "388 • [USA] PPV 05",
+      "poster": "http://lgfp.one/WGZ8",
+      "background": "http://lgfp.one/WGZ8",
+      "logo": "http://lgfp.one/WGZ8",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2388_usa_ppv_06",
+      "type": "tv",
+      "name": "389 • [USA] PPV 06",
+      "poster": "http://lgfp.one/WGZ9",
+      "background": "http://lgfp.one/WGZ9",
+      "logo": "http://lgfp.one/WGZ9",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2389_usa_ppv_07",
+      "type": "tv",
+      "name": "390 • [USA] PPV 07",
+      "poster": "http://lgfp.one/WHA0",
+      "background": "http://lgfp.one/WHA0",
+      "logo": "http://lgfp.one/WHA0",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2390_usa_ppv_09",
+      "type": "tv",
+      "name": "391 • [USA] PPV 09",
+      "poster": "http://lgfp.one/WHA1",
+      "background": "http://lgfp.one/WHA1",
+      "logo": "http://lgfp.one/WHA1",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2392_usa_ppv_10",
+      "type": "tv",
+      "name": "393 • [USA] PPV 10",
+      "poster": "http://lgfp.one/WHA2",
+      "background": "http://lgfp.one/WHA2",
+      "logo": "http://lgfp.one/WHA2",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2393_usa_ppv_11",
+      "type": "tv",
+      "name": "394 • [USA] PPV 11",
+      "poster": "http://lgfp.one/WHA3",
+      "background": "http://lgfp.one/WHA3",
+      "logo": "http://lgfp.one/WHA3",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2394_usa_ppv_12",
+      "type": "tv",
+      "name": "395 • [USA] PPV 12",
+      "poster": "http://lgfp.one/WHA4",
+      "background": "http://lgfp.one/WHA4",
+      "logo": "http://lgfp.one/WHA4",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2395_usa_ppv_13",
+      "type": "tv",
+      "name": "396 • [USA] PPV 13",
+      "poster": "http://lgfp.one/WHA5",
+      "background": "http://lgfp.one/WHA5",
+      "logo": "http://lgfp.one/WHA5",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2396_usa_ppv_14",
+      "type": "tv",
+      "name": "397 • [USA] PPV 14",
+      "poster": "http://lgfp.one/WHA6",
+      "background": "http://lgfp.one/WHA6",
+      "logo": "http://lgfp.one/WHA6",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2397_usa_ppv_15",
+      "type": "tv",
+      "name": "398 • [USA] PPV 15",
+      "poster": "http://lgfp.one/WHA7",
+      "background": "http://lgfp.one/WHA7",
+      "logo": "http://lgfp.one/WHA7",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2398_usa_ppv_16",
+      "type": "tv",
+      "name": "399 • [USA] PPV 16",
+      "poster": "http://lgfp.one/WHA8",
+      "background": "http://lgfp.one/WHA8",
+      "logo": "http://lgfp.one/WHA8",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
+      ]
+    },
+    {
+      "id": "iracema_esportes_2399_usa_ppv_17",
+      "type": "tv",
+      "name": "400 • [USA] PPV 17",
+      "poster": "http://lgfp.one/WHA9",
+      "background": "http://lgfp.one/WHA9",
+      "logo": "http://lgfp.one/WHA9",
+      "posterShape": "landscape",
+      "description": "Esportes / Futebol • 1 servidor(es)",
+      "genres": [
+        "Esportes / Futebol"
       ]
     }
   ]
