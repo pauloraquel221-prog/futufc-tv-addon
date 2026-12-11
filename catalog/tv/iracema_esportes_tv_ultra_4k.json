@@ -1,58 +1,6 @@
 {
   "metas": [
     {
-      "id": "iracema_esportes_full_0031_uk_sky_select_premiere_schedule_4k",
-      "type": "tv",
-      "name": "0031 • [UK] Sky Select Premiere Schedule 4K",
-      "poster": "http://lgfp.one/WWK4",
-      "background": "http://lgfp.one/WWK4",
-      "logo": "http://lgfp.one/WWK4",
-      "posterShape": "landscape",
-      "description": "Canais | Reino Unido • 2 fonte(s) online",
-      "genres": [
-        "Canais | Reino Unido"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0034_like_gecko_chrome_130_0_0_0_safari_537",
-      "type": "tv",
-      "name": "0034 • like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Sports\",Eurosport 4K Czechia",
-      "poster": "https://i.imgur.com/0o3zjC7.png",
-      "background": "https://i.imgur.com/0o3zjC7.png",
-      "logo": "https://i.imgur.com/0o3zjC7.png",
-      "posterShape": "landscape",
-      "description": "Sports • 1 fonte(s) online",
-      "genres": [
-        "Sports"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0165_fr_canal_4k_ultra",
-      "type": "tv",
-      "name": "0165 • [FR] Canal+ 4K Ultra",
-      "poster": "http://lgfp.one/WTU7",
-      "background": "http://lgfp.one/WTU7",
-      "logo": "http://lgfp.one/WTU7",
-      "posterShape": "landscape",
-      "description": "Canais | França • 2 fonte(s) online",
-      "genres": [
-        "Canais | França"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0228_tr_beinsports_4k",
-      "type": "tv",
-      "name": "0228 • [TR] beINSPORTS 4K",
-      "poster": "http://lgfp.one/WXT7",
-      "background": "http://lgfp.one/WXT7",
-      "logo": "http://lgfp.one/WXT7",
-      "posterShape": "landscape",
-      "description": "Canais |  Turquia • 2 fonte(s) online",
-      "genres": [
-        "Canais |  Turquia"
-      ]
-    },
-    {
       "id": "iracema_esportes_full_1695_paramount_channel_4k",
       "type": "tv",
       "name": "1695 • Paramount Channel 4K",
@@ -89,6 +37,58 @@
       "description": "Esportes • 7 fonte(s) online",
       "genres": [
         "Esportes"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0034_like_gecko_chrome_130_0_0_0_safari_537",
+      "type": "tv",
+      "name": "0034 • Eurosport 4K Czechia",
+      "poster": "https://i.imgur.com/0o3zjC7.png",
+      "background": "https://i.imgur.com/0o3zjC7.png",
+      "logo": "https://i.imgur.com/0o3zjC7.png",
+      "posterShape": "landscape",
+      "description": "Sports • 1 fonte(s) online",
+      "genres": [
+        "Sports"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0031_uk_sky_select_premiere_schedule_4k",
+      "type": "tv",
+      "name": "0031 • [UK] Sky Select Premiere Schedule 4K",
+      "poster": "http://lgfp.one/WWK4",
+      "background": "http://lgfp.one/WWK4",
+      "logo": "http://lgfp.one/WWK4",
+      "posterShape": "landscape",
+      "description": "Canais | Reino Unido • 2 fonte(s) online",
+      "genres": [
+        "Canais | Reino Unido"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0165_fr_canal_4k_ultra",
+      "type": "tv",
+      "name": "0165 • [FR] Canal+ 4K Ultra",
+      "poster": "http://lgfp.one/WTU7",
+      "background": "http://lgfp.one/WTU7",
+      "logo": "http://lgfp.one/WTU7",
+      "posterShape": "landscape",
+      "description": "Canais | França • 2 fonte(s) online",
+      "genres": [
+        "Canais | França"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0228_tr_beinsports_4k",
+      "type": "tv",
+      "name": "0228 • [TR] beINSPORTS 4K",
+      "poster": "http://lgfp.one/WXT7",
+      "background": "http://lgfp.one/WXT7",
+      "logo": "http://lgfp.one/WXT7",
+      "posterShape": "landscape",
+      "description": "Canais |  Turquia • 2 fonte(s) online",
+      "genres": [
+        "Canais |  Turquia"
       ]
     }
   ]

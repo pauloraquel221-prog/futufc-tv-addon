@@ -1,448 +1,6 @@
 {
   "metas": [
     {
-      "id": "iracema_esportes_full_0061_usa_paramount_network",
-      "type": "tv",
-      "name": "0061 • [USA] Paramount Network",
-      "poster": "http://lgfp.one/WEV8",
-      "background": "http://lgfp.one/WEV8",
-      "logo": "http://lgfp.one/WEV8",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0078_usa_fight_network_mma_network",
-      "type": "tv",
-      "name": "0078 • [USA] Fight Network / MMA Network",
-      "poster": "http://lgfp.one/WDH8",
-      "background": "http://lgfp.one/WDH8",
-      "logo": "http://lgfp.one/WDH8",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0103_ca_fight_network",
-      "type": "tv",
-      "name": "0103 • [CA] Fight Network",
-      "poster": "http://lgfp.one/WMS7",
-      "background": "http://lgfp.one/WMS7",
-      "logo": "http://lgfp.one/WMS7",
-      "posterShape": "landscape",
-      "description": "Canais | Canada • 2 fonte(s) online",
-      "genres": [
-        "Canais | Canada"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0109_ca_wwe_network",
-      "type": "tv",
-      "name": "0109 • [CA] WWE Network",
-      "poster": "http://lgfp.one/WNK4",
-      "background": "http://lgfp.one/WNK4",
-      "logo": "http://lgfp.one/WNK4",
-      "posterShape": "landscape",
-      "description": "Canais | Canada • 2 fonte(s) online",
-      "genres": [
-        "Canais | Canada"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0144_usa_pfl_mma",
-      "type": "tv",
-      "name": "0144 • [USA] PFL MMA",
-      "poster": "http://lgfp.one/WHK0",
-      "background": "http://lgfp.one/WHK0",
-      "logo": "http://lgfp.one/WHK0",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0218_pt_fight_network",
-      "type": "tv",
-      "name": "0218 • [PT] Fight Network",
-      "poster": "http://lgfp.one/WNP8",
-      "background": "http://lgfp.one/WNP8",
-      "logo": "http://lgfp.one/WNP8",
-      "posterShape": "landscape",
-      "description": "Canais | Portugal • 2 fonte(s) online",
-      "genres": [
-        "Canais | Portugal"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0243_usa_ppv_ufc_fight_pass",
-      "type": "tv",
-      "name": "0243 • [USA] PPV UFC FIGHT PASS",
-      "poster": "http://lgfp.one/WHB0",
-      "background": "http://lgfp.one/WHB0",
-      "logo": "http://lgfp.one/WHB0",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0262_uk_fight_network",
-      "type": "tv",
-      "name": "0262 • [UK] Fight Network",
-      "poster": "http://lgfp.one/WWU3",
-      "background": "http://lgfp.one/WWU3",
-      "logo": "http://lgfp.one/WWU3",
-      "posterShape": "landscape",
-      "description": "Canais | Reino Unido • 2 fonte(s) online",
-      "genres": [
-        "Canais | Reino Unido"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0306_usa_fight_network",
-      "type": "tv",
-      "name": "0306 • [USA] Fight Network",
-      "poster": "http://lgfp.one/WDH7",
-      "background": "http://lgfp.one/WDH7",
-      "logo": "http://lgfp.one/WDH7",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0307_usa_fight_sport_hd",
-      "type": "tv",
-      "name": "0307 • [USA] Fight Sport HD",
-      "poster": "http://lgfp.one/WET4",
-      "background": "http://lgfp.one/WET4",
-      "logo": "http://lgfp.one/WET4",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0337_usa_immaculate",
-      "type": "tv",
-      "name": "0337 • [USA] Immaculate",
-      "poster": "http://lgfp.one/WLR0",
-      "background": "http://lgfp.one/WLR0",
-      "logo": "http://lgfp.one/WLR0",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0341_usa_ufc",
-      "type": "tv",
-      "name": "0341 • [USA] UFC",
-      "poster": "http://lgfp.one/WHN6",
-      "background": "http://lgfp.one/WHN6",
-      "logo": "http://lgfp.one/WHN6",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0384_usa_nfl_01_preseason_commanders_vs_lio",
-      "type": "tv",
-      "name": "0384 • [USA] NFL 01 Preseason: Commanders vs Lions",
-      "poster": "http://lgfp.one/WEY7",
-      "background": "http://lgfp.one/WEY7",
-      "logo": "http://lgfp.one/WEY7",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0441_usa_nfl_washington_commanders",
-      "type": "tv",
-      "name": "0441 • [USA] NFL Washington Commanders",
-      "poster": "http://lgfp.one/WFE1",
-      "background": "http://lgfp.one/WFE1",
-      "logo": "http://lgfp.one/WFE1",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0446_usa_ufc_fight_pass",
-      "type": "tv",
-      "name": "0446 • [USA] UFC Fight Pass",
-      "poster": "http://lgfp.one/WET8",
-      "background": "http://lgfp.one/WET8",
-      "logo": "http://lgfp.one/WET8",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0510_usa_the_last_gunfight",
-      "type": "tv",
-      "name": "0510 • [USA] The Last GunFight",
-      "poster": "http://lgfp.one/WJK7",
-      "background": "http://lgfp.one/WJK7",
-      "logo": "http://lgfp.one/WJK7",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0522_usa_wwe",
-      "type": "tv",
-      "name": "0522 • [USA] WWE",
-      "poster": "http://lgfp.one/WES6",
-      "background": "http://lgfp.one/WES6",
-      "logo": "http://lgfp.one/WES6",
-      "posterShape": "landscape",
-      "description": "Canais | Estados Unidos • 2 fonte(s) online",
-      "genres": [
-        "Canais | Estados Unidos"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0531_za_emmanuel_tv",
-      "type": "tv",
-      "name": "0531 • [ZA] Emmanuel TV",
-      "poster": "http://lgfp.one/WOD7",
-      "background": "http://lgfp.one/WOD7",
-      "logo": "http://lgfp.one/WOD7",
-      "posterShape": "landscape",
-      "description": "Canais | Africa do Sul • 2 fonte(s) online",
-      "genres": [
-        "Canais | Africa do Sul"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0532_za_supersport_wwe",
-      "type": "tv",
-      "name": "0532 • [ZA] SuperSport WWE",
-      "poster": "http://lgfp.one/WOK9",
-      "background": "http://lgfp.one/WOK9",
-      "logo": "http://lgfp.one/WOK9",
-      "posterShape": "landscape",
-      "description": "Canais | Africa do Sul • 2 fonte(s) online",
-      "genres": [
-        "Canais | Africa do Sul"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0745_ep121_o_coelho_boxer",
-      "type": "tv",
-      "name": "0745 • EP121-O_coelho_boxer",
-      "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/looney-tunes.jpg",
-      "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/looney-tunes.jpg",
-      "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/looney-tunes.jpg",
-      "posterShape": "landscape",
-      "description": "Looney Tunes • 1 fonte(s) online",
-      "genres": [
-        "Looney Tunes"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0747_pfl_mma",
-      "type": "tv",
-      "name": "0747 • PFL MMA",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_pfl.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_pfl.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_pfl.svg",
-      "posterShape": "landscape",
-      "description": "Esportes e Lutas • 1 fonte(s) online",
-      "genres": [
-        "Esportes e Lutas"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0806_fight_box",
-      "type": "tv",
-      "name": "0806 • FIGHT BOX",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "posterShape": "landscape",
-      "description": "Canais | Esportes • 2 fonte(s) online",
-      "genres": [
-        "Canais | Esportes"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0807_fight_network_720p",
-      "type": "tv",
-      "name": "0807 • Fight Network (720p)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
-      "posterShape": "landscape",
-      "description": "Esportes e Lutas • 2 fonte(s) online",
-      "genres": [
-        "Esportes e Lutas"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0808_fightbox_poland_576i",
-      "type": "tv",
-      "name": "0808 • FightBox Poland (576i)",
-      "poster": "https://i.imgur.com/mRsnztA.png",
-      "background": "https://i.imgur.com/mRsnztA.png",
-      "logo": "https://i.imgur.com/mRsnztA.png",
-      "posterShape": "landscape",
-      "description": "Sports • 1 fonte(s) online",
-      "genres": [
-        "Sports"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0839_ufc",
-      "type": "tv",
-      "name": "0839 • UFC",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "posterShape": "landscape",
-      "description": "Esportes e Lutas • 1 fonte(s) online",
-      "genres": [
-        "Esportes e Lutas"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0910_ufc_m3u8",
-      "type": "tv",
-      "name": "0910 • UFC (M3U8)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "posterShape": "landscape",
-      "description": "UFC • 1 fonte(s) online",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_0988_ufc_24h",
-      "type": "tv",
-      "name": "0988 • UFC 24H",
-      "poster": "http://lgfp.one/OOK7",
-      "background": "http://lgfp.one/OOK7",
-      "logo": "http://lgfp.one/OOK7",
-      "posterShape": "landscape",
-      "description": "Canais | 24 Horas • 2 fonte(s) online",
-      "genres": [
-        "Canais | 24 Horas"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_1012_ufc_fight_pass_hls",
-      "type": "tv",
-      "name": "1012 • UFC Fight Pass (HLS)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "posterShape": "landscape",
-      "description": "UFC • 1 fonte(s) online",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_1021_match_fighter_hls",
-      "type": "tv",
-      "name": "1021 • Match! Fighter (HLS)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "landscape",
-      "description": "UFC • 1 fonte(s) online",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_1022_match_fighter_m3u",
-      "type": "tv",
-      "name": "1022 • Match! Fighter (M3U)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "landscape",
-      "description": "UFC • 1 fonte(s) online",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_1023_match_fighter_m3u8",
-      "type": "tv",
-      "name": "1023 • Match! Fighter (M3U8)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-      "posterShape": "landscape",
-      "description": "UFC • 1 fonte(s) online",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_1058_ufc_fight_pass_rtmp",
-      "type": "tv",
-      "name": "1058 • UFC Fight Pass (RTMP)",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "posterShape": "landscape",
-      "description": "UFC • 2 fonte(s) online",
-      "genres": [
-        "UFC"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_1067_ufc_fight_pass_1",
-      "type": "tv",
-      "name": "1067 • UFC FIGHT PASS 1",
-      "poster": "http://lgfp.one/XRL",
-      "background": "http://lgfp.one/XRL",
-      "logo": "http://lgfp.one/XRL",
-      "posterShape": "landscape",
-      "description": "Canais | Esportes • 2 fonte(s) online",
-      "genres": [
-        "Canais | Esportes"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_1076_ufc_fight_pass_2",
-      "type": "tv",
-      "name": "1076 • UFC Fight Pass 2",
-      "poster": "http://lgfp.one/DYS4",
-      "background": "http://lgfp.one/DYS4",
-      "logo": "http://lgfp.one/DYS4",
-      "posterShape": "landscape",
-      "description": "Canais | Esportes • 2 fonte(s) online",
-      "genres": [
-        "Canais | Esportes"
-      ]
-    },
-    {
       "id": "iracema_esportes_full_1078_paramount_m3u8",
       "type": "tv",
       "name": "1078 • Paramount+ (M3U8)",
@@ -479,19 +37,6 @@
       "description": "Canais | Paramount + • 4 fonte(s) online",
       "genres": [
         "Canais | Paramount +"
-      ]
-    },
-    {
-      "id": "iracema_esportes_full_1089_ufc_fight_pass_3",
-      "type": "tv",
-      "name": "1089 • UFC FIGHT PASS 3",
-      "poster": "http://lgfp.one/XRK",
-      "background": "http://lgfp.one/XRK",
-      "logo": "http://lgfp.one/XRK",
-      "posterShape": "landscape",
-      "description": "Canais | Esportes • 2 fonte(s) online",
-      "genres": [
-        "Canais | Esportes"
       ]
     },
     {
@@ -599,16 +144,159 @@
       ]
     },
     {
-      "id": "iracema_esportes_full_1357_ca_sportsnet_ppv",
+      "id": "iracema_esportes_full_1695_paramount_channel_4k",
       "type": "tv",
-      "name": "1357 • [CA] SportsNet PPV",
-      "poster": "http://lgfp.one/WNF3",
-      "background": "http://lgfp.one/WNF3",
-      "logo": "http://lgfp.one/WNF3",
+      "name": "1695 • Paramount Channel 4K",
+      "poster": "http://vaiagora.vip/static/logos/canais/paramount.png",
+      "background": "http://vaiagora.vip/static/logos/canais/paramount.png",
+      "logo": "http://vaiagora.vip/static/logos/canais/paramount.png",
       "posterShape": "landscape",
-      "description": "Canais | Canada • 2 fonte(s) online",
+      "description": "Esportes • 2 fonte(s) online",
       "genres": [
-        "Canais | Canada"
+        "Esportes"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0747_pfl_mma",
+      "type": "tv",
+      "name": "0747 • PFL MMA",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_pfl.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_pfl.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_pfl.svg",
+      "posterShape": "landscape",
+      "description": "Esportes e Lutas • 1 fonte(s) online",
+      "genres": [
+        "Esportes e Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0839_ufc",
+      "type": "tv",
+      "name": "0839 • UFC",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "posterShape": "landscape",
+      "description": "Esportes e Lutas • 1 fonte(s) online",
+      "genres": [
+        "Esportes e Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0910_ufc_m3u8",
+      "type": "tv",
+      "name": "0910 • UFC (M3U8)",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "posterShape": "landscape",
+      "description": "UFC • 1 fonte(s) online",
+      "genres": [
+        "UFC"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0988_ufc_24h",
+      "type": "tv",
+      "name": "0988 • UFC 24H",
+      "poster": "http://lgfp.one/OOK7",
+      "background": "http://lgfp.one/OOK7",
+      "logo": "http://lgfp.one/OOK7",
+      "posterShape": "landscape",
+      "description": "Canais | 24 Horas • 2 fonte(s) online",
+      "genres": [
+        "Canais | 24 Horas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_1012_ufc_fight_pass_hls",
+      "type": "tv",
+      "name": "1012 • UFC Fight Pass (HLS)",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "posterShape": "landscape",
+      "description": "UFC • 1 fonte(s) online",
+      "genres": [
+        "UFC"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_1058_ufc_fight_pass_rtmp",
+      "type": "tv",
+      "name": "1058 • UFC Fight Pass (RTMP)",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "posterShape": "landscape",
+      "description": "UFC • 2 fonte(s) online",
+      "genres": [
+        "UFC"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_1067_ufc_fight_pass_1",
+      "type": "tv",
+      "name": "1067 • UFC FIGHT PASS 1",
+      "poster": "http://lgfp.one/XRL",
+      "background": "http://lgfp.one/XRL",
+      "logo": "http://lgfp.one/XRL",
+      "posterShape": "landscape",
+      "description": "Canais | Esportes • 2 fonte(s) online",
+      "genres": [
+        "Canais | Esportes"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_1076_ufc_fight_pass_2",
+      "type": "tv",
+      "name": "1076 • UFC Fight Pass 2",
+      "poster": "http://lgfp.one/DYS4",
+      "background": "http://lgfp.one/DYS4",
+      "logo": "http://lgfp.one/DYS4",
+      "posterShape": "landscape",
+      "description": "Canais | Esportes • 2 fonte(s) online",
+      "genres": [
+        "Canais | Esportes"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_1089_ufc_fight_pass_3",
+      "type": "tv",
+      "name": "1089 • UFC FIGHT PASS 3",
+      "poster": "http://lgfp.one/XRK",
+      "background": "http://lgfp.one/XRK",
+      "logo": "http://lgfp.one/XRK",
+      "posterShape": "landscape",
+      "description": "Canais | Esportes • 2 fonte(s) online",
+      "genres": [
+        "Canais | Esportes"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_1694_24h_ufc_24h",
+      "type": "tv",
+      "name": "1694 • [24H] UFC 24H",
+      "poster": "https://img.faz-o-eli.online/ufc.png",
+      "background": "https://img.faz-o-eli.online/ufc.png",
+      "logo": "https://img.faz-o-eli.online/ufc.png",
+      "posterShape": "landscape",
+      "description": "Esportes • 1 fonte(s) online",
+      "genres": [
+        "Esportes"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0061_usa_paramount_network",
+      "type": "tv",
+      "name": "0061 • [USA] Paramount Network",
+      "poster": "http://lgfp.one/WEV8",
+      "background": "http://lgfp.one/WEV8",
+      "logo": "http://lgfp.one/WEV8",
+      "posterShape": "landscape",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
+      "genres": [
+        "Canais | Estados Unidos"
       ]
     },
     {
@@ -677,29 +365,341 @@
       ]
     },
     {
-      "id": "iracema_esportes_full_1694_24h_ufc_24h",
+      "id": "iracema_esportes_full_0144_usa_pfl_mma",
       "type": "tv",
-      "name": "1694 • [24H] UFC 24H",
-      "poster": "https://img.faz-o-eli.online/ufc.png",
-      "background": "https://img.faz-o-eli.online/ufc.png",
-      "logo": "https://img.faz-o-eli.online/ufc.png",
+      "name": "0144 • [USA] PFL MMA",
+      "poster": "http://lgfp.one/WHK0",
+      "background": "http://lgfp.one/WHK0",
+      "logo": "http://lgfp.one/WHK0",
       "posterShape": "landscape",
-      "description": "Esportes • 1 fonte(s) online",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
       "genres": [
-        "Esportes"
+        "Canais | Estados Unidos"
       ]
     },
     {
-      "id": "iracema_esportes_full_1695_paramount_channel_4k",
+      "id": "iracema_esportes_full_0243_usa_ppv_ufc_fight_pass",
       "type": "tv",
-      "name": "1695 • Paramount Channel 4K",
-      "poster": "http://vaiagora.vip/static/logos/canais/paramount.png",
-      "background": "http://vaiagora.vip/static/logos/canais/paramount.png",
-      "logo": "http://vaiagora.vip/static/logos/canais/paramount.png",
+      "name": "0243 • [USA] PPV UFC FIGHT PASS",
+      "poster": "http://lgfp.one/WHB0",
+      "background": "http://lgfp.one/WHB0",
+      "logo": "http://lgfp.one/WHB0",
       "posterShape": "landscape",
-      "description": "Esportes • 2 fonte(s) online",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
       "genres": [
-        "Esportes"
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0341_usa_ufc",
+      "type": "tv",
+      "name": "0341 • [USA] UFC",
+      "poster": "http://lgfp.one/WHN6",
+      "background": "http://lgfp.one/WHN6",
+      "logo": "http://lgfp.one/WHN6",
+      "posterShape": "landscape",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0446_usa_ufc_fight_pass",
+      "type": "tv",
+      "name": "0446 • [USA] UFC Fight Pass",
+      "poster": "http://lgfp.one/WET8",
+      "background": "http://lgfp.one/WET8",
+      "logo": "http://lgfp.one/WET8",
+      "posterShape": "landscape",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0531_za_emmanuel_tv",
+      "type": "tv",
+      "name": "0531 • [ZA] Emmanuel TV",
+      "poster": "http://lgfp.one/WOD7",
+      "background": "http://lgfp.one/WOD7",
+      "logo": "http://lgfp.one/WOD7",
+      "posterShape": "landscape",
+      "description": "Canais | Africa do Sul • 2 fonte(s) online",
+      "genres": [
+        "Canais | Africa do Sul"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0532_za_supersport_wwe",
+      "type": "tv",
+      "name": "0532 • [ZA] SuperSport WWE",
+      "poster": "http://lgfp.one/WOK9",
+      "background": "http://lgfp.one/WOK9",
+      "logo": "http://lgfp.one/WOK9",
+      "posterShape": "landscape",
+      "description": "Canais | Africa do Sul • 2 fonte(s) online",
+      "genres": [
+        "Canais | Africa do Sul"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0745_ep121_o_coelho_boxer",
+      "type": "tv",
+      "name": "0745 • EP121-O_coelho_boxer",
+      "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/looney-tunes.jpg",
+      "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/looney-tunes.jpg",
+      "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/looney-tunes.jpg",
+      "posterShape": "landscape",
+      "description": "Looney Tunes • 1 fonte(s) online",
+      "genres": [
+        "Looney Tunes"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0806_fight_box",
+      "type": "tv",
+      "name": "0806 • FIGHT BOX",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+      "posterShape": "landscape",
+      "description": "Canais | Esportes • 2 fonte(s) online",
+      "genres": [
+        "Canais | Esportes"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0807_fight_network_720p",
+      "type": "tv",
+      "name": "0807 • Fight Network (720p)",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_mma.svg",
+      "posterShape": "landscape",
+      "description": "Esportes e Lutas • 2 fonte(s) online",
+      "genres": [
+        "Esportes e Lutas"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0808_fightbox_poland_576i",
+      "type": "tv",
+      "name": "0808 • FightBox Poland (576i)",
+      "poster": "https://i.imgur.com/mRsnztA.png",
+      "background": "https://i.imgur.com/mRsnztA.png",
+      "logo": "https://i.imgur.com/mRsnztA.png",
+      "posterShape": "landscape",
+      "description": "Sports • 1 fonte(s) online",
+      "genres": [
+        "Sports"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_1021_match_fighter_hls",
+      "type": "tv",
+      "name": "1021 • Match! Fighter (HLS)",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "description": "UFC • 1 fonte(s) online",
+      "genres": [
+        "UFC"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_1022_match_fighter_m3u",
+      "type": "tv",
+      "name": "1022 • Match! Fighter (M3U)",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "description": "UFC • 1 fonte(s) online",
+      "genres": [
+        "UFC"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_1023_match_fighter_m3u8",
+      "type": "tv",
+      "name": "1023 • Match! Fighter (M3U8)",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "description": "UFC • 1 fonte(s) online",
+      "genres": [
+        "UFC"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0078_usa_fight_network_mma_network",
+      "type": "tv",
+      "name": "0078 • [USA] Fight Network / MMA Network",
+      "poster": "http://lgfp.one/WDH8",
+      "background": "http://lgfp.one/WDH8",
+      "logo": "http://lgfp.one/WDH8",
+      "posterShape": "landscape",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0103_ca_fight_network",
+      "type": "tv",
+      "name": "0103 • [CA] Fight Network",
+      "poster": "http://lgfp.one/WMS7",
+      "background": "http://lgfp.one/WMS7",
+      "logo": "http://lgfp.one/WMS7",
+      "posterShape": "landscape",
+      "description": "Canais | Canada • 2 fonte(s) online",
+      "genres": [
+        "Canais | Canada"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0109_ca_wwe_network",
+      "type": "tv",
+      "name": "0109 • [CA] WWE Network",
+      "poster": "http://lgfp.one/WNK4",
+      "background": "http://lgfp.one/WNK4",
+      "logo": "http://lgfp.one/WNK4",
+      "posterShape": "landscape",
+      "description": "Canais | Canada • 2 fonte(s) online",
+      "genres": [
+        "Canais | Canada"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0218_pt_fight_network",
+      "type": "tv",
+      "name": "0218 • [PT] Fight Network",
+      "poster": "http://lgfp.one/WNP8",
+      "background": "http://lgfp.one/WNP8",
+      "logo": "http://lgfp.one/WNP8",
+      "posterShape": "landscape",
+      "description": "Canais | Portugal • 2 fonte(s) online",
+      "genres": [
+        "Canais | Portugal"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0262_uk_fight_network",
+      "type": "tv",
+      "name": "0262 • [UK] Fight Network",
+      "poster": "http://lgfp.one/WWU3",
+      "background": "http://lgfp.one/WWU3",
+      "logo": "http://lgfp.one/WWU3",
+      "posterShape": "landscape",
+      "description": "Canais | Reino Unido • 2 fonte(s) online",
+      "genres": [
+        "Canais | Reino Unido"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0306_usa_fight_network",
+      "type": "tv",
+      "name": "0306 • [USA] Fight Network",
+      "poster": "http://lgfp.one/WDH7",
+      "background": "http://lgfp.one/WDH7",
+      "logo": "http://lgfp.one/WDH7",
+      "posterShape": "landscape",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0307_usa_fight_sport_hd",
+      "type": "tv",
+      "name": "0307 • [USA] Fight Sport HD",
+      "poster": "http://lgfp.one/WET4",
+      "background": "http://lgfp.one/WET4",
+      "logo": "http://lgfp.one/WET4",
+      "posterShape": "landscape",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0337_usa_immaculate",
+      "type": "tv",
+      "name": "0337 • [USA] Immaculate",
+      "poster": "http://lgfp.one/WLR0",
+      "background": "http://lgfp.one/WLR0",
+      "logo": "http://lgfp.one/WLR0",
+      "posterShape": "landscape",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0384_usa_nfl_01_preseason_commanders_vs_lio",
+      "type": "tv",
+      "name": "0384 • [USA] NFL 01 Preseason: Commanders vs Lions",
+      "poster": "http://lgfp.one/WEY7",
+      "background": "http://lgfp.one/WEY7",
+      "logo": "http://lgfp.one/WEY7",
+      "posterShape": "landscape",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0441_usa_nfl_washington_commanders",
+      "type": "tv",
+      "name": "0441 • [USA] NFL Washington Commanders",
+      "poster": "http://lgfp.one/WFE1",
+      "background": "http://lgfp.one/WFE1",
+      "logo": "http://lgfp.one/WFE1",
+      "posterShape": "landscape",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0510_usa_the_last_gunfight",
+      "type": "tv",
+      "name": "0510 • [USA] The Last GunFight",
+      "poster": "http://lgfp.one/WJK7",
+      "background": "http://lgfp.one/WJK7",
+      "logo": "http://lgfp.one/WJK7",
+      "posterShape": "landscape",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_0522_usa_wwe",
+      "type": "tv",
+      "name": "0522 • [USA] WWE",
+      "poster": "http://lgfp.one/WES6",
+      "background": "http://lgfp.one/WES6",
+      "logo": "http://lgfp.one/WES6",
+      "posterShape": "landscape",
+      "description": "Canais | Estados Unidos • 2 fonte(s) online",
+      "genres": [
+        "Canais | Estados Unidos"
+      ]
+    },
+    {
+      "id": "iracema_esportes_full_1357_ca_sportsnet_ppv",
+      "type": "tv",
+      "name": "1357 • [CA] SportsNet PPV",
+      "poster": "http://lgfp.one/WNF3",
+      "background": "http://lgfp.one/WNF3",
+      "logo": "http://lgfp.one/WNF3",
+      "posterShape": "landscape",
+      "description": "Canais | Canada • 2 fonte(s) online",
+      "genres": [
+        "Canais | Canada"
       ]
     }
   ]
