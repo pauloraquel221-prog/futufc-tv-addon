@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0747 • LISTAG [LISTA] • HD 720p [wurl]",
+      "url": "https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1BGTE1NQV9ITFM/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://a883593c.wurl.com/",
+            "Origin": "https://a883593c.wurl.com"
+          }
+        }
+      }
+    }
+  ]
+}

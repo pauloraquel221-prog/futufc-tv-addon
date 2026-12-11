@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1300 • LISTAG [LISTA] • FHD 1080p [15]",
+      "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://138.121.15.230:9002/",
+            "Origin": "http://138.121.15.230:9002"
+          }
+        }
+      }
+    }
+  ]
+}

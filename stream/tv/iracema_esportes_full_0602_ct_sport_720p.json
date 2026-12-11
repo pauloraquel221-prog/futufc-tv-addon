@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0602 • LISTAG [LISTA] • HD 720p [15]",
+      "url": "http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://88.212.15.50/",
+            "Origin": "http://88.212.15.50"
+          }
+        }
+      }
+    }
+  ]
+}

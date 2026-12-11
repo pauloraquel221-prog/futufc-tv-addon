@@ -1,0 +1,43 @@
+{
+  "streams": [
+    {
+      "name": "0090 • LISTAG [LISTA] • SD/AUTO [pluto]",
+      "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/56340779a738201b4ccfeac9/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=56340779a738201b4ccfeac9&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=725&terminate=false&userId=",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://service-stitcher.clusters.pluto.tv/",
+            "Origin": "https://service-stitcher.clusters.pluto.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "0090 • LISTAG [LISTA] • SD/AUTO [com]",
+      "url": "https://stv2.boliviaplay.com.bo/hls/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stv2.boliviaplay.com.bo/",
+            "Origin": "https://stv2.boliviaplay.com.bo"
+          }
+        }
+      }
+    },
+    {
+      "name": "0090 • LISTAG [LISTA] • SD/AUTO [tucableip]",
+      "url": "https://master.tucableip.com/ascontenido/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://master.tucableip.com/",
+            "Origin": "https://master.tucableip.com"
+          }
+        }
+      }
+    }
+  ]
+}

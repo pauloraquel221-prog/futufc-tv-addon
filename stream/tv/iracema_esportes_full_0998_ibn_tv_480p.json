@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0998 • LISTAG [LISTA] • SD/AUTO [138]",
+      "url": "http://138.68.138.119:8080/live/5a8993709ea19/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://138.68.138.119:8080/",
+            "Origin": "http://138.68.138.119:8080"
+          }
+        }
+      }
+    }
+  ]
+}

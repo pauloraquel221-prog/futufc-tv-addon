@@ -1,0 +1,30 @@
+{
+  "streams": [
+    {
+      "name": "1312 • LISTAG [LISTA] • FHD 1080p [amagi]",
+      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00111-hearstmediaprod-xploreintlnl-samsungnl/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdn-uw2-prod.tsv2.amagi.tv/",
+            "Origin": "https://cdn-uw2-prod.tsv2.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "1312 • LISTAG [LISTA] • FHD 1080p [amagi]",
+      "url": "https://amg00111-hearstmediaprod-xploreintlse-samsungse-lvo6s.amagi.tv/playlist/amg00111-hearstmediaprod-xploreintlse-samsungse/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00111-hearstmediaprod-xploreintlse-samsungse-lvo6s.amagi.tv/",
+            "Origin": "https://amg00111-hearstmediaprod-xploreintlse-samsungse-lvo6s.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

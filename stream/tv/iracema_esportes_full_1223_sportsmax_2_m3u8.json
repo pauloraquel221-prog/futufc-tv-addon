@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1223 • LISTAG [LISTA] • SD/AUTO [amagi]",
+      "url": "https://sportsgrid-plex.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://sportsgrid-plex.amagi.tv/",
+            "Origin": "https://sportsgrid-plex.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

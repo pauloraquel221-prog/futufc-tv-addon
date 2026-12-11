@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0084 • LISTAG [LISTA] • SD/AUTO [46]",
+      "url": "http://190.60.46.228:8888/play/a026/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://190.60.46.228:8888/",
+            "Origin": "http://190.60.46.228:8888"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1229 • LISTAG [LISTA] • FHD 1080p [amagi]",
+      "url": "https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv/playlist/rakutenAA-tm-intl-aus-rakuten-eu/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv/",
+            "Origin": "https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

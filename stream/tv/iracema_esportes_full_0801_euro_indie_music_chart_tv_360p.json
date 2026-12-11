@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0801 • LISTAG [LISTA] • SD/AUTO [224]",
+      "url": "http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://178.33.224.197:1935/",
+            "Origin": "http://178.33.224.197:1935"
+          }
+        }
+      }
+    }
+  ]
+}

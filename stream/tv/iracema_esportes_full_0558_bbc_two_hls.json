@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0558 • LISTAG [LISTA] • SD/AUTO [co]",
+      "url": "http://a.files.bbci.co.uk/media/live/manifesto/audio_video/simulcast/hls/uk/abr_hdtv/ak/bbc_two_hd.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://a.files.bbci.co.uk/",
+            "Origin": "http://a.files.bbci.co.uk"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0583 • LISTAG [LISTA] • SD/AUTO [93]",
+      "url": "http://41.205.93.154/NBC/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://41.205.93.154/",
+            "Origin": "http://41.205.93.154"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1072 • LISTAG [LISTA] • FHD 1080p [amagi]",
+      "url": "https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwestjazz-samsungtv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/",
+            "Origin": "https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

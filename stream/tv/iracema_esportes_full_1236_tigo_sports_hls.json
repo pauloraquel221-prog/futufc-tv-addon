@@ -1,0 +1,30 @@
+{
+  "streams": [
+    {
+      "name": "1236 • LISTAG [LISTA] • SD/AUTO [130]",
+      "url": "http://45.170.130.224:8000/play/a050/index.m3u8?hls",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.170.130.224:8000/",
+            "Origin": "http://45.170.130.224:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "1236 • LISTAG [LISTA] • SD/AUTO [130]",
+      "url": "http://45.170.130.224:8000/play/a036/index.m3u8?hls",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.170.130.224:8000/",
+            "Origin": "http://45.170.130.224:8000"
+          }
+        }
+      }
+    }
+  ]
+}

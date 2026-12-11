@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0578 • LISTAG [LISTA] • SD/AUTO [77]",
+      "url": "http://217.182.77.27/live/alcarriatv-livestream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://217.182.77.27/",
+            "Origin": "http://217.182.77.27"
+          }
+        }
+      }
+    }
+  ]
+}

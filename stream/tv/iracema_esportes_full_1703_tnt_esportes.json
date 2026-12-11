@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "name": "1703 • ONLINE • TNT SPORTS [HD] [oneplayfastpro] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/441262.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "1703 • RESERVA • [UK] TNT Sports 1 [oneplayfastpro] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435724.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "1703 • RESERVA • [UK] TNT Sports 2 [oneplayfastpro] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435725.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "1703 • RESERVA • [UK] TNT Sports 3 [oneplayfastpro] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435726.m3u8",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    }
+  ]
+}

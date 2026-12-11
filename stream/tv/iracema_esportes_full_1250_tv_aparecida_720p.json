@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1250 • LISTAG [LISTA] • HD 720p [16]",
+      "url": "http://170.83.16.50/TV_APARECIDA/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://170.83.16.50/",
+            "Origin": "http://170.83.16.50"
+          }
+        }
+      }
+    }
+  ]
+}

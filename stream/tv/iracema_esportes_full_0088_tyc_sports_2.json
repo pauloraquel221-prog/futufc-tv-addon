@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0088 • LISTA_ARGENTINA [LISTA] • SD/AUTO [130]",
+      "url": "http://45.170.130.224:8000/play/a020/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.170.130.224:8000/",
+            "Origin": "http://45.170.130.224:8000"
+          }
+        }
+      }
+    }
+  ]
+}

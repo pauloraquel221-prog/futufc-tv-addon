@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0007 • LISTA_ARGENTINA [LISTA] • SD/AUTO [cdn-abc]",
+      "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3483",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://cdn-abc.xyz:2086/",
+            "Origin": "http://cdn-abc.xyz:2086"
+          }
+        }
+      }
+    }
+  ]
+}

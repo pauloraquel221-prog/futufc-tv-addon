@@ -1,0 +1,95 @@
+{
+  "streams": [
+    {
+      "name": "0927 • LISTAG [LISTA] • SD/AUTO [12]",
+      "url": "http://181.78.12.119:16123/play/ch90/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.12.119:16123/",
+            "Origin": "http://181.78.12.119:16123"
+          }
+        }
+      }
+    },
+    {
+      "name": "0927 • LISTAG [LISTA] • SD/AUTO [12]",
+      "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.12.119:16123/",
+            "Origin": "http://181.78.12.119:16123"
+          }
+        }
+      }
+    },
+    {
+      "name": "0927 • LISTAG [LISTA] • SD/AUTO [168]",
+      "url": "http://45.70.168.162:12339/play/a00f/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.70.168.162:12339/",
+            "Origin": "http://45.70.168.162:12339"
+          }
+        }
+      }
+    },
+    {
+      "name": "0927 • LISTAG [LISTA] • SD/AUTO [168]",
+      "url": "http://45.70.168.162:12339/play/a00m/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.70.168.162:12339/",
+            "Origin": "http://45.70.168.162:12339"
+          }
+        }
+      }
+    },
+    {
+      "name": "0927 • LISTAG [LISTA] • SD/AUTO [168]",
+      "url": "http://45.70.168.162:12339/play/a00e/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.70.168.162:12339/",
+            "Origin": "http://45.70.168.162:12339"
+          }
+        }
+      }
+    },
+    {
+      "name": "0927 • LISTAG [LISTA] • SD/AUTO [168]",
+      "url": "http://45.70.168.162:8443/play/a00m/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.70.168.162:8443/",
+            "Origin": "http://45.70.168.162:8443"
+          }
+        }
+      }
+    },
+    {
+      "name": "0927 • LISTAG [LISTA] • SD/AUTO [168]",
+      "url": "http://45.70.168.162:64333/play/a00m/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.70.168.162:64333/",
+            "Origin": "http://45.70.168.162:64333"
+          }
+        }
+      }
+    }
+  ]
+}

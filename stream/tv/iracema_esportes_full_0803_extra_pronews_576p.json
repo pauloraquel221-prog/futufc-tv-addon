@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0803 • M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO [176]",
+      "url": "http://62.1.176.18:8888/extra/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://62.1.176.18:8888/",
+            "Origin": "http://62.1.176.18:8888"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0042 • LISTAG [LISTA] • SD/AUTO [githubusercontent]",
+      "url": "https://raw.githubusercontent.com/travino/tvpi/main/streams/tvp1.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.githubusercontent.com/",
+            "Origin": "https://raw.githubusercontent.com"
+          }
+        }
+      }
+    }
+  ]
+}

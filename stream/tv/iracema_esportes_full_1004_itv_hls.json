@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1004 • LISTAG [LISTA] • SD/AUTO [12]",
+      "url": "http://180.165.12.42:50001/tsfile/live/0001_19.m3u8?key=txiptv&playlive=1&authid=0",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://180.165.12.42:50001/",
+            "Origin": "http://180.165.12.42:50001"
+          }
+        }
+      }
+    }
+  ]
+}

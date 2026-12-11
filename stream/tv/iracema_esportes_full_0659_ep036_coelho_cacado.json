@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0659 • M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO [githubusercontent]",
+      "url": "https://raw.githubusercontent.com/mariosanthos/arquivo2/main/EP036-Coelho_cacado.mkv",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.githubusercontent.com/",
+            "Origin": "https://raw.githubusercontent.com"
+          }
+        }
+      }
+    }
+  ]
+}

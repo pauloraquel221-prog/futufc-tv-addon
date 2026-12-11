@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1048 • LISTAG [LISTA] • SD/AUTO [68]",
+      "url": "http://185.57.68.33:80/110/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://185.57.68.33/",
+            "Origin": "http://185.57.68.33"
+          }
+        }
+      }
+    }
+  ]
+}

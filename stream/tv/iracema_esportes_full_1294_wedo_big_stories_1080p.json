@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1294 • LISTAG [LISTA] • FHD 1080p [amagi]",
+      "url": "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/",
+            "Origin": "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

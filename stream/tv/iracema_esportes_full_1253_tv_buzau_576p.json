@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1253 • LISTAG [LISTA] • SD/AUTO [33]",
+      "url": "http://78.96.33.89:8080",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://78.96.33.89:8080/",
+            "Origin": "http://78.96.33.89:8080"
+          }
+        }
+      }
+    }
+  ]
+}

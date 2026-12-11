@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0021 • LISTAG [LISTA] • SD/AUTO [frequency]",
+      "url": "https://linear-253.frequency.stream/dist/xumo/253/hls/master/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://linear-253.frequency.stream/",
+            "Origin": "https://linear-253.frequency.stream"
+          }
+        }
+      }
+    }
+  ]
+}

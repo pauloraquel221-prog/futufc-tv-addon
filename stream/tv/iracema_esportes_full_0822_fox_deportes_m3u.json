@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0822 • LISTAG [LISTA] • SD/AUTO [104]",
+      "url": "http://23.237.104.106:8080/USA_BTN/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://23.237.104.106:8080/",
+            "Origin": "http://23.237.104.106:8080"
+          }
+        }
+      }
+    }
+  ]
+}

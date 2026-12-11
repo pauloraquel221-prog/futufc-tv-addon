@@ -1,0 +1,30 @@
+{
+  "streams": [
+    {
+      "name": "1323 • LISTAG [LISTA] • SD/AUTO [147]",
+      "url": "http://86.57.147.236/HLS/ctvby/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://86.57.147.236/",
+            "Origin": "http://86.57.147.236"
+          }
+        }
+      }
+    },
+    {
+      "name": "1323 • LISTAG [LISTA] • SD/AUTO [8]",
+      "url": "http://181.78.8.199:8000/play/a09j/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.8.199:8000/",
+            "Origin": "http://181.78.8.199:8000"
+          }
+        }
+      }
+    }
+  ]
+}

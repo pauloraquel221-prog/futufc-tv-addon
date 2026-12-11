@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0006 • M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO [34]",
+      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://185.227.34.179:8080/",
+            "Origin": "http://185.227.34.179:8080"
+          }
+        }
+      }
+    }
+  ]
+}

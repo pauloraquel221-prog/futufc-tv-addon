@@ -1,0 +1,121 @@
+{
+  "streams": [
+    {
+      "name": "0843 • 4KPLAY [XTREAM] • FHD 1080p [4kplay]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/30281.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    },
+    {
+      "name": "0843 • ONEPLAYFASTPRO [XTREAM] • FHD 1080p [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30281.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "0843 • 4KPLAY [XTREAM] • FHD 1080p [4kplay]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/251.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    },
+    {
+      "name": "0843 • ONEPLAYFASTPRO [XTREAM] • FHD 1080p [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/251.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "0843 • 4KPLAY [XTREAM] • HD 720p [4kplay]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/261.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    },
+    {
+      "name": "0843 • ONEPLAYFASTPRO [XTREAM] • HD 720p [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/261.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "0843 • M3U_TOTALMENTE_CONSOLIDADA [LISTA] • HD 720p [89]",
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://85.237.89.160:9590/",
+            "Origin": "http://85.237.89.160:9590"
+          }
+        }
+      }
+    },
+    {
+      "name": "0843 • ONEPLAYFASTPRO [XTREAM] • SD/AUTO [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/267.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
+          }
+        }
+      }
+    },
+    {
+      "name": "0843 • 4KPLAY [XTREAM] • SD/AUTO [4kplay]",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/267.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
+          }
+        }
+      }
+    }
+  ]
+}

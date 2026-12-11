@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0713 • M3U_TOTALMENTE_CONSOLIDADA [LISTA] • SD/AUTO [githubusercontent]",
+      "url": "https://raw.githubusercontent.com/mariosanthos/arquivo2/main/EP090-Ligeirinho_em_prato_mexicano.mkv",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.githubusercontent.com/",
+            "Origin": "https://raw.githubusercontent.com"
+          }
+        }
+      }
+    }
+  ]
+}

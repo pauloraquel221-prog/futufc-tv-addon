@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0040 • LISTAG [LISTA] • SD/AUTO [workers]",
+      "url": "https://tvpi.travny.workers.dev/tvphistoria.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://tvpi.travny.workers.dev/",
+            "Origin": "https://tvpi.travny.workers.dev"
+          }
+        }
+      }
+    }
+  ]
+}

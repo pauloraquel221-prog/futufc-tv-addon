@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0606 • LISTAG [LISTA] • SD/AUTO [20]",
+      "url": "http://190.117.20.37:8000/play/a08d/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://190.117.20.37:8000/",
+            "Origin": "http://190.117.20.37:8000"
+          }
+        }
+      }
+    }
+  ]
+}

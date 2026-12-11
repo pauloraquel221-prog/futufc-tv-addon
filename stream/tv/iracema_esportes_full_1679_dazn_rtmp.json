@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1679 • LISTAG [LISTA] • SD/AUTO [67]",
+      "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://61.216.67.119:1935/",
+            "Origin": "http://61.216.67.119:1935"
+          }
+        }
+      }
+    }
+  ]
+}

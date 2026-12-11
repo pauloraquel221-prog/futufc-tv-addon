@@ -1,0 +1,69 @@
+{
+  "streams": [
+    {
+      "name": "0591 • LISTAG [LISTA] • SD/AUTO [215]",
+      "url": "http://181.119.215.61:8000/play/a07o/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.119.215.61:8000/",
+            "Origin": "http://181.119.215.61:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "0591 • LISTAG [LISTA] • SD/AUTO [215]",
+      "url": "http://181.119.215.61:8000/play/a07p/index.m3u8?hls",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.119.215.61:8000/",
+            "Origin": "http://181.119.215.61:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "0591 • LISTAG [LISTA] • SD/AUTO [215]",
+      "url": "http://181.119.215.61:8000/play/a07o/index.m3u8?hls",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.119.215.61:8000/",
+            "Origin": "http://181.119.215.61:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "0591 • LISTAG [LISTA] • SD/AUTO [215]",
+      "url": "http://181.119.215.61:8000/play/a07z/index.m3u8?hls",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.119.215.61:8000/",
+            "Origin": "http://181.119.215.61:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "0591 • LISTAG [LISTA] • SD/AUTO [231]",
+      "url": "http://187.245.231.226:8000/play/a0qe/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://187.245.231.226:8000/",
+            "Origin": "http://187.245.231.226:8000"
+          }
+        }
+      }
+    }
+  ]
+}

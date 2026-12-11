@@ -1,0 +1,56 @@
+{
+  "streams": [
+    {
+      "name": "0018 • LISTAG [LISTA] • SD/AUTO [hls]",
+      "url": "http://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/216/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://cdnua06.hls.tv/",
+            "Origin": "http://cdnua06.hls.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "0018 • LISTAG [LISTA] • SD/AUTO [cloudfront]",
+      "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://d3b6q2ou5kp8ke.cloudfront.net/",
+            "Origin": "https://d3b6q2ou5kp8ke.cloudfront.net"
+          }
+        }
+      }
+    },
+    {
+      "name": "0018 • LISTAG [LISTA] • SD/AUTO [hls]",
+      "url": "https://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/219/stream.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdnua06.hls.tv/",
+            "Origin": "https://cdnua06.hls.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "0018 • LISTAG [LISTA] • SD/AUTO [antik]",
+      "url": "https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://dash3.antik.sk/",
+            "Origin": "https://dash3.antik.sk"
+          }
+        }
+      }
+    }
+  ]
+}

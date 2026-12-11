@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1152 • LISTAG [LISTA] • SD/AUTO [72]",
+      "url": "http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://38.64.72.148/",
+            "Origin": "http://38.64.72.148"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "streams": [
+    {
+      "name": "0013 • UFC_LISTA [LISTA] • SD/AUTO [sersat]",
+      "url": "https://stream1.sersat.com/hls/garagetv.m3u8?wowzasessionid=@iprtlk",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://stream1.sersat.com/",
+            "Origin": "https://stream1.sersat.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "0013 • LISTAG [LISTA] • SD/AUTO [google]",
+      "url": "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://dai.google.com/",
+            "Origin": "https://dai.google.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "0013 • LISTAG [LISTA] • SD/AUTO [piksel]",
+      "url": "https://wescottcc.piksel.tech/hls/live/2041478/adp/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://wescottcc.piksel.tech/",
+            "Origin": "https://wescottcc.piksel.tech"
+          }
+        }
+      }
+    }
+  ]
+}

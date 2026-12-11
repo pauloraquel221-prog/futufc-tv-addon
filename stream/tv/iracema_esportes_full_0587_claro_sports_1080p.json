@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0587 • LISTAG [LISTA] • FHD 1080p [64]",
+      "url": "http://45.171.64.30:6060/play/a00w/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://45.171.64.30:6060/",
+            "Origin": "http://45.171.64.30:6060"
+          }
+        }
+      }
+    }
+  ]
+}

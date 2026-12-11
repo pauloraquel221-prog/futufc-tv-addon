@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0829 • LISTAG [LISTA] • HD 720p [cdn-abc]",
+      "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108827",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://cdn-abc.xyz:2086/",
+            "Origin": "http://cdn-abc.xyz:2086"
+          }
+        }
+      }
+    }
+  ]
+}

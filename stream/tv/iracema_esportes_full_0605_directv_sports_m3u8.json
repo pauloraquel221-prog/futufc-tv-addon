@@ -1,0 +1,43 @@
+{
+  "streams": [
+    {
+      "name": "0605 • LISTAG [LISTA] • SD/AUTO [228]",
+      "url": "http://198.204.228.26/live/qhws.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://198.204.228.26/",
+            "Origin": "http://198.204.228.26"
+          }
+        }
+      }
+    },
+    {
+      "name": "0605 • LISTAG [LISTA] • SD/AUTO [228]",
+      "url": "http://198.204.228.26/live/xzws.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://198.204.228.26/",
+            "Origin": "http://198.204.228.26"
+          }
+        }
+      }
+    },
+    {
+      "name": "0605 • LISTAG [LISTA] • SD/AUTO [228]",
+      "url": "http://198.204.228.26/live/nxws.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://198.204.228.26/",
+            "Origin": "http://198.204.228.26"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "streams": [
+    {
+      "name": "0827 • LISTAG [LISTA] • SD/AUTO [101]",
+      "url": "http://190.61.101.11:7050/play/a0a9/index.m3u8?hls",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://190.61.101.11:7050/",
+            "Origin": "http://190.61.101.11:7050"
+          }
+        }
+      }
+    },
+    {
+      "name": "0827 • LISTAG [LISTA] • SD/AUTO [101]",
+      "url": "http://190.61.101.11:7050/play/a08u/index.m3u8?hls",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://190.61.101.11:7050/",
+            "Origin": "http://190.61.101.11:7050"
+          }
+        }
+      }
+    }
+  ]
+}

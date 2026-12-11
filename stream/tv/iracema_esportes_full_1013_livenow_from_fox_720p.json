@@ -1,0 +1,30 @@
+{
+  "streams": [
+    {
+      "name": "1013 • LISTAG [LISTA] • HD 720p [amagi]",
+      "url": "https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://fox-foxnewsnow-vizio.amagi.tv/",
+            "Origin": "https://fox-foxnewsnow-vizio.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "1013 • LISTAG [LISTA] • HD 720p [amagi]",
+      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-livenowbyfox-lgus/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://cdn-uw2-prod.tsv2.amagi.tv/",
+            "Origin": "https://cdn-uw2-prod.tsv2.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1018 • LISTAG [LISTA] • FHD 1080p [219]",
+      "url": "http://200.7.219.221:8088/live/livetv/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://200.7.219.221:8088/",
+            "Origin": "http://200.7.219.221:8088"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0830 • LISTAG [LISTA] • SD/AUTO [49]",
+      "url": "http://181.78.49.113:9999/play/a073/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.49.113:9999/",
+            "Origin": "http://181.78.49.113:9999"
+          }
+        }
+      }
+    }
+  ]
+}

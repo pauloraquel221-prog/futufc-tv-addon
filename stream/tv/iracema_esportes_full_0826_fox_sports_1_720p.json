@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0826 • M3U_TOTALMENTE_CONSOLIDADA [LISTA] • HD 720p [89]",
+      "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://85.237.89.160:9590/",
+            "Origin": "http://85.237.89.160:9590"
+          }
+        }
+      }
+    }
+  ]
+}

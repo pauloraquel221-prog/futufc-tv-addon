@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1028 • LISTAG [LISTA] • SD/AUTO [193]",
+      "url": "http://141.94.193.53:80/MAX4_HD/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://141.94.193.53/",
+            "Origin": "http://141.94.193.53"
+          }
+        }
+      }
+    }
+  ]
+}

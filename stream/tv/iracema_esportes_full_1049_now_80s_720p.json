@@ -1,0 +1,30 @@
+{
+  "streams": [
+    {
+      "name": "1049 • LISTAG [LISTA] • FHD 1080p [amagi]",
+      "url": "https://samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv/playlist/samsunguk-lightning-now80s-samsunguk/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv/",
+            "Origin": "https://samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv"
+          }
+        }
+      }
+    },
+    {
+      "name": "1049 • LISTAG [LISTA] • HD 720p [amagi]",
+      "url": "https://lightning-now80s-samsungnz.amagi.tv/playlist720p.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://lightning-now80s-samsungnz.amagi.tv/",
+            "Origin": "https://lightning-now80s-samsungnz.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1244 • LISTAG [LISTA] • FHD 1080p [amagi]",
+      "url": "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/",
+            "Origin": "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv"
+          }
+        }
+      }
+    }
+  ]
+}

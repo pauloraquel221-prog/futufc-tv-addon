@@ -1,0 +1,30 @@
+{
+  "streams": [
+    {
+      "name": "1002 • LISTAG [LISTA] • SD/AUTO [24]",
+      "url": "http://162.251.24.112:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.m3u?src=2&rate=1",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://162.251.24.112:88/",
+            "Origin": "http://162.251.24.112:88"
+          }
+        }
+      }
+    },
+    {
+      "name": "1002 • LISTAG [LISTA] • SD/AUTO [211]",
+      "url": "http://181.78.211.244:8005/play/a0b5/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.211.244:8005/",
+            "Origin": "http://181.78.211.244:8005"
+          }
+        }
+      }
+    }
+  ]
+}

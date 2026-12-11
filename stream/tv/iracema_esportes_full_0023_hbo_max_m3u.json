@@ -1,0 +1,56 @@
+{
+  "streams": [
+    {
+      "name": "0023 • LISTAG [LISTA] • SD/AUTO [github]",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.github.com/",
+            "Origin": "https://raw.github.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "0023 • LISTAG [LISTA] • SD/AUTO [github]",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/OS.ORIGINAIS.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.github.com/",
+            "Origin": "https://raw.github.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "0023 • LISTAG [LISTA] • SD/AUTO [github]",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/A.CASA.DO.DRAGAO.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.github.com/",
+            "Origin": "https://raw.github.com"
+          }
+        }
+      }
+    },
+    {
+      "name": "0023 • LISTAG [LISTA] • SD/AUTO [github]",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/MALDOSAS.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://raw.github.com/",
+            "Origin": "https://raw.github.com"
+          }
+        }
+      }
+    }
+  ]
+}

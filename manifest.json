@@ -18,32 +18,32 @@
     {
       "id": "meu_futebol",
       "type": "tv",
-      "name": "Meu Futebol"
+      "name": "Futebol Brasil & Ao Vivo"
     },
     {
       "type": "tv",
       "id": "iracema_esportes_tv",
-      "name": "FUTUFC Canais"
+      "name": "Esportes Mundo & Ligas"
     },
     {
       "type": "tv",
       "id": "iracema_esportes_tv_top_br",
-      "name": "FUTUFC TV Top BR"
+      "name": "Canais Top BR (Esportes)"
     },
     {
       "type": "tv",
       "id": "iracema_esportes_tv_combate_ppv",
-      "name": "FUTUFC TV Combate & PPV"
+      "name": "UFC, MMA & Lutas PPV"
     },
     {
       "type": "tv",
       "id": "iracema_esportes_tv_ultra_4k",
-      "name": "FUTUFC TV Ultra 4K"
+      "name": "Esportes Ultra 4K / UHD"
     },
     {
       "type": "tv",
       "id": "iracema_esportes_tv_td",
-      "name": "FUTUFC TD"
+      "name": "Eventos & Feeds Ao Vivo"
     }
   ]
 }

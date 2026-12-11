@@ -1,0 +1,43 @@
+{
+  "streams": [
+    {
+      "name": "0065 • LISTAG [LISTA] • SD/AUTO [225]",
+      "url": "http://217.174.225.146/hls/ch004_720/index.m3u8?checkedby:iptvcat.com",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://217.174.225.146/",
+            "Origin": "http://217.174.225.146"
+          }
+        }
+      }
+    },
+    {
+      "name": "0065 • LISTAG [LISTA] • SD/AUTO [2]",
+      "url": "http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://61.10.2.141/",
+            "Origin": "http://61.10.2.141"
+          }
+        }
+      }
+    },
+    {
+      "name": "0065 • LISTAG [LISTA] • SD/AUTO [2]",
+      "url": "http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://61.10.2.140/",
+            "Origin": "http://61.10.2.140"
+          }
+        }
+      }
+    }
+  ]
+}

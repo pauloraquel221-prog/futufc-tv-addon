@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "1038 • LISTAG [LISTA] • HD 720p [oneplay]",
+      "url": "https://oneplay.iptvperu.tv:1936/static/nativa1.stream/chunks.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "https://oneplay.iptvperu.tv:1936/",
+            "Origin": "https://oneplay.iptvperu.tv:1936"
+          }
+        }
+      }
+    }
+  ]
+}

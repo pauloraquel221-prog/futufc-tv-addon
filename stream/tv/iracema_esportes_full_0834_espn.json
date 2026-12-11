@@ -1,0 +1,43 @@
+{
+  "streams": [
+    {
+      "name": "0834 • LISTAG [LISTA] • FHD 1080p [197]",
+      "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.197.59:8000/",
+            "Origin": "http://181.78.197.59:8000"
+          }
+        }
+      }
+    },
+    {
+      "name": "0834 • M3U_TOTALMENTE_CONSOLIDADA [LISTA] • HD 720p [89]",
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://85.237.89.160:9590/",
+            "Origin": "http://85.237.89.160:9590"
+          }
+        }
+      }
+    },
+    {
+      "name": "0834 • LISTAG [LISTA] • SD/AUTO [12]",
+      "url": "http://181.78.12.119:16123/play/ch16/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://181.78.12.119:16123/",
+            "Origin": "http://181.78.12.119:16123"
+          }
+        }
+      }
+    }
+  ]
+}

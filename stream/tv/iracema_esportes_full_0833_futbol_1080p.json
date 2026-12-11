@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "0833 • LISTAG [LISTA] • FHD 1080p [1]",
+      "url": "http://185.121.1.163:8083/FootballHD/index.m3u8",
+      "behaviorHints": {
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://185.121.1.163:8083/",
+            "Origin": "http://185.121.1.163:8083"
+          }
+        }
+      }
+    }
+  ]
+}
