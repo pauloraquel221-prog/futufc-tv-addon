@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_full_0843_espn_2",
+    "type": "tv",
+    "name": "0843 • ESPN 2",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_espn.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_espn.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_espn.svg",
+    "posterShape": "landscape",
+    "description": "Deportes • 9 fonte(s) online",
+    "genres": [
+      "Deportes"
+    ]
+  }
+}

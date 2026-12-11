@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_full_1079_paramount_rtmp",
+    "type": "tv",
+    "name": "1079 • Paramount+ (RTMP)",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_paramount.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_paramount.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_paramount.svg",
+    "posterShape": "landscape",
+    "description": "UFC • 1 fonte(s) online",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

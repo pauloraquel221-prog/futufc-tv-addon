@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_full_1222_sportsmax_m3u8",
+    "type": "tv",
+    "name": "1222 • SportsMax (M3U8)",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "landscape",
+    "description": "UFC • 1 fonte(s) online",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_full_0012_dsports_2",
+    "type": "tv",
+    "name": "0012 • DSPORTS 2",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "landscape",
+    "description": "DEPORTES • 1 fonte(s) online",
+    "genres": [
+      "DEPORTES"
+    ]
+  }
+}

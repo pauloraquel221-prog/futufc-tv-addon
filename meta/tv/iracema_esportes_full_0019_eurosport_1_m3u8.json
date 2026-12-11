@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_full_0019_eurosport_1_m3u8",
+    "type": "tv",
+    "name": "0019 • Eurosport 1 (M3U8)",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_eurosport.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_eurosport.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_eurosport.svg",
+    "posterShape": "landscape",
+    "description": "UFC • 1 fonte(s) online",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

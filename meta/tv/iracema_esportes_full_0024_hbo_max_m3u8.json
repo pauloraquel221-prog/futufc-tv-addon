@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_full_0024_hbo_max_m3u8",
+    "type": "tv",
+    "name": "0024 • HBO Max (M3U8)",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "landscape",
+    "description": "UFC • 3 fonte(s) online",
+    "genres": [
+      "UFC"
+    ]
+  }
+}

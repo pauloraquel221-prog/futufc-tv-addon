@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_full_1337_xsports_yt",
+    "type": "tv",
+    "name": "1337 • XSPORTS YT",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_xsport.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_xsport.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_xsport.svg",
+    "posterShape": "landscape",
+    "description": "Canais | Esportes • 2 fonte(s) online",
+    "genres": [
+      "Canais | Esportes"
+    ]
+  }
+}

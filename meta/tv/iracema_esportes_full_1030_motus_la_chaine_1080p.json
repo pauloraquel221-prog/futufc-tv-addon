@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "iracema_esportes_full_1030_motus_la_chaine_1080p",
+    "type": "tv",
+    "name": "1030 • Motus La Chaîne (1080p)",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "posterShape": "landscape",
+    "description": "Esportes e Lutas • 1 fonte(s) online",
+    "genres": [
+      "Esportes e Lutas"
+    ]
+  }
+}
