@@ -16,6 +16,21 @@
   ],
   "catalogs": [
     {
+      "type": "tv",
+      "id": "iracema_esportes_pronto",
+      "name": "Iracema Esportes (Pronto)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false
+        },
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    },
+    {
       "id": "meu_futebol",
       "type": "tv",
       "name": "Futebol Brasil & Ao Vivo"

@@ -1,0 +1,71 @@
+{
+  "atualizadoEm": "2026-12-11T19:41:29.503Z",
+  "headersPadrao": {
+    "User-Agent": "IPTVSmartersPro",
+    "Accept": "*/*",
+    "Connection": "keep-alive"
+  },
+  "totalAtivos": 12,
+  "provedores": [
+    {
+      "arquivo": "19-gigatvs.json",
+      "base": "http://gigatvs.com",
+      "latenciaMs": 78
+    },
+    {
+      "arquivo": "21-lbplay.json",
+      "base": "http://lbplay.ddns.me",
+      "latenciaMs": 77
+    },
+    {
+      "arquivo": "20-clarotv.json",
+      "base": "http://clarotv.org",
+      "latenciaMs": 78
+    },
+    {
+      "arquivo": "24-brasilplaytv.json",
+      "base": "http://brasilplaytv.com",
+      "latenciaMs": 79
+    },
+    {
+      "arquivo": "101-env-pfsv.json",
+      "base": "http://pfsv.io",
+      "latenciaMs": 84
+    },
+    {
+      "arquivo": "22-teleflixhd.json",
+      "base": "http://teleflixhd.club",
+      "latenciaMs": 97
+    },
+    {
+      "arquivo": "28-vaiagora.json",
+      "base": "http://vaiagora.vip:80",
+      "latenciaMs": 98
+    },
+    {
+      "arquivo": "104-env-beleco.json",
+      "base": "http://beleco.ddns.net",
+      "latenciaMs": 106
+    },
+    {
+      "arquivo": "16-oneplayfastpro.json",
+      "base": "http://oneplayfastpro.xyz:80",
+      "latenciaMs": 196
+    },
+    {
+      "arquivo": "29-4kplay.json",
+      "base": "http://4kplay33.icu",
+      "latenciaMs": 203
+    },
+    {
+      "arquivo": "11-one-tv.json",
+      "base": "http://one-tv.sbs",
+      "latenciaMs": 321
+    },
+    {
+      "arquivo": "13-dvdplay2.json",
+      "base": "http://dvdplay2.com",
+      "latenciaMs": 840
+    }
+  ]
+}
