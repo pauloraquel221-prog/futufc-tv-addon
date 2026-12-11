@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_221",
+    "type": "tv",
+    "name": "Caze TV 2 FHD",
+    "poster": "https://img.faz-o-eli.online/cazetv.png",
+    "background": "https://img.faz-o-eli.online/cazetv.png",
+    "logo": "https://img.faz-o-eli.online/cazetv.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ],
+    "description": "Caze TV 2 FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/384463.ts"
+  }
+}

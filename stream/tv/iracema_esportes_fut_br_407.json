@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC • Ao Vivo",
+      "title": "TNT Sports Premium",
+      "url": "http://190.60.46.228:8888/play/a026/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_856",
+    "type": "tv",
+    "name": "SportyNet 3 FHD",
+    "poster": "https://img.faz-o-eli.online/sportynet.png",
+    "background": "https://img.faz-o-eli.online/sportynet.png",
+    "logo": "https://img.faz-o-eli.online/sportynet.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ],
+    "description": "SportyNet 3 FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184579.ts"
+  }
+}

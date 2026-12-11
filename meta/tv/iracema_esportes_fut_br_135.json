@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_135",
+    "type": "tv",
+    "name": "ESPN 3 SD",
+    "poster": "http://clbtw.net/static/logos/canais/espn.png",
+    "background": "http://clbtw.net/static/logos/canais/espn.png",
+    "logo": "http://clbtw.net/static/logos/canais/espn.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ],
+    "description": "ESPN 3 SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71910.ts"
+  }
+}

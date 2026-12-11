@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_550",
+    "type": "tv",
+    "name": "Eurosport 2 Hungary",
+    "poster": "https://i.imgur.com/f56dHgR.png",
+    "background": "https://i.imgur.com/f56dHgR.png",
+    "logo": "https://i.imgur.com/f56dHgR.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ],
+    "description": "Eurosport 2 Hungary — iracema_esportes_tv_td.json",
+    "url": "http://88.212.7.14/live/esp2_hun/index.m3u8"
+  }
+}

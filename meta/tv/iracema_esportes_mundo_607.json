@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_607",
+    "type": "tv",
+    "name": "ESPN (United States) HD (720p)",
+    "poster": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
+    "background": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
+    "logo": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ],
+    "description": "ESPN (United States) HD (720p) — iracema_esportes_tv_td.json",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+  }
+}

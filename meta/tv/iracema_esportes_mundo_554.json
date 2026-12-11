@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_554",
+    "type": "tv",
+    "name": "Fox Sports 1 (720p)",
+    "poster": "https://i.imgur.com/O9BapV9.png",
+    "background": "https://i.imgur.com/O9BapV9.png",
+    "logo": "https://i.imgur.com/O9BapV9.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ],
+    "description": "Fox Sports 1 (720p) — iracema_esportes_tv_td.json",
+    "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+  }
+}

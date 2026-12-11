@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_668",
+    "type": "tv",
+    "name": "ESPN Premium",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/6190602ff1da.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/6190602ff1da.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/6190602ff1da.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ],
+    "description": "ESPN Premium — iracema_esportes_tv_td.json",
+    "url": "http://181.78.211.244:8005/play/a0b5/index.m3u8"
+  }
+}

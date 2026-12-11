@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_164",
+    "type": "tv",
+    "name": "ESPN 6 HD",
+    "poster": "http://clbtw.net/static/logos/canais/espnextra.png",
+    "background": "http://clbtw.net/static/logos/canais/espnextra.png",
+    "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ],
+    "description": "ESPN 6 HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71917.ts"
+  }
+}

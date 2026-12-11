@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_437",
+    "type": "tv",
+    "name": "Band sportes",
+    "poster": "https://img.faz-o-eli.online/bandsports.png",
+    "background": "https://img.faz-o-eli.online/bandsports.png",
+    "logo": "https://img.faz-o-eli.online/bandsports.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ],
+    "description": "Band sportes — iracema_esportes_tv_td.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/247.m3u8"
+  }
+}

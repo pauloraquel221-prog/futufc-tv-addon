@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_lutas_ppv_5",
+    "type": "tv",
+    "name": "Combate HD",
+    "poster": "http://clbtw.net/static/logos/canais/combate.png",
+    "background": "http://clbtw.net/static/logos/canais/combate.png",
+    "logo": "http://clbtw.net/static/logos/canais/combate.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ],
+    "description": "Combate HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71845.ts"
+  }
+}

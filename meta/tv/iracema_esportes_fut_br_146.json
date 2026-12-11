@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_146",
+    "type": "tv",
+    "name": "ESPN 4K",
+    "poster": "http://clbtw.net/static/logos/canais/espnbrasil.png",
+    "background": "http://clbtw.net/static/logos/canais/espnbrasil.png",
+    "logo": "http://clbtw.net/static/logos/canais/espnbrasil.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes",
+      "Ao Vivo"
+    ],
+    "description": "ESPN 4K — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90640.ts"
+  }
+}
