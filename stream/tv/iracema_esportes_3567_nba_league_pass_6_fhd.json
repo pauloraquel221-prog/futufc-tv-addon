@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "1568 • NBA League Pass 6 FHD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/141490.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "1568 • NBA League Pass 6 HD [vaiagora]",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/141491.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://vaiagora.vip:80/",
+            "Origin": "http://vaiagora.vip:80"
+          }
+        }
+      }
+    }
+  ]
+}

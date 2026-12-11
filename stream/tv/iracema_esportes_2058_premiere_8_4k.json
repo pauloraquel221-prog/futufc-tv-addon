@@ -1,0 +1,102 @@
+{
+  "streams": [
+    {
+      "name": "059 • Premiere 8 4K [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/180162.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "059 • Premiere 8 [FHD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/329730.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "059 • Premiere 8 [FHD][H265] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/329731.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "059 • Premiere 8 FHD [H265] [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/180161.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "059 • Premiere 8 [HD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/300082.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "059 • Premiere 8 [SD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/329729.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "059 • Premiere 8 SD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/180160.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    }
+  ]
+}

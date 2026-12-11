@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "046 • [UK] Sky Select Premiere 10 4K [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435588.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    },
+    {
+      "name": "046 • [DE] Sky Select Premiere 10 [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434171.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    }
+  ]
+}

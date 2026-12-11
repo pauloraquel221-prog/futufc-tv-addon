@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "623 • [DE] Magenta Sport 19 ᶠᴴᴰ [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433751.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    }
+  ]
+}

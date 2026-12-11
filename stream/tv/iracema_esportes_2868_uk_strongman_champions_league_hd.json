@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "869 • [UK] Strongman Champions League HD [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435626.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://oneplayfastpro.xyz:80/",
+            "Origin": "http://oneplayfastpro.xyz:80"
+          }
+        }
+      }
+    }
+  ]
+}

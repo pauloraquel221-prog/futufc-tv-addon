@@ -1,0 +1,18 @@
+{
+  "streams": [
+    {
+      "name": "1587 • RecordTV Goias HD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/218823.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "streams": [
+    {
+      "name": "012 • Paramount + 3 HD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/72987.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    },
+    {
+      "name": "012 • Paramount + 3 SD [azqkdk]",
+      "url": "http://azqkdk.club/live/1705821282/centralsegura/72988.ts",
+      "behaviorHints": {
+        "notWebReady": true,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Referer": "http://azqkdk.club/",
+            "Origin": "http://azqkdk.club"
+          }
+        }
+      }
+    }
+  ]
+}
