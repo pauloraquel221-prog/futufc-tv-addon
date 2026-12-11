@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_117",
     "type": "tv",
-    "name": "ESPN EXTRA",
-    "poster": "http://lgfp.one/ANY",
-    "background": "http://lgfp.one/ANY",
-    "logo": "http://lgfp.one/ANY",
+    "name": "Premiere Clubes 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "ESPN EXTRA — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434499.m3u8"
+    "description": "Premiere Clubes 4K — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/227562.m3u8"
   }
 }

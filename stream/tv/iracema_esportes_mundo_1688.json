@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Globo RPC Paranavai SD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131197.ts",
+      "title": "[FR] RMC Sport News",
+      "url": "http://176.122.99.7:7000/ch118/video.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Magenta Sport 16",
-      "url": "http://178.134.1.158:8081/viasatsport/index.m3u8",
+      "title": "Arena Sport 1",
+      "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

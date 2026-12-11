@@ -3,15 +3,15 @@
     "id": "iracema_esportes_mundo_662",
     "type": "tv",
     "name": "[FR] beIN Sport MAX 4",
-    "poster": "http://lgfp.one/WVG8",
-    "background": "http://lgfp.one/WVG8",
-    "logo": "http://lgfp.one/WVG8",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] beIN Sport MAX 4 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436305.m3u8"
+    "description": "[FR] beIN Sport MAX 4 — meu_futebol.json",
+    "url": "http://181.78.49.113:9999/play/a01i/index.m3u8"
   }
 }

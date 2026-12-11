@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1140",
     "type": "tv",
-    "name": "SBT Rede Massa PR HD",
-    "poster": "http://clbtw.net/static/logos/canais/sbt.png",
-    "background": "http://clbtw.net/static/logos/canais/sbt.png",
-    "logo": "http://clbtw.net/static/logos/canais/sbt.png",
+    "name": "UFC FIGHT PASS 1",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SBT Rede Massa PR HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72305.ts"
+    "description": "UFC FIGHT PASS 1 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433906.m3u8"
   }
 }

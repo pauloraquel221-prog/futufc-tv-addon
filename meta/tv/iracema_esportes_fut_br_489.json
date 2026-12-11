@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_489",
     "type": "tv",
-    "name": "BAND GOIÂNIA HD",
-    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_tnt.svg",
-    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_tnt.svg",
-    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_tnt.svg",
+    "name": "SBT CAPIXABA HD",
+    "poster": "https://img.faz-o-eli.online/sbt.png",
+    "background": "https://img.faz-o-eli.online/sbt.png",
+    "logo": "https://img.faz-o-eli.online/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "BAND GOIÂNIA HD — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357763.m3u8"
+    "description": "SBT CAPIXABA HD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/347183.m3u8"
   }
 }

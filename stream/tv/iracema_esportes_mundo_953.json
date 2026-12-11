@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] CBS SPORTS NETWORK VIP",
-      "url": "http://190.108.91.206:9050/play/a0bb/index.m3u8",
+      "title": "[USA] FOX SPORTS SOUTHEAST",
+      "url": "http://162.251.24.112:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.m3u?src=2&rate=1",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

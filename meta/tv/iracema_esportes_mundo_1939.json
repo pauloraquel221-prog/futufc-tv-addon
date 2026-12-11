@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1939",
     "type": "tv",
-    "name": "[DE] RTL+ Sport Event 1",
-    "poster": "http://lgfp.one/WQH9",
-    "background": "http://lgfp.one/WQH9",
-    "logo": "http://lgfp.one/WQH9",
+    "name": "X Sports FHD",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] RTL+ Sport Event 1 — meu_futebol.json",
-    "url": ""
+    "description": "X Sports FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/350659.m3u8"
   }
 }

@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Sky Sport Bundesliga 5",
-      "url": "http://89.201.163.244:8080/hls/hdmi.m3u8",
+      "title": "Eurosport 1 (M3U8)",
+      "url": "http://178.134.1.158:8081/eurosport/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

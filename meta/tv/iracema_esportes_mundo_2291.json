@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2291",
     "type": "tv",
-    "name": "[USA] Fox Soccer Plus",
-    "poster": "http://lgfp.one/WQK1",
-    "background": "http://lgfp.one/WQK1",
-    "logo": "http://lgfp.one/WQK1",
+    "name": "Globo TV CENTRO AMÉRICA TANGARÁ DA SERRA",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] Fox Soccer Plus — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431522.m3u8"
+    "description": "Globo TV CENTRO AMÉRICA TANGARÁ DA SERRA — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331709.m3u8"
   }
 }

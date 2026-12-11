@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1688",
     "type": "tv",
-    "name": "[DE] DYN SPORT 10",
-    "poster": "http://lgfp.one/WNF5",
-    "background": "http://lgfp.one/WNF5",
-    "logo": "http://lgfp.one/WNF5",
+    "name": "[FR] RMC Sport News",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] DYN SPORT 10 — meu_futebol.json",
-    "url": ""
+    "description": "[FR] RMC Sport News — meu_futebol.json",
+    "url": "http://176.122.99.7:7000/ch118/video.m3u8"
   }
 }

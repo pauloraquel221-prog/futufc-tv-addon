@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2647",
     "type": "tv",
-    "name": "[DE] HBO MAX EVENT 7",
-    "poster": "http://lgfp.one/WRG9",
-    "background": "http://lgfp.one/WRG9",
-    "logo": "http://lgfp.one/WRG9",
+    "name": "SportyNet 2 4K",
+    "poster": "https://img.faz-o-eli.online/sportynet.png",
+    "background": "https://img.faz-o-eli.online/sportynet.png",
+    "logo": "https://img.faz-o-eli.online/sportynet.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] HBO MAX EVENT 7 — meu_futebol.json",
-    "url": ""
+    "description": "SportyNet 2 4K — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357665.m3u8"
   }
 }

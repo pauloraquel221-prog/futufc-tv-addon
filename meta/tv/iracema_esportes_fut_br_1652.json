@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1652",
     "type": "tv",
-    "name": "[24H] Bleach - Arrankar A Luta Feroz [S08]",
-    "poster": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
-    "background": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
-    "logo": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+    "name": "[DE] Magenta Sport 6",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[24H] Bleach - Arrankar A Luta Feroz [S08] — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138760.ts"
+    "description": "[DE] Magenta Sport 6 — meu_futebol.json",
+    "url": "http://187.245.231.226:8000/play/a0us/index.m3u8"
   }
 }

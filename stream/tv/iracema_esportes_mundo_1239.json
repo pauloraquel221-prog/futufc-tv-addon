@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[24H] UFC 24H",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103472.ts",
+      "title": "Premiere 5 4K",
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_lutas_ppv_126",
     "type": "tv",
-    "name": "[USA] Fight Sport HD",
-    "poster": "http://lgfp.one/WQJ8",
-    "background": "http://lgfp.one/WQJ8",
-    "logo": "http://lgfp.one/WQJ8",
+    "name": "[USA] PPV 02",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "Ao Vivo"
     ],
-    "description": "[USA] Fight Sport HD — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/355696.m3u8"
+    "description": "[USA] PPV 02 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/371451.m3u8"
   }
 }

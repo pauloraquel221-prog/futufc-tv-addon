@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1988",
     "type": "tv",
-    "name": "[CA] TSN 5",
-    "poster": "http://lgfp.one/WNI1",
-    "background": "http://lgfp.one/WNI1",
-    "logo": "http://lgfp.one/WNI1",
+    "name": "[FR] Africa 24 Sport",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[CA] TSN 5 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433957.m3u8"
+    "description": "[FR] Africa 24 Sport — iracema_esportes_tv.json",
+    "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u"
   }
 }

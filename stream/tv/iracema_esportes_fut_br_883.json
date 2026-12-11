@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Globo TV Morena HD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131169.ts",
+      "title": "DAZN (HLS)",
+      "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

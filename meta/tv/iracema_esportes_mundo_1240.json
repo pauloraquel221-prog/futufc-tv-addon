@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1240",
     "type": "tv",
-    "name": "[ARG] ESPN Premium",
-    "poster": "http://lgfp.one/WWX8",
-    "background": "http://lgfp.one/WWX8",
-    "logo": "http://lgfp.one/WWX8",
+    "name": "Premiere 5 FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ARG] ESPN Premium — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435728.m3u8"
+    "description": "Premiere 5 FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30288.m3u8"
   }
 }

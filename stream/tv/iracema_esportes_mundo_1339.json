@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Combate SD",
-      "url": "http://185.57.68.33:80/110/index.m3u8",
+      "title": "[DE] DYN SPORT 10",
+      "url": "http://198.204.228.26/live/qhws.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

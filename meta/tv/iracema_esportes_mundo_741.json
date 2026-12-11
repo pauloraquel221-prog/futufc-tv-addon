@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_741",
     "type": "tv",
-    "name": "[FR] Eurosport 1",
-    "poster": "http://lgfp.one/WVE5",
-    "background": "http://lgfp.one/WVE5",
-    "logo": "http://lgfp.one/WVE5",
+    "name": "[IT] EuroSport 1 HD",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] Eurosport 1 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435275.m3u8"
+    "description": "[IT] EuroSport 1 HD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435889.m3u8"
   }
 }

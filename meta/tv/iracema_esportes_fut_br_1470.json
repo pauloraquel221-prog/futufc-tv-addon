@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1470",
     "type": "tv",
-    "name": "[FR] DAZN 2 LEAUGE 1",
-    "poster": "http://lgfp.one/WVK2",
-    "background": "http://lgfp.one/WVK2",
-    "logo": "http://lgfp.one/WVK2",
+    "name": "[DE] EUROSPORT 360 8",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] DAZN 2 LEAUGE 1 — iracema_esportes_tv.json",
+    "description": "[DE] EUROSPORT 360 8 — iracema_esportes_tv.json",
     "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433519.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_134",
     "type": "tv",
-    "name": "[ES] ESPN Deportes",
-    "poster": "http://clbtw.net/static/logos/canais/bandsports.png",
-    "background": "http://clbtw.net/static/logos/canais/bandsports.png",
-    "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
+    "name": "SporTV 4 FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ES] ESPN Deportes — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434501.m3u8"
+    "description": "SporTV 4 FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330083.m3u8"
   }
 }

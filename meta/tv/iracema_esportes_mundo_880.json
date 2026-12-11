@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_880",
     "type": "tv",
-    "name": "[TR] beIN Sports Haber",
-    "poster": "http://lgfp.one/WXT9",
-    "background": "http://lgfp.one/WXT9",
-    "logo": "http://lgfp.one/WXT9",
+    "name": "[UK] Sky Sports NFL",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[TR] beIN Sports Haber — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436304.m3u8"
+    "description": "[UK] Sky Sports NFL — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30280.m3u8"
   }
 }

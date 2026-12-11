@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2474",
     "type": "tv",
-    "name": "TNT SPORTS",
-    "poster": "http://lgfp.one/WZC4",
-    "background": "http://lgfp.one/WZC4",
-    "logo": "http://lgfp.one/WZC4",
+    "name": "SBT BELEM",
+    "poster": "https://img.faz-o-eli.online/sbt.png",
+    "background": "https://img.faz-o-eli.online/sbt.png",
+    "logo": "https://img.faz-o-eli.online/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "TNT SPORTS — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/441262.m3u8"
+    "description": "SBT BELEM — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/333098.m3u8"
   }
 }

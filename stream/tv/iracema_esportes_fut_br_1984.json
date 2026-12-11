@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] RTL+ Sport Event 7",
-      "url": "http://178.134.1.158:8081/viasatsport/index.m3u8",
+      "title": "[FR] Africa 24 Sport",
+      "url": "http://181.78.12.119:16123/play/ch90/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

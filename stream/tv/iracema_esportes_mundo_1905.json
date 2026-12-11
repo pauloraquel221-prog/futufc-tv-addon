@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Magenta Sport 7",
-      "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U",
+      "title": "Polsat Sport Premium 2 (M3U)",
+      "url": "https://tvpi.travny.workers.dev/tvpdokument.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

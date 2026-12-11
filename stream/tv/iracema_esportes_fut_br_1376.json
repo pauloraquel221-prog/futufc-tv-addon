@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DAZN EVENT 4",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433971.m3u8",
+      "title": "[DE] DYN SPORT 25",
+      "url": "http://190.117.20.37:8000/play/a08d/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

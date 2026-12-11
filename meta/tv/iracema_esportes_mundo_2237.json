@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2237",
     "type": "tv",
-    "name": "[UK] TNT Sports 5",
-    "poster": "http://lgfp.one/WTH2",
-    "background": "http://lgfp.one/WTH2",
-    "logo": "http://lgfp.one/WTH2",
+    "name": "GLOBO INTER TV GRANDE MINAS",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] TNT Sports 5 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435728.m3u8"
+    "description": "GLOBO INTER TV GRANDE MINAS — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/374.m3u8"
   }
 }

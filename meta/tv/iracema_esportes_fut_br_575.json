@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_575",
     "type": "tv",
-    "name": "Globo Inter TV dos Vales SD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "SBT PR",
+    "poster": "https://img.faz-o-eli.online/sbt.png",
+    "background": "https://img.faz-o-eli.online/sbt.png",
+    "logo": "https://img.faz-o-eli.online/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Globo Inter TV dos Vales SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71990.ts"
+    "description": "SBT PR — meu_futebol.json",
+    "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8"
   }
 }

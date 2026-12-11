@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1317",
     "type": "tv",
-    "name": "Combate FHD [H265]",
-    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "name": "[CA] One Soccer",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Combate FHD [H265] — iracema_esportes_tv.json",
-    "url": "http://181.78.49.113:9999/play/a01i/index.m3u8"
+    "description": "[CA] One Soccer — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434615.m3u8"
   }
 }

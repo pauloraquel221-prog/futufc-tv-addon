@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[UK] Sky Sports Box Office",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435709.m3u8",
+      "title": "[USA] DAZN Ringside",
+      "url": "http://187.245.231.226:8000/play/a0us/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

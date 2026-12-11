@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2131",
     "type": "tv",
-    "name": "[DE] DYN SPORT MIX",
-    "poster": "http://lgfp.one/WQL9",
-    "background": "http://lgfp.one/WQL9",
-    "logo": "http://lgfp.one/WQL9",
+    "name": "[FR] RMC Sport 6",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DYN SPORT MIX — futufc_all.json",
-    "url": ""
+    "description": "[FR] RMC Sport 6 — meu_futebol.json",
+    "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/59b722526996084038c01e1b/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=734&deviceId=59b722526996084038c01e1b&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false"
   }
 }

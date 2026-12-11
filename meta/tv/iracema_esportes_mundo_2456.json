@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2456",
     "type": "tv",
-    "name": "Polsat Sport 2 (M3U)",
-    "poster": "http://lgfp.one/WVJ4",
-    "background": "http://lgfp.one/WVJ4",
-    "logo": "http://lgfp.one/WVJ4",
+    "name": "SBT",
+    "poster": "https://img.faz-o-eli.online/sbt.png",
+    "background": "https://img.faz-o-eli.online/sbt.png",
+    "logo": "https://img.faz-o-eli.online/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Polsat Sport 2 (M3U) — iracema_esportes_tv.json",
-    "url": "https://raw.githubusercontent.com/travino/tvpi/main/streams/tvp1.m3u"
+    "description": "SBT — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/381437.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_59",
     "type": "tv",
-    "name": "[CA] SportsNet",
-    "poster": "http://lgfp.one/WNE3",
-    "background": "http://lgfp.one/WNE3",
-    "logo": "http://lgfp.one/WNE3",
+    "name": "[CA] SportsNet One",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[CA] SportsNet — futufc_all.json",
-    "url": ""
+    "description": "[CA] SportsNet One — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433199.m3u8"
   }
 }

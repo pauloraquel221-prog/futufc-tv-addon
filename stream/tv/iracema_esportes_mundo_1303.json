@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Combate 4K",
-      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
+      "title": "Universal Premiere",
+      "url": "http://162.251.24.112:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.m3u?src=2&rate=1",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

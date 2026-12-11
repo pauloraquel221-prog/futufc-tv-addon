@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "RMC Sport 1 (RTMP)",
-      "url": "http://37.27.111.214:8080/live/7/hls.m3u8",
+      "title": "[USA] FOX SPORTS SOUTH",
+      "url": "http://178.134.1.158:8081/eurosport/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

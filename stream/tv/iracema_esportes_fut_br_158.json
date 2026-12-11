@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Premiere 2 FHD [H265]",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103480.ts",
+      "title": "Caze TV FHD",
+      "url": "http://162.251.24.112:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.m3u?src=2&rate=1",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

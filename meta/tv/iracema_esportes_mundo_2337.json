@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2337",
     "type": "tv",
-    "name": "[USA] NBC SPORTS PHILADELFIA VIP",
-    "poster": "http://lgfp.one/WQL4",
-    "background": "http://lgfp.one/WQL4",
-    "logo": "http://lgfp.one/WQL4",
+    "name": "Globo TV Rede Amazônica Itacoatiara",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] NBC SPORTS PHILADELFIA VIP — meu_futebol.json",
-    "url": ""
+    "description": "Globo TV Rede Amazônica Itacoatiara — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/350660.m3u8"
   }
 }

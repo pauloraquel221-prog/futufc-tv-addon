@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2071",
     "type": "tv",
-    "name": "[FR] RMC Sport 5",
-    "poster": "http://lgfp.one/WVJ4",
-    "background": "http://lgfp.one/WVJ4",
-    "logo": "http://lgfp.one/WVJ4",
+    "name": "[UK] Space Live FHD",
+    "poster": "https://img.faz-o-eli.online/space.png",
+    "background": "https://img.faz-o-eli.online/space.png",
+    "logo": "https://img.faz-o-eli.online/space.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] RMC Sport 5 — futufc_all.json",
-    "url": ""
+    "description": "[UK] Space Live FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435621.m3u8"
   }
 }

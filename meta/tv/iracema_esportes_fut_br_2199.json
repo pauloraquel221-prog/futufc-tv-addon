@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2199",
     "type": "tv",
-    "name": "[DE] EUROSPORT 360 8",
-    "poster": "http://lgfp.one/WRJ8",
-    "background": "http://lgfp.one/WRJ8",
-    "logo": "http://lgfp.one/WRJ8",
+    "name": "[PT] SPORT TV 2 FHD",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] EUROSPORT 360 8 — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435892.m3u8"
+    "description": "[PT] SPORT TV 2 FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433419.m3u8"
   }
 }

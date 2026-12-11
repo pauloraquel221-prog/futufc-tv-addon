@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1197",
     "type": "tv",
-    "name": "DAZN 9",
-    "poster": "http://lgfp.one/XQY",
-    "background": "http://lgfp.one/XQY",
-    "logo": "http://lgfp.one/XQY",
+    "name": "ESPN 4 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "DAZN 9 — iracema_esportes_tv.json",
-    "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
+    "description": "ESPN 4 4K — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/333838.m3u8"
   }
 }

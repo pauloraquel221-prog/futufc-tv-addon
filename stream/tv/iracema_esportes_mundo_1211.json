@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Fox Sports 2 HD ARG",
-      "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108827",
+      "title": "ESPN Deportes (M3U8)",
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

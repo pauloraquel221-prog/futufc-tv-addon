@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_685",
     "type": "tv",
-    "name": "Globo Rede Amazonica Manaus FHD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[DE] DAZN EVENT 13",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Globo Rede Amazonica Manaus FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72019.ts"
+    "description": "[DE] DAZN EVENT 13 — meu_futebol.json",
+    "url": "https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1127",
     "type": "tv",
-    "name": "SBT PiauÍ",
-    "poster": "http://lgfp.one/RMZ2",
-    "background": "http://lgfp.one/RMZ2",
-    "logo": "http://lgfp.one/RMZ2",
+    "name": "UFC (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SBT PiauÍ — iracema_esportes_tv.json",
-    "url": ""
+    "description": "UFC (M3U8) — iracema_esportes_tv.json",
+    "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
   }
 }

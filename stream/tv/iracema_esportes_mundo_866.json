@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[TR] beIN Sports 1 FEED",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90675.ts",
+      "title": "[UK] Sky Sports Football",
+      "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

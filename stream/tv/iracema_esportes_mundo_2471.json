@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Tigo Sports (HLS)",
-      "url": "http://45.170.130.224:8000/play/a050/index.m3u8?hls",
+      "title": "SBT Bahia (TV ARATU)",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/273619.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

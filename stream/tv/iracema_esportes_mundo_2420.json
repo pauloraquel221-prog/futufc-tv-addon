@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Claro Sports (M3U)",
-      "url": "http://181.78.12.119:16123/play/ch47/index.m3u8",
+      "title": "Prime Video 1",
+      "url": "https://tvpi.travny.workers.dev/tvpdokument.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

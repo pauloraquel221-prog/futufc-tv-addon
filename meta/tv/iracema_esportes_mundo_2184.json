@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2184",
     "type": "tv",
-    "name": "[TR] TRT Sport",
-    "poster": "http://lgfp.one/WZC1",
-    "background": "http://lgfp.one/WZC1",
-    "logo": "http://lgfp.one/WZC1",
+    "name": "BR: Grande Premio F1 TV",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[TR] TRT Sport — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436304.m3u8"
+    "description": "BR: Grande Premio F1 TV — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/326751.m3u8"
   }
 }

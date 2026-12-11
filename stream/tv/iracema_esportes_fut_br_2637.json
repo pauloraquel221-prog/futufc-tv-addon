@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Sky Sport Top Event FHD",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434519.m3u8",
+      "title": "Polsat Sport 1 (M3U)",
+      "url": "https://tvpi.travny.workers.dev/tvphistoria.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

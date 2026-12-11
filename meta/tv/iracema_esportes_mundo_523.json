@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_523",
     "type": "tv",
-    "name": "[ES] beIN Sports Xtra ñ",
-    "poster": "http://lgfp.one/WSD7",
-    "background": "http://lgfp.one/WSD7",
-    "logo": "http://lgfp.one/WSD7",
+    "name": "[ES] DAZN LaLiga 1 FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] beIN Sports Xtra ñ — futufc_all.json",
-    "url": ""
+    "description": "[ES] DAZN LaLiga 1 FHD — meu_futebol.json",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_345",
     "type": "tv",
-    "name": "Caze TV 2 FHD",
-    "poster": "https://img.faz-o-eli.online/cazetv.png",
-    "background": "https://img.faz-o-eli.online/cazetv.png",
-    "logo": "https://img.faz-o-eli.online/cazetv.png",
+    "name": "Globo RPC TV Ponta Grossa",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Caze TV 2 FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/384463.ts"
+    "description": "Globo RPC TV Ponta Grossa — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/319127.m3u8"
   }
 }

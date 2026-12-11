@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2268",
     "type": "tv",
-    "name": "[USA] BALLY SPORTS NORTH",
-    "poster": "http://lgfp.one/WWW8",
-    "background": "http://lgfp.one/WWW8",
-    "logo": "http://lgfp.one/WWW8",
+    "name": "GLOBO RPC CASCAVEL",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] BALLY SPORTS NORTH — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435718.m3u8"
+    "description": "GLOBO RPC CASCAVEL — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/121121.m3u8"
   }
 }

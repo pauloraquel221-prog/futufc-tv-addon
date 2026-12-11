@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1344",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 25",
-    "poster": "http://lgfp.one/WQD4",
-    "background": "http://lgfp.one/WQD4",
-    "logo": "http://lgfp.one/WQD4",
+    "name": "[DE] DYN SPORT 17",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN EVENT 25 — futufc_all.json",
-    "url": ""
+    "description": "[DE] DYN SPORT 17 — meu_futebol.json",
+    "url": "http://181.78.49.113:9999/play/a01i/index.m3u8"
   }
 }

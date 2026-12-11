@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Magenta Sport 9",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71907.ts",
+      "title": "Setanta Sports (HLS)",
+      "url": "http://85.117.61.84/setanta3/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

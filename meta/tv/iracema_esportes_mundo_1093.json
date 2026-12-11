@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1093",
     "type": "tv",
-    "name": "[ZA] SuperSport Motorsport",
-    "poster": "http://lgfp.one/WOK4",
-    "background": "http://lgfp.one/WOK4",
-    "logo": "http://lgfp.one/WOK4",
+    "name": "[24H] UFC 24H",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ZA] SuperSport Motorsport — meu_futebol.json",
-    "url": ""
+    "description": "[24H] UFC 24H — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434500.m3u8"
   }
 }

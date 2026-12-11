@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1666",
     "type": "tv",
-    "name": "[CA] TVA Sports 2",
-    "poster": "http://lgfp.one/WRR0",
-    "background": "http://lgfp.one/WRR0",
-    "logo": "http://lgfp.one/WRR0",
+    "name": "[FR] RMC Sport 1",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[CA] TVA Sports 2 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434360.m3u8"
+    "description": "[FR] RMC Sport 1 — meu_futebol.json",
+    "url": "http://85.117.61.84/setanta3/index.m3u8"
   }
 }

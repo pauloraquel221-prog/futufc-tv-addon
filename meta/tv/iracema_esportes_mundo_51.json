@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_51",
     "type": "tv",
-    "name": "[CA] DAZN 6",
-    "poster": "http://lgfp.one/WMR2",
-    "background": "http://lgfp.one/WMR2",
-    "logo": "http://lgfp.one/WMR2",
+    "name": "[CA] SportsNet",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[CA] DAZN 6 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433062.m3u8"
+    "description": "[CA] SportsNet — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434614.m3u8"
   }
 }

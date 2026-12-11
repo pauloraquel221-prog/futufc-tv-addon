@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1304",
     "type": "tv",
-    "name": "[USA] UFC",
-    "poster": "http://lgfp.one/WHN6",
-    "background": "http://lgfp.one/WHN6",
-    "logo": "http://lgfp.one/WHN6",
+    "name": "[AU] 9 GEM Sports",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] UFC — futufc_all.json",
-    "url": ""
+    "description": "[AU] 9 GEM Sports — meu_futebol.json",
+    "url": "http://158.172.217.18:8000/play/a00d/index.m3u8"
   }
 }

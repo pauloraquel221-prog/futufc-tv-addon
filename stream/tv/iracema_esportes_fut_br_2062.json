@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DYN SPORT 19",
-      "url": "http://88.212.7.14/live/fishing_hun/index.m3u8",
+      "title": "[FR] beINsports 8 MAX",
+      "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

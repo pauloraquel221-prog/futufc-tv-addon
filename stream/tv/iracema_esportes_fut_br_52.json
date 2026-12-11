@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "ESPN 3 4K",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72256.ts",
+      "title": "ESPN 6 (M3U)",
+      "url": "https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

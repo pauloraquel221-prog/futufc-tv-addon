@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1330",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 23",
-    "poster": "http://lgfp.one/WQD2",
-    "background": "http://lgfp.one/WQD2",
-    "logo": "http://lgfp.one/WQD2",
+    "name": "[DE] DYN SPORT 15",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN EVENT 23 — meu_futebol.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184555.ts"
+    "description": "[DE] DYN SPORT 15 — meu_futebol.json",
+    "url": "http://149.100.11.252:8000/play/a065/index.m3u8"
   }
 }

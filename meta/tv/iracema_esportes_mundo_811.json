@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_811",
     "type": "tv",
-    "name": "[PT] SPORT TV 7",
-    "poster": "http://lgfp.one/WNV8",
-    "background": "http://lgfp.one/WNV8",
-    "logo": "http://lgfp.one/WNV8",
+    "name": "[TR] beIN Movies Action",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[PT] SPORT TV 7 — meu_futebol.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140504.ts"
+    "description": "[TR] beIN Movies Action — iracema_esportes_tv.json",
+    "url": "http://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/216/stream.m3u8"
   }
 }

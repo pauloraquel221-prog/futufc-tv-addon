@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] UFC",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433519.m3u8",
+      "title": "[DE] Sky Sport 6",
+      "url": "http://45.170.130.224:8000/play/a020/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

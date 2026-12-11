@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[UK] Premier Sports 1",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131132.ts",
+      "title": "Canal Goat FHD",
+      "url": "http://61.221.215.25:8800/hls/9/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

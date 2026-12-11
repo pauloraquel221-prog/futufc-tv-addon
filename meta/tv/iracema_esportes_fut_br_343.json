@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_343",
     "type": "tv",
-    "name": "Canal Goat FHD",
-    "poster": "http://lgfp.one/ORQ9",
-    "background": "http://lgfp.one/ORQ9",
-    "logo": "http://lgfp.one/ORQ9",
+    "name": "GLOBO RPC CASCAVEL",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Canal Goat FHD — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/283809.m3u8"
+    "description": "GLOBO RPC CASCAVEL — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/121121.m3u8"
   }
 }

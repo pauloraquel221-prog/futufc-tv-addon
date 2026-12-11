@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "SportyNet 1 SD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184571.ts",
+      "title": "[DE] Magenta Sport 15",
+      "url": "http://37.27.111.214:8080/live/7/hls.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

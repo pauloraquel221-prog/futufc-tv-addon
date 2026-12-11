@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1073",
     "type": "tv",
-    "name": "SBT Interior SP",
-    "poster": "http://lgfp.one/RMZ2",
-    "background": "http://lgfp.one/RMZ2",
-    "logo": "http://lgfp.one/RMZ2",
+    "name": "[USA] PPV UFC FIGHT PASS",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SBT Interior SP — iracema_esportes_tv.json",
-    "url": ""
+    "description": "[USA] PPV UFC FIGHT PASS — iracema_esportes_tv.json",
+    "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
   }
 }

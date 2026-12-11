@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_621",
     "type": "tv",
-    "name": "[ES] Movistar Liga De Campeones 3",
-    "poster": "http://lgfp.one/WSH7",
-    "background": "http://lgfp.one/WSH7",
-    "logo": "http://lgfp.one/WSH7",
+    "name": "[ES] Movistar Liga De Campeones 5",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar Liga De Campeones 3 — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433230.m3u8"
+    "description": "[ES] Movistar Liga De Campeones 5 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434657.m3u8"
   }
 }

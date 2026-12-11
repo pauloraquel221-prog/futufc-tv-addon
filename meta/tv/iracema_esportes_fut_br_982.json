@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_982",
     "type": "tv",
-    "name": "Globo+ GE Futebol 2",
-    "poster": "http://lgfp.one/RNW9",
-    "background": "http://lgfp.one/RNW9",
-    "logo": "http://lgfp.one/RNW9",
+    "name": "SportyNet FHD",
+    "poster": "https://img.faz-o-eli.online/sportynet.png",
+    "background": "https://img.faz-o-eli.online/sportynet.png",
+    "logo": "https://img.faz-o-eli.online/sportynet.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Globo+ GE Futebol 2 — futufc_all.json",
-    "url": ""
+    "description": "SportyNet FHD — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434360.m3u8"
   }
 }

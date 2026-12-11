@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2190",
     "type": "tv",
-    "name": "[DE] EUROSPORT 360 7",
-    "poster": "http://lgfp.one/WRJ7",
-    "background": "http://lgfp.one/WRJ7",
-    "logo": "http://lgfp.one/WRJ7",
+    "name": "[PT] SPORT TV +",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] EUROSPORT 360 7 — meu_futebol.json",
-    "url": ""
+    "description": "[PT] SPORT TV + — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433366.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1275",
     "type": "tv",
-    "name": "[USA] ESPN News",
-    "poster": "http://lgfp.one/WDH1",
-    "background": "http://lgfp.one/WDH1",
-    "logo": "http://lgfp.one/WDH1",
+    "name": "UFC 24H",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] ESPN News — futufc_all.json",
-    "url": ""
+    "description": "UFC 24H — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/227562.m3u8"
   }
 }

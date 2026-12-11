@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2673",
     "type": "tv",
-    "name": "[FR] CANAL+ Premier League",
-    "poster": "http://lgfp.one/WVK5",
-    "background": "http://lgfp.one/WVK5",
-    "logo": "http://lgfp.one/WVK5",
+    "name": "XSPORTS YT",
+    "poster": "https://img.faz-o-eli.online/xsports.png",
+    "background": "https://img.faz-o-eli.online/xsports.png",
+    "logo": "https://img.faz-o-eli.online/xsports.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] CANAL+ Premier League — futufc_all.json",
-    "url": ""
+    "description": "XSPORTS YT — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/379592.m3u8"
   }
 }

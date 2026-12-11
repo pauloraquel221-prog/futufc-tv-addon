@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_99",
     "type": "tv",
-    "name": "ESPN 6 4K",
-    "poster": "http://lgfp.one/QCC7",
-    "background": "http://lgfp.one/QCC7",
-    "logo": "http://lgfp.one/QCC7",
+    "name": "Premiere 4 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "ESPN 6 4K — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331662.m3u8"
+    "description": "Premiere 4 4K — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356966.m3u8"
   }
 }

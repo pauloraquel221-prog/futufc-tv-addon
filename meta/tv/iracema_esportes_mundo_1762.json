@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1762",
     "type": "tv",
-    "name": "[DE] DYN SPORT 3",
-    "poster": "http://lgfp.one/WET8",
-    "background": "http://lgfp.one/WET8",
-    "logo": "http://lgfp.one/WET8",
+    "name": "[UK] TNT Sports 4",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] DYN SPORT 3 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431008.m3u8"
+    "description": "[UK] TNT Sports 4 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/360384.m3u8"
   }
 }

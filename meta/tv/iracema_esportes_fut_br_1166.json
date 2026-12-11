@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1166",
     "type": "tv",
-    "name": "SBT SC",
-    "poster": "http://clbtw.net/static/logos/canais/sbt.png",
-    "background": "http://clbtw.net/static/logos/canais/sbt.png",
-    "logo": "http://clbtw.net/static/logos/canais/sbt.png",
+    "name": "[ARG] TyC Sports",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SBT SC — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433902.m3u8"
+    "description": "[ARG] TyC Sports — meu_futebol.json",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   }
 }

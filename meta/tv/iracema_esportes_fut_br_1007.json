@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1007",
     "type": "tv",
-    "name": "SBT Allamanda RO",
-    "poster": "http://gstaticontent.com/images/2449a2b4976db3d6d8efdbd249a40971.png",
-    "background": "http://gstaticontent.com/images/2449a2b4976db3d6d8efdbd249a40971.png",
-    "logo": "http://gstaticontent.com/images/2449a2b4976db3d6d8efdbd249a40971.png",
+    "name": "[USA] Fight Network",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SBT Allamanda RO — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/360390.m3u8"
+    "description": "[USA] Fight Network — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430627.m3u8"
   }
 }

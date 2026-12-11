@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_518",
     "type": "tv",
-    "name": "Band Sports 4K",
-    "poster": "http://lgfp.one/ROF9",
-    "background": "http://lgfp.one/ROF9",
-    "logo": "http://lgfp.one/ROF9",
+    "name": "SBT Interior SP",
+    "poster": "https://img.faz-o-eli.online/sbt.png",
+    "background": "https://img.faz-o-eli.online/sbt.png",
+    "logo": "https://img.faz-o-eli.online/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Band Sports 4K — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357762.m3u8"
+    "description": "SBT Interior SP — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/379588.m3u8"
   }
 }

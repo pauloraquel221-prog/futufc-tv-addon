@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[ZA] SuperSport Golf",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72256.ts",
+      "title": "Sport TV 1 (HLS)",
+      "url": "https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8?checkedby:iptvcat.com",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

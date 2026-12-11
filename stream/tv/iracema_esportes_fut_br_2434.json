@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Magenta Sport 7",
-      "url": "http://45.5.117.57:8200/play/a058/index.m3u8",
+      "title": "[USA] FOX SPORTS SOUTH",
+      "url": "http://178.134.1.158:8081/eurosport/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

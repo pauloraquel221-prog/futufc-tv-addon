@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Sky Sport 7",
-      "url": "http://217.174.225.146/legacyhls/ch004_720/index.m3u8",
+      "title": "[DE] Sky Sport 8",
+      "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2018",
     "type": "tv",
-    "name": "[DE] DYN SPORT 10",
-    "poster": "http://lgfp.one/WNF5",
-    "background": "http://lgfp.one/WNF5",
-    "logo": "http://lgfp.one/WNF5",
+    "name": "[FR] beIN SPORTS 4 MAX",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DYN SPORT 10 — meu_futebol.json",
-    "url": ""
+    "description": "[FR] beIN SPORTS 4 MAX — meu_futebol.json",
+    "url": "https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_358",
     "type": "tv",
-    "name": "Caze TV FHD",
-    "poster": "https://img.faz-o-eli.online/cazetv.png",
-    "background": "https://img.faz-o-eli.online/cazetv.png",
-    "logo": "https://img.faz-o-eli.online/cazetv.png",
+    "name": "GLOBO TV ASA BRANCA [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Caze TV FHD — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/208968.m3u8"
+    "description": "GLOBO TV ASA BRANCA [FHD] — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/32428.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2511",
     "type": "tv",
-    "name": "[24H] Formula 1 Dirigir Para Viver",
-    "poster": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/nS7zz9clFz4WfXCvffMEbDLFIvC.jpg",
-    "background": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/nS7zz9clFz4WfXCvffMEbDLFIvC.jpg",
-    "logo": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/nS7zz9clFz4WfXCvffMEbDLFIvC.jpg",
+    "name": "SBT Guajará PA",
+    "poster": "https://img.faz-o-eli.online/sbt.png",
+    "background": "https://img.faz-o-eli.online/sbt.png",
+    "logo": "https://img.faz-o-eli.online/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[24H] Formula 1 Dirigir Para Viver — futufc_all.json",
-    "url": ""
+    "description": "SBT Guajará PA — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/360381.m3u8"
   }
 }

@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[FR] RMC Sport 1",
-      "url": "http://61.221.215.25:8800/hls/9/index.m3u8",
+      "title": "[FR] beINsports 8 MAX",
+      "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

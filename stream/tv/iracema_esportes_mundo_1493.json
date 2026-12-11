@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Premiere 5 4K",
-      "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
+      "title": "[DE] Magenta Sport 16",
+      "url": "http://181.78.49.113:9999/play/a06h/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

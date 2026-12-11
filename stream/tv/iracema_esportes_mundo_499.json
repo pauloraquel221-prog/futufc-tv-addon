@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Sky Sport Premier League FHD",
-      "url": "http://88.212.7.14/live/esp1_hun/index.m3u8",
+      "title": "[DE] Sky Sport VIP",
+      "url": "http://92.114.85.87:8014/play/a00a/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

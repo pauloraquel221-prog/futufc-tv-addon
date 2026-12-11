@@ -3,15 +3,15 @@
     "id": "iracema_esportes_lutas_ppv_6",
     "type": "tv",
     "name": "Combate FHD",
-    "poster": "http://clbtw.net/static/logos/canais/combate.png",
-    "background": "http://clbtw.net/static/logos/canais/combate.png",
-    "logo": "http://clbtw.net/static/logos/canais/combate.png",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "Ao Vivo"
     ],
     "description": "Combate FHD — iracema_esportes_tv.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71843.ts"
+    "url": "http://158.172.217.18:8000/play/a00d/index.m3u8"
   }
 }

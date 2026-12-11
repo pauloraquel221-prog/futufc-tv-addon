@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1318",
     "type": "tv",
-    "name": "Combate FHD",
-    "poster": "http://lgfp.one/WRH1",
-    "background": "http://lgfp.one/WRH1",
-    "logo": "http://lgfp.one/WRH1",
+    "name": "[AU] Sports First",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Combate FHD — meu_futebol.json",
-    "url": "http://45.186.106.207:8000/play/a08v/index.m3u8"
+    "description": "[AU] Sports First — meu_futebol.json",
+    "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8"
   }
 }

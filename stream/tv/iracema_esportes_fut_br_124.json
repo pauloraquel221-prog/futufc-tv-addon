@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[ARG] ESPN Extra",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434361.m3u8",
+      "title": "Universal Premiere",
+      "url": "http://162.251.24.112:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.m3u?src=2&rate=1",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

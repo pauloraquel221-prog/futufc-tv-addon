@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[CA] TVA Sports 2",
-      "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U",
+      "title": "[FR] RMC Sport 5",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435956.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

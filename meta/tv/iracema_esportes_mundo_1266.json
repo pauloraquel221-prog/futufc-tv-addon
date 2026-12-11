@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1266",
     "type": "tv",
-    "name": "[ES] ESPN Deportes",
-    "poster": "http://lgfp.one/WSF1",
-    "background": "http://lgfp.one/WSF1",
-    "logo": "http://lgfp.one/WSF1",
+    "name": "SporTV 4 FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] ESPN Deportes — futufc_all.json",
-    "url": ""
+    "description": "SporTV 4 FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330083.m3u8"
   }
 }

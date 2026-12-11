@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1485",
     "type": "tv",
-    "name": "DAZN (M3U)",
-    "poster": "https://i.imgur.com/V562tpO.png",
-    "background": "https://i.imgur.com/V562tpO.png",
-    "logo": "https://i.imgur.com/V562tpO.png",
+    "name": "[DE] HBO MAX EVENT 10",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "DAZN (M3U) — iracema_esportes_tv.json",
-    "url": "https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8"
+    "description": "[DE] HBO MAX EVENT 10 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331705.m3u8"
   }
 }

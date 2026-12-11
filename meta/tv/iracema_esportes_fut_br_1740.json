@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1740",
     "type": "tv",
-    "name": "[USA] PPV UFC FIGHT PASS",
-    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+    "name": "[DE] Sky Sport 5",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] PPV UFC FIGHT PASS — iracema_esportes_tv.json",
-    "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
+    "description": "[DE] Sky Sport 5 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434520.m3u8"
   }
 }

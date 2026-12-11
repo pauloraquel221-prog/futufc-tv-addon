@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2173",
     "type": "tv",
-    "name": "[TR] S Sport 2",
-    "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
-    "background": "http://clbtw.net/static/logos/canais/sportv2.png",
-    "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+    "name": "Band sportes",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[TR] S Sport 2 — meu_futebol.json",
-    "url": ""
+    "description": "Band sportes — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/247.m3u8"
   }
 }

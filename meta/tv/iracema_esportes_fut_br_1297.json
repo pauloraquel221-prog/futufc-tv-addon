@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1297",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 18",
-    "poster": "http://lgfp.one/WQC6",
-    "background": "http://lgfp.one/WQC6",
-    "logo": "http://lgfp.one/WQC6",
+    "name": "[DE] Amazon Prime Sport",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN EVENT 18 — futufc_all.json",
-    "url": ""
+    "description": "[DE] Amazon Prime Sport — meu_futebol.json",
+    "url": "http://190.61.101.11:7050/play/a06t/index.m3u8"
   }
 }

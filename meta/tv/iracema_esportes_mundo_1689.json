@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1689",
     "type": "tv",
-    "name": "[DE] DYN SPORT 1",
-    "poster": "http://lgfp.one/WQK4",
-    "background": "http://lgfp.one/WQK4",
-    "logo": "http://lgfp.one/WQK4",
+    "name": "[FR] RMC Sport LIVE 9",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] DYN SPORT 1 — futufc_all.json",
-    "url": ""
+    "description": "[FR] RMC Sport LIVE 9 — meu_futebol.json",
+    "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8"
   }
 }

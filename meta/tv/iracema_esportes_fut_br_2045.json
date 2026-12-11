@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2045",
     "type": "tv",
-    "name": "[DE] DYN SPORT 16",
-    "poster": "http://lgfp.one/WNH9",
-    "background": "http://lgfp.one/WNH9",
-    "logo": "http://lgfp.one/WNH9",
+    "name": "[FR] BeIn Sports Max 6",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DYN SPORT 16 — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435312.m3u8"
+    "description": "[FR] BeIn Sports Max 6 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431528.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2100",
     "type": "tv",
-    "name": "[IL] Sport 5",
-    "poster": "http://lgfp.one/WZO9",
-    "background": "http://lgfp.one/WZO9",
-    "logo": "http://lgfp.one/WZO9",
+    "name": "[USA] PFL MMA",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[IL] Sport 5 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357762.m3u8"
+    "description": "[USA] PFL MMA — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435728.m3u8"
   }
 }

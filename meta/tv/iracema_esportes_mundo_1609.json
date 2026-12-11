@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1609",
     "type": "tv",
-    "name": "UFC",
-    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+    "name": "[DE] WEDO Sports FHD",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "UFC — iracema_esportes_tv.json",
-    "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
+    "description": "[DE] WEDO Sports FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330702.m3u8"
   }
 }

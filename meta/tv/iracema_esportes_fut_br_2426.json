@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2426",
     "type": "tv",
-    "name": "[DE] Magenta Sport 6",
-    "poster": "http://lgfp.one/WPI0",
-    "background": "http://lgfp.one/WPI0",
-    "logo": "http://lgfp.one/WPI0",
+    "name": "[USA] FOX Sports Prime Ticket",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] Magenta Sport 6 — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431001.m3u8"
+    "description": "[USA] FOX Sports Prime Ticket — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431535.m3u8"
   }
 }

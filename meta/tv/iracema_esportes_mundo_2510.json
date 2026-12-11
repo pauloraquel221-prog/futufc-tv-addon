@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2510",
     "type": "tv",
-    "name": "[CA] WWE Network",
-    "poster": "http://lgfp.one/WNK4",
-    "background": "http://lgfp.one/WNK4",
-    "logo": "http://lgfp.one/WNK4",
+    "name": "SBT GO",
+    "poster": "https://img.faz-o-eli.online/sbt.png",
+    "background": "https://img.faz-o-eli.online/sbt.png",
+    "logo": "https://img.faz-o-eli.online/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[CA] WWE Network — iracema_esportes_tv_combate_ppv.json",
-    "url": ""
+    "description": "SBT GO — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/358389.m3u8"
   }
 }

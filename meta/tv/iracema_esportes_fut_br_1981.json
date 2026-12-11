@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1981",
     "type": "tv",
-    "name": "[CA] TSN 2",
-    "poster": "http://lgfp.one/WNH8",
-    "background": "http://lgfp.one/WNH8",
-    "logo": "http://lgfp.one/WNH8",
+    "name": "[ES] Movistar Vamos",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[CA] TSN 2 — futufc_all.json",
-    "url": ""
+    "description": "[ES] Movistar Vamos — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434534.m3u8"
   }
 }

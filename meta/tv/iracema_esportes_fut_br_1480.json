@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1480",
     "type": "tv",
-    "name": "[PT] DAZN 6",
-    "poster": "http://lgfp.one/WOA4",
-    "background": "http://lgfp.one/WOA4",
-    "logo": "http://lgfp.one/WOA4",
+    "name": "[DE] FS1",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[PT] DAZN 6 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433414.m3u8"
+    "description": "[DE] FS1 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433601.m3u8"
   }
 }

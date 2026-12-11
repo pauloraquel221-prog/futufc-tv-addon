@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] EUROSPORT 360 1",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71913.ts",
+      "title": "[FR] RMC Sport LIVE 9",
+      "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

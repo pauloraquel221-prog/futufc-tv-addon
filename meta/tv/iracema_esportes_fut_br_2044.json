@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2044",
     "type": "tv",
-    "name": "[DE] DYN SPORT 15",
-    "poster": "http://lgfp.one/WSF1",
-    "background": "http://lgfp.one/WSF1",
-    "logo": "http://lgfp.one/WSF1",
+    "name": "[FR] BeIn Sports Max 5",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DYN SPORT 15 — meu_futebol.json",
-    "url": ""
+    "description": "[FR] BeIn Sports Max 5 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431529.m3u8"
   }
 }

@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Magenta Sport 7",
-      "url": "http://176.122.99.7:7000/ch118/video.m3u8",
+      "title": "Polsat Sport (M3U8)",
+      "url": "http://92.114.85.87:8014/play/a00a/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

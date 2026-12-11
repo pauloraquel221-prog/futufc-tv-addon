@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_699",
     "type": "tv",
-    "name": "Globo Rede Bahia TV Oeste HD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[DE] DAZN EVENT 15",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Globo Rede Bahia TV Oeste HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306611.ts"
+    "description": "[DE] DAZN EVENT 15 — meu_futebol.json",
+    "url": "http://88.212.7.14/live/test_cai_hevc/playlist.m3u8"
   }
 }

@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "FIGHT BOX",
-      "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8",
+      "title": "[DE] Sky Sport Bundesliga 8",
+      "url": "http://181.78.49.113:9999/play/a01i/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

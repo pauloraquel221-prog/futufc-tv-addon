@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Magenta Sport 17",
-      "url": "http://38.224.22.255:8000/play/a05d/index.m3u8",
+      "title": "Arena Sport (M3U)",
+      "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

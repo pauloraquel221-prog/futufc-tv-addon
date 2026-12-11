@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1938",
     "type": "tv",
-    "name": "[DE] RTL+ Sport Event 10",
-    "poster": "http://lgfp.one/WQI0",
-    "background": "http://lgfp.one/WQI0",
-    "logo": "http://lgfp.one/WQI0",
+    "name": "Win Sports (M3U8)",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] RTL+ Sport Event 10 — iracema_esportes_tv.json",
-    "url": "http://92.114.85.87:8016/play/a004/index.m3u8"
+    "description": "Win Sports (M3U8) — iracema_esportes_tv.json",
+    "url": "http://181.78.12.119:16123/play/ch58a/index.m3u8"
   }
 }

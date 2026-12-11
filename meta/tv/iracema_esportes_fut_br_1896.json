@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1896",
     "type": "tv",
-    "name": "[AU] Fox Sports 502",
-    "poster": "http://lgfp.one/WTL4",
-    "background": "http://lgfp.one/WTL4",
-    "logo": "http://lgfp.one/WTL4",
+    "name": "[ES] M+ LaLiga",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[AU] Fox Sports 502 — futufc_all.json",
-    "url": ""
+    "description": "[ES] M+ LaLiga — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431162.m3u8"
   }
 }

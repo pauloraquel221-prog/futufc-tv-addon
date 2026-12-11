@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] HBO MAX EVENT 2",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72251.ts",
+      "title": "Claro Sports 2 (RTMP)",
+      "url": "http://38.224.22.255:8000/play/a05d/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

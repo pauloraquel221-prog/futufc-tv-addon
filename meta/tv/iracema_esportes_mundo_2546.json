@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2546",
     "type": "tv",
-    "name": "[DE] HBO MAX EVENT 12",
-    "poster": "http://lgfp.one/WRG2",
-    "background": "http://lgfp.one/WRG2",
-    "logo": "http://lgfp.one/WRG2",
+    "name": "SBT Noroeste MT",
+    "poster": "https://img.faz-o-eli.online/sbt.png",
+    "background": "https://img.faz-o-eli.online/sbt.png",
+    "logo": "https://img.faz-o-eli.online/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] HBO MAX EVENT 12 — futufc_all.json",
-    "url": ""
+    "description": "SBT Noroeste MT — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/360390.m3u8"
   }
 }

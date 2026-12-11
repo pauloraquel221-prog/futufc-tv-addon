@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2134",
     "type": "tv",
-    "name": "[IL] Yes Sport 4",
-    "poster": "http://lgfp.one/WVJ4",
-    "background": "http://lgfp.one/WVJ4",
-    "logo": "http://lgfp.one/WVJ4",
+    "name": "[USA] PPV 15",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[IL] Yes Sport 4 — meu_futebol.json",
-    "url": ""
+    "description": "[USA] PPV 15 — iracema_esportes_tv.json",
+    "url": "http://158.172.217.18:8000/play/a00d/index.m3u8"
   }
 }

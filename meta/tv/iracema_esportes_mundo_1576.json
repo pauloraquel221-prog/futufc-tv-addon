@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1576",
     "type": "tv",
-    "name": "Sportv 3",
-    "poster": "http://lgfp.one/OOK2",
-    "background": "http://lgfp.one/OOK2",
-    "logo": "http://lgfp.one/OOK2",
+    "name": "[DE] RTL+ Sport Event 3",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Sportv 3 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30292.m3u8"
+    "description": "[DE] RTL+ Sport Event 3 — iracema_esportes_tv.json",
+    "url": "https://tvpi.travny.workers.dev/tvp2.m3u"
   }
 }

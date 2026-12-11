@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "ESPN 2 4K",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30280.m3u8",
+      "title": "ESPN 4K",
+      "url": "http://181.78.49.113:9999/play/a073/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

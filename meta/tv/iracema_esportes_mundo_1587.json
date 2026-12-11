@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1587",
     "type": "tv",
-    "name": "SporTV 3 FHD",
-    "poster": "http://clbtw.net/static/logos/canais/sportv3.png",
-    "background": "http://clbtw.net/static/logos/canais/sportv3.png",
-    "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+    "name": "[DE] RTL+ Sport Event 4",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SporTV 3 FHD — meu_futebol.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/242174.ts"
+    "description": "[DE] RTL+ Sport Event 4 — meu_futebol.json",
+    "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
   }
 }

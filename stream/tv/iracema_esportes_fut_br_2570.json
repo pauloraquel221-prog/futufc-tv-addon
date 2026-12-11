@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Sky Sport Bundesliga 3",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433986.m3u8",
+      "title": "Claro Sports 2 (HLS)",
+      "url": "http://187.245.231.226:8000/play/a0us/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

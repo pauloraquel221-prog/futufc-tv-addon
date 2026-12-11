@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2479",
     "type": "tv",
-    "name": "TNT Sports 2 (HLS)",
-    "poster": "http://lgfp.one/WZC8",
-    "background": "http://lgfp.one/WZC8",
-    "logo": "http://lgfp.one/WZC8",
+    "name": "SBT BELÉM Pará",
+    "poster": "https://img.faz-o-eli.online/sbt.png",
+    "background": "https://img.faz-o-eli.online/sbt.png",
+    "logo": "https://img.faz-o-eli.online/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "TNT Sports 2 (HLS) — iracema_esportes_tv.json",
-    "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8?imafw__fw_app_bundle=%5BAPP+ID%5D&imafw__fw_did=%5Bidtype%3AdeviceID%5D&imafw__fw_is_lat=%5BLIMITED+AD+TRACKING%5D&imafw__fw_us_privacy=%5BCCPA+STRING%5D&imafw__fw_vcid2=%5Bunique_identifier%5D&imafw_csid=%5BSITE+SECTION%5D&is_lat=%5BLIMITED+AD+TRACKING%5D"
+    "description": "SBT BELÉM Pará — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/371451.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2543",
     "type": "tv",
-    "name": "[DE] HBO MAX EVENT 11",
-    "poster": "http://lgfp.one/WRG1",
-    "background": "http://lgfp.one/WRG1",
-    "logo": "http://lgfp.one/WRG1",
+    "name": "SBT NEWS",
+    "poster": "https://img.faz-o-eli.online/sbt.png",
+    "background": "https://img.faz-o-eli.online/sbt.png",
+    "logo": "https://img.faz-o-eli.online/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] HBO MAX EVENT 11 — futufc_all.json",
-    "url": ""
+    "description": "SBT NEWS — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356694.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1692",
     "type": "tv",
-    "name": "[USA] PPV 01",
-    "poster": "http://lgfp.one/WGZ4",
-    "background": "http://lgfp.one/WGZ4",
-    "logo": "http://lgfp.one/WGZ4",
+    "name": "[DE] RTL+ Sport Event 3",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] PPV 01 — iracema_esportes_tv_combate_ppv.json",
-    "url": ""
+    "description": "[DE] RTL+ Sport Event 3 — iracema_esportes_tv.json",
+    "url": "https://tvpi.travny.workers.dev/tvp2.m3u"
   }
 }

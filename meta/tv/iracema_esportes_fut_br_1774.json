@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1774",
     "type": "tv",
-    "name": "Combate 4K",
-    "poster": "http://lgfp.one/WRH0",
-    "background": "http://lgfp.one/WRH0",
-    "logo": "http://lgfp.one/WRH0",
+    "name": "[DE] Sky Sport Bundesliga 3",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Combate 4K — meu_futebol.json",
-    "url": "http://181.78.197.59:8000/play/a081/index.m3u8"
+    "description": "[DE] Sky Sport Bundesliga 3 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434487.m3u8"
   }
 }

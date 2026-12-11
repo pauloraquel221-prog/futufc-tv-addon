@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] ORF Sport+",
-      "url": "http://190.61.101.11:7050/play/a08t/index.m3u8?hls",
+      "title": "TNT Sports Argentina (M3U)",
+      "url": "http://190.108.93.180:8000/play/a00a/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
