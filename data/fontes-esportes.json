@@ -1,0 +1,573 @@
+{
+  "updatedAt": "2026-12-11T19:28:29.164Z",
+  "totalFontes": 1,
+  "fontes": [
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "hosts": [
+        "clbtw.net"
+      ],
+      "totalCanais": 45
+    }
+  ],
+  "hostsDiagnosticados": [
+    {
+      "host": "i.imgur.com",
+      "ok": 9,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 523,
+      "origens": "canais_clbtw_esportes.json, meu_futebol_clbtw.m3u"
+    },
+    {
+      "host": "imgur.com",
+      "ok": 8,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 511,
+      "origens": "canais_clbtw_esportes.json, meu_futebol_clbtw.m3u"
+    },
+    {
+      "host": "gstaticontent.com",
+      "ok": 6,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 311,
+      "origens": "canais_clbtw_esportes.json, meu_futebol_clbtw.m3u"
+    },
+    {
+      "host": "oneplayfastpro.xyz",
+      "ok": 5,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1454,
+      "origens": "provedor/xtream/16-oneplayfastpro.json, canais-esportes-xtream.json"
+    },
+    {
+      "host": "www.themoviedb.org",
+      "ok": 5,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 716,
+      "origens": "canais_clbtw_esportes.json, meu_futebol_clbtw.m3u"
+    },
+    {
+      "host": "5ce.me",
+      "ok": 4,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 519,
+      "origens": "provedor/xtream/16-5ce.json, playlist-real-full.m3u"
+    },
+    {
+      "host": "vaiagora.vip",
+      "ok": 4,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1274,
+      "origens": "provedor/xtream/28-vaiagora.json, canais-esportes-xtream.json"
+    },
+    {
+      "host": "4kplay33.icu",
+      "ok": 4,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1363,
+      "origens": "provedor/xtream/29-4kplay.json, canais-esportes-xtream.json"
+    },
+    {
+      "host": "clbtw.net",
+      "ok": 4,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 4272,
+      "origens": "canais_clbtw_esportes.json, meu_futebol_clbtw.m3u"
+    },
+    {
+      "host": "cdn4k.live",
+      "ok": 3,
+      "httpErro": 2,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 906,
+      "origens": "provedor/xtream/00-primary.json, provedor/xtream/26-cdn4k-live-89625.json"
+    },
+    {
+      "host": "img.faz-o-eli.online",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 638,
+      "origens": "embedTV.json"
+    },
+    {
+      "host": "registry.npmjs.org",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 541,
+      "origens": "package-lock.json"
+    },
+    {
+      "host": "github.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 714,
+      "origens": "package-lock.json"
+    },
+    {
+      "host": "opencollective.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1124,
+      "origens": "package-lock.json"
+    },
+    {
+      "host": "st1.cdn4k.trade:8080",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 233,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "cdn-user.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 296,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "imagenshd.top",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 354,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "st1.cdn-us.co:8080",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 385,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "abrela.me",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 555,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "irp-cdn.multiscreensite.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 242,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "st1.braz.vip:8080",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 188,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "image.tmdb.org",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 236,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "media.themoviedb.org",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 289,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "tinyurl.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 554,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "acf.goodshort.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 429,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "v-mps.crazymaplestudios.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 359,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "one-tv.sbs",
+      "ok": 2,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1497,
+      "origens": "provedor/xtream/11-one-tv.json"
+    },
+    {
+      "host": "encrypted-tbn0.gstatic.com",
+      "ok": 2,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 717,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "pfsv.io",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 403,
+      "latenciaMediaMs": 437,
+      "origens": "provedor/xtream/101-env-pfsv.json"
+    },
+    {
+      "host": "beleco.ddns.net",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 762,
+      "origens": "provedor/xtream/104-env-beleco.json"
+    },
+    {
+      "host": "dvdplay2.com",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 2001,
+      "origens": "provedor/xtream/13-dvdplay2.json"
+    },
+    {
+      "host": "smart.cms-central.ovh",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 934,
+      "origens": "provedor/xtream/15-cms-central.json"
+    },
+    {
+      "host": "gigatvs.com",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 722,
+      "origens": "provedor/xtream/19-gigatvs.json"
+    },
+    {
+      "host": "clarotv.org",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 1459,
+      "origens": "provedor/xtream/20-clarotv.json"
+    },
+    {
+      "host": "lbplay.ddns.me",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 816,
+      "origens": "provedor/xtream/21-lbplay.json"
+    },
+    {
+      "host": "teleflixhd.club",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 891,
+      "origens": "provedor/xtream/22-teleflixhd.json"
+    },
+    {
+      "host": "brasilplaytv.com",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 1102,
+      "origens": "provedor/xtream/24-brasilplaytv.json"
+    },
+    {
+      "host": "afg154.life",
+      "ok": 1,
+      "httpErro": 4,
+      "semResposta": 0,
+      "ultimoStatus": 401,
+      "latenciaMediaMs": 965,
+      "origens": "provedor/xtream/25-afg154.json, canais-esportes-xtream.json"
+    },
+    {
+      "host": "files.catbox.moe",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 842,
+      "origens": "manifest.json"
+    },
+    {
+      "host": "www.patreon.com",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1283,
+      "origens": "package-lock.json"
+    },
+    {
+      "host": "feross.org",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1131,
+      "origens": "package-lock.json"
+    },
+    {
+      "host": "i.bj-share.info",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 299,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "media.fstatic.com",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 285,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "br.web.img3.acsta.net",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 131,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "i.ytimg.com",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 321,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "cdnplay.pro",
+      "ok": 0,
+      "httpErro": 2,
+      "semResposta": 0,
+      "ultimoStatus": 530,
+      "latenciaMediaMs": 361,
+      "origens": "provedor/xtream/18-cdnplay.json"
+    },
+    {
+      "host": "92ef03b0a53c20499bcde22fe03440c5.s25-cloudfront-net.lat",
+      "ok": 0,
+      "httpErro": 3,
+      "semResposta": 0,
+      "ultimoStatus": 403,
+      "latenciaMediaMs": 425,
+      "origens": "embedTV.json"
+    },
+    {
+      "host": "canal231.com",
+      "ok": 0,
+      "httpErro": 3,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 836,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "www.cxtv.com.br",
+      "ok": 0,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 403,
+      "latenciaMediaMs": 487,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "70.ms",
+      "ok": 0,
+      "httpErro": 3,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 755,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "urlon.me",
+      "ok": 0,
+      "httpErro": 3,
+      "semResposta": 0,
+      "ultimoStatus": 403,
+      "latenciaMediaMs": 572,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "embedtv.cc",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 1,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 234,
+      "origens": "embedTV.json"
+    },
+    {
+      "host": "ua32tt.vip",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 10021,
+      "origens": "provedor/xtream/102-env-ua32tt.json"
+    },
+    {
+      "host": "sitiomacaco.com",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 10012,
+      "origens": "provedor/xtream/103-env-sitiomacaco.json"
+    },
+    {
+      "host": "kasiner.fun",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 511,
+      "origens": "provedor/xtream/12-kasiner.json"
+    },
+    {
+      "host": "auth.urlsync.gy",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 636,
+      "origens": "provedor/xtream/14-urlsync.json"
+    },
+    {
+      "host": "elite.factoryexcelencia.online",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 440,
+      "origens": "provedor/xtream/17-elite-factory.json"
+    },
+    {
+      "host": "ultclub.click",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 10003,
+      "origens": "provedor/xtream/23-ultclub.json"
+    },
+    {
+      "host": "9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 3,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 487,
+      "origens": "embedTV.json"
+    },
+    {
+      "host": "fivetv.xyz",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 3,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 159,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "noveflix.vip",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 3,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 790,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "24horas.cc",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 4,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 10003,
+      "origens": "canais_clbtw_esportes.json, meu_futebol_clbtw.m3u"
+    }
+  ]
+}

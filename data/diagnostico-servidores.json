@@ -1,0 +1,2231 @@
+{
+  "geradoEm": "2026-12-11T16:48:12.499Z",
+  "resumoHosts": [
+    {
+      "host": "i.imgur.com",
+      "ok": 9,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 523,
+      "origens": "canais_clbtw_esportes.json, meu_futebol_clbtw.m3u"
+    },
+    {
+      "host": "imgur.com",
+      "ok": 8,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 511,
+      "origens": "canais_clbtw_esportes.json, meu_futebol_clbtw.m3u"
+    },
+    {
+      "host": "gstaticontent.com",
+      "ok": 6,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 311,
+      "origens": "canais_clbtw_esportes.json, meu_futebol_clbtw.m3u"
+    },
+    {
+      "host": "oneplayfastpro.xyz",
+      "ok": 5,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1454,
+      "origens": "provedor/xtream/16-oneplayfastpro.json, canais-esportes-xtream.json"
+    },
+    {
+      "host": "www.themoviedb.org",
+      "ok": 5,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 716,
+      "origens": "canais_clbtw_esportes.json, meu_futebol_clbtw.m3u"
+    },
+    {
+      "host": "5ce.me",
+      "ok": 4,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 519,
+      "origens": "provedor/xtream/16-5ce.json, playlist-real-full.m3u"
+    },
+    {
+      "host": "vaiagora.vip",
+      "ok": 4,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1274,
+      "origens": "provedor/xtream/28-vaiagora.json, canais-esportes-xtream.json"
+    },
+    {
+      "host": "4kplay33.icu",
+      "ok": 4,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1363,
+      "origens": "provedor/xtream/29-4kplay.json, canais-esportes-xtream.json"
+    },
+    {
+      "host": "clbtw.net",
+      "ok": 4,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 4272,
+      "origens": "canais_clbtw_esportes.json, meu_futebol_clbtw.m3u"
+    },
+    {
+      "host": "cdn4k.live",
+      "ok": 3,
+      "httpErro": 2,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 906,
+      "origens": "provedor/xtream/00-primary.json, provedor/xtream/26-cdn4k-live-89625.json"
+    },
+    {
+      "host": "img.faz-o-eli.online",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 638,
+      "origens": "embedTV.json"
+    },
+    {
+      "host": "registry.npmjs.org",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 541,
+      "origens": "package-lock.json"
+    },
+    {
+      "host": "github.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 714,
+      "origens": "package-lock.json"
+    },
+    {
+      "host": "opencollective.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1124,
+      "origens": "package-lock.json"
+    },
+    {
+      "host": "st1.cdn4k.trade:8080",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 233,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "cdn-user.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 296,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "imagenshd.top",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 354,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "st1.cdn-us.co:8080",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 385,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "abrela.me",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 555,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "irp-cdn.multiscreensite.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 242,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "st1.braz.vip:8080",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 188,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "image.tmdb.org",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 236,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "media.themoviedb.org",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 289,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "tinyurl.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 554,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "acf.goodshort.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 429,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "v-mps.crazymaplestudios.com",
+      "ok": 3,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 359,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "one-tv.sbs",
+      "ok": 2,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1497,
+      "origens": "provedor/xtream/11-one-tv.json"
+    },
+    {
+      "host": "encrypted-tbn0.gstatic.com",
+      "ok": 2,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 717,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "pfsv.io",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 403,
+      "latenciaMediaMs": 437,
+      "origens": "provedor/xtream/101-env-pfsv.json"
+    },
+    {
+      "host": "beleco.ddns.net",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 762,
+      "origens": "provedor/xtream/104-env-beleco.json"
+    },
+    {
+      "host": "dvdplay2.com",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 2001,
+      "origens": "provedor/xtream/13-dvdplay2.json"
+    },
+    {
+      "host": "smart.cms-central.ovh",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 934,
+      "origens": "provedor/xtream/15-cms-central.json"
+    },
+    {
+      "host": "gigatvs.com",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 722,
+      "origens": "provedor/xtream/19-gigatvs.json"
+    },
+    {
+      "host": "clarotv.org",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 1459,
+      "origens": "provedor/xtream/20-clarotv.json"
+    },
+    {
+      "host": "lbplay.ddns.me",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 816,
+      "origens": "provedor/xtream/21-lbplay.json"
+    },
+    {
+      "host": "teleflixhd.club",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 891,
+      "origens": "provedor/xtream/22-teleflixhd.json"
+    },
+    {
+      "host": "brasilplaytv.com",
+      "ok": 1,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 1102,
+      "origens": "provedor/xtream/24-brasilplaytv.json"
+    },
+    {
+      "host": "afg154.life",
+      "ok": 1,
+      "httpErro": 4,
+      "semResposta": 0,
+      "ultimoStatus": 401,
+      "latenciaMediaMs": 965,
+      "origens": "provedor/xtream/25-afg154.json, canais-esportes-xtream.json"
+    },
+    {
+      "host": "files.catbox.moe",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 842,
+      "origens": "manifest.json"
+    },
+    {
+      "host": "www.patreon.com",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1283,
+      "origens": "package-lock.json"
+    },
+    {
+      "host": "feross.org",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 1131,
+      "origens": "package-lock.json"
+    },
+    {
+      "host": "i.bj-share.info",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 299,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "media.fstatic.com",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 285,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "br.web.img3.acsta.net",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 131,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "i.ytimg.com",
+      "ok": 1,
+      "httpErro": 0,
+      "semResposta": 0,
+      "ultimoStatus": 200,
+      "latenciaMediaMs": 321,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "cdnplay.pro",
+      "ok": 0,
+      "httpErro": 2,
+      "semResposta": 0,
+      "ultimoStatus": 530,
+      "latenciaMediaMs": 361,
+      "origens": "provedor/xtream/18-cdnplay.json"
+    },
+    {
+      "host": "92ef03b0a53c20499bcde22fe03440c5.s25-cloudfront-net.lat",
+      "ok": 0,
+      "httpErro": 3,
+      "semResposta": 0,
+      "ultimoStatus": 403,
+      "latenciaMediaMs": 425,
+      "origens": "embedTV.json"
+    },
+    {
+      "host": "canal231.com",
+      "ok": 0,
+      "httpErro": 3,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 836,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "www.cxtv.com.br",
+      "ok": 0,
+      "httpErro": 1,
+      "semResposta": 0,
+      "ultimoStatus": 403,
+      "latenciaMediaMs": 487,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "70.ms",
+      "ok": 0,
+      "httpErro": 3,
+      "semResposta": 0,
+      "ultimoStatus": 404,
+      "latenciaMediaMs": 755,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "urlon.me",
+      "ok": 0,
+      "httpErro": 3,
+      "semResposta": 0,
+      "ultimoStatus": 403,
+      "latenciaMediaMs": 572,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "embedtv.cc",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 1,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 234,
+      "origens": "embedTV.json"
+    },
+    {
+      "host": "ua32tt.vip",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 10021,
+      "origens": "provedor/xtream/102-env-ua32tt.json"
+    },
+    {
+      "host": "sitiomacaco.com",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 10012,
+      "origens": "provedor/xtream/103-env-sitiomacaco.json"
+    },
+    {
+      "host": "kasiner.fun",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 511,
+      "origens": "provedor/xtream/12-kasiner.json"
+    },
+    {
+      "host": "auth.urlsync.gy",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 636,
+      "origens": "provedor/xtream/14-urlsync.json"
+    },
+    {
+      "host": "elite.factoryexcelencia.online",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 440,
+      "origens": "provedor/xtream/17-elite-factory.json"
+    },
+    {
+      "host": "ultclub.click",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 2,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 10003,
+      "origens": "provedor/xtream/23-ultclub.json"
+    },
+    {
+      "host": "9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 3,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 487,
+      "origens": "embedTV.json"
+    },
+    {
+      "host": "fivetv.xyz",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 3,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 159,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "noveflix.vip",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 3,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 790,
+      "origens": "playlist-real-full.m3u"
+    },
+    {
+      "host": "24horas.cc",
+      "ok": 0,
+      "httpErro": 0,
+      "semResposta": 4,
+      "ultimoStatus": 0,
+      "latenciaMediaMs": 10003,
+      "origens": "canais_clbtw_esportes.json, meu_futebol_clbtw.m3u"
+    }
+  ],
+  "resultados": [
+    {
+      "origem": "provedor/xtream/00-primary.json",
+      "host": "cdn4k.live",
+      "url": "http://cdn4k.live",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1324
+    },
+    {
+      "origem": "provedor/xtream/101-env-pfsv.json",
+      "host": "pfsv.io",
+      "url": "http://pfsv.io",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 444
+    },
+    {
+      "origem": "provedor/xtream/101-env-pfsv.json",
+      "host": "pfsv.io",
+      "url": "http://pfsv.io/get.php?username=rodrigolobogf&password=Hstv1020&type=m3u_plus",
+      "respondeu": true,
+      "ok": false,
+      "status": 403,
+      "ms": 429
+    },
+    {
+      "origem": "provedor/xtream/102-env-ua32tt.json",
+      "host": "ua32tt.vip",
+      "url": "http://ua32tt.vip",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 10021,
+      "erro": "TimeoutError"
+    },
+    {
+      "origem": "provedor/xtream/102-env-ua32tt.json",
+      "host": "ua32tt.vip",
+      "url": "http://ua32tt.vip/get.php?username=Carlindo02&password=dmss493Y1&type=m3u_plus",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 10020,
+      "erro": "TimeoutError"
+    },
+    {
+      "origem": "provedor/xtream/103-env-sitiomacaco.json",
+      "host": "sitiomacaco.com",
+      "url": "http://sitiomacaco.com",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 10017,
+      "erro": "TimeoutError"
+    },
+    {
+      "origem": "provedor/xtream/103-env-sitiomacaco.json",
+      "host": "sitiomacaco.com",
+      "url": "http://sitiomacaco.com/get.php?username=cSjxZcw8Q&password=C1wBr5&type=m3u_plus",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 10007,
+      "erro": "TimeoutError"
+    },
+    {
+      "origem": "provedor/xtream/104-env-beleco.json",
+      "host": "beleco.ddns.net",
+      "url": "http://beleco.ddns.net",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1066
+    },
+    {
+      "origem": "provedor/xtream/104-env-beleco.json",
+      "host": "beleco.ddns.net",
+      "url": "http://beleco.ddns.net/get.php?username=002894&password=hejEm2&type=m3u_plus",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 458
+    },
+    {
+      "origem": "provedor/xtream/11-one-tv.json",
+      "host": "one-tv.sbs",
+      "url": "http://one-tv.sbs",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1366
+    },
+    {
+      "origem": "provedor/xtream/11-one-tv.json",
+      "host": "one-tv.sbs",
+      "url": "http://one-tv.sbs/get.php?username=9a31d0691f&password=c9090c45007e&type=m3u_plus",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1628
+    },
+    {
+      "origem": "provedor/xtream/12-kasiner.json",
+      "host": "kasiner.fun",
+      "url": "http://kasiner.fun",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 511,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "provedor/xtream/12-kasiner.json",
+      "host": "kasiner.fun",
+      "url": "http://kasiner.fun/get.php?username=328525749768&password=543695573463&type=m3u_plus",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 511,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "provedor/xtream/13-dvdplay2.json",
+      "host": "dvdplay2.com",
+      "url": "http://dvdplay2.com",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1645
+    },
+    {
+      "origem": "provedor/xtream/13-dvdplay2.json",
+      "host": "dvdplay2.com",
+      "url": "http://dvdplay2.com/get.php?username=047597&password=un7yWp&type=m3u_plus",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 2356
+    },
+    {
+      "origem": "provedor/xtream/14-urlsync.json",
+      "host": "auth.urlsync.gy",
+      "url": "http://auth.urlsync.gy",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 1249,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "provedor/xtream/14-urlsync.json",
+      "host": "auth.urlsync.gy",
+      "url": "http://auth.urlsync.gy/get.php?username=russo20&password=5a6bqe1w2qq&type=m3u_plus",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 22,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "provedor/xtream/15-cms-central.json",
+      "host": "smart.cms-central.ovh",
+      "url": "http://smart.cms-central.ovh:80",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 953
+    },
+    {
+      "origem": "provedor/xtream/15-cms-central.json",
+      "host": "smart.cms-central.ovh",
+      "url": "http://smart.cms-central.ovh:80/get.php?username=78069211&password=fk7106&type=m3u_plus",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 915
+    },
+    {
+      "origem": "provedor/xtream/16-5ce.json",
+      "host": "5ce.me",
+      "url": "http://5ce.me",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1111
+    },
+    {
+      "origem": "provedor/xtream/16-5ce.json",
+      "host": "5ce.me",
+      "url": "http://5ce.me/get.php?username=982268151&password=ativo1357&type=m3u_plus",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 1067
+    },
+    {
+      "origem": "provedor/xtream/16-oneplayfastpro.json",
+      "host": "oneplayfastpro.xyz",
+      "url": "http://oneplayfastpro.xyz:80",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1045
+    },
+    {
+      "origem": "provedor/xtream/16-oneplayfastpro.json",
+      "host": "oneplayfastpro.xyz",
+      "url": "http://oneplayfastpro.xyz:80/get.php?username=11234bth&password=mrx38574&type=m3u_plus&output=ts",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 2061
+    },
+    {
+      "origem": "provedor/xtream/17-elite-factory.json",
+      "host": "elite.factoryexcelencia.online",
+      "url": "http://elite.factoryexcelencia.online",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 851,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "provedor/xtream/17-elite-factory.json",
+      "host": "elite.factoryexcelencia.online",
+      "url": "http://elite.factoryexcelencia.online/get.php?username=0107641&password=2355845&type=m3u_plus",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 28,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "provedor/xtream/18-cdnplay.json",
+      "host": "cdnplay.pro",
+      "url": "http://cdnplay.pro:80",
+      "respondeu": true,
+      "ok": false,
+      "status": 530,
+      "ms": 354
+    },
+    {
+      "origem": "provedor/xtream/18-cdnplay.json",
+      "host": "cdnplay.pro",
+      "url": "http://cdnplay.pro:80/get.php?username=123456789&password=123456789&type=m3u_plus",
+      "respondeu": true,
+      "ok": false,
+      "status": 530,
+      "ms": 368
+    },
+    {
+      "origem": "provedor/xtream/19-gigatvs.json",
+      "host": "gigatvs.com",
+      "url": "http://gigatvs.com",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 666
+    },
+    {
+      "origem": "provedor/xtream/19-gigatvs.json",
+      "host": "gigatvs.com",
+      "url": "http://gigatvs.com/get.php?username=asd97571830&password=Zaptv2024&type=m3u_plus",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 777
+    },
+    {
+      "origem": "provedor/xtream/20-clarotv.json",
+      "host": "clarotv.org",
+      "url": "http://clarotv.org",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1396
+    },
+    {
+      "origem": "provedor/xtream/20-clarotv.json",
+      "host": "clarotv.org",
+      "url": "http://clarotv.org/get.php?username=asd97571830&password=Zaptv2024&type=m3u_plus",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 1522
+    },
+    {
+      "origem": "provedor/xtream/21-lbplay.json",
+      "host": "lbplay.ddns.me",
+      "url": "http://lbplay.ddns.me",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1423
+    },
+    {
+      "origem": "provedor/xtream/21-lbplay.json",
+      "host": "lbplay.ddns.me",
+      "url": "http://lbplay.ddns.me/get.php?username=asd97571830&password=Zaptv2024&type=m3u_plus",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 208
+    },
+    {
+      "origem": "provedor/xtream/22-teleflixhd.json",
+      "host": "teleflixhd.club",
+      "url": "http://teleflixhd.club",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 841
+    },
+    {
+      "origem": "provedor/xtream/22-teleflixhd.json",
+      "host": "teleflixhd.club",
+      "url": "http://teleflixhd.club/get.php?username=asd97571830&password=Zaptv2024&type=m3u_plus",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 941
+    },
+    {
+      "origem": "provedor/xtream/23-ultclub.json",
+      "host": "ultclub.click",
+      "url": "http://ultclub.click",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 10004,
+      "erro": "TimeoutError"
+    },
+    {
+      "origem": "provedor/xtream/23-ultclub.json",
+      "host": "ultclub.click",
+      "url": "http://ultclub.click/get.php?username=asd97571830&password=Zaptv2024&type=m3u_plus",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 10001,
+      "erro": "TimeoutError"
+    },
+    {
+      "origem": "provedor/xtream/24-brasilplaytv.json",
+      "host": "brasilplaytv.com",
+      "url": "http://brasilplaytv.com",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1101
+    },
+    {
+      "origem": "provedor/xtream/24-brasilplaytv.json",
+      "host": "brasilplaytv.com",
+      "url": "http://brasilplaytv.com/get.php?username=asd97571830&password=Zaptv2024&type=m3u_plus",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 1103
+    },
+    {
+      "origem": "provedor/xtream/25-afg154.json",
+      "host": "afg154.life",
+      "url": "http://afg154.life",
+      "respondeu": true,
+      "ok": false,
+      "status": 403,
+      "ms": 1528
+    },
+    {
+      "origem": "provedor/xtream/25-afg154.json",
+      "host": "afg154.life",
+      "url": "http://afg154.life/get.php?username=2517196817962&password=1854172424814&type=m3u_plus",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 2016
+    },
+    {
+      "origem": "provedor/xtream/26-cdn4k-live-89625.json",
+      "host": "cdn4k.live",
+      "url": "http://cdn4k.live:80",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 800
+    },
+    {
+      "origem": "provedor/xtream/26-cdn4k-live-89625.json",
+      "host": "cdn4k.live",
+      "url": "http://cdn4k.live:80/get.php?username=89625u16&password=z17844a8&type=m3u_plus&output=ts",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 807
+    },
+    {
+      "origem": "provedor/xtream/27-cdn4k-live-aripai.json",
+      "host": "cdn4k.live",
+      "url": "http://cdn4k.live:80",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 795
+    },
+    {
+      "origem": "provedor/xtream/27-cdn4k-live-aripai.json",
+      "host": "cdn4k.live",
+      "url": "http://cdn4k.live:80/get.php?username=aripai&password=i2p4t6v10&type=m3u_plus&output=ts",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 805
+    },
+    {
+      "origem": "provedor/xtream/28-vaiagora.json",
+      "host": "vaiagora.vip",
+      "url": "http://vaiagora.vip:80",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 999
+    },
+    {
+      "origem": "provedor/xtream/28-vaiagora.json",
+      "host": "vaiagora.vip",
+      "url": "http://vaiagora.vip:80/get.php?username=NinoCaique&password=282TVWvdm&type=m3u_plus&output=ts",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1803
+    },
+    {
+      "origem": "provedor/xtream/29-4kplay.json",
+      "host": "4kplay33.icu",
+      "url": "http://4kplay33.icu",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1313
+    },
+    {
+      "origem": "canais-esportes-xtream.json",
+      "host": "oneplayfastpro.xyz",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/360384.m3u8",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1443
+    },
+    {
+      "origem": "canais-esportes-xtream.json",
+      "host": "oneplayfastpro.xyz",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/364752.m3u8",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1385
+    },
+    {
+      "origem": "canais-esportes-xtream.json",
+      "host": "oneplayfastpro.xyz",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/247.m3u8",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1338
+    },
+    {
+      "origem": "canais-esportes-xtream.json",
+      "host": "afg154.life",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/257719.m3u8",
+      "respondeu": true,
+      "ok": false,
+      "status": 401,
+      "ms": 441
+    },
+    {
+      "origem": "canais-esportes-xtream.json",
+      "host": "afg154.life",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/257720.m3u8",
+      "respondeu": true,
+      "ok": false,
+      "status": 401,
+      "ms": 429
+    },
+    {
+      "origem": "canais-esportes-xtream.json",
+      "host": "afg154.life",
+      "url": "http://afg154.life/live/2517196817962/1854172424814/289300.m3u8",
+      "respondeu": true,
+      "ok": false,
+      "status": 401,
+      "ms": 412
+    },
+    {
+      "origem": "canais-esportes-xtream.json",
+      "host": "vaiagora.vip",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/103525.m3u8",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 179
+    },
+    {
+      "origem": "canais-esportes-xtream.json",
+      "host": "vaiagora.vip",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71801.m3u8",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1837
+    },
+    {
+      "origem": "canais-esportes-xtream.json",
+      "host": "vaiagora.vip",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71802.m3u8",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1550
+    },
+    {
+      "origem": "canais-esportes-xtream.json",
+      "host": "4kplay33.icu",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/360384.m3u8",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1039
+    },
+    {
+      "origem": "canais-esportes-xtream.json",
+      "host": "4kplay33.icu",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/364752.m3u8",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1325
+    },
+    {
+      "origem": "canais-esportes-xtream.json",
+      "host": "4kplay33.icu",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/247.m3u8",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1775
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "clbtw.net",
+      "url": "http://clbtw.net",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 901
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "clbtw.net",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/152015.ts",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 10008,
+      "erro": "TimeoutError"
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "clbtw.net",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306847.ts",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 10006,
+      "erro": "TimeoutError"
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "www.themoviedb.org",
+      "url": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/nS7zz9clFz4WfXCvffMEbDLFIvC.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1431
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "24horas.cc",
+      "url": "http://24horas.cc:80/images/9ddd1c9d9c63b8fda8b5abc8b979832b.jpg",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 10003,
+      "erro": "TimeoutError"
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "24horas.cc",
+      "url": "http://24horas.cc:80/images/72b7a023e6476367adb2bae9b50969c5.jpg",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 10003,
+      "erro": "TimeoutError"
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "gstaticontent.com",
+      "url": "http://gstaticontent.com/images/2494d056a9fca8ef02f578e8153ea7ec.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 495
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "gstaticontent.com",
+      "url": "http://gstaticontent.com/images/2494d056a9fca8ef02f578e8153ea7ec.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 482
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "gstaticontent.com",
+      "url": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 495
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "imgur.com",
+      "url": "https://imgur.com/a/jyyyawL",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 725
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "imgur.com",
+      "url": "https://imgur.com/a/jyyyawL",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 800
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "imgur.com",
+      "url": "https://imgur.com/a/jyyyawL",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 805
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "i.imgur.com",
+      "url": "https://i.imgur.com/ynW8fZF.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 705
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "i.imgur.com",
+      "url": "https://i.imgur.com/ynW8fZF.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 779
+    },
+    {
+      "origem": "canais_clbtw_esportes.json",
+      "host": "i.imgur.com",
+      "url": "https://i.imgur.com/ynW8fZF.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 783
+    },
+    {
+      "origem": "embedTV.json",
+      "host": "embedtv.cc",
+      "url": "https://embedtv.cc/api/channels",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 234,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "embedTV.json",
+      "host": "img.faz-o-eli.online",
+      "url": "https://img.faz-o-eli.online/afazenda.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 584
+    },
+    {
+      "origem": "embedTV.json",
+      "host": "img.faz-o-eli.online",
+      "url": "https://img.faz-o-eli.online/afazenda.prev.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 643
+    },
+    {
+      "origem": "embedTV.json",
+      "host": "img.faz-o-eli.online",
+      "url": "https://img.faz-o-eli.online/afazenda2.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 688
+    },
+    {
+      "origem": "embedTV.json",
+      "host": "9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc",
+      "url": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/afazenda",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 983,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "embedTV.json",
+      "host": "9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc",
+      "url": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/afazenda2",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 229,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "embedTV.json",
+      "host": "9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc",
+      "url": "https://9d3569088e0b9028ea4e8156bf1cbca4.embedtv.cc/afazenda3",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 249,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "embedTV.json",
+      "host": "92ef03b0a53c20499bcde22fe03440c5.s25-cloudfront-net.lat",
+      "url": "https://92ef03b0a53c20499bcde22fe03440c5.s25-cloudfront-net.lat/stream/ee6c7faedb826978e23310de163fa893/error.txt",
+      "respondeu": true,
+      "ok": false,
+      "status": 403,
+      "ms": 478
+    },
+    {
+      "origem": "embedTV.json",
+      "host": "92ef03b0a53c20499bcde22fe03440c5.s25-cloudfront-net.lat",
+      "url": "https://92ef03b0a53c20499bcde22fe03440c5.s25-cloudfront-net.lat/stream/1b11feb4a141384d7d357dc0d1a09851/error.txt",
+      "respondeu": true,
+      "ok": false,
+      "status": 403,
+      "ms": 403
+    },
+    {
+      "origem": "embedTV.json",
+      "host": "92ef03b0a53c20499bcde22fe03440c5.s25-cloudfront-net.lat",
+      "url": "https://92ef03b0a53c20499bcde22fe03440c5.s25-cloudfront-net.lat/stream/6f1fb09c8720fa430fcd1b5f967c73d6/error.txt",
+      "respondeu": true,
+      "ok": false,
+      "status": 403,
+      "ms": 394
+    },
+    {
+      "origem": "manifest.json",
+      "host": "files.catbox.moe",
+      "url": "https://files.catbox.moe/628bx9.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 842
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "www.themoviedb.org",
+      "url": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/nS7zz9clFz4WfXCvffMEbDLFIvC.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 708
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "clbtw.net",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/152015.ts",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1744
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "clbtw.net",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306847.ts",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1022
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "clbtw.net",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/149551.ts",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1950
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "24horas.cc",
+      "url": "http://24horas.cc:80/images/9ddd1c9d9c63b8fda8b5abc8b979832b.jpg",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 10002,
+      "erro": "TimeoutError"
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "24horas.cc",
+      "url": "http://24horas.cc:80/images/72b7a023e6476367adb2bae9b50969c5.jpg",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 10002,
+      "erro": "TimeoutError"
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "gstaticontent.com",
+      "url": "http://gstaticontent.com/images/2494d056a9fca8ef02f578e8153ea7ec.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 126
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "gstaticontent.com",
+      "url": "http://gstaticontent.com/images/2494d056a9fca8ef02f578e8153ea7ec.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 131
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "gstaticontent.com",
+      "url": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 135
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "imgur.com",
+      "url": "https://imgur.com/a/jyyyawL",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 347
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "imgur.com",
+      "url": "https://imgur.com/a/jyyyawL",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 568
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "imgur.com",
+      "url": "https://imgur.com/a/jyyyawL",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 635
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "i.imgur.com",
+      "url": "https://i.imgur.com/ynW8fZF.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 650
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "i.imgur.com",
+      "url": "https://i.imgur.com/ynW8fZF.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 719
+    },
+    {
+      "origem": "meu_futebol_clbtw.m3u",
+      "host": "i.imgur.com",
+      "url": "https://i.imgur.com/ynW8fZF.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 723
+    },
+    {
+      "origem": "package-lock.json",
+      "host": "registry.npmjs.org",
+      "url": "https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 502
+    },
+    {
+      "origem": "package-lock.json",
+      "host": "registry.npmjs.org",
+      "url": "https://registry.npmjs.org/adm-zip/-/adm-zip-0.5.18.tgz",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 564
+    },
+    {
+      "origem": "package-lock.json",
+      "host": "registry.npmjs.org",
+      "url": "https://registry.npmjs.org/ansi-escapes/-/ansi-escapes-3.2.0.tgz",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 557
+    },
+    {
+      "origem": "package-lock.json",
+      "host": "github.com",
+      "url": "https://github.com/sponsors/ljharb",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 734
+    },
+    {
+      "origem": "package-lock.json",
+      "host": "github.com",
+      "url": "https://github.com/sponsors/ljharb",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 738
+    },
+    {
+      "origem": "package-lock.json",
+      "host": "github.com",
+      "url": "https://github.com/sponsors/ljharb",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 669
+    },
+    {
+      "origem": "package-lock.json",
+      "host": "opencollective.com",
+      "url": "https://opencollective.com/express",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1136
+    },
+    {
+      "origem": "package-lock.json",
+      "host": "opencollective.com",
+      "url": "https://opencollective.com/express",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1125
+    },
+    {
+      "origem": "package-lock.json",
+      "host": "opencollective.com",
+      "url": "https://opencollective.com/express",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1112
+    },
+    {
+      "origem": "package-lock.json",
+      "host": "www.patreon.com",
+      "url": "https://www.patreon.com/feross",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1283
+    },
+    {
+      "origem": "package-lock.json",
+      "host": "feross.org",
+      "url": "https://feross.org/support",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 1131
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "imgur.com",
+      "url": "https://imgur.com/R5izfeU",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 111
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "imgur.com",
+      "url": "https://imgur.com/KZaXQYR",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 100
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "canal231.com",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/206108",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 834
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "canal231.com",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/347087",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 841
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "canal231.com",
+      "url": "https://canal231.com:443/bzn03034he/q2q0e560ez/347088",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 834
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "st1.cdn4k.trade:8080",
+      "url": "http://st1.cdn4k.trade:8080/icon/5653-b-1744896788749.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 238
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "st1.cdn4k.trade:8080",
+      "url": "http://st1.cdn4k.trade:8080/icon/5653-b-1744896788749.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 225
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "st1.cdn4k.trade:8080",
+      "url": "http://st1.cdn4k.trade:8080/icon/5653-b-1744896788749.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 236
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "cdn-user.com",
+      "url": "http://cdn-user.com/logos/disney.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 295
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "cdn-user.com",
+      "url": "http://cdn-user.com/logos/disney.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 297
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "cdn-user.com",
+      "url": "http://cdn-user.com/logos/disney.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 297
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "encrypted-tbn0.gstatic.com",
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTQSnT22f2X9xfPYCVJjtkwxT4SdF5Kb9TwA&s",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 452
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "encrypted-tbn0.gstatic.com",
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBTyKvvo5uhXb3RJWwf2yIGQooptabYZNKFtB-WNCHig&s=10",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 510
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "encrypted-tbn0.gstatic.com",
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzXFoE5yO45o7-Zd5uOH4qV58lyEuJWSAlcjyyFksb6WxXf6eob1hGcx5wV4yDBDtCoG8&usqp=CAU",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 1189
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "imagenshd.top",
+      "url": "https://imagenshd.top/logos/cnn.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 464
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "imagenshd.top",
+      "url": "https://imagenshd.top/logos/cnn.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 514
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "imagenshd.top",
+      "url": "https://imagenshd.top/logos/FRANCE-24H.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 84
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "st1.cdn-us.co:8080",
+      "url": "http://st1.cdn-us.co:8080/icon/253-s-1726002294214.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 454
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "st1.cdn-us.co:8080",
+      "url": "http://st1.cdn-us.co:8080/icon/253-s-1726002294214.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 453
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "st1.cdn-us.co:8080",
+      "url": "http://st1.cdn-us.co:8080/icon/940-s-1726527745860.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 247
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "i.imgur.com",
+      "url": "https://i.imgur.com/jT1eKIi.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 133
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "i.imgur.com",
+      "url": "https://i.imgur.com/jT1eKIi.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 85
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "i.imgur.com",
+      "url": "https://i.imgur.com/jT1eKIi.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 134
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "abrela.me",
+      "url": "https://abrela.me/hgtv",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 816
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "abrela.me",
+      "url": "https://abrela.me/hgtv",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 292
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "abrela.me",
+      "url": "https://abrela.me/hgtv",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 557
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "fivetv.xyz",
+      "url": "https://fivetv.xyz/logos/telecineaction.png",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 89,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "fivetv.xyz",
+      "url": "https://fivetv.xyz/logos/HBO-XTREME.png",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 181,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "fivetv.xyz",
+      "url": "https://fivetv.xyz/logos/HBO-MUNDI.png",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 208,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "www.cxtv.com.br",
+      "url": "http://www.cxtv.com.br/img/Tvs/Logo/f3409bb0ed003448041dfd1aa8871a9e.jpg",
+      "respondeu": true,
+      "ok": false,
+      "status": 403,
+      "ms": 487
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "70.ms",
+      "url": "http://70.ms/ZgY3Wb",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 1060
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "70.ms",
+      "url": "http://70.ms/UH",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 940
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "70.ms",
+      "url": "http://70.ms/U4",
+      "respondeu": true,
+      "ok": false,
+      "status": 404,
+      "ms": 266
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "irp-cdn.multiscreensite.com",
+      "url": "https://irp-cdn.multiscreensite.com/c5a09bd2/dms3rep/multi/Screen+Shot+2019-03-10+at+9.55.12+PM.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 235
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "irp-cdn.multiscreensite.com",
+      "url": "https://irp-cdn.multiscreensite.com/c5a09bd2/dms3rep/multi/Screen+Shot+2019-03-10+at+9.55.12+PM.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 242
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "irp-cdn.multiscreensite.com",
+      "url": "https://irp-cdn.multiscreensite.com/c5a09bd2/dms3rep/multi/Screen+Shot+2019-03-10+at+9.55.12+PM.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 250
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "st1.braz.vip:8080",
+      "url": "http://st1.braz.vip:8080/icon/512-s-1789393645264.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 180
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "st1.braz.vip:8080",
+      "url": "http://st1.braz.vip:8080/icon/512-s-1789393645264.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 189
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "st1.braz.vip:8080",
+      "url": "http://st1.braz.vip:8080/icon/512-s-1789393645264.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 195
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "www.themoviedb.org",
+      "url": "https://www.themoviedb.org/t/p/w600_and_h900_face/xrpcSNbErxpSEk2uLEcMvI16b3K.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 761
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "www.themoviedb.org",
+      "url": "https://www.themoviedb.org/t/p/w600_and_h900_face/tcLnCy7fWFbucfPUBu0fGplftAW.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 337
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "www.themoviedb.org",
+      "url": "https://www.themoviedb.org/t/p/w600_and_h900_face/7NjwRKKwTGQnBKAYnDBDKjLSzCP.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 342
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "image.tmdb.org",
+      "url": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3uibQhvA5O0rBKnyFSaECAShZgo.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 229
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "image.tmdb.org",
+      "url": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/k68nPLbIST6NP96JmTxmZijEvCA.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 230
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "image.tmdb.org",
+      "url": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9UIGuSIvZY5W8OD1tASIojlZ7ES.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 249
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "i.bj-share.info",
+      "url": "https://i.bj-share.info/f79419fb068d330b12938ba0a0e251df.png",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 299
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "urlon.me",
+      "url": "http://urlon.me/OWt",
+      "respondeu": true,
+      "ok": false,
+      "status": 403,
+      "ms": 746
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "urlon.me",
+      "url": "http://urlon.me/6js",
+      "respondeu": true,
+      "ok": false,
+      "status": 403,
+      "ms": 799
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "urlon.me",
+      "url": "http://urlon.me/hVx",
+      "respondeu": true,
+      "ok": false,
+      "status": 403,
+      "ms": 172
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "media.fstatic.com",
+      "url": "https://media.fstatic.com/EoNCwJFkN988BizMInNuim5SvLc=/fit-in/290x478/smart/media/movies/covers/2019/12/agente-00-gato-capa.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 285
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "br.web.img3.acsta.net",
+      "url": "https://br.web.img3.acsta.net/c_310_420/pictures/16/05/16/20/59/196502.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 131
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "i.ytimg.com",
+      "url": "https://i.ytimg.com/vi/hR-L-azW6O0/maxresdefault.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 321
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "noveflix.vip",
+      "url": "https://noveflix.vip/wp-content/uploads/2025/03/MICHAEL-200x300.jpg",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 554,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "noveflix.vip",
+      "url": "https://noveflix.vip/wp-content/uploads/2025/03/ASHIBAH-200x300.jpg",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 797,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "noveflix.vip",
+      "url": "https://noveflix.vip/wp-content/uploads/2025/03/PARCELS-200x300.jpg",
+      "respondeu": false,
+      "ok": false,
+      "status": 0,
+      "ms": 1019,
+      "erro": "TypeError"
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "5ce.me",
+      "url": "http://5ce.me:80/images/_small.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 205
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "5ce.me",
+      "url": "http://5ce.me:80/images/_small.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 77
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "5ce.me",
+      "url": "http://5ce.me:80/images/_small.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 134
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "media.themoviedb.org",
+      "url": "https://media.themoviedb.org/t/p/w454_and_h254_face/nsKdnn3ZqMvkAnwtitDBxSAZhfF.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 274
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "media.themoviedb.org",
+      "url": "https://media.themoviedb.org/t/p/w320_and_h180_face/3GJpdnLSIgQVneORnuIBXQXhEUQ.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 294
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "media.themoviedb.org",
+      "url": "https://media.themoviedb.org/t/p/w320_and_h180_face/llhfObxQoITCFDS9WFs1onHvGAT.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 299
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "tinyurl.com",
+      "url": "https://tinyurl.com/y99f23cu",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 509
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "tinyurl.com",
+      "url": "https://tinyurl.com/y99f23cu",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 566
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "tinyurl.com",
+      "url": "https://tinyurl.com/y99f23cu",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 587
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "acf.goodshort.com",
+      "url": "https://acf.goodshort.com/videobook/202411/cover-ZKKTubSuMn.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 285
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "acf.goodshort.com",
+      "url": "https://acf.goodshort.com/videobook/202411/cover-mwDWr5tzyY.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 477
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "acf.goodshort.com",
+      "url": "https://acf.goodshort.com/videobook/202412/cover-QUFD2CNg7o.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 526
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "v-mps.crazymaplestudios.com",
+      "url": "https://v-mps.crazymaplestudios.com/images/378f5fd0-2fd4-11ef-a6eb-0925fdddfb71.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 298
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "v-mps.crazymaplestudios.com",
+      "url": "https://v-mps.crazymaplestudios.com/images/0d1b4c8f569fed6d.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 396
+    },
+    {
+      "origem": "playlist-real-full.m3u",
+      "host": "v-mps.crazymaplestudios.com",
+      "url": "https://v-mps.crazymaplestudios.com/images/298bc4e907121e84.jpg",
+      "respondeu": true,
+      "ok": true,
+      "status": 200,
+      "ms": 382
+    }
+  ]
+}
