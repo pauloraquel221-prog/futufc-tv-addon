@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC • Ao Vivo",
+      "title": "[TR] EXXEN SPORT 2 FHD",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131115.ts",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

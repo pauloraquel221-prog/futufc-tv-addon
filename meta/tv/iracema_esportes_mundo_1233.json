@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1233",
     "type": "tv",
-    "name": "Globo TV Rede Amazônica Cacoal",
-    "poster": "http://lgfp.one/REQ7",
-    "background": "http://lgfp.one/REQ7",
-    "logo": "http://lgfp.one/REQ7",
+    "name": "[24H] UFC 24H",
+    "poster": "http://lgfp.one/WWX5",
+    "background": "http://lgfp.one/WWX5",
+    "logo": "http://lgfp.one/WWX5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Globo TV Rede Amazônica Cacoal — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/350662.m3u8"
+    "description": "[24H] UFC 24H — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435725.m3u8"
   }
 }

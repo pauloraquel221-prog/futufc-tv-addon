@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1200",
     "type": "tv",
-    "name": "[IT] EuroSport 1 HD",
-    "poster": "http://lgfp.one/WXN9",
-    "background": "http://lgfp.one/WXN9",
-    "logo": "http://lgfp.one/WXN9",
+    "name": "SBT TV JANGADEIRO",
+    "poster": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+    "background": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+    "logo": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[IT] EuroSport 1 HD — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435889.m3u8"
+    "description": "SBT TV JANGADEIRO — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/134101.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_428",
     "type": "tv",
-    "name": "BAND PE (TV TRIBUNA)",
-    "poster": "http://lgfp.one/PVX7",
-    "background": "http://lgfp.one/PVX7",
-    "logo": "http://lgfp.one/PVX7",
+    "name": "Prime Video 2",
+    "poster": "http://lgfp.one/AXJ",
+    "background": "http://lgfp.one/AXJ",
+    "logo": "http://lgfp.one/AXJ",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "BAND PE (TV TRIBUNA) — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/326750.m3u8"
+    "description": "Prime Video 2 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/321926.m3u8"
   }
 }

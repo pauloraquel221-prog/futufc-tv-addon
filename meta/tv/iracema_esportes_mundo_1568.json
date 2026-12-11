@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_1568",
+    "type": "tv",
+    "name": "SporTV 2 4K",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "SporTV 2 4K — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356966.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1036",
     "type": "tv",
-    "name": "[DE] HBO MAX EVENT INFO",
-    "poster": "http://lgfp.one/WRI4",
-    "background": "http://lgfp.one/WRI4",
-    "logo": "http://lgfp.one/WRI4",
+    "name": "[USA] FOX SPORTS TENNESSEE",
+    "poster": "http://lgfp.one/WGV1",
+    "background": "http://lgfp.one/WGV1",
+    "logo": "http://lgfp.one/WGV1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] HBO MAX EVENT INFO — futufc_all.json",
-    "url": ""
+    "description": "[USA] FOX SPORTS TENNESSEE — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431542.m3u8"
   }
 }

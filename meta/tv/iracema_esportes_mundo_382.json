@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_382",
     "type": "tv",
-    "name": "[TR] beIN Movies Family",
-    "poster": "http://lgfp.one/WXR9",
-    "background": "http://lgfp.one/WXR9",
-    "logo": "http://lgfp.one/WXR9",
+    "name": "[DE] Sky Sport 1",
+    "poster": "http://lgfp.one/WPX3",
+    "background": "http://lgfp.one/WPX3",
+    "logo": "http://lgfp.one/WPX3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[TR] beIN Movies Family — futufc_all.json",
+    "description": "[DE] Sky Sport 1 — meu_futebol.json",
     "url": ""
   }
 }

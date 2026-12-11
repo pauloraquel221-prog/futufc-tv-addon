@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1252",
     "type": "tv",
-    "name": "[TR] beIN Sports 3",
-    "poster": "http://lgfp.one/WZB9",
-    "background": "http://lgfp.one/WZB9",
-    "logo": "http://lgfp.one/WZB9",
+    "name": "[DE] DAZN EVENT 1",
+    "poster": "http://lgfp.one/WQB7",
+    "background": "http://lgfp.one/WQB7",
+    "logo": "http://lgfp.one/WQB7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[TR] beIN Sports 3 — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 1 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433973.m3u8"
   }
 }

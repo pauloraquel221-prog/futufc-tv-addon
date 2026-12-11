@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1204",
     "type": "tv",
-    "name": "[IT] Sky Sport NBA HD",
-    "poster": "http://lgfp.one/WXO3",
-    "background": "http://lgfp.one/WXO3",
-    "logo": "http://lgfp.one/WXO3",
+    "name": "SBT TV JANGADEIRO",
+    "poster": "http://clbtw.net/static/logos/canais/sbt.png",
+    "background": "http://clbtw.net/static/logos/canais/sbt.png",
+    "logo": "http://clbtw.net/static/logos/canais/sbt.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[IT] Sky Sport NBA HD — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435893.m3u8"
+    "description": "SBT TV JANGADEIRO — iracema_esportes_tv.json",
+    "url": ""
   }
 }

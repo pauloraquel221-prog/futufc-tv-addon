@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_2107",
+    "type": "tv",
+    "name": "[IL] Sport 5 Plus",
+    "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+    "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+    "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "[IL] Sport 5 Plus — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331649.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_182",
     "type": "tv",
-    "name": "[24H] UFC 24H",
-    "poster": "https://img.faz-o-eli.online/ufc.png",
-    "background": "https://img.faz-o-eli.online/ufc.png",
-    "logo": "https://img.faz-o-eli.online/ufc.png",
+    "name": "Premiere 4 FHD [H265]",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[24H] UFC 24H — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/223831.ts"
+    "description": "Premiere 4 FHD [H265] — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72246.ts"
   }
 }

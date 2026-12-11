@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC • Ao Vivo",
+      "title": "[DE] Sky Sport 4",
+      "url": "http://190.61.101.11:7050/play/a06t/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

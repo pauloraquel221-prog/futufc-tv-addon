@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1147",
     "type": "tv",
-    "name": "[ES] Movistar Liga De Campeones FHD",
-    "poster": "http://lgfp.one/WSI3",
-    "background": "http://lgfp.one/WSI3",
-    "logo": "http://lgfp.one/WSI3",
+    "name": "SBT Ribeirao Preto HD",
+    "poster": "http://lgfp.one/SGW6",
+    "background": "http://lgfp.one/SGW6",
+    "logo": "http://lgfp.one/SGW6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar Liga De Campeones FHD — futufc_all.json",
-    "url": ""
+    "description": "SBT Ribeirao Preto HD — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433949.m3u8"
   }
 }

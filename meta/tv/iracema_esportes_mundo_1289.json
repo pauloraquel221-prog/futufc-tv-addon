@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1289",
     "type": "tv",
-    "name": "HBO Max 9",
-    "poster": "http://lgfp.one/MXO9",
-    "background": "http://lgfp.one/MXO9",
-    "logo": "http://lgfp.one/MXO9",
+    "name": "[USA] PPV UFC FIGHT PASS",
+    "poster": "http://lgfp.one/WDN6",
+    "background": "http://lgfp.one/WDN6",
+    "logo": "http://lgfp.one/WDN6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "HBO Max 9 — futufc_all.json",
-    "url": ""
+    "description": "[USA] PPV UFC FIGHT PASS — meu_futebol.json",
+    "url": "http://38.224.22.255:8000/play/a05d/index.m3u8"
   }
 }

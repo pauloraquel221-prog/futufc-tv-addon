@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_264",
     "type": "tv",
-    "name": "[DE] HBO MAX EVENT 23",
-    "poster": "http://lgfp.one/WRH4",
-    "background": "http://lgfp.one/WRH4",
-    "logo": "http://lgfp.one/WRH4",
+    "name": "Premiere Clubes 4K",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] HBO MAX EVENT 23 — futufc_all.json",
+    "description": "Premiere Clubes 4K — futufc_all.json",
     "url": ""
   }
 }

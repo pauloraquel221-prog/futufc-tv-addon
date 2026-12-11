@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_798",
     "type": "tv",
-    "name": "[FR] CANAL+ Sport 5",
-    "poster": "http://lgfp.one/WVL2",
-    "background": "http://lgfp.one/WVL2",
-    "logo": "http://lgfp.one/WVL2",
+    "name": "[PT] SPORT TV 4 FHD",
+    "poster": "http://lgfp.one/WOB1",
+    "background": "http://lgfp.one/WOB1",
+    "logo": "http://lgfp.one/WOB1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] CANAL+ Sport 5 — futufc_all.json",
+    "description": "[PT] SPORT TV 4 FHD — futufc_all.json",
     "url": ""
   }
 }

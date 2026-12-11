@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Fox Sports (RTMP)",
-      "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
+      "title": "DAZN (HLS)",
+      "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

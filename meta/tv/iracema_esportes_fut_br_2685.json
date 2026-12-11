@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2685",
+    "type": "tv",
+    "name": "[ES] LaLiga TV Hypermotion 2",
+    "poster": "http://lgfp.one/WSG0",
+    "background": "http://lgfp.one/WSG0",
+    "logo": "http://lgfp.one/WSG0",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[ES] LaLiga TV Hypermotion 2 — meu_futebol.json",
+    "url": "http://217.174.225.146/hls/ch004_720/index.m3u8?checkedby:iptvcat.com"
+  }
+}

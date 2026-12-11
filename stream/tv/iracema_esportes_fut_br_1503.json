@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "RMC Sport 1 (RTMP)",
-      "url": "http://37.27.111.214:8080/live/7/hls.m3u8",
+      "title": "DAZN 1 (HLS)",
+      "url": "http://88.212.7.14/live/test_cai_hevc/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1163",
     "type": "tv",
-    "name": "[FR] CANAL+ Sport 1",
-    "poster": "http://lgfp.one/WVK7",
-    "background": "http://lgfp.one/WVK7",
-    "logo": "http://lgfp.one/WVK7",
+    "name": "SBT RS HD",
+    "poster": "http://lgfp.one/RMZ8",
+    "background": "http://lgfp.one/RMZ8",
+    "logo": "http://lgfp.one/RMZ8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] CANAL+ Sport 1 — futufc_all.json",
-    "url": ""
+    "description": "SBT RS HD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356692.m3u8"
   }
 }

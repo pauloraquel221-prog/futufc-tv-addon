@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_1774",
+    "type": "tv",
+    "name": "Combate 4K",
+    "poster": "http://lgfp.one/WRH0",
+    "background": "http://lgfp.one/WRH0",
+    "logo": "http://lgfp.one/WRH0",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "Combate 4K — meu_futebol.json",
+    "url": "http://181.78.197.59:8000/play/a081/index.m3u8"
+  }
+}

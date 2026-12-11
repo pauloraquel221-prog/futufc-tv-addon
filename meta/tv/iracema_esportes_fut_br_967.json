@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_967",
     "type": "tv",
-    "name": "[DE] Eurosport 1 FHD",
-    "poster": "http://lgfp.one/WPW8",
-    "background": "http://lgfp.one/WPW8",
-    "logo": "http://lgfp.one/WPW8",
+    "name": "Globo TV Verdes Mares HD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] Eurosport 1 FHD — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433898.m3u8"
+    "description": "Globo TV Verdes Mares HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72096.ts"
   }
 }

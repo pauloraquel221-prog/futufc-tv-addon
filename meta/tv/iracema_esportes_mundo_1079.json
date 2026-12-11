@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1079",
     "type": "tv",
-    "name": "Band PR",
-    "poster": "http://lgfp.one/RNY9",
-    "background": "http://lgfp.one/RNY9",
-    "logo": "http://lgfp.one/RNY9",
+    "name": "[ZA] SuperSport FIFA Pass",
+    "poster": "http://lgfp.one/WOL0",
+    "background": "http://lgfp.one/WOL0",
+    "logo": "http://lgfp.one/WOL0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Band PR — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357636.m3u8"
+    "description": "[ZA] SuperSport FIFA Pass — meu_futebol.json",
+    "url": ""
   }
 }

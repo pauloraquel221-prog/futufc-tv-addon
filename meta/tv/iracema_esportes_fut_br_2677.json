@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2677",
+    "type": "tv",
+    "name": "[ES] LaLiga TV Bar",
+    "poster": "http://lgfp.one/WSF8",
+    "background": "http://lgfp.one/WSF8",
+    "logo": "http://lgfp.one/WSF8",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[ES] LaLiga TV Bar — meu_futebol.json",
+    "url": "http://85.117.61.84/setanta3/index.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_568",
     "type": "tv",
-    "name": "GLOBO TV RPC PARANAVAI",
-    "poster": "http://lgfp.one/VEK",
-    "background": "http://lgfp.one/VEK",
-    "logo": "http://lgfp.one/VEK",
+    "name": "Globo Inter TV Costa Branca",
+    "poster": "http://lgfp.one/ORP7",
+    "background": "http://lgfp.one/ORP7",
+    "logo": "http://lgfp.one/ORP7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "GLOBO TV RPC PARANAVAI — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/43843.m3u8"
+    "description": "Globo Inter TV Costa Branca — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/355700.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1388",
     "type": "tv",
-    "name": "Record News 4K",
-    "poster": "http://gstaticontent.com/images/2449a2b4976db3d6d8efdbd249a40971.png",
-    "background": "http://gstaticontent.com/images/2449a2b4976db3d6d8efdbd249a40971.png",
-    "logo": "http://gstaticontent.com/images/2449a2b4976db3d6d8efdbd249a40971.png",
+    "name": "ESPN 4 4K",
+    "poster": "http://clbtw.net/static/logos/canais/foxsports1.png",
+    "background": "http://clbtw.net/static/logos/canais/foxsports1.png",
+    "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Record News 4K — futufc_all.json",
-    "url": ""
+    "description": "ESPN 4 4K — meu_futebol.json",
+    "url": "http://181.78.197.59:8000/play/a07n/index.m3u8"
   }
 }

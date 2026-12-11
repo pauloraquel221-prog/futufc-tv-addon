@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_lutas_ppv_6",
     "type": "tv",
-    "name": "Combate SD",
+    "name": "Combate FHD",
     "poster": "http://clbtw.net/static/logos/canais/combate.png",
     "background": "http://clbtw.net/static/logos/canais/combate.png",
     "logo": "http://clbtw.net/static/logos/canais/combate.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "UFC, MMA & Lutas",
       "Ao Vivo"
     ],
-    "description": "Combate SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71846.ts"
+    "description": "Combate FHD — iracema_esportes_tv.json",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71843.ts"
   }
 }

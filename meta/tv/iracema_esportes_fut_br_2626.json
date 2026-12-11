@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2626",
+    "type": "tv",
+    "name": "[DE] Sky Sport Mix",
+    "poster": "http://lgfp.one/WPS2",
+    "background": "http://lgfp.one/WPS2",
+    "logo": "http://lgfp.one/WPS2",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[DE] Sky Sport Mix — meu_futebol.json",
+    "url": "http://92.114.85.87:8018/play/a00h/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2616",
+    "type": "tv",
+    "name": "[DE] Sky Sport F1",
+    "poster": "http://lgfp.one/WPS0",
+    "background": "http://lgfp.one/WPS0",
+    "logo": "http://lgfp.one/WPS0",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[DE] Sky Sport F1 — meu_futebol.json",
+    "url": "http://198.204.228.26/live/qhws.m3u8"
+  }
+}

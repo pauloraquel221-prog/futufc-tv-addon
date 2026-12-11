@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1258",
     "type": "tv",
-    "name": "Globo+ GE Futebol 1",
-    "poster": "http://lgfp.one/RNW8",
-    "background": "http://lgfp.one/RNW8",
-    "logo": "http://lgfp.one/RNW8",
+    "name": "[ES] ESPN Deportes",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Globo+ GE Futebol 1 — futufc_all.json",
-    "url": ""
+    "description": "[ES] ESPN Deportes — iracema_esportes_tv.json",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72240.ts"
   }
 }

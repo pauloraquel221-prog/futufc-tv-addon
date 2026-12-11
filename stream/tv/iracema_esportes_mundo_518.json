@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "DAZN (RTMP)",
-      "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8",
+      "title": "[ES] DAZN 2",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434489.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

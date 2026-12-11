@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1353",
     "type": "tv",
-    "name": "[USA] FOX SPORTS HOUSTON",
-    "poster": "http://lgfp.one/WGU1",
-    "background": "http://lgfp.one/WGU1",
-    "logo": "http://lgfp.one/WGU1",
+    "name": "[DE] DAZN EVENT 26",
+    "poster": "http://lgfp.one/WQD5",
+    "background": "http://lgfp.one/WQD5",
+    "logo": "http://lgfp.one/WQD5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX SPORTS HOUSTON — futufc_all.json",
+    "description": "[DE] DAZN EVENT 26 — meu_futebol.json",
     "url": ""
   }
 }

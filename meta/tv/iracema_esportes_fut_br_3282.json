@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_3282",
+    "type": "tv",
+    "name": "[UK] Sky Sports Mix",
+    "poster": "http://lgfp.one/WWW6",
+    "background": "http://lgfp.one/WWW6",
+    "logo": "http://lgfp.one/WWW6",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[UK] Sky Sports Mix — iracema_esportes_tv.json",
+    "url": "http://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/216/stream.m3u8"
+  }
+}

@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[ES] beIN Sports ñ",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434494.m3u8",
+      "title": "[DE] DAZN EVENT 24",
+      "url": "http://61.221.215.25:8800/hls/1/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_87",
     "type": "tv",
-    "name": "SporTV 4K",
-    "poster": "http://clbtw.net/static/logos/canais/sportv.png",
-    "background": "http://clbtw.net/static/logos/canais/sportv.png",
-    "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+    "name": "ESPN 5 HD",
+    "poster": "http://clbtw.net/static/logos/canais/foxsports2.png",
+    "background": "http://clbtw.net/static/logos/canais/foxsports2.png",
+    "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SporTV 4K — meu_futebol.json",
-    "url": ""
+    "description": "ESPN 5 HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71955.ts"
   }
 }

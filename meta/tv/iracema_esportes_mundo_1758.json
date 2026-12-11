@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_1758",
+    "type": "tv",
+    "name": "[DE] DYN SPORT 24",
+    "poster": "http://lgfp.one/WQK4",
+    "background": "http://lgfp.one/WQK4",
+    "logo": "http://lgfp.one/WQK4",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "[DE] DYN SPORT 24 — meu_futebol.json",
+    "url": "https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8"
+  }
+}

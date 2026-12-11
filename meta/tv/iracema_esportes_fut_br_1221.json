@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1221",
     "type": "tv",
-    "name": "[PT] SPORT TV 3 FHD",
-    "poster": "http://lgfp.one/WOB0",
-    "background": "http://lgfp.one/WOB0",
-    "logo": "http://lgfp.one/WOB0",
+    "name": "SBT VTV CAMPINAS",
+    "poster": "http://lgfp.one/RMZ4",
+    "background": "http://lgfp.one/RMZ4",
+    "logo": "http://lgfp.one/RMZ4",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[PT] SPORT TV 3 FHD — futufc_all.json",
-    "url": ""
+    "description": "SBT VTV CAMPINAS — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331330.m3u8"
   }
 }

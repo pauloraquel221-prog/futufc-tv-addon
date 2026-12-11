@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_1583",
+    "type": "tv",
+    "name": "SporTV 3 FHD",
+    "poster": "http://clbtw.net/static/logos/canais/sportv3.png",
+    "background": "http://clbtw.net/static/logos/canais/sportv3.png",
+    "logo": "http://clbtw.net/static/logos/canais/sportv3.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "SporTV 3 FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/352.m3u8"
+  }
+}

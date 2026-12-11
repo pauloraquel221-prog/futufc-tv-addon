@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_839",
     "type": "tv",
-    "name": "SPORTYNET 1",
-    "poster": "http://lgfp.one/OOK2",
-    "background": "http://lgfp.one/OOK2",
-    "logo": "http://lgfp.one/OOK2",
+    "name": "Globo TV Integracao Juiz de Fora SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SPORTYNET 1 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/283780.m3u8"
+    "description": "Globo TV Integracao Juiz de Fora SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131106.ts"
   }
 }

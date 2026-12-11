@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1121",
     "type": "tv",
-    "name": "FIGHT NETWORK",
-    "poster": "http://lgfp.one/PDG6",
-    "background": "http://lgfp.one/PDG6",
-    "logo": "http://lgfp.one/PDG6",
+    "name": "Brasileirao Serie A HD",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "FIGHT NETWORK — futufc_all.json",
-    "url": ""
+    "description": "Brasileirao Serie A HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317064.ts"
   }
 }

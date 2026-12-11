@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_21",
     "type": "tv",
-    "name": "[CA] beIN Sports",
-    "poster": "http://lgfp.one/WMJ0",
-    "background": "http://lgfp.one/WMJ0",
-    "logo": "http://lgfp.one/WMJ0",
+    "name": "[AU] Fox Sports 504 AFL",
+    "poster": "http://lgfp.one/WTL7",
+    "background": "http://lgfp.one/WTL7",
+    "logo": "http://lgfp.one/WTL7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[CA] beIN Sports — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/432980.m3u8"
+    "description": "[AU] Fox Sports 504 AFL — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434829.m3u8"
   }
 }

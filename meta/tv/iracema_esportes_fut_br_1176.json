@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1176",
     "type": "tv",
-    "name": "[FR] Extreme Sports Channel",
-    "poster": "http://lgfp.one/WUF0",
-    "background": "http://lgfp.one/WUF0",
-    "logo": "http://lgfp.one/WUF0",
+    "name": "SBT SP SD",
+    "poster": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+    "background": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+    "logo": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] Extreme Sports Channel — futufc_all.json",
-    "url": ""
+    "description": "SBT SP SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/77964.ts"
   }
 }

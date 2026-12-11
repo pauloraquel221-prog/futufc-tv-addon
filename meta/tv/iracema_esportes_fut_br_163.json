@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_163",
     "type": "tv",
-    "name": "ESPN 6 FHD [H265]",
-    "poster": "http://clbtw.net/static/logos/canais/espnextra.png",
-    "background": "http://clbtw.net/static/logos/canais/espnextra.png",
-    "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+    "name": "Premiere 2 HD",
+    "poster": "http://lgfp.one/ROC0",
+    "background": "http://lgfp.one/ROC0",
+    "logo": "http://lgfp.one/ROC0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "ESPN 6 FHD [H265] — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71916.ts"
+    "description": "Premiere 2 HD — meu_futebol.json",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72237.ts"
   }
 }

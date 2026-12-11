@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1219",
     "type": "tv",
-    "name": "[PT] SPORT TV 2 FHD",
-    "poster": "http://lgfp.one/WOA9",
-    "background": "http://lgfp.one/WOA9",
-    "logo": "http://lgfp.one/WOA9",
+    "name": "SBT TV Jornal PE",
+    "poster": "http://lgfp.one/RMZ4",
+    "background": "http://lgfp.one/RMZ4",
+    "logo": "http://lgfp.one/RMZ4",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[PT] SPORT TV 2 FHD — futufc_all.json",
-    "url": ""
+    "description": "SBT TV Jornal PE — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433963.m3u8"
   }
 }

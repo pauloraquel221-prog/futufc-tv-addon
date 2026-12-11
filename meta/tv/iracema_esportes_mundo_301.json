@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_301",
     "type": "tv",
-    "name": "[FR] beIN SPORTS 6 MAX",
-    "poster": "http://lgfp.one/WVH9",
-    "background": "http://lgfp.one/WVH9",
-    "logo": "http://lgfp.one/WVH9",
+    "name": "[DE] DAZN NFL NETWORK",
+    "poster": "http://lgfp.one/WQE8",
+    "background": "http://lgfp.one/WQE8",
+    "logo": "http://lgfp.one/WQE8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] beIN SPORTS 6 MAX — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN NFL NETWORK — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434494.m3u8"
   }
 }

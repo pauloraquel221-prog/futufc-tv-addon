@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1244",
     "type": "tv",
-    "name": "GLOBO TV SERGIPE",
-    "poster": "http://lgfp.one/ARX",
-    "background": "http://lgfp.one/ARX",
-    "logo": "http://lgfp.one/ARX",
+    "name": "[ARG] ESPN Premium",
+    "poster": "http://lgfp.one/WRR2",
+    "background": "http://lgfp.one/WRR2",
+    "logo": "http://lgfp.one/WRR2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "GLOBO TV SERGIPE — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/359.m3u8"
+    "description": "[ARG] ESPN Premium — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434500.m3u8"
   }
 }

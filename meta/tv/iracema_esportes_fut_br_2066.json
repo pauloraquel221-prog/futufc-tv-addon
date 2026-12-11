@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2066",
+    "type": "tv",
+    "name": "[DE] DYN SPORT 19",
+    "poster": "http://lgfp.one/WQK3",
+    "background": "http://lgfp.one/WQK3",
+    "logo": "http://lgfp.one/WQK3",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[DE] DYN SPORT 19 — meu_futebol.json",
+    "url": "http://168.196.127.137:6001/play/a06j/index.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_824",
     "type": "tv",
-    "name": "DAZN 9",
-    "poster": "http://lgfp.one/XQY",
-    "background": "http://lgfp.one/XQY",
-    "logo": "http://lgfp.one/XQY",
+    "name": "Globo TV Gazeta Vitoria SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "DAZN 9 — futufc_all.json",
-    "url": ""
+    "description": "Globo TV Gazeta Vitoria SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131175.ts"
   }
 }

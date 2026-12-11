@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1467",
     "type": "tv",
-    "name": "SBT Sergipe -Tv Aperiper",
-    "poster": "http://lgfp.one/SPW1",
-    "background": "http://lgfp.one/SPW1",
-    "logo": "http://lgfp.one/SPW1",
+    "name": "Premiere 3 HD",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SBT Sergipe -Tv Aperiper — futufc_all.json",
-    "url": ""
+    "description": "Premiere 3 HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72243.ts"
   }
 }

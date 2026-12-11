@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_2026",
+    "type": "tv",
+    "name": "[FR] CANAL+ Sport 4",
+    "poster": "http://clbtw.net/static/logos/canais/espnextra.png",
+    "background": "http://clbtw.net/static/logos/canais/espnextra.png",
+    "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "[FR] CANAL+ Sport 4 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435341.m3u8"
+  }
+}

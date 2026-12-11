@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_1559",
+    "type": "tv",
+    "name": "PREMIERE MOSAICO",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "PREMIERE MOSAICO — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435716.m3u8"
+  }
+}

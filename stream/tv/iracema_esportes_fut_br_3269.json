@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC • Ao Vivo",
+      "title": "[UK] Sky Sports F1",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71910.ts",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

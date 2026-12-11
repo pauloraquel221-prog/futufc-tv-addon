@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2591",
+    "type": "tv",
+    "name": "[DE] Sky Sport Bundesliga 6",
+    "poster": "http://lgfp.one/WQG2",
+    "background": "http://lgfp.one/WQG2",
+    "logo": "http://lgfp.one/WQG2",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[DE] Sky Sport Bundesliga 6 — meu_futebol.json",
+    "url": "http://45.171.64.30:6060/play/a00w/index.m3u8"
+  }
+}

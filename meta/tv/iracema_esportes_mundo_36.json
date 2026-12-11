@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_36",
     "type": "tv",
-    "name": "[CA] SportsNet PPV",
-    "poster": "http://lgfp.one/WNF3",
-    "background": "http://lgfp.one/WNF3",
-    "logo": "http://lgfp.one/WNF3",
+    "name": "[AU] Fox Sports 506",
+    "poster": "http://lgfp.one/WTL9",
+    "background": "http://lgfp.one/WTL9",
+    "logo": "http://lgfp.one/WTL9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[CA] SportsNet PPV — iracema_esportes_tv.json",
-    "url": ""
+    "description": "[AU] Fox Sports 506 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430628.m3u8"
   }
 }

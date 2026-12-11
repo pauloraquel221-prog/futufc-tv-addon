@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_410",
     "type": "tv",
-    "name": "[UK] Eurosport 2",
-    "poster": "http://lgfp.one/WWU2",
-    "background": "http://lgfp.one/WWU2",
-    "logo": "http://lgfp.one/WWU2",
+    "name": "[DE] Sky Sport 9",
+    "poster": "http://lgfp.one/WPY1",
+    "background": "http://lgfp.one/WPY1",
+    "logo": "http://lgfp.one/WPY1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] Eurosport 2 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435692.m3u8"
+    "description": "[DE] Sky Sport 9 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434615.m3u8"
   }
 }

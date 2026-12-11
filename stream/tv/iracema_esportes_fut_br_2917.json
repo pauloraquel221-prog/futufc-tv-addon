@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFC • Ao Vivo",
+      "title": "[FR] Extreme Sports Channel",
+      "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

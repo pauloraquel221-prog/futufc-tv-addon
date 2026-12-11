@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Movistar Plus (576p)",
-      "url": "http://190.108.91.206:9050/play/a0bb/index.m3u8",
+      "title": "[ES] LaLiga TV Hypermotion 3",
+      "url": "https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

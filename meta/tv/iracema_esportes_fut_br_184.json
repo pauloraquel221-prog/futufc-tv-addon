@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_184",
     "type": "tv",
-    "name": "[24H] UFC 24H",
-    "poster": "http://lgfp.one/OOK7",
-    "background": "http://lgfp.one/OOK7",
-    "logo": "http://lgfp.one/OOK7",
+    "name": "Premiere 4 HD",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[24H] UFC 24H — iracema_esportes_tv_combate_ppv.json",
-    "url": ""
+    "description": "Premiere 4 HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72247.ts"
   }
 }

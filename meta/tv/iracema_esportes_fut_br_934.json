@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_934",
     "type": "tv",
-    "name": "[CA] TSN 5",
-    "poster": "http://lgfp.one/WNI1",
-    "background": "http://lgfp.one/WNI1",
-    "logo": "http://lgfp.one/WNI1",
+    "name": "GLOBO TV TEM BAURU",
+    "poster": "http://lgfp.one/VCO",
+    "background": "http://lgfp.one/VCO",
+    "logo": "http://lgfp.one/VCO",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[CA] TSN 5 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433231.m3u8"
+    "description": "GLOBO TV TEM BAURU — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/69091.m3u8"
   }
 }

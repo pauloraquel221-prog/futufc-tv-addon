@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_44",
     "type": "tv",
-    "name": "[CA] TSN 3",
-    "poster": "http://lgfp.one/WNH9",
-    "background": "http://lgfp.one/WNH9",
-    "logo": "http://lgfp.one/WNH9",
+    "name": "[AU] Fox Sports News",
+    "poster": "http://lgfp.one/WTJ5",
+    "background": "http://lgfp.one/WTJ5",
+    "logo": "http://lgfp.one/WTJ5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[CA] TSN 3 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433229.m3u8"
+    "description": "[AU] Fox Sports News — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433199.m3u8"
   }
 }

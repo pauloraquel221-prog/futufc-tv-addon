@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1170",
     "type": "tv",
-    "name": "[FR] CANAL+ Sport 4",
-    "poster": "http://lgfp.one/WVL1",
-    "background": "http://lgfp.one/WVL1",
-    "logo": "http://lgfp.one/WVL1",
+    "name": "SBT SP",
+    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] CANAL+ Sport 4 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435341.m3u8"
+    "description": "SBT SP — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/46.m3u8"
   }
 }

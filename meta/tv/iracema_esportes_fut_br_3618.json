@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_3618",
+    "type": "tv",
+    "name": "beIN SPORTS XTRA (1080p)",
+    "poster": "http://lgfp.one/WOK9",
+    "background": "http://lgfp.one/WOK9",
+    "logo": "http://lgfp.one/WOK9",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "beIN SPORTS XTRA (1080p) — iracema_esportes_tv.json",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+  }
+}

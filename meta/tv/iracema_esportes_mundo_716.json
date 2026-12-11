@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_716",
     "type": "tv",
-    "name": "[CA] TVA Sports",
-    "poster": "http://lgfp.one/WNI5",
-    "background": "http://lgfp.one/WNI5",
-    "logo": "http://lgfp.one/WNI5",
+    "name": "[FR] BeIn Sports Max 7",
+    "poster": "http://lgfp.one/WTR3",
+    "background": "http://lgfp.one/WTR3",
+    "logo": "http://lgfp.one/WTR3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[CA] TVA Sports — futufc_all.json",
+    "description": "[FR] BeIn Sports Max 7 — futufc_all.json",
     "url": ""
   }
 }

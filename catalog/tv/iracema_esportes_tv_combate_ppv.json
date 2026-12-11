@@ -18,21 +18,6 @@
     {
       "id": "iracema_esportes_lutas_ppv_2",
       "type": "tv",
-      "name": "Combate 4K",
-      "poster": "http://clbtw.net/static/logos/canais/combate.png",
-      "background": "http://clbtw.net/static/logos/canais/combate.png",
-      "logo": "http://clbtw.net/static/logos/canais/combate.png",
-      "posterShape": "landscape",
-      "genres": [
-        "UFC, MMA & Lutas",
-        "Ao Vivo"
-      ],
-      "description": "Combate 4K — iracema_esportes_tv_combate_ppv.json",
-      "url": ""
-    },
-    {
-      "id": "iracema_esportes_lutas_ppv_3",
-      "type": "tv",
       "name": "Combate FHD",
       "poster": "http://clbtw.net/static/logos/canais/combate.png",
       "background": "http://clbtw.net/static/logos/canais/combate.png",
@@ -46,21 +31,202 @@
       "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71842.ts"
     },
     {
+      "id": "iracema_esportes_lutas_ppv_3",
+      "type": "tv",
+      "name": "Combate 4K",
+      "poster": "http://lgfp.one/WRH0",
+      "background": "http://lgfp.one/WRH0",
+      "logo": "http://lgfp.one/WRH0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate 4K — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184048.ts"
+    },
+    {
       "id": "iracema_esportes_lutas_ppv_4",
+      "type": "tv",
+      "name": "Combate FHD",
+      "poster": "http://lgfp.one/WRH1",
+      "background": "http://lgfp.one/WRH1",
+      "logo": "http://lgfp.one/WRH1",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate FHD — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30280.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_5",
+      "type": "tv",
+      "name": "Combate 4K",
+      "poster": "http://clbtw.net/static/logos/canais/combate.png",
+      "background": "http://clbtw.net/static/logos/canais/combate.png",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate 4K — iracema_esportes_tv.json",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/223831.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_6",
       "type": "tv",
       "name": "Combate FHD",
       "poster": "http://clbtw.net/static/logos/canais/combate.png",
       "background": "http://clbtw.net/static/logos/canais/combate.png",
       "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "Combate FHD — UFC, MMA & Lutas | Origem: canais_clbtw_esportes.json (clbtw.net)",
-      "posterShape": "landscape"
+      "description": "Combate FHD — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71843.ts"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_5",
+      "id": "iracema_esportes_lutas_ppv_7",
+      "type": "tv",
+      "name": "Combate 4K",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate 4K — iracema_esportes_tv.json",
+      "url": "http://158.172.217.18:8000/play/a00d/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_8",
+      "type": "tv",
+      "name": "Combate FHD",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate FHD — iracema_esportes_tv.json",
+      "url": "http://181.119.215.61:8000/play/a07o/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_9",
+      "type": "tv",
+      "name": "Combate 4K",
+      "poster": "http://lgfp.one/WRH0",
+      "background": "http://lgfp.one/WRH0",
+      "logo": "http://lgfp.one/WRH0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate 4K — iracema_esportes_tv.json",
+      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_10",
+      "type": "tv",
+      "name": "Combate FHD",
+      "poster": "http://lgfp.one/WRH1",
+      "background": "http://lgfp.one/WRH1",
+      "logo": "http://lgfp.one/WRH1",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate FHD — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71846.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_11",
+      "type": "tv",
+      "name": "Combate 4K",
+      "poster": "http://lgfp.one/WRH0",
+      "background": "http://lgfp.one/WRH0",
+      "logo": "http://lgfp.one/WRH0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate 4K — iracema_esportes_tv_combate_ppv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71843.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_12",
+      "type": "tv",
+      "name": "Combate FHD",
+      "poster": "http://lgfp.one/WRH1",
+      "background": "http://lgfp.one/WRH1",
+      "logo": "http://lgfp.one/WRH1",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate FHD — iracema_esportes_tv_combate_ppv.json",
+      "url": "http://158.172.217.18:8000/play/a00d/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_13",
+      "type": "tv",
+      "name": "Combate 4K",
+      "poster": "http://lgfp.one/WRH0",
+      "background": "http://lgfp.one/WRH0",
+      "logo": "http://lgfp.one/WRH0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate 4K — meu_futebol.json",
+      "url": "http://181.78.197.59:8000/play/a081/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_14",
+      "type": "tv",
+      "name": "Combate FHD",
+      "poster": "http://lgfp.one/WRH1",
+      "background": "http://lgfp.one/WRH1",
+      "logo": "http://lgfp.one/WRH1",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate FHD — meu_futebol.json",
+      "url": "http://45.186.106.207:8000/play/a08v/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_15",
+      "type": "tv",
+      "name": "Combate 4K",
+      "poster": "http://clbtw.net/static/logos/canais/combate.png",
+      "background": "http://clbtw.net/static/logos/canais/combate.png",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate 4K — futufc_all.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_16",
       "type": "tv",
       "name": "Combate FHD [H265]",
       "poster": "http://clbtw.net/static/logos/canais/combate.png",
@@ -75,26 +241,12 @@
       "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71843.ts"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_6",
+      "id": "iracema_esportes_lutas_ppv_17",
       "type": "tv",
-      "name": "Combate FHD [H265]",
+      "name": "Combate HD",
       "poster": "http://clbtw.net/static/logos/canais/combate.png",
       "background": "http://clbtw.net/static/logos/canais/combate.png",
       "logo": "http://clbtw.net/static/logos/canais/combate.png",
-      "genres": [
-        "UFC, MMA & Lutas",
-        "Ao Vivo"
-      ],
-      "description": "Combate FHD [H265] — UFC, MMA & Lutas | Origem: canais_clbtw_esportes.json (clbtw.net)",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "iracema_esportes_lutas_ppv_7",
-      "type": "tv",
-      "name": "Combate HD",
-      "poster": "https://img.faz-o-eli.online/ufc.png",
-      "background": "https://img.faz-o-eli.online/ufc.png",
-      "logo": "https://img.faz-o-eli.online/ufc.png",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
@@ -104,26 +256,177 @@
       "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71845.ts"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_8",
+      "id": "iracema_esportes_lutas_ppv_18",
+      "type": "tv",
+      "name": "Combate FHD [H265]",
+      "poster": "http://lgfp.one/WRH2",
+      "background": "http://lgfp.one/WRH2",
+      "logo": "http://lgfp.one/WRH2",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate FHD [H265] — iracema_esportes_tv.json",
+      "url": "http://92.114.85.87:8016/play/a008/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_19",
+      "type": "tv",
+      "name": "Combate HD",
+      "poster": "http://lgfp.one/WRH3",
+      "background": "http://lgfp.one/WRH3",
+      "logo": "http://lgfp.one/WRH3",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate HD — iracema_esportes_tv.json",
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_20",
+      "type": "tv",
+      "name": "Combate FHD [H265]",
+      "poster": "http://clbtw.net/static/logos/canais/combate.png",
+      "background": "http://clbtw.net/static/logos/canais/combate.png",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate FHD [H265] — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71846.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_21",
       "type": "tv",
       "name": "Combate HD",
       "poster": "https://img.faz-o-eli.online/ufc.png",
       "background": "https://img.faz-o-eli.online/ufc.png",
       "logo": "https://img.faz-o-eli.online/ufc.png",
+      "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "Combate HD — UFC, MMA & Lutas | Origem: canais_clbtw_esportes.json (clbtw.net)",
-      "posterShape": "landscape"
+      "description": "Combate HD — iracema_esportes_tv.json",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/223831.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_9",
+      "id": "iracema_esportes_lutas_ppv_22",
+      "type": "tv",
+      "name": "Combate FHD [H265]",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate FHD [H265] — iracema_esportes_tv.json",
+      "url": "http://181.78.49.113:9999/play/a01i/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_23",
+      "type": "tv",
+      "name": "Combate HD",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate HD — iracema_esportes_tv.json",
+      "url": "http://187.245.231.226:8000/play/a0us/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_24",
+      "type": "tv",
+      "name": "Combate FHD [H265]",
+      "poster": "http://lgfp.one/WRH2",
+      "background": "http://lgfp.one/WRH2",
+      "logo": "http://lgfp.one/WRH2",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate FHD [H265] — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431600.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_25",
+      "type": "tv",
+      "name": "Combate HD",
+      "poster": "http://lgfp.one/WRH3",
+      "background": "http://lgfp.one/WRH3",
+      "logo": "http://lgfp.one/WRH3",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate HD — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431008.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_26",
+      "type": "tv",
+      "name": "Combate FHD [H265]",
+      "poster": "http://lgfp.one/WRH2",
+      "background": "http://lgfp.one/WRH2",
+      "logo": "http://lgfp.one/WRH2",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate FHD [H265] — iracema_esportes_tv_combate_ppv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71845.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_27",
+      "type": "tv",
+      "name": "Combate HD",
+      "poster": "http://lgfp.one/WRH3",
+      "background": "http://lgfp.one/WRH3",
+      "logo": "http://lgfp.one/WRH3",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate HD — meu_futebol.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71908.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_28",
+      "type": "tv",
+      "name": "Combate FHD [H265]",
+      "poster": "http://lgfp.one/WRH2",
+      "background": "http://lgfp.one/WRH2",
+      "logo": "http://lgfp.one/WRH2",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate FHD [H265] — meu_futebol.json",
+      "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_29",
       "type": "tv",
       "name": "Combate SD",
-      "poster": "http://lgfp.one/OOK7",
-      "background": "http://lgfp.one/OOK7",
-      "logo": "http://lgfp.one/OOK7",
+      "poster": "http://clbtw.net/static/logos/canais/combate.png",
+      "background": "http://clbtw.net/static/logos/canais/combate.png",
+      "logo": "http://clbtw.net/static/logos/canais/combate.png",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
@@ -133,26 +436,12 @@
       "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71846.ts"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_10",
-      "type": "tv",
-      "name": "Combate SD",
-      "poster": "http://lgfp.one/WHB0",
-      "background": "http://lgfp.one/WHB0",
-      "logo": "http://lgfp.one/WHB0",
-      "genres": [
-        "UFC, MMA & Lutas",
-        "Ao Vivo"
-      ],
-      "description": "Combate SD — UFC, MMA & Lutas | Origem: canais_clbtw_esportes.json (clbtw.net)",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "iracema_esportes_lutas_ppv_11",
+      "id": "iracema_esportes_lutas_ppv_30",
       "type": "tv",
       "name": "[24H] UFC 24H",
-      "poster": "http://lgfp.one/WHB0",
-      "background": "http://lgfp.one/WHB0",
-      "logo": "http://lgfp.one/WHB0",
+      "poster": "https://img.faz-o-eli.online/ufc.png",
+      "background": "https://img.faz-o-eli.online/ufc.png",
+      "logo": "https://img.faz-o-eli.online/ufc.png",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
@@ -162,22 +451,82 @@
       "url": "http://clbtw.net/live/jugatha2603/2251855Nux/223831.ts"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_12",
+      "id": "iracema_esportes_lutas_ppv_31",
       "type": "tv",
-      "name": "[24H] UFC 24H",
-      "poster": "http://lgfp.one/WHN6",
-      "background": "http://lgfp.one/WHN6",
-      "logo": "http://lgfp.one/WHN6",
+      "name": "Combate SD",
+      "poster": "http://lgfp.one/WRH4",
+      "background": "http://lgfp.one/WRH4",
+      "logo": "http://lgfp.one/WRH4",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "[24H] UFC 24H — iracema_esportes_tv_combate_ppv.json",
+      "description": "Combate SD — iracema_esportes_tv.json",
+      "url": "http://37.27.111.214:8080/live/7/hls.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_32",
+      "type": "tv",
+      "name": "[24H] UFC 24H",
+      "poster": "http://lgfp.one/WWX4",
+      "background": "http://lgfp.one/WWX4",
+      "logo": "http://lgfp.one/WWX4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[24H] UFC 24H — iracema_esportes_tv.json",
       "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/223831.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_13",
+      "id": "iracema_esportes_lutas_ppv_33",
+      "type": "tv",
+      "name": "Combate SD",
+      "poster": "http://lgfp.one/WHB0",
+      "background": "http://lgfp.one/WHB0",
+      "logo": "http://lgfp.one/WHB0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate SD — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431600.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_34",
+      "type": "tv",
+      "name": "[24H] UFC 24H",
+      "poster": "http://lgfp.one/WWX5",
+      "background": "http://lgfp.one/WWX5",
+      "logo": "http://lgfp.one/WWX5",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[24H] UFC 24H — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435725.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_35",
+      "type": "tv",
+      "name": "Combate SD",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate SD — iracema_esportes_tv.json",
+      "url": "http://181.78.49.113:9999/play/a06h/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_36",
       "type": "tv",
       "name": "[24H] UFC 24H",
       "poster": "http://lgfp.one/WHN6",
@@ -188,26 +537,191 @@
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "[24H] UFC 24H — iracema_esportes_tv_combate_ppv.json",
-      "url": ""
+      "description": "[24H] UFC 24H — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71845.ts"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_14",
+      "id": "iracema_esportes_lutas_ppv_37",
       "type": "tv",
-      "name": "[USA] PPV UFC FIGHT PASS",
-      "poster": "http://lgfp.one/WET8",
-      "background": "http://lgfp.one/WET8",
-      "logo": "http://lgfp.one/WET8",
+      "name": "Combate SD",
+      "poster": "http://lgfp.one/WRH4",
+      "background": "http://lgfp.one/WRH4",
+      "logo": "http://lgfp.one/WRH4",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "[USA] PPV UFC FIGHT PASS — iracema_esportes_tv_combate_ppv.json",
+      "description": "Combate SD — iracema_esportes_tv.json",
+      "url": "http://38.226.49.253:8000/play/a042/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_38",
+      "type": "tv",
+      "name": "[24H] UFC 24H",
+      "poster": "http://lgfp.one/OOK2",
+      "background": "http://lgfp.one/OOK2",
+      "logo": "http://lgfp.one/OOK2",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[24H] UFC 24H — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/375049.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_39",
+      "type": "tv",
+      "name": "Combate SD",
+      "poster": "http://lgfp.one/WRH4",
+      "background": "http://lgfp.one/WRH4",
+      "logo": "http://lgfp.one/WRH4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate SD — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435693.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_40",
+      "type": "tv",
+      "name": "[24H] UFC 24H",
+      "poster": "http://lgfp.one/OOK7",
+      "background": "http://lgfp.one/OOK7",
+      "logo": "http://lgfp.one/OOK7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[24H] UFC 24H — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103472.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_41",
+      "type": "tv",
+      "name": "Combate SD",
+      "poster": "http://lgfp.one/WRH4",
+      "background": "http://lgfp.one/WRH4",
+      "logo": "http://lgfp.one/WRH4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate SD — iracema_esportes_tv_combate_ppv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435725.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_42",
+      "type": "tv",
+      "name": "[24H] UFC 24H",
+      "poster": "http://lgfp.one/OOK7",
+      "background": "http://lgfp.one/OOK7",
+      "logo": "http://lgfp.one/OOK7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[24H] UFC 24H — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184046.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_43",
+      "type": "tv",
+      "name": "Combate SD",
+      "poster": "http://lgfp.one/WRH4",
+      "background": "http://lgfp.one/WRH4",
+      "logo": "http://lgfp.one/WRH4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Combate SD — meu_futebol.json",
+      "url": "http://185.57.68.33:80/110/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_44",
+      "type": "tv",
+      "name": "[24H] UFC 24H",
+      "poster": "http://lgfp.one/OOK7",
+      "background": "http://lgfp.one/OOK7",
+      "logo": "http://lgfp.one/OOK7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[24H] UFC 24H — iracema_esportes_tv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_45",
+      "type": "tv",
+      "name": "[USA] PPV UFC FIGHT PASS",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV UFC FIGHT PASS — iracema_esportes_tv.json",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431600.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_15",
+      "id": "iracema_esportes_lutas_ppv_46",
+      "type": "tv",
+      "name": "[24H] UFC 24H",
+      "poster": "http://lgfp.one/OOK7",
+      "background": "http://lgfp.one/OOK7",
+      "logo": "http://lgfp.one/OOK7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[24H] UFC 24H — iracema_esportes_tv_combate_ppv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431008.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_47",
+      "type": "tv",
+      "name": "[USA] PPV UFC FIGHT PASS",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV UFC FIGHT PASS — iracema_esportes_tv.json",
+      "url": "http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_48",
+      "type": "tv",
+      "name": "[24H] UFC 24H",
+      "poster": "http://lgfp.one/OOK7",
+      "background": "http://lgfp.one/OOK7",
+      "logo": "http://lgfp.one/OOK7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[24H] UFC 24H — meu_futebol.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434281.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_49",
       "type": "tv",
       "name": "[USA] PPV UFC FIGHT PASS",
       "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
@@ -218,26 +732,71 @@
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "[USA] PPV UFC FIGHT PASS — iracema_esportes_tv_combate_ppv.json",
-      "url": ""
+      "description": "[USA] PPV UFC FIGHT PASS — iracema_esportes_tv.json",
+      "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_16",
+      "id": "iracema_esportes_lutas_ppv_50",
       "type": "tv",
       "name": "[USA] UFC",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "[USA] UFC — iracema_esportes_tv_combate_ppv.json",
+      "description": "[USA] UFC — iracema_esportes_tv.json",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431726.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_17",
+      "id": "iracema_esportes_lutas_ppv_51",
+      "type": "tv",
+      "name": "[USA] PPV UFC FIGHT PASS",
+      "poster": "http://lgfp.one/WDN6",
+      "background": "http://lgfp.one/WDN6",
+      "logo": "http://lgfp.one/WDN6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV UFC FIGHT PASS — iracema_esportes_tv.json",
+      "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_52",
+      "type": "tv",
+      "name": "[USA] UFC",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] UFC — iracema_esportes_tv.json",
+      "url": "https://dlir9brl2ge8j.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9u2v4ro40jww6-ssai-prd/playlist.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_53",
+      "type": "tv",
+      "name": "[USA] PPV UFC FIGHT PASS",
+      "poster": "http://lgfp.one/WDN6",
+      "background": "http://lgfp.one/WDN6",
+      "logo": "http://lgfp.one/WDN6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV UFC FIGHT PASS — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430628.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_54",
       "type": "tv",
       "name": "[USA] UFC",
       "poster": "http://lgfp.one/OOK7",
@@ -248,26 +807,131 @@
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "[USA] UFC — iracema_esportes_tv_combate_ppv.json",
-      "url": ""
+      "description": "[USA] UFC — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/227562.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_18",
+      "id": "iracema_esportes_lutas_ppv_55",
       "type": "tv",
-      "name": "[USA] UFC Fight Pass",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "name": "[USA] PPV UFC FIGHT PASS",
+      "poster": "http://lgfp.one/WDN6",
+      "background": "http://lgfp.one/WDN6",
+      "logo": "http://lgfp.one/WDN6",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "[USA] UFC Fight Pass — iracema_esportes_tv_combate_ppv.json",
+      "description": "[USA] PPV UFC FIGHT PASS — iracema_esportes_tv_combate_ppv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/227562.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_56",
+      "type": "tv",
+      "name": "[USA] UFC",
+      "poster": "http://lgfp.one/WFJ2",
+      "background": "http://lgfp.one/WFJ2",
+      "logo": "http://lgfp.one/WFJ2",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] UFC — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431162.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_57",
+      "type": "tv",
+      "name": "[USA] PPV UFC FIGHT PASS",
+      "poster": "http://lgfp.one/WDN6",
+      "background": "http://lgfp.one/WDN6",
+      "logo": "http://lgfp.one/WDN6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV UFC FIGHT PASS — meu_futebol.json",
+      "url": "http://38.224.22.255:8000/play/a05d/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_58",
+      "type": "tv",
+      "name": "[USA] UFC",
+      "poster": "http://lgfp.one/WHN6",
+      "background": "http://lgfp.one/WHN6",
+      "logo": "http://lgfp.one/WHN6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] UFC — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184046.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_59",
+      "type": "tv",
+      "name": "[USA] PPV UFC FIGHT PASS",
+      "poster": "http://lgfp.one/WHB0",
+      "background": "http://lgfp.one/WHB0",
+      "logo": "http://lgfp.one/WHB0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV UFC FIGHT PASS — futufc_all.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_60",
+      "type": "tv",
+      "name": "[USA] UFC",
+      "poster": "http://lgfp.one/WHN6",
+      "background": "http://lgfp.one/WHN6",
+      "logo": "http://lgfp.one/WHN6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] UFC — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433519.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_61",
+      "type": "tv",
+      "name": "[USA] UFC Fight Pass",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] UFC Fight Pass — iracema_esportes_tv.json",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431008.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_19",
+      "id": "iracema_esportes_lutas_ppv_62",
+      "type": "tv",
+      "name": "[USA] UFC",
+      "poster": "http://lgfp.one/WHN6",
+      "background": "http://lgfp.one/WHN6",
+      "logo": "http://lgfp.one/WHN6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] UFC — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436305.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_63",
       "type": "tv",
       "name": "UFC",
       "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
@@ -278,58 +942,148 @@
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "UFC — iracema_esportes_tv_combate_ppv.json",
+      "description": "UFC — iracema_esportes_tv.json",
       "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_20",
+      "id": "iracema_esportes_lutas_ppv_64",
+      "type": "tv",
+      "name": "[USA] UFC",
+      "poster": "http://lgfp.one/WHN6",
+      "background": "http://lgfp.one/WHN6",
+      "logo": "http://lgfp.one/WHN6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] UFC — iracema_esportes_tv.json",
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_65",
       "type": "tv",
       "name": "UFC (M3U8)",
-      "poster": "http://lgfp.one/XRL",
-      "background": "http://lgfp.one/XRL",
-      "logo": "http://lgfp.one/XRL",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "UFC (M3U8) — iracema_esportes_tv_combate_ppv.json",
+      "description": "UFC (M3U8) — iracema_esportes_tv.json",
       "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_21",
+      "id": "iracema_esportes_lutas_ppv_66",
       "type": "tv",
-      "name": "UFC 24H",
-      "poster": "http://lgfp.one/XRL",
-      "background": "http://lgfp.one/XRL",
-      "logo": "http://lgfp.one/XRL",
+      "name": "[USA] UFC",
+      "poster": "http://lgfp.one/WHN6",
+      "background": "http://lgfp.one/WHN6",
+      "logo": "http://lgfp.one/WHN6",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "UFC 24H — iracema_esportes_tv_combate_ppv.json",
+      "description": "[USA] UFC — iracema_esportes_tv_combate_ppv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184048.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_67",
+      "type": "tv",
+      "name": "UFC 24H",
+      "poster": "http://lgfp.one/OOK7",
+      "background": "http://lgfp.one/OOK7",
+      "logo": "http://lgfp.one/OOK7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC 24H — iracema_esportes_tv.json",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/227562.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_22",
+      "id": "iracema_esportes_lutas_ppv_68",
       "type": "tv",
-      "name": "UFC Fight Pass (HLS)",
-      "poster": "http://lgfp.one/DYS4",
-      "background": "http://lgfp.one/DYS4",
-      "logo": "http://lgfp.one/DYS4",
+      "name": "[USA] UFC",
+      "poster": "http://lgfp.one/WHN6",
+      "background": "http://lgfp.one/WHN6",
+      "logo": "http://lgfp.one/WHN6",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "UFC Fight Pass (HLS) — iracema_esportes_tv_combate_ppv.json",
+      "description": "[USA] UFC — meu_futebol.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71923.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_69",
+      "type": "tv",
+      "name": "UFC Fight Pass (HLS)",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC Fight Pass (HLS) — iracema_esportes_tv.json",
       "url": "http://38.226.49.253:8000/play/a042/index.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_23",
+      "id": "iracema_esportes_lutas_ppv_70",
+      "type": "tv",
+      "name": "[USA] UFC",
+      "poster": "http://lgfp.one/WHN6",
+      "background": "http://lgfp.one/WHN6",
+      "logo": "http://lgfp.one/WHN6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] UFC — futufc_all.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_71",
       "type": "tv",
       "name": "UFC Fight Pass (RTMP)",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_ufc.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC Fight Pass (RTMP) — iracema_esportes_tv.json",
+      "url": "http://61.221.215.25:8800/hls/9/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_72",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 1",
+      "poster": "http://lgfp.one/XRL",
+      "background": "http://lgfp.one/XRL",
+      "logo": "http://lgfp.one/XRL",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 1 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132344.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_73",
+      "type": "tv",
+      "name": "UFC Fight Pass 2",
       "poster": "http://lgfp.one/DYS4",
       "background": "http://lgfp.one/DYS4",
       "logo": "http://lgfp.one/DYS4",
@@ -338,106 +1092,211 @@
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "UFC Fight Pass (RTMP) — iracema_esportes_tv_combate_ppv.json",
-      "url": "http://61.221.215.25:8800/hls/9/index.m3u8"
-    },
-    {
-      "id": "iracema_esportes_lutas_ppv_24",
-      "type": "tv",
-      "name": "UFC FIGHT PASS 1",
-      "poster": "http://lgfp.one/XRK",
-      "background": "http://lgfp.one/XRK",
-      "logo": "http://lgfp.one/XRK",
-      "posterShape": "landscape",
-      "genres": [
-        "UFC, MMA & Lutas",
-        "Ao Vivo"
-      ],
-      "description": "UFC FIGHT PASS 1 — iracema_esportes_tv_combate_ppv.json",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132344.m3u8"
-    },
-    {
-      "id": "iracema_esportes_lutas_ppv_25",
-      "type": "tv",
-      "name": "UFC FIGHT PASS 1",
-      "poster": "http://lgfp.one/XRK",
-      "background": "http://lgfp.one/XRK",
-      "logo": "http://lgfp.one/XRK",
-      "posterShape": "landscape",
-      "genres": [
-        "UFC, MMA & Lutas",
-        "Ao Vivo"
-      ],
-      "description": "UFC FIGHT PASS 1 — iracema_esportes_tv_combate_ppv.json",
-      "url": ""
-    },
-    {
-      "id": "iracema_esportes_lutas_ppv_26",
-      "type": "tv",
-      "name": "UFC Fight Pass 2",
-      "poster": "https://img.faz-o-eli.online/ufc.png",
-      "background": "https://img.faz-o-eli.online/ufc.png",
-      "logo": "https://img.faz-o-eli.online/ufc.png",
-      "posterShape": "landscape",
-      "genres": [
-        "UFC, MMA & Lutas",
-        "Ao Vivo"
-      ],
-      "description": "UFC Fight Pass 2 — iracema_esportes_tv_combate_ppv.json",
+      "description": "UFC Fight Pass 2 — iracema_esportes_tv.json",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/204149.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_27",
+      "id": "iracema_esportes_lutas_ppv_74",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 1",
+      "poster": "http://lgfp.one/XRL",
+      "background": "http://lgfp.one/XRL",
+      "logo": "http://lgfp.one/XRL",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 1 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435726.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_75",
       "type": "tv",
       "name": "UFC Fight Pass 2",
-      "poster": "http://lgfp.one/WET8",
-      "background": "http://lgfp.one/WET8",
-      "logo": "http://lgfp.one/WET8",
+      "poster": "http://lgfp.one/DYS4",
+      "background": "http://lgfp.one/DYS4",
+      "logo": "http://lgfp.one/DYS4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC Fight Pass 2 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435727.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_76",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 1",
+      "poster": "http://lgfp.one/XRL",
+      "background": "http://lgfp.one/XRL",
+      "logo": "http://lgfp.one/XRL",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 1 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430923.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_77",
+      "type": "tv",
+      "name": "UFC Fight Pass 2",
+      "poster": "http://lgfp.one/DYS4",
+      "background": "http://lgfp.one/DYS4",
+      "logo": "http://lgfp.one/DYS4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC Fight Pass 2 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/199664.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_78",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 1",
+      "poster": "http://lgfp.one/XRL",
+      "background": "http://lgfp.one/XRL",
+      "logo": "http://lgfp.one/XRL",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 1 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435706.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_79",
+      "type": "tv",
+      "name": "UFC Fight Pass 2",
+      "poster": "http://lgfp.one/DYS4",
+      "background": "http://lgfp.one/DYS4",
+      "logo": "http://lgfp.one/DYS4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC Fight Pass 2 — iracema_esportes_tv.json",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/435708.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_80",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 1",
+      "poster": "http://lgfp.one/XRL",
+      "background": "http://lgfp.one/XRL",
+      "logo": "http://lgfp.one/XRL",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 1 — iracema_esportes_tv_combate_ppv.json",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/431690.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_81",
+      "type": "tv",
+      "name": "UFC Fight Pass 2",
+      "poster": "http://lgfp.one/DYS4",
+      "background": "http://lgfp.one/DYS4",
+      "logo": "http://lgfp.one/DYS4",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
       "description": "UFC Fight Pass 2 — iracema_esportes_tv_combate_ppv.json",
-      "url": ""
+      "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_28",
+      "id": "iracema_esportes_lutas_ppv_82",
       "type": "tv",
-      "name": "UFC FIGHT PASS 3",
-      "poster": "https://img.faz-o-eli.online/ufc.png",
-      "background": "https://img.faz-o-eli.online/ufc.png",
-      "logo": "https://img.faz-o-eli.online/ufc.png",
+      "name": "UFC FIGHT PASS 1",
+      "poster": "http://lgfp.one/XRL",
+      "background": "http://lgfp.one/XRL",
+      "logo": "http://lgfp.one/XRL",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "UFC FIGHT PASS 3 — iracema_esportes_tv_combate_ppv.json",
+      "description": "UFC FIGHT PASS 1 — meu_futebol.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433906.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_83",
+      "type": "tv",
+      "name": "UFC Fight Pass 2",
+      "poster": "http://lgfp.one/DYS4",
+      "background": "http://lgfp.one/DYS4",
+      "logo": "http://lgfp.one/DYS4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC Fight Pass 2 — meu_futebol.json",
+      "url": "http://190.61.101.11:7050/play/a06t/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_84",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 1",
+      "poster": "http://lgfp.one/XRL",
+      "background": "http://lgfp.one/XRL",
+      "logo": "http://lgfp.one/XRL",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 1 — futufc_all.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_85",
+      "type": "tv",
+      "name": "UFC Fight Pass 2",
+      "poster": "http://lgfp.one/DYS4",
+      "background": "http://lgfp.one/DYS4",
+      "logo": "http://lgfp.one/DYS4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC Fight Pass 2 — futufc_all.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_86",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 3",
+      "poster": "http://lgfp.one/XRK",
+      "background": "http://lgfp.one/XRK",
+      "logo": "http://lgfp.one/XRK",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 3 — iracema_esportes_tv.json",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132343.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_29",
+      "id": "iracema_esportes_lutas_ppv_87",
       "type": "tv",
-      "name": "UFC FIGHT PASS 3",
+      "name": "UFC Fight Pass FHD",
       "poster": "https://img.faz-o-eli.online/ufc.png",
       "background": "https://img.faz-o-eli.online/ufc.png",
       "logo": "https://img.faz-o-eli.online/ufc.png",
-      "posterShape": "landscape",
-      "genres": [
-        "UFC, MMA & Lutas",
-        "Ao Vivo"
-      ],
-      "description": "UFC FIGHT PASS 3 — iracema_esportes_tv_combate_ppv.json",
-      "url": ""
-    },
-    {
-      "id": "iracema_esportes_lutas_ppv_30",
-      "type": "tv",
-      "name": "UFC Fight Pass FHD",
-      "poster": "http://lgfp.one/WDH8",
-      "background": "http://lgfp.one/WDH8",
-      "logo": "http://lgfp.one/WDH8",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
@@ -447,27 +1306,147 @@
       "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184046.ts"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_31",
+      "id": "iracema_esportes_lutas_ppv_88",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 3",
+      "poster": "http://lgfp.one/XRK",
+      "background": "http://lgfp.one/XRK",
+      "logo": "http://lgfp.one/XRK",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 3 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435728.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_89",
       "type": "tv",
       "name": "UFC Fight Pass FHD",
-      "poster": "http://lgfp.one/WDH8",
-      "background": "http://lgfp.one/WDH8",
-      "logo": "http://lgfp.one/WDH8",
+      "poster": "http://lgfp.one/WET8",
+      "background": "http://lgfp.one/WET8",
+      "logo": "http://lgfp.one/WET8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC Fight Pass FHD — iracema_esportes_tv.json",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/433436.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_90",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 3",
+      "poster": "https://img.faz-o-eli.online/ufc.png",
+      "background": "https://img.faz-o-eli.online/ufc.png",
+      "logo": "https://img.faz-o-eli.online/ufc.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 3 — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184048.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_91",
+      "type": "tv",
+      "name": "UFC Fight Pass FHD",
+      "poster": "http://lgfp.one/WET8",
+      "background": "http://lgfp.one/WET8",
+      "logo": "http://lgfp.one/WET8",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
       "description": "UFC Fight Pass FHD — iracema_esportes_tv_combate_ppv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433203.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_92",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 3",
+      "poster": "http://lgfp.one/XRK",
+      "background": "http://lgfp.one/XRK",
+      "logo": "http://lgfp.one/XRK",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 3 — iracema_esportes_tv.json",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/433439.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_93",
+      "type": "tv",
+      "name": "UFC Fight Pass FHD",
+      "poster": "http://lgfp.one/WET8",
+      "background": "http://lgfp.one/WET8",
+      "logo": "http://lgfp.one/WET8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC Fight Pass FHD — meu_futebol.json",
+      "url": "http://217.174.225.146/legacyhls/ch004_720/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_94",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 3",
+      "poster": "http://lgfp.one/XRK",
+      "background": "http://lgfp.one/XRK",
+      "logo": "http://lgfp.one/XRK",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 3 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435709.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_95",
+      "type": "tv",
+      "name": "UFC Fight Pass FHD",
+      "poster": "http://lgfp.one/WET8",
+      "background": "http://lgfp.one/WET8",
+      "logo": "http://lgfp.one/WET8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC Fight Pass FHD — futufc_all.json",
       "url": ""
     },
     {
-      "id": "iracema_esportes_lutas_ppv_32",
+      "id": "iracema_esportes_lutas_ppv_96",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 3",
+      "poster": "http://lgfp.one/XRK",
+      "background": "http://lgfp.one/XRK",
+      "logo": "http://lgfp.one/XRK",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 3 — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_97",
       "type": "tv",
       "name": "UFC Fight Pass HD",
-      "poster": "http://lgfp.one/WHK0",
-      "background": "http://lgfp.one/WHK0",
-      "logo": "http://lgfp.one/WHK0",
+      "poster": "https://img.faz-o-eli.online/ufc.png",
+      "background": "https://img.faz-o-eli.online/ufc.png",
+      "logo": "https://img.faz-o-eli.online/ufc.png",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
@@ -477,12 +1456,27 @@
       "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184047.ts"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_33",
+      "id": "iracema_esportes_lutas_ppv_98",
+      "type": "tv",
+      "name": "UFC FIGHT PASS 3",
+      "poster": "http://lgfp.one/XRK",
+      "background": "http://lgfp.one/XRK",
+      "logo": "http://lgfp.one/XRK",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "UFC FIGHT PASS 3 — meu_futebol.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433911.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_99",
       "type": "tv",
       "name": "UFC Fight Pass SD",
-      "poster": "http://lgfp.one/WHK0",
-      "background": "http://lgfp.one/WHK0",
-      "logo": "http://lgfp.one/WHK0",
+      "poster": "https://img.faz-o-eli.online/ufc.png",
+      "background": "https://img.faz-o-eli.online/ufc.png",
+      "logo": "https://img.faz-o-eli.online/ufc.png",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
@@ -492,22 +1486,67 @@
       "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184048.ts"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_34",
+      "id": "iracema_esportes_lutas_ppv_100",
       "type": "tv",
       "name": "[USA] Fight Network / MMA Network",
-      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_pfl.svg",
-      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_pfl.svg",
-      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_pfl.svg",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "[USA] Fight Network / MMA Network — iracema_esportes_tv_combate_ppv.json",
+      "description": "[USA] Fight Network / MMA Network — iracema_esportes_tv.json",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430628.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_35",
+      "id": "iracema_esportes_lutas_ppv_101",
+      "type": "tv",
+      "name": "[USA] PFL MMA",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PFL MMA — iracema_esportes_tv.json",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/431690.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_102",
+      "type": "tv",
+      "name": "[USA] Fight Network / MMA Network",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] Fight Network / MMA Network — iracema_esportes_tv.json",
+      "url": "https://raw.githubusercontent.com/travino/tvpi/main/streams/tvp1.m3u"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_103",
+      "type": "tv",
+      "name": "[USA] PFL MMA",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PFL MMA — iracema_esportes_tv.json",
+      "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_104",
       "type": "tv",
       "name": "[USA] Fight Network / MMA Network",
       "poster": "http://lgfp.one/WOK9",
@@ -518,76 +1557,466 @@
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
+      "description": "[USA] Fight Network / MMA Network — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433519.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_105",
+      "type": "tv",
+      "name": "[USA] PFL MMA",
+      "poster": "http://lgfp.one/WNF3",
+      "background": "http://lgfp.one/WNF3",
+      "logo": "http://lgfp.one/WNF3",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PFL MMA — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433203.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_106",
+      "type": "tv",
+      "name": "[USA] Fight Network / MMA Network",
+      "poster": "http://lgfp.one/WWV7",
+      "background": "http://lgfp.one/WWV7",
+      "logo": "http://lgfp.one/WWV7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] Fight Network / MMA Network — iracema_esportes_tv.json",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/435707.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_107",
+      "type": "tv",
+      "name": "[USA] PFL MMA",
+      "poster": "http://lgfp.one/WDJ0",
+      "background": "http://lgfp.one/WDJ0",
+      "logo": "http://lgfp.one/WDJ0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PFL MMA — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435728.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_108",
+      "type": "tv",
+      "name": "[USA] Fight Network / MMA Network",
+      "poster": "http://lgfp.one/WDH8",
+      "background": "http://lgfp.one/WDH8",
+      "logo": "http://lgfp.one/WDH8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] Fight Network / MMA Network — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/333095.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_109",
+      "type": "tv",
+      "name": "[USA] PFL MMA",
+      "poster": "http://lgfp.one/WDJ0",
+      "background": "http://lgfp.one/WDJ0",
+      "logo": "http://lgfp.one/WDJ0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PFL MMA — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_110",
+      "type": "tv",
+      "name": "[USA] Fight Network / MMA Network",
+      "poster": "http://lgfp.one/WDH8",
+      "background": "http://lgfp.one/WDH8",
+      "logo": "http://lgfp.one/WDH8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] Fight Network / MMA Network — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435727.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_111",
+      "type": "tv",
+      "name": "[USA] PFL MMA",
+      "poster": "http://lgfp.one/WDJ0",
+      "background": "http://lgfp.one/WDJ0",
+      "logo": "http://lgfp.one/WDJ0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PFL MMA — meu_futebol.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434289.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_112",
+      "type": "tv",
+      "name": "[USA] Fight Network / MMA Network",
+      "poster": "http://lgfp.one/WDH8",
+      "background": "http://lgfp.one/WDH8",
+      "logo": "http://lgfp.one/WDH8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
       "description": "[USA] Fight Network / MMA Network — iracema_esportes_tv_combate_ppv.json",
       "url": ""
     },
     {
-      "id": "iracema_esportes_lutas_ppv_36",
-      "type": "tv",
-      "name": "[USA] PFL MMA",
-      "poster": "http://lgfp.one/WOK9",
-      "background": "http://lgfp.one/WOK9",
-      "logo": "http://lgfp.one/WOK9",
-      "posterShape": "landscape",
-      "genres": [
-        "UFC, MMA & Lutas",
-        "Ao Vivo"
-      ],
-      "description": "[USA] PFL MMA — iracema_esportes_tv_combate_ppv.json",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/431690.m3u8"
-    },
-    {
-      "id": "iracema_esportes_lutas_ppv_37",
-      "type": "tv",
-      "name": "[USA] PFL MMA",
-      "poster": "http://lgfp.one/WNF3",
-      "background": "http://lgfp.one/WNF3",
-      "logo": "http://lgfp.one/WNF3",
-      "posterShape": "landscape",
-      "genres": [
-        "UFC, MMA & Lutas",
-        "Ao Vivo"
-      ],
-      "description": "[USA] PFL MMA — iracema_esportes_tv_combate_ppv.json",
-      "url": ""
-    },
-    {
-      "id": "iracema_esportes_lutas_ppv_38",
+      "id": "iracema_esportes_lutas_ppv_113",
       "type": "tv",
       "name": "PFL MMA",
-      "poster": "http://lgfp.one/WNF3",
-      "background": "http://lgfp.one/WNF3",
-      "logo": "http://lgfp.one/WNF3",
+      "poster": "https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png",
+      "background": "https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png",
+      "logo": "https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "PFL MMA — iracema_esportes_tv_combate_ppv.json",
+      "description": "PFL MMA — iracema_esportes_tv.json",
       "url": "https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1BGTE1NQV9ITFM/playlist.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_39",
+      "id": "iracema_esportes_lutas_ppv_114",
       "type": "tv",
-      "name": "[ZA] SuperSport WWE",
-      "poster": "http://lgfp.one/WOK9",
-      "background": "http://lgfp.one/WOK9",
-      "logo": "http://lgfp.one/WOK9",
+      "name": "[CA] Fight Network",
+      "poster": "http://lgfp.one/WWX9",
+      "background": "http://lgfp.one/WWX9",
+      "logo": "http://lgfp.one/WWX9",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
         "Ao Vivo"
       ],
-      "description": "[ZA] SuperSport WWE — iracema_esportes_tv_combate_ppv.json",
+      "description": "[CA] Fight Network — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433077.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_115",
+      "type": "tv",
+      "name": "[CA] WWE Network",
+      "poster": "http://lgfp.one/WNK4",
+      "background": "http://lgfp.one/WNK4",
+      "logo": "http://lgfp.one/WNK4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[CA] WWE Network — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433254.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_116",
+      "type": "tv",
+      "name": "[PT] Fight Network",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[PT] Fight Network — iracema_esportes_tv.json",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/433308.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_117",
+      "type": "tv",
+      "name": "[CA] WWE Network",
+      "poster": "http://lgfp.one/WNK4",
+      "background": "http://lgfp.one/WNK4",
+      "logo": "http://lgfp.one/WNK4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[CA] WWE Network — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306772.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_118",
+      "type": "tv",
+      "name": "[UK] Fight Network",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[UK] Fight Network — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435693.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_119",
+      "type": "tv",
+      "name": "[CA] WWE Network",
+      "poster": "http://lgfp.one/WNK4",
+      "background": "http://lgfp.one/WNK4",
+      "logo": "http://lgfp.one/WNK4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[CA] WWE Network — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_120",
+      "type": "tv",
+      "name": "[USA] Fight Network",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] Fight Network — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430627.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_121",
+      "type": "tv",
+      "name": "[CA] WWE Network",
+      "poster": "http://lgfp.one/WNK4",
+      "background": "http://lgfp.one/WNK4",
+      "logo": "http://lgfp.one/WNK4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[CA] WWE Network — meu_futebol.json",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/433439.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_122",
+      "type": "tv",
+      "name": "[USA] Fight Sport HD",
+      "poster": "http://lgfp.one/WQJ7",
+      "background": "http://lgfp.one/WQJ7",
+      "logo": "http://lgfp.one/WQJ7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] Fight Sport HD — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431004.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_123",
+      "type": "tv",
+      "name": "[USA] WWE",
+      "poster": "http://lgfp.one/WES6",
+      "background": "http://lgfp.one/WES6",
+      "logo": "http://lgfp.one/WES6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] WWE — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430996.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_124",
+      "type": "tv",
+      "name": "[USA] Fight Sport HD",
+      "poster": "http://lgfp.one/WQJ8",
+      "background": "http://lgfp.one/WQJ8",
+      "logo": "http://lgfp.one/WQJ8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] Fight Sport HD — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/364754.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_125",
+      "type": "tv",
+      "name": "[USA] WWE",
+      "poster": "http://lgfp.one/WES6",
+      "background": "http://lgfp.one/WES6",
+      "logo": "http://lgfp.one/WES6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] WWE — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140504.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_126",
+      "type": "tv",
+      "name": "[USA] Fight Sport HD",
+      "poster": "http://lgfp.one/WQJ8",
+      "background": "http://lgfp.one/WQJ8",
+      "logo": "http://lgfp.one/WQJ8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] Fight Sport HD — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/355696.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_127",
+      "type": "tv",
+      "name": "[USA] WWE",
+      "poster": "http://lgfp.one/WES6",
+      "background": "http://lgfp.one/WES6",
+      "logo": "http://lgfp.one/WES6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] WWE — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_128",
+      "type": "tv",
+      "name": "[USA] Fight Sport HD",
+      "poster": "http://lgfp.one/WQJ8",
+      "background": "http://lgfp.one/WQJ8",
+      "logo": "http://lgfp.one/WQJ8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] Fight Sport HD — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_129",
+      "type": "tv",
+      "name": "[USA] WWE",
+      "poster": "http://lgfp.one/WES6",
+      "background": "http://lgfp.one/WES6",
+      "logo": "http://lgfp.one/WES6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] WWE — meu_futebol.json",
+      "url": "http://92.114.85.87:8018/play/a00h/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_130",
+      "type": "tv",
+      "name": "[USA] Fight Sport HD",
+      "poster": "http://lgfp.one/WQJ8",
+      "background": "http://lgfp.one/WQJ8",
+      "logo": "http://lgfp.one/WQJ8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] Fight Sport HD — meu_futebol.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434285.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_131",
+      "type": "tv",
+      "name": "[ZA] SuperSport WWE",
+      "poster": "http://lgfp.one/WOJ9",
+      "background": "http://lgfp.one/WOJ9",
+      "logo": "http://lgfp.one/WOJ9",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[ZA] SuperSport WWE — iracema_esportes_tv.json",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433519.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_40",
+      "id": "iracema_esportes_lutas_ppv_132",
+      "type": "tv",
+      "name": "FIGHT BOX",
+      "poster": "http://lgfp.one/UAC",
+      "background": "http://lgfp.one/UAC",
+      "logo": "http://lgfp.one/UAC",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "FIGHT BOX — iracema_esportes_tv.json",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/375051.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_133",
       "type": "tv",
       "name": "[ZA] SuperSport WWE",
-      "poster": "http://lgfp.one/WOK9",
-      "background": "http://lgfp.one/WOK9",
-      "logo": "http://lgfp.one/WOK9",
+      "poster": "http://lgfp.one/WOK0",
+      "background": "http://lgfp.one/WOK0",
+      "logo": "http://lgfp.one/WOK0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[ZA] SuperSport WWE — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71954.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_134",
+      "type": "tv",
+      "name": "FIGHT BOX",
+      "poster": "http://lgfp.one/UAF",
+      "background": "http://lgfp.one/UAF",
+      "logo": "http://lgfp.one/UAF",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "FIGHT BOX — iracema_esportes_tv.json",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/123581.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_135",
+      "type": "tv",
+      "name": "[ZA] SuperSport WWE",
+      "poster": "http://lgfp.one/WOK0",
+      "background": "http://lgfp.one/WOK0",
+      "logo": "http://lgfp.one/WOK0",
       "posterShape": "landscape",
       "genres": [
         "UFC, MMA & Lutas",
@@ -597,7 +2026,217 @@
       "url": ""
     },
     {
-      "id": "iracema_esportes_lutas_ppv_41",
+      "id": "iracema_esportes_lutas_ppv_136",
+      "type": "tv",
+      "name": "FIGHT BOX",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "FIGHT BOX — iracema_esportes_tv.json",
+      "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108827"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_137",
+      "type": "tv",
+      "name": "[ZA] SuperSport WWE",
+      "poster": "http://lgfp.one/WOK0",
+      "background": "http://lgfp.one/WOK0",
+      "logo": "http://lgfp.one/WOK0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[ZA] SuperSport WWE — meu_futebol.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434289.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_138",
+      "type": "tv",
+      "name": "FIGHT BOX",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "FIGHT BOX — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184569.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_139",
+      "type": "tv",
+      "name": "FIGHT NETWORK",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "FIGHT NETWORK — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184573.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_140",
+      "type": "tv",
+      "name": "FIGHT BOX",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "FIGHT BOX — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72255.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_141",
+      "type": "tv",
+      "name": "FIGHT NETWORK",
+      "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "FIGHT NETWORK — iracema_esportes_tv.json",
+      "url": "http://181.78.49.113:9999/play/a073/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_142",
+      "type": "tv",
+      "name": "FIGHT BOX",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "FIGHT BOX — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_143",
+      "type": "tv",
+      "name": "FIGHT NETWORK",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "FIGHT NETWORK — iracema_esportes_tv.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72256.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_144",
+      "type": "tv",
+      "name": "FIGHT BOX",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "FIGHT BOX — meu_futebol.json",
+      "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_145",
+      "type": "tv",
+      "name": "FIGHT NETWORK",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "FIGHT NETWORK — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_146",
+      "type": "tv",
+      "name": "Fight Network (720p)",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Fight Network (720p) — iracema_esportes_tv.json",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/316232.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_147",
+      "type": "tv",
+      "name": "FIGHT NETWORK",
+      "poster": "https://img.faz-o-eli.online/combate.png",
+      "background": "https://img.faz-o-eli.online/combate.png",
+      "logo": "https://img.faz-o-eli.online/combate.png",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "FIGHT NETWORK — meu_futebol.json",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71960.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_148",
+      "type": "tv",
+      "name": "[24H] Bleach - Arrankar A Luta Feroz",
+      "poster": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+      "background": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+      "logo": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[24H] Bleach - Arrankar A Luta Feroz — iracema_esportes_tv.json",
+      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/138760.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_149",
+      "type": "tv",
+      "name": "[24H] Bleach - Arrankar A Luta Feroz [S08]",
+      "poster": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+      "background": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+      "logo": "http://24horas.cc:80/images/ee94d241147320aa07534b6589f62e84.jpg",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[24H] Bleach - Arrankar A Luta Feroz [S08] — CLBTW",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138760.ts"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_150",
       "type": "tv",
       "name": "[CA] SportsNet PPV",
       "poster": "http://lgfp.one/WNF3",
@@ -612,7 +2251,22 @@
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433203.m3u8"
     },
     {
-      "id": "iracema_esportes_lutas_ppv_42",
+      "id": "iracema_esportes_lutas_ppv_151",
+      "type": "tv",
+      "name": "[USA] PPV 01",
+      "poster": "http://lgfp.one/WGZ4",
+      "background": "http://lgfp.one/WGZ4",
+      "logo": "http://lgfp.one/WGZ4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 01 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/333837.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_152",
       "type": "tv",
       "name": "[CA] SportsNet PPV",
       "poster": "http://lgfp.one/WNF3",
@@ -624,7 +2278,697 @@
         "Ao Vivo"
       ],
       "description": "[CA] SportsNet PPV — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433227.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_153",
+      "type": "tv",
+      "name": "[USA] PPV 01",
+      "poster": "http://lgfp.one/WGZ4",
+      "background": "http://lgfp.one/WGZ4",
+      "logo": "http://lgfp.one/WGZ4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 01 — iracema_esportes_tv_combate_ppv.json",
       "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_154",
+      "type": "tv",
+      "name": "[CA] SportsNet PPV",
+      "poster": "http://lgfp.one/WMJ0",
+      "background": "http://lgfp.one/WMJ0",
+      "logo": "http://lgfp.one/WMJ0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[CA] SportsNet PPV — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/432980.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_155",
+      "type": "tv",
+      "name": "[USA] PPV 01",
+      "poster": "http://lgfp.one/WGZ4",
+      "background": "http://lgfp.one/WGZ4",
+      "logo": "http://lgfp.one/WGZ4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 01 — meu_futebol.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433519.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_156",
+      "type": "tv",
+      "name": "[CA] SportsNet PPV",
+      "poster": "http://lgfp.one/WNF3",
+      "background": "http://lgfp.one/WNF3",
+      "logo": "http://lgfp.one/WNF3",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[CA] SportsNet PPV — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433947.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_157",
+      "type": "tv",
+      "name": "[USA] PPV 02",
+      "poster": "http://lgfp.one/WGZ5",
+      "background": "http://lgfp.one/WGZ5",
+      "logo": "http://lgfp.one/WGZ5",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 02 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331704.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_158",
+      "type": "tv",
+      "name": "[CA] SportsNet PPV",
+      "poster": "http://lgfp.one/WNF3",
+      "background": "http://lgfp.one/WNF3",
+      "logo": "http://lgfp.one/WNF3",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[CA] SportsNet PPV — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_159",
+      "type": "tv",
+      "name": "[USA] PPV 02",
+      "poster": "http://lgfp.one/WGZ5",
+      "background": "http://lgfp.one/WGZ5",
+      "logo": "http://lgfp.one/WGZ5",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 02 — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_160",
+      "type": "tv",
+      "name": "[USA] PPV 03",
+      "poster": "http://lgfp.one/WGZ6",
+      "background": "http://lgfp.one/WGZ6",
+      "logo": "http://lgfp.one/WGZ6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 03 — iracema_esportes_tv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_161",
+      "type": "tv",
+      "name": "[USA] PPV 02",
+      "poster": "http://lgfp.one/WGZ5",
+      "background": "http://lgfp.one/WGZ5",
+      "logo": "http://lgfp.one/WGZ5",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 02 — meu_futebol.json",
+      "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_162",
+      "type": "tv",
+      "name": "[USA] PPV 03",
+      "poster": "http://lgfp.one/WGZ6",
+      "background": "http://lgfp.one/WGZ6",
+      "logo": "http://lgfp.one/WGZ6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 03 — meu_futebol.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433601.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_163",
+      "type": "tv",
+      "name": "[USA] PPV 04",
+      "poster": "http://lgfp.one/WGZ7",
+      "background": "http://lgfp.one/WGZ7",
+      "logo": "http://lgfp.one/WGZ7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 04 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357600.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_164",
+      "type": "tv",
+      "name": "[USA] PPV 05",
+      "poster": "http://lgfp.one/WGZ8",
+      "background": "http://lgfp.one/WGZ8",
+      "logo": "http://lgfp.one/WGZ8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 05 — iracema_esportes_tv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_165",
+      "type": "tv",
+      "name": "[USA] PPV 04",
+      "poster": "http://lgfp.one/WGZ7",
+      "background": "http://lgfp.one/WGZ7",
+      "logo": "http://lgfp.one/WGZ7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 04 — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_166",
+      "type": "tv",
+      "name": "[USA] PPV 05",
+      "poster": "http://lgfp.one/WGZ8",
+      "background": "http://lgfp.one/WGZ8",
+      "logo": "http://lgfp.one/WGZ8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 05 — meu_futebol.json",
+      "url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_167",
+      "type": "tv",
+      "name": "[USA] PPV 04",
+      "poster": "http://lgfp.one/WGZ7",
+      "background": "http://lgfp.one/WGZ7",
+      "logo": "http://lgfp.one/WGZ7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 04 — meu_futebol.json",
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_168",
+      "type": "tv",
+      "name": "[USA] PPV 06",
+      "poster": "http://lgfp.one/WGZ9",
+      "background": "http://lgfp.one/WGZ9",
+      "logo": "http://lgfp.one/WGZ9",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 06 — iracema_esportes_tv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_169",
+      "type": "tv",
+      "name": "[USA] PPV 07",
+      "poster": "http://lgfp.one/WHA0",
+      "background": "http://lgfp.one/WHA0",
+      "logo": "http://lgfp.one/WHA0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 07 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435729.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_170",
+      "type": "tv",
+      "name": "[USA] PPV 06",
+      "poster": "http://lgfp.one/WGZ9",
+      "background": "http://lgfp.one/WGZ9",
+      "logo": "http://lgfp.one/WGZ9",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 06 — meu_futebol.json",
+      "url": "http://149.100.11.252:8000/play/a065/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_171",
+      "type": "tv",
+      "name": "[USA] PPV 07",
+      "poster": "http://lgfp.one/WHA0",
+      "background": "http://lgfp.one/WHA0",
+      "logo": "http://lgfp.one/WHA0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 07 — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_172",
+      "type": "tv",
+      "name": "[USA] PPV 09",
+      "poster": "http://lgfp.one/WHA1",
+      "background": "http://lgfp.one/WHA1",
+      "logo": "http://lgfp.one/WHA1",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 09 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357601.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_173",
+      "type": "tv",
+      "name": "[USA] PPV 07",
+      "poster": "http://lgfp.one/WHA0",
+      "background": "http://lgfp.one/WHA0",
+      "logo": "http://lgfp.one/WHA0",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 07 — meu_futebol.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434283.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_174",
+      "type": "tv",
+      "name": "[USA] PPV 09",
+      "poster": "http://lgfp.one/WHA1",
+      "background": "http://lgfp.one/WHA1",
+      "logo": "http://lgfp.one/WHA1",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 09 — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_175",
+      "type": "tv",
+      "name": "[USA] PPV 10",
+      "poster": "http://lgfp.one/WHA2",
+      "background": "http://lgfp.one/WHA2",
+      "logo": "http://lgfp.one/WHA2",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 10 — iracema_esportes_tv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_176",
+      "type": "tv",
+      "name": "[USA] PPV 09",
+      "poster": "http://lgfp.one/WHA1",
+      "background": "http://lgfp.one/WHA1",
+      "logo": "http://lgfp.one/WHA1",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 09 — meu_futebol.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30280.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_177",
+      "type": "tv",
+      "name": "[USA] PPV 10",
+      "poster": "http://lgfp.one/WHA2",
+      "background": "http://lgfp.one/WHA2",
+      "logo": "http://lgfp.one/WHA2",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 10 — meu_futebol.json",
+      "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_178",
+      "type": "tv",
+      "name": "[USA] PPV 11",
+      "poster": "http://lgfp.one/WHA3",
+      "background": "http://lgfp.one/WHA3",
+      "logo": "http://lgfp.one/WHA3",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 11 — iracema_esportes_tv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_179",
+      "type": "tv",
+      "name": "[USA] PPV 12",
+      "poster": "http://lgfp.one/WHA4",
+      "background": "http://lgfp.one/WHA4",
+      "logo": "http://lgfp.one/WHA4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 12 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430920.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_180",
+      "type": "tv",
+      "name": "[USA] PPV 11",
+      "poster": "http://lgfp.one/WHA3",
+      "background": "http://lgfp.one/WHA3",
+      "logo": "http://lgfp.one/WHA3",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 11 — meu_futebol.json",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/30281.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_181",
+      "type": "tv",
+      "name": "[USA] PPV 12",
+      "poster": "http://lgfp.one/WHA4",
+      "background": "http://lgfp.one/WHA4",
+      "logo": "http://lgfp.one/WHA4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 12 — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_182",
+      "type": "tv",
+      "name": "[USA] PPV 13",
+      "poster": "http://lgfp.one/WHA5",
+      "background": "http://lgfp.one/WHA5",
+      "logo": "http://lgfp.one/WHA5",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 13 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/364751.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_183",
+      "type": "tv",
+      "name": "[USA] PPV 12",
+      "poster": "http://lgfp.one/WHA4",
+      "background": "http://lgfp.one/WHA4",
+      "logo": "http://lgfp.one/WHA4",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 12 — meu_futebol.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434284.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_184",
+      "type": "tv",
+      "name": "[USA] PPV 13",
+      "poster": "http://lgfp.one/WHA5",
+      "background": "http://lgfp.one/WHA5",
+      "logo": "http://lgfp.one/WHA5",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 13 — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_185",
+      "type": "tv",
+      "name": "[USA] PPV 14",
+      "poster": "http://lgfp.one/WHA6",
+      "background": "http://lgfp.one/WHA6",
+      "logo": "http://lgfp.one/WHA6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 14 — iracema_esportes_tv.json",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_186",
+      "type": "tv",
+      "name": "[USA] PPV 13",
+      "poster": "http://lgfp.one/WHA5",
+      "background": "http://lgfp.one/WHA5",
+      "logo": "http://lgfp.one/WHA5",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 13 — meu_futebol.json",
+      "url": "http://45.171.64.30:6060/play/a00w/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_187",
+      "type": "tv",
+      "name": "[USA] PPV 14",
+      "poster": "http://lgfp.one/WHA6",
+      "background": "http://lgfp.one/WHA6",
+      "logo": "http://lgfp.one/WHA6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 14 — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_188",
+      "type": "tv",
+      "name": "[USA] PPV 15",
+      "poster": "http://lgfp.one/WHA7",
+      "background": "http://lgfp.one/WHA7",
+      "logo": "http://lgfp.one/WHA7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 15 — iracema_esportes_tv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_189",
+      "type": "tv",
+      "name": "[USA] PPV 14",
+      "poster": "http://lgfp.one/WHA6",
+      "background": "http://lgfp.one/WHA6",
+      "logo": "http://lgfp.one/WHA6",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 14 — meu_futebol.json",
+      "url": "http://45.5.117.57:8200/play/a032/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_190",
+      "type": "tv",
+      "name": "[USA] PPV 15",
+      "poster": "http://lgfp.one/WHA7",
+      "background": "http://lgfp.one/WHA7",
+      "logo": "http://lgfp.one/WHA7",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 15 — meu_futebol.json",
+      "url": "http://158.172.217.18:8000/play/a00d/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_191",
+      "type": "tv",
+      "name": "[USA] PPV 16",
+      "poster": "http://lgfp.one/WHA8",
+      "background": "http://lgfp.one/WHA8",
+      "logo": "http://lgfp.one/WHA8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 16 — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357600.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_192",
+      "type": "tv",
+      "name": "[USA] PPV 17",
+      "poster": "http://lgfp.one/WHA9",
+      "background": "http://lgfp.one/WHA9",
+      "logo": "http://lgfp.one/WHA9",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 17 — iracema_esportes_tv.json",
+      "url": "http://168.228.44.241:9997/play/a00c/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_193",
+      "type": "tv",
+      "name": "[USA] PPV 16",
+      "poster": "http://lgfp.one/WHA8",
+      "background": "http://lgfp.one/WHA8",
+      "logo": "http://lgfp.one/WHA8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 16 — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_194",
+      "type": "tv",
+      "name": "[USA] PPV 17",
+      "poster": "http://lgfp.one/WHA9",
+      "background": "http://lgfp.one/WHA9",
+      "logo": "http://lgfp.one/WHA9",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 17 — iracema_esportes_tv_combate_ppv.json",
+      "url": ""
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_195",
+      "type": "tv",
+      "name": "[USA] PPV 16",
+      "poster": "http://lgfp.one/WHA8",
+      "background": "http://lgfp.one/WHA8",
+      "logo": "http://lgfp.one/WHA8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 16 — meu_futebol.json",
+      "url": "http://190.108.93.180:8000/play/a032/index.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_196",
+      "type": "tv",
+      "name": "[USA] PPV 17",
+      "poster": "http://lgfp.one/WHA9",
+      "background": "http://lgfp.one/WHA9",
+      "logo": "http://lgfp.one/WHA9",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "[USA] PPV 17 — meu_futebol.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434285.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_197",
+      "type": "tv",
+      "name": "Lutas do Dia",
+      "poster": "http://lgfp.one/NMY1",
+      "background": "http://lgfp.one/NMY1",
+      "logo": "http://lgfp.one/NMY1",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Lutas do Dia — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/300154.m3u8"
+    },
+    {
+      "id": "iracema_esportes_lutas_ppv_198",
+      "type": "tv",
+      "name": "Lutas Exclusivas",
+      "poster": "http://lgfp.one/OOI8",
+      "background": "http://lgfp.one/OOI8",
+      "logo": "http://lgfp.one/OOI8",
+      "posterShape": "landscape",
+      "genres": [
+        "UFC, MMA & Lutas",
+        "Ao Vivo"
+      ],
+      "description": "Lutas Exclusivas — iracema_esportes_tv.json",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/139221.m3u8"
     }
   ]
 }

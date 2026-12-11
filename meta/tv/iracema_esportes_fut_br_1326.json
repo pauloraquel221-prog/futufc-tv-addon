@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1326",
     "type": "tv",
-    "name": "[USA] CBS SPORTS NETWORK VIP",
-    "poster": "http://lgfp.one/WGF6",
-    "background": "http://lgfp.one/WGF6",
-    "logo": "http://lgfp.one/WGF6",
+    "name": "[DE] DAZN EVENT 23",
+    "poster": "http://lgfp.one/WQD2",
+    "background": "http://lgfp.one/WQD2",
+    "logo": "http://lgfp.one/WQD2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] CBS SPORTS NETWORK VIP — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 23 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433910.m3u8"
   }
 }

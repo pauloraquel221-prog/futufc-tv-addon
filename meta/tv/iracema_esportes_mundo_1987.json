@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_1987",
+    "type": "tv",
+    "name": "[DE] Sport 1",
+    "poster": "http://lgfp.one/WQH0",
+    "background": "http://lgfp.one/WQH0",
+    "logo": "http://lgfp.one/WQH0",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "[DE] Sport 1 — meu_futebol.json",
+    "url": "http://190.61.101.11:7050/play/a08t/index.m3u8?hls"
+  }
+}

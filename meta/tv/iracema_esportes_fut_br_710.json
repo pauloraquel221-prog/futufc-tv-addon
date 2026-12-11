@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_710",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 13",
-    "poster": "http://lgfp.one/WQC1",
-    "background": "http://lgfp.one/WQC1",
-    "logo": "http://lgfp.one/WQC1",
+    "name": "Globo RPC Cascavel HD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN EVENT 13 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433951.m3u8"
+    "description": "Globo RPC Cascavel HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/133059.ts"
   }
 }

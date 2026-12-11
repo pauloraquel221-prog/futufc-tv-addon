@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_114",
     "type": "tv",
-    "name": "ESPN 1",
-    "poster": "http://lgfp.one/AOA",
-    "background": "http://lgfp.one/AOA",
-    "logo": "http://lgfp.one/AOA",
+    "name": "ESPN HD",
+    "poster": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+    "background": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+    "logo": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "ESPN 1 — meu_futebol.json",
-    "url": ""
+    "description": "ESPN HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71913.ts"
   }
 }

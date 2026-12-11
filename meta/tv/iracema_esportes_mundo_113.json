@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_113",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 9",
-    "poster": "http://lgfp.one/WQE6",
-    "background": "http://lgfp.one/WQE6",
-    "logo": "http://lgfp.one/WQE6",
+    "name": "[DE] DAZN 2 Bar FHD",
+    "poster": "http://lgfp.one/WPY4",
+    "background": "http://lgfp.one/WPY4",
+    "logo": "http://lgfp.one/WPY4",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN EVENT 9 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433976.m3u8"
+    "description": "[DE] DAZN 2 Bar FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433914.m3u8"
   }
 }

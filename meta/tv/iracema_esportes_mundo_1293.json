@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1293",
     "type": "tv",
-    "name": "NSPORTS 24HRS",
-    "poster": "http://lgfp.one/SBS9",
-    "background": "http://lgfp.one/SBS9",
-    "logo": "http://lgfp.one/SBS9",
+    "name": "[USA] UFC Fight Pass",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "NSPORTS 24HRS — futufc_all.json",
-    "url": ""
+    "description": "[USA] UFC Fight Pass — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431008.m3u8"
   }
 }

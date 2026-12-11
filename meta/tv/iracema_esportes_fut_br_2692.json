@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2692",
+    "type": "tv",
+    "name": "[ES] M+ LaLiga",
+    "poster": "http://lgfp.one/WSG3",
+    "background": "http://lgfp.one/WSG3",
+    "logo": "http://lgfp.one/WSG3",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[ES] M+ LaLiga — meu_futebol.json",
+    "url": "http://86.57.147.236/HLS/ctvby/playlist.m3u8"
+  }
+}

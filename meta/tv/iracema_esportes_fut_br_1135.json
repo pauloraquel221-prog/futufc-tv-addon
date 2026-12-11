@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1135",
     "type": "tv",
-    "name": "[ES] Movistar Liga De Campeones 3",
-    "poster": "http://lgfp.one/WSH7",
-    "background": "http://lgfp.one/WSH7",
-    "logo": "http://lgfp.one/WSH7",
+    "name": "SBT PR",
+    "poster": "https://1.bp.blogspot.com/-4tLxjBZ1hlk/YBxZBCqhrRI/AAAAAAAAJ04/D_B2VjxFY1MA7INMZNdXfTropbG6hBSfQCLcBGAsYHQ/s0/sbt.png",
+    "background": "https://1.bp.blogspot.com/-4tLxjBZ1hlk/YBxZBCqhrRI/AAAAAAAAJ04/D_B2VjxFY1MA7INMZNdXfTropbG6hBSfQCLcBGAsYHQ/s0/sbt.png",
+    "logo": "https://1.bp.blogspot.com/-4tLxjBZ1hlk/YBxZBCqhrRI/AAAAAAAAJ04/D_B2VjxFY1MA7INMZNdXfTropbG6hBSfQCLcBGAsYHQ/s0/sbt.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar Liga De Campeones 3 — futufc_all.json",
-    "url": ""
+    "description": "SBT PR — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/333099.m3u8"
   }
 }

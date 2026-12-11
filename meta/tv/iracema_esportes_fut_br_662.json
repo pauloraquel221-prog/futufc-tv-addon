@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_662",
     "type": "tv",
-    "name": "SBT RN",
-    "poster": "http://lgfp.one/RMZ2",
-    "background": "http://lgfp.one/RMZ2",
-    "logo": "http://lgfp.one/RMZ2",
+    "name": "Globo RBS TV Santa Maria SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SBT RN — futufc_all.json",
-    "url": ""
+    "description": "Globo RBS TV Santa Maria SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135425.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_155",
     "type": "tv",
-    "name": "[DE] FS1",
-    "poster": "http://lgfp.one/WOT1",
-    "background": "http://lgfp.one/WOT1",
-    "logo": "http://lgfp.one/WOT1",
+    "name": "[DE] DAZN EVENT 16",
+    "poster": "http://lgfp.one/WPY2",
+    "background": "http://lgfp.one/WPY2",
+    "logo": "http://lgfp.one/WPY2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] FS1 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433601.m3u8"
+    "description": "[DE] DAZN EVENT 16 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433912.m3u8"
   }
 }

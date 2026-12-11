@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1010",
     "type": "tv",
-    "name": "[DE] Magenta Sport 19 ᶠᴴᴰ",
-    "poster": "http://lgfp.one/WPI1",
-    "background": "http://lgfp.one/WPI1",
-    "logo": "http://lgfp.one/WPI1",
+    "name": "SBT Alterosa",
+    "poster": "http://lgfp.one/SGW6",
+    "background": "http://lgfp.one/SGW6",
+    "logo": "http://lgfp.one/SGW6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] Magenta Sport 19 ᶠᴴᴰ — futufc_all.json",
-    "url": ""
+    "description": "SBT Alterosa — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356708.m3u8"
   }
 }

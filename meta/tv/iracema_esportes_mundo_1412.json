@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1412",
     "type": "tv",
-    "name": "SBT CAPIXABA HD",
-    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "name": "ESPN 5 4K",
+    "poster": "http://clbtw.net/static/logos/canais/foxsports2.png",
+    "background": "http://clbtw.net/static/logos/canais/foxsports2.png",
+    "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SBT CAPIXABA HD — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/347183.m3u8"
+    "description": "ESPN 5 4K — futufc_all.json",
+    "url": ""
   }
 }

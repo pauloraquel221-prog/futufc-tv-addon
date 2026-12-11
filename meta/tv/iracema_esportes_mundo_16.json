@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_16",
     "type": "tv",
-    "name": "[AU] Fox Sports 506",
-    "poster": "http://lgfp.one/WTL9",
-    "background": "http://lgfp.one/WTL9",
-    "logo": "http://lgfp.one/WTL9",
+    "name": "[AU] Fox Sports 503",
+    "poster": "http://lgfp.one/WTL5",
+    "background": "http://lgfp.one/WTL5",
+    "logo": "http://lgfp.one/WTL5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[AU] Fox Sports 506 — iracema_esportes_tv.json",
+    "description": "[AU] Fox Sports 503 — futufc_all.json",
     "url": ""
   }
 }

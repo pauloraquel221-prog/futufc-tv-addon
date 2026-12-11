@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_753",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 6",
-    "poster": "http://lgfp.one/WQE3",
-    "background": "http://lgfp.one/WQE3",
-    "logo": "http://lgfp.one/WQE3",
+    "name": "Globo TV Anhanguera FHD",
+    "poster": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
+    "background": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
+    "logo": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN EVENT 6 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433973.m3u8"
+    "description": "Globo TV Anhanguera FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72043.ts"
   }
 }

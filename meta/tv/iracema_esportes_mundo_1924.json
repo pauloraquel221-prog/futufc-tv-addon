@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_1924",
+    "type": "tv",
+    "name": "[DE] MS Sport",
+    "poster": "http://lgfp.one/WQH7",
+    "background": "http://lgfp.one/WQH7",
+    "logo": "http://lgfp.one/WQH7",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "[DE] MS Sport — iracema_esportes_tv.json",
+    "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
+  }
+}

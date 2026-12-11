@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1050",
     "type": "tv",
-    "name": "[UK] Fight Network",
-    "poster": "http://lgfp.one/WWU3",
-    "background": "http://lgfp.one/WWU3",
-    "logo": "http://lgfp.one/WWU3",
+    "name": "[USA] SPORTSNET 360",
+    "poster": "http://lgfp.one/WGV3",
+    "background": "http://lgfp.one/WGV3",
+    "logo": "http://lgfp.one/WGV3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] Fight Network — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435693.m3u8"
+    "description": "[USA] SPORTSNET 360 — meu_futebol.json",
+    "url": ""
   }
 }

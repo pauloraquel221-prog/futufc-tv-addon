@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_551",
     "type": "tv",
-    "name": "Eurosport 4K Czechia",
-    "poster": "https://i.imgur.com/0o3zjC7.png",
-    "background": "https://i.imgur.com/0o3zjC7.png",
-    "logo": "https://i.imgur.com/0o3zjC7.png",
+    "name": "[ES] LaLiga TV Bar",
+    "poster": "http://lgfp.one/WSF8",
+    "background": "http://lgfp.one/WSF8",
+    "logo": "http://lgfp.one/WSF8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Eurosport 4K Czechia — iracema_esportes_tv_td.json",
-    "url": "http://88.212.15.50/live/esp_4k_atk/playlist.m3u8"
+    "description": "[ES] LaLiga TV Bar — futufc_all.json",
+    "url": ""
   }
 }

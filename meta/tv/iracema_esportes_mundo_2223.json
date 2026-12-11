@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_2223",
+    "type": "tv",
+    "name": "[UK] TNT Sports 1",
+    "poster": "http://lgfp.one/DYS4",
+    "background": "http://lgfp.one/DYS4",
+    "logo": "http://lgfp.one/DYS4",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "[UK] TNT Sports 1 — meu_futebol.json",
+    "url": "http://181.209.38.115:8000/play/a00j/index.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1161",
     "type": "tv",
-    "name": "[FR] Canal + Sport",
-    "poster": "http://lgfp.one/WTZ8",
-    "background": "http://lgfp.one/WTZ8",
-    "logo": "http://lgfp.one/WTZ8",
+    "name": "SBT RS HD",
+    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] Canal + Sport — futufc_all.json",
-    "url": ""
+    "description": "SBT RS HD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/333833.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1047",
     "type": "tv",
-    "name": "[TR] beINSPORTS MAX 1",
-    "poster": "http://lgfp.one/WXU2",
-    "background": "http://lgfp.one/WXU2",
-    "logo": "http://lgfp.one/WXU2",
+    "name": "[USA] SPORTSNET EAST",
+    "poster": "http://lgfp.one/WEL3",
+    "background": "http://lgfp.one/WEL3",
+    "logo": "http://lgfp.one/WEL3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[TR] beINSPORTS MAX 1 — futufc_all.json",
-    "url": ""
+    "description": "[USA] SPORTSNET EAST — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430924.m3u8"
   }
 }

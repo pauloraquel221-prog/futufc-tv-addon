@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_832",
     "type": "tv",
-    "name": "OneFootball 03",
-    "poster": "http://lgfp.one/ROC0",
-    "background": "http://lgfp.one/ROC0",
-    "logo": "http://lgfp.one/ROC0",
+    "name": "Globo TV Integracao Ituiutaba",
+    "poster": "http://lgfp.one/QAJ7",
+    "background": "http://lgfp.one/QAJ7",
+    "logo": "http://lgfp.one/QAJ7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "OneFootball 03 — futufc_all.json",
-    "url": ""
+    "description": "Globo TV Integracao Ituiutaba — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/329757.m3u8"
   }
 }

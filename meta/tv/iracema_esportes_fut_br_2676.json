@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2676",
+    "type": "tv",
+    "name": "[ES] FOX SPORTS 3",
+    "poster": "http://lgfp.one/WSF5",
+    "background": "http://lgfp.one/WSF5",
+    "logo": "http://lgfp.one/WSF5",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[ES] FOX SPORTS 3 — meu_futebol.json",
+    "url": "http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8"
+  }
+}

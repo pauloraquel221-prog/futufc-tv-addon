@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_331",
     "type": "tv",
-    "name": "[IL] Eurosport 1",
-    "poster": "http://lgfp.one/WZP7",
-    "background": "http://lgfp.one/WZP7",
-    "logo": "http://lgfp.one/WZP7",
+    "name": "[DE] EUROSPORT 360 13",
+    "poster": "http://lgfp.one/WRI9",
+    "background": "http://lgfp.one/WRI9",
+    "logo": "http://lgfp.one/WRI9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[IL] Eurosport 1 — futufc_all.json",
+    "description": "[DE] EUROSPORT 360 13 — futufc_all.json",
     "url": ""
   }
 }

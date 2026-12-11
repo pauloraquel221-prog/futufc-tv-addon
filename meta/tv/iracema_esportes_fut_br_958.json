@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_958",
     "type": "tv",
-    "name": "[DE] DYN SPORT 3",
-    "poster": "http://lgfp.one/WQL2",
-    "background": "http://lgfp.one/WQL2",
-    "logo": "http://lgfp.one/WQL2",
+    "name": "Globo TV Vanguarda Taubate FHD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DYN SPORT 3 — futufc_all.json",
-    "url": ""
+    "description": "Globo TV Vanguarda Taubate FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/100375.ts"
   }
 }

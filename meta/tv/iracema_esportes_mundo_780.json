@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_780",
     "type": "tv",
-    "name": "[DE] Sport 1",
-    "poster": "http://lgfp.one/WPU1",
-    "background": "http://lgfp.one/WPU1",
-    "logo": "http://lgfp.one/WPU1",
+    "name": "[PT] SPORT TV +",
+    "poster": "http://lgfp.one/WNV6",
+    "background": "http://lgfp.one/WNV6",
+    "logo": "http://lgfp.one/WNV6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] Sport 1 — futufc_all.json",
+    "description": "[PT] SPORT TV + — iracema_esportes_tv.json",
     "url": ""
   }
 }

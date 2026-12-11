@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1253",
     "type": "tv",
-    "name": "[TR] beIN Sports 4",
-    "poster": "http://lgfp.one/WZC0",
-    "background": "http://lgfp.one/WZC0",
-    "logo": "http://lgfp.one/WZC0",
+    "name": "[DE] DAZN EVENT 10",
+    "poster": "http://lgfp.one/WQB8",
+    "background": "http://lgfp.one/WQB8",
+    "logo": "http://lgfp.one/WQB8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[TR] beIN Sports 4 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436303.m3u8"
+    "description": "[DE] DAZN EVENT 10 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434495.m3u8"
   }
 }

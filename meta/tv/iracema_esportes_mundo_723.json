@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_723",
     "type": "tv",
-    "name": "[DE] DYN SPORT 12",
-    "poster": "http://lgfp.one/WQJ6",
-    "background": "http://lgfp.one/WQJ6",
-    "logo": "http://lgfp.one/WQJ6",
+    "name": "[FR] BeIn Sports Max 9",
+    "poster": "http://lgfp.one/WTR5",
+    "background": "http://lgfp.one/WTR5",
+    "logo": "http://lgfp.one/WTR5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] DYN SPORT 12 — futufc_all.json",
+    "description": "[FR] BeIn Sports Max 9 — futufc_all.json",
     "url": ""
   }
 }

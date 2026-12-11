@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_484",
     "type": "tv",
-    "name": "[USA] FOX SPORTS WEST",
-    "poster": "http://lgfp.one/WGV3",
-    "background": "http://lgfp.one/WGV3",
-    "logo": "http://lgfp.one/WGV3",
+    "name": "[DE] Sky Sport Golf FHD",
+    "poster": "http://lgfp.one/WPS1",
+    "background": "http://lgfp.one/WPS1",
+    "logo": "http://lgfp.one/WPS1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX SPORTS WEST — futufc_all.json",
+    "description": "[DE] Sky Sport Golf FHD — futufc_all.json",
     "url": ""
   }
 }

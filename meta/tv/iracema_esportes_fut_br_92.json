@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_92",
     "type": "tv",
-    "name": "[ARG] ESPN",
-    "poster": "http://lgfp.one/WRQ8",
-    "background": "http://lgfp.one/WRQ8",
-    "logo": "http://lgfp.one/WRQ8",
+    "name": "ESPN 5 4K",
+    "poster": "http://clbtw.net/static/logos/canais/foxsports2.png",
+    "background": "http://clbtw.net/static/logos/canais/foxsports2.png",
+    "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ARG] ESPN — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434358.m3u8"
+    "description": "ESPN 5 4K — iracema_esportes_tv.json",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276093.ts"
   }
 }

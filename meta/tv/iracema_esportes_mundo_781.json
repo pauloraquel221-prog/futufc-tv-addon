@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_781",
     "type": "tv",
-    "name": "[DE] Sport Digital HD",
-    "poster": "http://lgfp.one/WPI6",
-    "background": "http://lgfp.one/WPI6",
-    "logo": "http://lgfp.one/WPI6",
+    "name": "[PT] SPORT TV 1 FHD",
+    "poster": "http://lgfp.one/WOA8",
+    "background": "http://lgfp.one/WOA8",
+    "logo": "http://lgfp.one/WOA8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] Sport Digital HD — futufc_all.json",
-    "url": ""
+    "description": "[PT] SPORT TV 1 FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436020.m3u8"
   }
 }

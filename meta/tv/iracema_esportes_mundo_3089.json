@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_3089",
+    "type": "tv",
+    "name": "Globo RPC TV Curitiba HD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "Globo RPC TV Curitiba HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72626.ts"
+  }
+}

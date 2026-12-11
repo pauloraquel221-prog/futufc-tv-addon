@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_910",
     "type": "tv",
-    "name": "Band Sports FHD",
-    "poster": "http://clbtw.net/static/logos/canais/bandsports.png",
-    "background": "http://clbtw.net/static/logos/canais/bandsports.png",
-    "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
+    "name": "[UK] Sky Sports Box Office",
+    "poster": "http://lgfp.one/WWV8",
+    "background": "http://lgfp.one/WWV8",
+    "logo": "http://lgfp.one/WWV8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Band Sports FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71801.ts"
+    "description": "[UK] Sky Sports Box Office — meu_futebol.json",
+    "url": ""
   }
 }

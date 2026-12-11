@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2659",
+    "type": "tv",
+    "name": "[DE] WEDO Sports FHD",
+    "poster": "http://lgfp.one/WPS0",
+    "background": "http://lgfp.one/WPS0",
+    "logo": "http://lgfp.one/WPS0",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[DE] WEDO Sports FHD — meu_futebol.json",
+    "url": "http://92.114.85.87:8016/play/a004/index.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1400",
     "type": "tv",
-    "name": "[USA] SPORTS NHL 9 LIVE EVENT",
-    "poster": "http://lgfp.one/WFJ2",
-    "background": "http://lgfp.one/WFJ2",
-    "logo": "http://lgfp.one/WFJ2",
+    "name": "[DE] DAZN EVENT 8",
+    "poster": "http://lgfp.one/WQE5",
+    "background": "http://lgfp.one/WQE5",
+    "logo": "http://lgfp.one/WQE5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] SPORTS NHL 9 LIVE EVENT — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 8 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433975.m3u8"
   }
 }

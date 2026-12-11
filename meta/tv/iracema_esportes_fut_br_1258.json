@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1258",
     "type": "tv",
-    "name": "[TR] beIN Sports Haber",
-    "poster": "http://lgfp.one/WZC1",
-    "background": "http://lgfp.one/WZC1",
-    "logo": "http://lgfp.one/WZC1",
+    "name": "[DE] DAZN EVENT 11",
+    "poster": "http://lgfp.one/WQB9",
+    "background": "http://lgfp.one/WQB9",
+    "logo": "http://lgfp.one/WQB9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[TR] beIN Sports Haber — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 11 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433958.m3u8"
   }
 }

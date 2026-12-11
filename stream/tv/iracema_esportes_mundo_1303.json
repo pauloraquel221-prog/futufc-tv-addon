@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "OneFootball 1 FHD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/185800.ts",
+      "title": "Combate 4K",
+      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

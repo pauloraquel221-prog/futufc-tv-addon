@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_73",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 17",
-    "poster": "http://lgfp.one/WQC5",
-    "background": "http://lgfp.one/WQC5",
-    "logo": "http://lgfp.one/WQC5",
+    "name": "[CA] SportsNet PPV",
+    "poster": "http://lgfp.one/WMJ0",
+    "background": "http://lgfp.one/WMJ0",
+    "logo": "http://lgfp.one/WMJ0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN EVENT 17 — iracema_esportes_tv.json",
-    "url": ""
+    "description": "[CA] SportsNet PPV — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/432980.m3u8"
   }
 }

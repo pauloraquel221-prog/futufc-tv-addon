@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_962",
     "type": "tv",
-    "name": "[DE] DYN SPORT 7",
-    "poster": "http://lgfp.one/WQL6",
-    "background": "http://lgfp.one/WQL6",
-    "logo": "http://lgfp.one/WQL6",
+    "name": "Globo TV Verdes Mares Cariri FHD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DYN SPORT 7 — futufc_all.json",
-    "url": ""
+    "description": "Globo TV Verdes Mares Cariri FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/350075.ts"
   }
 }

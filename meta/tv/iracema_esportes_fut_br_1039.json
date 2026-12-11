@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1039",
     "type": "tv",
-    "name": "[DE] Sky Sport 3",
-    "poster": "http://lgfp.one/WPX5",
-    "background": "http://lgfp.one/WPX5",
-    "logo": "http://lgfp.one/WPX5",
+    "name": "SBT Capixaba",
+    "poster": "http://lgfp.one/SGW6",
+    "background": "http://lgfp.one/SGW6",
+    "logo": "http://lgfp.one/SGW6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] Sky Sport 3 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433905.m3u8"
+    "description": "SBT Capixaba — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/439469.m3u8"
   }
 }

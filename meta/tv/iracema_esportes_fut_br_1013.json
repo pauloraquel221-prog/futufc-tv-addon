@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1013",
     "type": "tv",
-    "name": "[DE] Magenta Sport 3",
-    "poster": "http://lgfp.one/WQI4",
-    "background": "http://lgfp.one/WQI4",
-    "logo": "http://lgfp.one/WQI4",
+    "name": "SBT AMAZONAS",
+    "poster": "http://lgfp.one/VGK",
+    "background": "http://lgfp.one/VGK",
+    "logo": "http://lgfp.one/VGK",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] Magenta Sport 3 — futufc_all.json",
-    "url": ""
+    "description": "SBT AMAZONAS — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/122758.m3u8"
   }
 }

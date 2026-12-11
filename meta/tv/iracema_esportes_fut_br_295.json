@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_295",
     "type": "tv",
-    "name": "[FR] beIN SPORTS 5 MAX",
-    "poster": "http://lgfp.one/WVH7",
-    "background": "http://lgfp.one/WVH7",
-    "logo": "http://lgfp.one/WVH7",
+    "name": "Sportv 4",
+    "poster": "https://img.faz-o-eli.online/sportynet.png",
+    "background": "https://img.faz-o-eli.online/sportynet.png",
+    "logo": "https://img.faz-o-eli.online/sportynet.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] beIN SPORTS 5 MAX — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435307.m3u8"
+    "description": "Sportv 4 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/364301.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_708",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 12",
-    "poster": "http://lgfp.one/WQC0",
-    "background": "http://lgfp.one/WQC0",
-    "logo": "http://lgfp.one/WQC0",
+    "name": "GLOBO RPC CASCAVEL",
+    "poster": "http://lgfp.one/VER",
+    "background": "http://lgfp.one/VER",
+    "logo": "http://lgfp.one/VER",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN EVENT 12 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433950.m3u8"
+    "description": "GLOBO RPC CASCAVEL — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/121121.m3u8"
   }
 }

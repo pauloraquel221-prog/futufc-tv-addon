@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_414",
     "type": "tv",
-    "name": "[UK] Sky Sports Box Office",
-    "poster": "http://lgfp.one/WWV9",
-    "background": "http://lgfp.one/WWV9",
-    "logo": "http://lgfp.one/WWV9",
+    "name": "[DE] Sky Sport 9",
+    "poster": "http://lgfp.one/WPY1",
+    "background": "http://lgfp.one/WPY1",
+    "logo": "http://lgfp.one/WPY1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] Sky Sports Box Office — futufc_all.json",
+    "description": "[DE] Sky Sport 9 — meu_futebol.json",
     "url": ""
   }
 }

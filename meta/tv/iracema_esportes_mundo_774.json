@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_774",
     "type": "tv",
-    "name": "[DE] RTL+ Sport Event 4",
-    "poster": "http://lgfp.one/WQB1",
-    "background": "http://lgfp.one/WQB1",
-    "logo": "http://lgfp.one/WQB1",
+    "name": "[PT] DAZN 5",
+    "poster": "http://lgfp.one/WOA3",
+    "background": "http://lgfp.one/WOA3",
+    "logo": "http://lgfp.one/WOA3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] RTL+ Sport Event 4 — futufc_all.json",
-    "url": ""
+    "description": "[PT] DAZN 5 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433413.m3u8"
   }
 }

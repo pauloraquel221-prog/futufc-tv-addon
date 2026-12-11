@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1260",
     "type": "tv",
-    "name": "Globo+ GE Futebol 2",
-    "poster": "http://lgfp.one/RNW9",
-    "background": "http://lgfp.one/RNW9",
-    "logo": "http://lgfp.one/RNW9",
+    "name": "[ES] ESPN Deportes",
+    "poster": "http://lgfp.one/WSF1",
+    "background": "http://lgfp.one/WSF1",
+    "logo": "http://lgfp.one/WSF1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Globo+ GE Futebol 2 — futufc_all.json",
-    "url": ""
+    "description": "[ES] ESPN Deportes — iracema_esportes_tv.json",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276092.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_444",
     "type": "tv",
-    "name": "[USA] DAZN Ringside",
-    "poster": "http://lgfp.one/WHM3",
-    "background": "http://lgfp.one/WHM3",
-    "logo": "http://lgfp.one/WHM3",
+    "name": "[DE] Sky Sport Bundesliga 4",
+    "poster": "http://lgfp.one/WQF8",
+    "background": "http://lgfp.one/WQF8",
+    "logo": "http://lgfp.one/WQF8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] DAZN Ringside — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport Bundesliga 4 — meu_futebol.json",
+    "url": "http://149.100.11.252:8000/play/a065/index.m3u8"
   }
 }

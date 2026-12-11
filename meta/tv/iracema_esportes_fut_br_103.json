@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_103",
     "type": "tv",
-    "name": "[ES] ESPN Deportes",
-    "poster": "http://lgfp.one/WSF1",
-    "background": "http://lgfp.one/WSF1",
-    "logo": "http://lgfp.one/WSF1",
+    "name": "ESPN 6 4K",
+    "poster": "http://clbtw.net/static/logos/canais/espnextra.png",
+    "background": "http://clbtw.net/static/logos/canais/espnextra.png",
+    "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ES] ESPN Deportes — meu_futebol.json",
-    "url": ""
+    "description": "ESPN 6 4K — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435340.m3u8"
   }
 }

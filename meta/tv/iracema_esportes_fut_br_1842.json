@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_1842",
+    "type": "tv",
+    "name": "UFC Fight Pass FHD",
+    "poster": "http://lgfp.one/WET8",
+    "background": "http://lgfp.one/WET8",
+    "logo": "http://lgfp.one/WET8",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "UFC Fight Pass FHD — meu_futebol.json",
+    "url": "http://217.174.225.146/legacyhls/ch004_720/index.m3u8"
+  }
+}

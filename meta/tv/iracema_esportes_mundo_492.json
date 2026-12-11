@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_492",
     "type": "tv",
-    "name": "[USA] SPORTSNET ONTARIO",
-    "poster": "http://lgfp.one/WEL5",
-    "background": "http://lgfp.one/WEL5",
-    "logo": "http://lgfp.one/WEL5",
+    "name": "[DE] Sky Sport News FHD",
+    "poster": "http://lgfp.one/WPS3",
+    "background": "http://lgfp.one/WPS3",
+    "logo": "http://lgfp.one/WPS3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] SPORTSNET ONTARIO — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport News FHD — meu_futebol.json",
+    "url": "http://178.134.1.158:8081/eurosport/index.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_700",
     "type": "tv",
-    "name": "[DE] DAZN 2 Bar FHD",
-    "poster": "http://lgfp.one/WPY4",
-    "background": "http://lgfp.one/WPY4",
-    "logo": "http://lgfp.one/WPY4",
+    "name": "Globo Rede Bahia TV Oeste SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN 2 Bar FHD — iracema_esportes_tv.json",
-    "url": ""
+    "description": "Globo Rede Bahia TV Oeste SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306612.ts"
   }
 }

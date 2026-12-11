@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[TR] beINSPORTS MAX 2",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435956.m3u8",
+      "title": "[USA] SPORTSNET 360",
+      "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

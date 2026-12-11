@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_584",
     "type": "tv",
-    "name": "Globo+ GE Futebol 1",
-    "poster": "http://lgfp.one/RNW8",
-    "background": "http://lgfp.one/RNW8",
-    "logo": "http://lgfp.one/RNW8",
+    "name": "Globo Inter TV Serra Mar SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Globo+ GE Futebol 1 — futufc_all.json",
-    "url": ""
+    "description": "Globo Inter TV Serra Mar SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71996.ts"
   }
 }

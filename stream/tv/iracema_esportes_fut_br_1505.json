@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Setanta Sports (HLS)",
-      "url": "http://85.117.61.84/setanta3/index.m3u8",
+      "title": "DAZN 1 (RTMP)",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

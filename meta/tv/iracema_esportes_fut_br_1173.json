@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1173",
     "type": "tv",
-    "name": "[FR] CANAL+ Sport 5",
-    "poster": "http://lgfp.one/WVL2",
-    "background": "http://lgfp.one/WVL2",
-    "logo": "http://lgfp.one/WVL2",
+    "name": "SBT SP FHD",
+    "poster": "http://clbtw.net/static/logos/canais/sbt.png",
+    "background": "http://clbtw.net/static/logos/canais/sbt.png",
+    "logo": "http://clbtw.net/static/logos/canais/sbt.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] CANAL+ Sport 5 — futufc_all.json",
+    "description": "SBT SP FHD — iracema_esportes_tv.json",
     "url": ""
   }
 }

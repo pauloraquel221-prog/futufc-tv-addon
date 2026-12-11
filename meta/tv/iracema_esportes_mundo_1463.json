@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1463",
     "type": "tv",
-    "name": "SBT RS FHD",
-    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "name": "Premiere 3 FHD",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SBT RS FHD — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/199659.m3u8"
+    "description": "Premiere 3 FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72241.ts"
   }
 }

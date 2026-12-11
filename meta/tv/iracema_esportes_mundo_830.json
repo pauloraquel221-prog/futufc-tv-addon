@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_830",
     "type": "tv",
-    "name": "[TR] Sports TV",
-    "poster": "http://lgfp.one/WYP8",
-    "background": "http://lgfp.one/WYP8",
-    "logo": "http://lgfp.one/WYP8",
+    "name": "[TR] BeIn Gurme",
+    "poster": "http://lgfp.one/WXR7",
+    "background": "http://lgfp.one/WXR7",
+    "logo": "http://lgfp.one/WXR7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[TR] Sports TV — futufc_all.json",
-    "url": ""
+    "description": "[TR] BeIn Gurme — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434358.m3u8"
   }
 }

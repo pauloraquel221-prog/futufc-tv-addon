@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_768",
     "type": "tv",
-    "name": "[DE] MS Sport",
-    "poster": "http://lgfp.one/WPT8",
-    "background": "http://lgfp.one/WPT8",
-    "logo": "http://lgfp.one/WPT8",
+    "name": "[IT] Sky Sport Uno FHD",
+    "poster": "http://lgfp.one/WXO5",
+    "background": "http://lgfp.one/WXO5",
+    "logo": "http://lgfp.one/WXO5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] MS Sport — futufc_all.json",
-    "url": ""
+    "description": "[IT] Sky Sport Uno FHD — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/122753.m3u8"
   }
 }

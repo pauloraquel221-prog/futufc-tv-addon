@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1425",
     "type": "tv",
-    "name": "[ZA] SuperSport FIFA Pass",
-    "poster": "http://lgfp.one/WOL1",
-    "background": "http://lgfp.one/WOL1",
-    "logo": "http://lgfp.one/WOL1",
+    "name": "[DE] DAZN NFL NETWORK",
+    "poster": "http://lgfp.one/WQD9",
+    "background": "http://lgfp.one/WQD9",
+    "logo": "http://lgfp.one/WQD9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ZA] SuperSport FIFA Pass — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN NFL NETWORK — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433969.m3u8"
   }
 }

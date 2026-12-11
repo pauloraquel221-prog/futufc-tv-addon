@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_373",
     "type": "tv",
-    "name": "[TR] beIN Box Office 1",
-    "poster": "http://lgfp.one/WXR4",
-    "background": "http://lgfp.one/WXR4",
-    "logo": "http://lgfp.one/WXR4",
+    "name": "[DE] EUROSPORT 360 9",
+    "poster": "http://lgfp.one/WRJ9",
+    "background": "http://lgfp.one/WRJ9",
+    "logo": "http://lgfp.one/WRJ9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[TR] beIN Box Office 1 — futufc_all.json",
+    "description": "[DE] EUROSPORT 360 9 — meu_futebol.json",
     "url": ""
   }
 }

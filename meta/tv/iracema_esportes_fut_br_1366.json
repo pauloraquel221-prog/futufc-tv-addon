@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1366",
     "type": "tv",
-    "name": "[USA] FOX SPORTS SOUTHEAST",
-    "poster": "http://lgfp.one/WGU8",
-    "background": "http://lgfp.one/WGU8",
-    "logo": "http://lgfp.one/WGU8",
+    "name": "[DE] DAZN EVENT 29",
+    "poster": "http://lgfp.one/WQD8",
+    "background": "http://lgfp.one/WQD8",
+    "logo": "http://lgfp.one/WQD8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX SPORTS SOUTHEAST — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431538.m3u8"
+    "description": "[DE] DAZN EVENT 29 — futufc_all.json",
+    "url": ""
   }
 }

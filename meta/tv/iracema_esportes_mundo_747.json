@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_747",
     "type": "tv",
-    "name": "[DE] Magenta Sport 1",
-    "poster": "http://lgfp.one/WPI0",
-    "background": "http://lgfp.one/WPI0",
-    "logo": "http://lgfp.one/WPI0",
+    "name": "[IL] Eurosport 1",
+    "poster": "http://lgfp.one/WZP7",
+    "background": "http://lgfp.one/WZP7",
+    "logo": "http://lgfp.one/WZP7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] Magenta Sport 1 — futufc_all.json",
+    "description": "[IL] Eurosport 1 — meu_futebol.json",
     "url": ""
   }
 }

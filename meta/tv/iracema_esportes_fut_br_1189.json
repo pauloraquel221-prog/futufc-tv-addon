@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1189",
     "type": "tv",
-    "name": "[IL] Eurosport 1",
-    "poster": "http://lgfp.one/WZP7",
-    "background": "http://lgfp.one/WZP7",
-    "logo": "http://lgfp.one/WZP7",
+    "name": "SBT Thathi Vale FHD",
+    "poster": "http://lgfp.one/RMZ7",
+    "background": "http://lgfp.one/RMZ7",
+    "logo": "http://lgfp.one/RMZ7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[IL] Eurosport 1 — futufc_all.json",
-    "url": ""
+    "description": "SBT Thathi Vale FHD — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433965.m3u8"
   }
 }

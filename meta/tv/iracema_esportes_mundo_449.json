@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_449",
     "type": "tv",
-    "name": "[USA] Fox Sports 1",
-    "poster": "http://lgfp.one/WGT4",
-    "background": "http://lgfp.one/WGT4",
-    "logo": "http://lgfp.one/WGT4",
+    "name": "[DE] Sky Sport Bundesliga 5",
+    "poster": "http://lgfp.one/WQG0",
+    "background": "http://lgfp.one/WQG0",
+    "logo": "http://lgfp.one/WQG0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] Fox Sports 1 — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport Bundesliga 5 — meu_futebol.json",
+    "url": "http://89.201.163.244:8080/hls/hdmi.m3u8"
   }
 }

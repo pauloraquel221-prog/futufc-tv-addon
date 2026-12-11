@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_531",
     "type": "tv",
-    "name": "DAZN 2 FHD",
-    "poster": "http://clbtw.net/static/logos/canais/dazn.png",
-    "background": "http://clbtw.net/static/logos/canais/dazn.png",
-    "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+    "name": "[ES] DAZN LaLiga 1 FHD",
+    "poster": "http://lgfp.one/WSE5",
+    "background": "http://lgfp.one/WSE5",
+    "logo": "http://lgfp.one/WSE5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "DAZN 2 FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184553.ts"
+    "description": "[ES] DAZN LaLiga 1 FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434613.m3u8"
   }
 }

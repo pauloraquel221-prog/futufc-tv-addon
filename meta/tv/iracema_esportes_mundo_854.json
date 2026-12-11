@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_854",
     "type": "tv",
-    "name": "[UK] TNT Sports 9",
-    "poster": "http://lgfp.one/WWX9",
-    "background": "http://lgfp.one/WWX9",
-    "logo": "http://lgfp.one/WWX9",
+    "name": "[TR] beIN Movies Turk",
+    "poster": "http://lgfp.one/WNV8",
+    "background": "http://lgfp.one/WNV8",
+    "logo": "http://lgfp.one/WNV8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] TNT Sports 9 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435729.m3u8"
+    "description": "[TR] beIN Movies Turk — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433368.m3u8"
   }
 }

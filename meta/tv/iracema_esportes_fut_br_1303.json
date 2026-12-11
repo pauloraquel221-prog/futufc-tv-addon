@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1303",
     "type": "tv",
-    "name": "[UK] Sky Sports Mix",
-    "poster": "http://lgfp.one/WWW7",
-    "background": "http://lgfp.one/WWW7",
-    "logo": "http://lgfp.one/WWW7",
+    "name": "[DE] DAZN EVENT 19",
+    "poster": "http://lgfp.one/WPY5",
+    "background": "http://lgfp.one/WPY5",
+    "logo": "http://lgfp.one/WPY5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[UK] Sky Sports Mix — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435717.m3u8"
+    "description": "[DE] DAZN EVENT 19 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433915.m3u8"
   }
 }

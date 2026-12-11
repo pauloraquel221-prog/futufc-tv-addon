@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2601",
+    "type": "tv",
+    "name": "[DE] Sky Sport Bundesliga 8",
+    "poster": "http://lgfp.one/WQG6",
+    "background": "http://lgfp.one/WQG6",
+    "logo": "http://lgfp.one/WQG6",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[DE] Sky Sport Bundesliga 8 — meu_futebol.json",
+    "url": "http://181.78.49.113:9999/play/a01i/index.m3u8"
+  }
+}

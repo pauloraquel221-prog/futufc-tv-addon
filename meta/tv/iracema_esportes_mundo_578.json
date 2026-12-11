@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_578",
     "type": "tv",
-    "name": "[ARG] ESPN Extra",
-    "poster": "http://lgfp.one/WRR1",
-    "background": "http://lgfp.one/WRR1",
-    "logo": "http://lgfp.one/WRR1",
+    "name": "[ES] Movistar Documentales",
+    "poster": "http://lgfp.one/WSV8",
+    "background": "http://lgfp.one/WSV8",
+    "logo": "http://lgfp.one/WSV8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ARG] ESPN Extra — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434361.m3u8"
+    "description": "[ES] Movistar Documentales — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434668.m3u8"
   }
 }

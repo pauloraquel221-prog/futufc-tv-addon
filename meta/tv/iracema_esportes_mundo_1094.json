@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1094",
     "type": "tv",
-    "name": "BR: Metropoles Esportes 1",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[ZA] SuperSport PSL",
+    "poster": "http://lgfp.one/WOC8",
+    "background": "http://lgfp.one/WOC8",
+    "logo": "http://lgfp.one/WOC8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "BR: Metropoles Esportes 1 — futufc_all.json",
-    "url": ""
+    "description": "[ZA] SuperSport PSL — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433438.m3u8"
   }
 }

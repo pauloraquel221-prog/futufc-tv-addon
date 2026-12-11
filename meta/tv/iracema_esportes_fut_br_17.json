@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_17",
     "type": "tv",
-    "name": "Premiere 3 FHD [H265]",
-    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
-    "background": "http://clbtw.net/static/logos/canais/premiere.png",
-    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+    "name": "[USA] ESPN U",
+    "poster": "http://lgfp.one/WDH2",
+    "background": "http://lgfp.one/WDH2",
+    "logo": "http://lgfp.one/WDH2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Premiere 3 FHD [H265] — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72242.ts"
+    "description": "[USA] ESPN U — meu_futebol.json",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72240.ts"
   }
 }

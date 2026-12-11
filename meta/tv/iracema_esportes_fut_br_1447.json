@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1447",
     "type": "tv",
-    "name": "beIN Sports XTRA en Espanol (1080p)",
-    "poster": "https://i.imgur.com/V562tpO.png",
-    "background": "https://i.imgur.com/V562tpO.png",
-    "logo": "https://i.imgur.com/V562tpO.png",
+    "name": "[ES] DAZN LaLiga 1 FHD",
+    "poster": "http://lgfp.one/WSE5",
+    "background": "http://lgfp.one/WSE5",
+    "logo": "http://lgfp.one/WSE5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "beIN Sports XTRA en Espanol (1080p) — iracema_esportes_tv_td.json",
-    "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
+    "description": "[ES] DAZN LaLiga 1 FHD — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435926.m3u8"
   }
 }

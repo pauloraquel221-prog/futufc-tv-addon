@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1329",
     "type": "tv",
-    "name": "Premiere 4 SD",
-    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
-    "background": "http://clbtw.net/static/logos/canais/premiere.png",
-    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+    "name": "Combate SD",
+    "poster": "http://lgfp.one/WHB0",
+    "background": "http://lgfp.one/WHB0",
+    "logo": "http://lgfp.one/WHB0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Premiere 4 SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72248.ts"
+    "description": "Combate SD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431600.m3u8"
   }
 }

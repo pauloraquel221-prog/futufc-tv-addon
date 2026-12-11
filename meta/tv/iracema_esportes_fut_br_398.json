@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_398",
     "type": "tv",
-    "name": "TNT SPORTS",
-    "poster": "http://lgfp.one/XIR5",
-    "background": "http://lgfp.one/XIR5",
-    "logo": "http://lgfp.one/XIR5",
+    "name": "[UK] TNT Sports 5",
+    "poster": "http://lgfp.one/WTK9",
+    "background": "http://lgfp.one/WTK9",
+    "logo": "http://lgfp.one/WTK9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "TNT SPORTS — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/441262.m3u8"
+    "description": "[UK] TNT Sports 5 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/362.m3u8"
   }
 }

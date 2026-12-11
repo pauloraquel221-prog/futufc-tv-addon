@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1490",
     "type": "tv",
-    "name": "Fox Sports 3 HD ARG",
-    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
-    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_esportes.svg",
+    "name": "[USA] DAZN Ringside",
+    "poster": "http://lgfp.one/WHM3",
+    "background": "http://lgfp.one/WHM3",
+    "logo": "http://lgfp.one/WHM3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Fox Sports 3 HD ARG — iracema_esportes_tv_td.json",
-    "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108829"
+    "description": "[USA] DAZN Ringside — futufc_all.json",
+    "url": ""
   }
 }

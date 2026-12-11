@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_251",
     "type": "tv",
-    "name": "[ES] Movistar Hits",
-    "poster": "http://lgfp.one/WSU6",
-    "background": "http://lgfp.one/WSU6",
-    "logo": "http://lgfp.one/WSU6",
+    "name": "[DE] DAZN EVENT 3",
+    "poster": "http://lgfp.one/WQD9",
+    "background": "http://lgfp.one/WQD9",
+    "logo": "http://lgfp.one/WQD9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar Hits — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434656.m3u8"
+    "description": "[DE] DAZN EVENT 3 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356960.m3u8"
   }
 }

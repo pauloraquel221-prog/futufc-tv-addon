@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1327",
     "type": "tv",
-    "name": "[USA] CHGO Sports",
-    "poster": "http://lgfp.one/WHJ3",
-    "background": "http://lgfp.one/WHJ3",
-    "logo": "http://lgfp.one/WHJ3",
+    "name": "[DE] DAZN EVENT 22",
+    "poster": "http://lgfp.one/WQD1",
+    "background": "http://lgfp.one/WQD1",
+    "logo": "http://lgfp.one/WQD1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] CHGO Sports — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 22 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433976.m3u8"
   }
 }

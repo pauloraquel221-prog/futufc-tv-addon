@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_lutas_ppv_167",
+    "type": "tv",
+    "name": "[USA] PPV 04",
+    "poster": "http://lgfp.one/WGZ7",
+    "background": "http://lgfp.one/WGZ7",
+    "logo": "http://lgfp.one/WGZ7",
+    "posterShape": "landscape",
+    "genres": [
+      "UFC, MMA & Lutas",
+      "Ao Vivo"
+    ],
+    "description": "[USA] PPV 04 — meu_futebol.json",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+  }
+}

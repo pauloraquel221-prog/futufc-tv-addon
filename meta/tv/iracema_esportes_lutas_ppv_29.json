@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_lutas_ppv_29",
     "type": "tv",
-    "name": "UFC Fight Pass SD",
-    "poster": "https://img.faz-o-eli.online/ufc.png",
-    "background": "https://img.faz-o-eli.online/ufc.png",
-    "logo": "https://img.faz-o-eli.online/ufc.png",
+    "name": "Combate SD",
+    "poster": "http://clbtw.net/static/logos/canais/combate.png",
+    "background": "http://clbtw.net/static/logos/canais/combate.png",
+    "logo": "http://clbtw.net/static/logos/canais/combate.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "UFC, MMA & Lutas",
       "Ao Vivo"
     ],
-    "description": "UFC Fight Pass SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184048.ts"
+    "description": "Combate SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71846.ts"
   }
 }

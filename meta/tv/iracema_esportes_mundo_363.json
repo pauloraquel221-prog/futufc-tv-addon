@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_363",
     "type": "tv",
-    "name": "[PT] SPORT TV 4 FHD",
-    "poster": "http://lgfp.one/WOB1",
-    "background": "http://lgfp.one/WOB1",
-    "logo": "http://lgfp.one/WOB1",
+    "name": "[DE] EUROSPORT 360 7",
+    "poster": "http://lgfp.one/WRJ7",
+    "background": "http://lgfp.one/WRJ7",
+    "logo": "http://lgfp.one/WRJ7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[PT] SPORT TV 4 FHD — futufc_all.json",
+    "description": "[DE] EUROSPORT 360 7 — meu_futebol.json",
     "url": ""
   }
 }

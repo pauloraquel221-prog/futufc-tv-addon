@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Polsat Sport Premium 2 (M3U)",
-      "url": "https://tvpi.travny.workers.dev/tvpdokument.m3u",
+      "title": "DAZN 02",
+      "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_505",
     "type": "tv",
-    "name": "[ZA] SuperSport Rugby",
-    "poster": "http://lgfp.one/WOK7",
-    "background": "http://lgfp.one/WOK7",
-    "logo": "http://lgfp.one/WOK7",
+    "name": "[DE] Sky Sport VIP",
+    "poster": "http://lgfp.one/WPI4",
+    "background": "http://lgfp.one/WPI4",
+    "logo": "http://lgfp.one/WPI4",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ZA] SuperSport Rugby — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport VIP — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434614.m3u8"
   }
 }

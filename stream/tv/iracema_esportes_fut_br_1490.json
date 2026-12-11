@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Fox Sports 3 HD ARG",
-      "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108829",
+      "title": "Combate HD",
+      "url": "http://187.245.231.226:8000/play/a0us/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

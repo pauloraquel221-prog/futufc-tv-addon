@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1270",
     "type": "tv",
-    "name": "[TR] SPORT SMART 1",
-    "poster": "http://lgfp.one/WYP6",
-    "background": "http://lgfp.one/WYP6",
-    "logo": "http://lgfp.one/WYP6",
+    "name": "[DE] DAZN EVENT 13",
+    "poster": "http://lgfp.one/WQC1",
+    "background": "http://lgfp.one/WQC1",
+    "logo": "http://lgfp.one/WQC1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[TR] SPORT SMART 1 — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 13 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435330.m3u8"
   }
 }

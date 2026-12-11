@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_375",
     "type": "tv",
-    "name": "[TR] beIN Box Office 2",
-    "poster": "http://lgfp.one/WXR5",
-    "background": "http://lgfp.one/WXR5",
-    "logo": "http://lgfp.one/WXR5",
+    "name": "[DE] FS1",
+    "poster": "http://lgfp.one/WOT1",
+    "background": "http://lgfp.one/WOT1",
+    "logo": "http://lgfp.one/WOT1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[TR] beIN Box Office 2 — futufc_all.json",
-    "url": ""
+    "description": "[DE] FS1 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433601.m3u8"
   }
 }

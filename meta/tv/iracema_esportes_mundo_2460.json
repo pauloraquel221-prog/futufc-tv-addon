@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_2460",
+    "type": "tv",
+    "name": "Premier Sport 1 (HLS)",
+    "poster": "http://lgfp.one/WVJ8",
+    "background": "http://lgfp.one/WVJ8",
+    "logo": "http://lgfp.one/WVJ8",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "Premier Sport 1 (HLS) — iracema_esportes_tv.json",
+    "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
+  }
+}

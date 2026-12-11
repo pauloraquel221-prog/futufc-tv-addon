@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1318",
     "type": "tv",
-    "name": "Premiere 3 4K",
-    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
-    "background": "http://clbtw.net/static/logos/canais/premiere.png",
-    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+    "name": "Combate FHD",
+    "poster": "http://lgfp.one/WRH1",
+    "background": "http://lgfp.one/WRH1",
+    "logo": "http://lgfp.one/WRH1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Premiere 3 4K — meu_futebol.json",
-    "url": ""
+    "description": "Combate FHD — meu_futebol.json",
+    "url": "http://45.186.106.207:8000/play/a08v/index.m3u8"
   }
 }

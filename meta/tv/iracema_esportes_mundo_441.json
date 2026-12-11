@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_441",
     "type": "tv",
-    "name": "[USA] CBS Sports Network",
-    "poster": "http://lgfp.one/WGF5",
-    "background": "http://lgfp.one/WGF5",
-    "logo": "http://lgfp.one/WGF5",
+    "name": "[DE] Sky Sport Bundesliga 3",
+    "poster": "http://lgfp.one/WQF6",
+    "background": "http://lgfp.one/WQF6",
+    "logo": "http://lgfp.one/WQF6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] CBS Sports Network — futufc_all.json",
+    "description": "[DE] Sky Sport Bundesliga 3 — futufc_all.json",
     "url": ""
   }
 }

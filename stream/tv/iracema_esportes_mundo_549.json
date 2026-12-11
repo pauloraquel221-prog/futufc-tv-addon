@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Eurosport 2 (M3U8)",
-      "url": "https://linear-253.frequency.stream/dist/xumo/253/hls/master/playlist.m3u8",
+      "title": "[ES] LaLiga TV Bar",
+      "url": "http://85.117.61.84/setanta3/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

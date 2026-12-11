@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_186",
     "type": "tv",
-    "name": "[DE] Sky Sport Bundesliga 4",
-    "poster": "http://lgfp.one/WQF8",
-    "background": "http://lgfp.one/WQF8",
-    "logo": "http://lgfp.one/WQF8",
+    "name": "[DE] DAZN EVENT 21",
+    "poster": "http://lgfp.one/WQD0",
+    "background": "http://lgfp.one/WQD0",
+    "logo": "http://lgfp.one/WQD0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] Sky Sport Bundesliga 4 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433988.m3u8"
+    "description": "[DE] DAZN EVENT 21 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433960.m3u8"
   }
 }

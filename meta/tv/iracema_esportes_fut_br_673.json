@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_673",
     "type": "tv",
-    "name": "SBT TAMBAU PB",
-    "poster": "http://lgfp.one/RMZ2",
-    "background": "http://lgfp.one/RMZ2",
-    "logo": "http://lgfp.one/RMZ2",
+    "name": "Globo Rede Amazonas Arquemes SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SBT TAMBAU PB — futufc_all.json",
-    "url": ""
+    "description": "Globo Rede Amazonas Arquemes SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/350086.ts"
   }
 }

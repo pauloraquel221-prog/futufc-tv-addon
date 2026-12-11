@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1100",
     "type": "tv",
-    "name": "[ES] Eurosport 2",
-    "poster": "http://lgfp.one/WSF4",
-    "background": "http://lgfp.one/WSF4",
-    "logo": "http://lgfp.one/WSF4",
+    "name": "SBT Naipi Foz do Iguaçu",
+    "poster": "http://lgfp.one/SGW6",
+    "background": "http://lgfp.one/SGW6",
+    "logo": "http://lgfp.one/SGW6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ES] Eurosport 2 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434504.m3u8"
+    "description": "SBT Naipi Foz do Iguaçu — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/376883.m3u8"
   }
 }

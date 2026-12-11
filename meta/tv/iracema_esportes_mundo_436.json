@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_436",
     "type": "tv",
-    "name": "[UK] Sky Sports Tennis",
-    "poster": "http://lgfp.one/WWY2",
-    "background": "http://lgfp.one/WWY2",
-    "logo": "http://lgfp.one/WWY2",
+    "name": "[DE] Sky Sport Bundesliga 2",
+    "poster": "http://lgfp.one/WQF4",
+    "background": "http://lgfp.one/WQF4",
+    "logo": "http://lgfp.one/WQF4",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] Sky Sports Tennis — futufc_all.json",
+    "description": "[DE] Sky Sport Bundesliga 2 — futufc_all.json",
     "url": ""
   }
 }

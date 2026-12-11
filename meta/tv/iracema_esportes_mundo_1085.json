@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1085",
     "type": "tv",
-    "name": "Band SJC",
-    "poster": "http://lgfp.one/ROI5",
-    "background": "http://lgfp.one/ROI5",
-    "logo": "http://lgfp.one/ROI5",
+    "name": "[ZA] SuperSport Grandstand",
+    "poster": "http://lgfp.one/WOL1",
+    "background": "http://lgfp.one/WOL1",
+    "logo": "http://lgfp.one/WOL1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Band SJC — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357890.m3u8"
+    "description": "[ZA] SuperSport Grandstand — meu_futebol.json",
+    "url": ""
   }
 }

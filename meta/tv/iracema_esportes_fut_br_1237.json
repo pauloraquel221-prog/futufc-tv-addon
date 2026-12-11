@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1237",
     "type": "tv",
-    "name": "[TR] beIN Box Office 3",
-    "poster": "http://lgfp.one/WXR6",
-    "background": "http://lgfp.one/WXR6",
-    "logo": "http://lgfp.one/WXR6",
+    "name": "[DE] DAZN 1 FHD",
+    "poster": "http://lgfp.one/WPY3",
+    "background": "http://lgfp.one/WPY3",
+    "logo": "http://lgfp.one/WPY3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[TR] beIN Box Office 3 — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN 1 FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433913.m3u8"
   }
 }

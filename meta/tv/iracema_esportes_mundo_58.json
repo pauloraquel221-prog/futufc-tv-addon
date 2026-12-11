@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_58",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 10",
-    "poster": "http://lgfp.one/WQB8",
-    "background": "http://lgfp.one/WQB8",
-    "logo": "http://lgfp.one/WQB8",
+    "name": "[CA] Fox Sports Racing",
+    "poster": "http://lgfp.one/WMT3",
+    "background": "http://lgfp.one/WMT3",
+    "logo": "http://lgfp.one/WMT3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN EVENT 10 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433948.m3u8"
+    "description": "[CA] Fox Sports Racing — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434518.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_984",
     "type": "tv",
-    "name": "[DE] Amazon Prime Video 2",
-    "poster": "http://lgfp.one/WOO3",
-    "background": "http://lgfp.one/WOO3",
-    "logo": "http://lgfp.one/WOO3",
+    "name": "[USA] FOX SPORTS DETROIT",
+    "poster": "http://lgfp.one/WGT7",
+    "background": "http://lgfp.one/WGT7",
+    "logo": "http://lgfp.one/WGT7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] Amazon Prime Video 2 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433553.m3u8"
+    "description": "[USA] FOX SPORTS DETROIT — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434801.m3u8"
   }
 }

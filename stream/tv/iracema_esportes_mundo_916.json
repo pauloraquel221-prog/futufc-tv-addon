@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Claro Sports (M3U)",
-      "url": "http://181.78.12.119:16123/play/ch47/index.m3u8",
+      "title": "[USA] PPV UFC FIGHT PASS",
+      "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

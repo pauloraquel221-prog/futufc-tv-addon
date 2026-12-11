@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_973",
     "type": "tv",
-    "name": "Win sports",
-    "poster": "https://images.seeklogo.com/logo-png/64/1/win-sports-logo-png_seeklogo-644046.png",
-    "background": "https://images.seeklogo.com/logo-png/64/1/win-sports-logo-png_seeklogo-644046.png",
-    "logo": "https://images.seeklogo.com/logo-png/64/1/win-sports-logo-png_seeklogo-644046.png",
+    "name": "[USA] Fox Sports College Central HD",
+    "poster": "http://lgfp.one/WGT5",
+    "background": "http://lgfp.one/WGT5",
+    "logo": "http://lgfp.one/WGT5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Win sports — iracema_esportes_tv_td.json",
-    "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8"
+    "description": "[USA] Fox Sports College Central HD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431527.m3u8"
   }
 }

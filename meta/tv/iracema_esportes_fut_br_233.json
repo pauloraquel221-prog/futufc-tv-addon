@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_233",
     "type": "tv",
-    "name": "[DE] Amazon Prime Video 2",
-    "poster": "http://lgfp.one/WOO3",
-    "background": "http://lgfp.one/WOO3",
-    "logo": "http://lgfp.one/WOO3",
+    "name": "Premiere 7 4K",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] Amazon Prime Video 2 — meu_futebol.json",
-    "url": ""
+    "description": "Premiere 7 4K — iracema_esportes_tv.json",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71911.ts"
   }
 }

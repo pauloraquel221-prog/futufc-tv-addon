@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_2773",
+    "type": "tv",
+    "name": "[USA] WWE",
+    "poster": "http://lgfp.one/WES6",
+    "background": "http://lgfp.one/WES6",
+    "logo": "http://lgfp.one/WES6",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "[USA] WWE — meu_futebol.json",
+    "url": "http://92.114.85.87:8018/play/a00h/index.m3u8"
+  }
+}

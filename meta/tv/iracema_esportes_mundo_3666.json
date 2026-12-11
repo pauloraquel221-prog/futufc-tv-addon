@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_3666",
+    "type": "tv",
+    "name": "SBT RN HD",
+    "poster": "http://clbtw.net/static/logos/canais/sbt.png",
+    "background": "http://clbtw.net/static/logos/canais/sbt.png",
+    "logo": "http://clbtw.net/static/logos/canais/sbt.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "SBT RN HD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/347184.m3u8"
+  }
+}

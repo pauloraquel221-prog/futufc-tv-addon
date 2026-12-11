@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_lutas_ppv_57",
+    "type": "tv",
+    "name": "[USA] PPV UFC FIGHT PASS",
+    "poster": "http://lgfp.one/WDN6",
+    "background": "http://lgfp.one/WDN6",
+    "logo": "http://lgfp.one/WDN6",
+    "posterShape": "landscape",
+    "genres": [
+      "UFC, MMA & Lutas",
+      "Ao Vivo"
+    ],
+    "description": "[USA] PPV UFC FIGHT PASS — meu_futebol.json",
+    "url": "http://38.224.22.255:8000/play/a05d/index.m3u8"
+  }
+}

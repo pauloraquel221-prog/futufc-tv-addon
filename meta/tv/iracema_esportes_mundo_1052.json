@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1052",
     "type": "tv",
-    "name": "[UK] Space Live FHD",
-    "poster": "http://lgfp.one/WWN1",
-    "background": "http://lgfp.one/WWN1",
-    "logo": "http://lgfp.one/WWN1",
+    "name": "[USA] SportsNet One",
+    "poster": "http://lgfp.one/WEL4",
+    "background": "http://lgfp.one/WEL4",
+    "logo": "http://lgfp.one/WEL4",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] Space Live FHD — futufc_all.json",
-    "url": ""
+    "description": "[USA] SportsNet One — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430516.m3u8"
   }
 }

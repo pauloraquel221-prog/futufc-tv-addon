@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_1597",
+    "type": "tv",
+    "name": "SporTV 4K",
+    "poster": "http://clbtw.net/static/logos/canais/sportv.png",
+    "background": "http://clbtw.net/static/logos/canais/sportv.png",
+    "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "SporTV 4K — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131188.ts"
+  }
+}

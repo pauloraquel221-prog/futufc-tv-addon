@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_276",
     "type": "tv",
-    "name": "[ES] Movistar Liga De Campeones FHD",
-    "poster": "http://lgfp.one/WSI3",
-    "background": "http://lgfp.one/WSI3",
-    "logo": "http://lgfp.one/WSI3",
+    "name": "[DE] DAZN EVENT 8",
+    "poster": "http://lgfp.one/WQE5",
+    "background": "http://lgfp.one/WQE5",
+    "logo": "http://lgfp.one/WQE5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar Liga De Campeones FHD — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434533.m3u8"
+    "description": "[DE] DAZN EVENT 8 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434281.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1144",
     "type": "tv",
-    "name": "Globo NOW",
-    "poster": "http://lgfp.one/UKV8",
-    "background": "http://lgfp.one/UKV8",
-    "logo": "http://lgfp.one/UKV8",
+    "name": "DAZN 1 FHD",
+    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_dazn.svg",
+    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_dazn.svg",
+    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_dazn.svg",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Globo NOW — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/376610.m3u8"
+    "description": "DAZN 1 FHD — iracema_esportes_tv.json",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub"
   }
 }

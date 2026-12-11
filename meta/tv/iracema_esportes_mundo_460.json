@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_460",
     "type": "tv",
-    "name": "[USA] FOX SPORTS HOUSTON",
-    "poster": "http://lgfp.one/WGU1",
-    "background": "http://lgfp.one/WGU1",
-    "logo": "http://lgfp.one/WGU1",
+    "name": "[DE] Sky Sport Bundesliga 8",
+    "poster": "http://lgfp.one/WQG6",
+    "background": "http://lgfp.one/WQG6",
+    "logo": "http://lgfp.one/WQG6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX SPORTS HOUSTON — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport Bundesliga 8 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434496.m3u8"
   }
 }

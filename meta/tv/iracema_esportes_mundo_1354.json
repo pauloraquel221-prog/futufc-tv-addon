@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1354",
     "type": "tv",
-    "name": "Premiere 8 FHD",
-    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
-    "background": "http://clbtw.net/static/logos/canais/premiere.png",
-    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+    "name": "ESPN 2 HD",
+    "poster": "http://clbtw.net/static/logos/canais/espn2.png",
+    "background": "http://clbtw.net/static/logos/canais/espn2.png",
+    "logo": "http://clbtw.net/static/logos/canais/espn2.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Premiere 8 FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/180158.ts"
+    "description": "ESPN 2 HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71922.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_895",
     "type": "tv",
-    "name": "[ZA] Azam Sports 3",
-    "poster": "http://lgfp.one/WOJ5",
-    "background": "http://lgfp.one/WOJ5",
-    "logo": "http://lgfp.one/WOJ5",
+    "name": "[UK] DAZN 5",
+    "poster": "http://lgfp.one/WYA6",
+    "background": "http://lgfp.one/WYA6",
+    "logo": "http://lgfp.one/WYA6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ZA] Azam Sports 3 — futufc_all.json",
-    "url": ""
+    "description": "[UK] DAZN 5 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435402.m3u8"
   }
 }

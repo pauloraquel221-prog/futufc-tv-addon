@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1236",
     "type": "tv",
-    "name": "Globo TV Rede Amazônica Parintins",
-    "poster": "http://lgfp.one/RER0",
-    "background": "http://lgfp.one/RER0",
-    "logo": "http://lgfp.one/RER0",
+    "name": "[ARG] ESPN Extra",
+    "poster": "http://lgfp.one/WWX7",
+    "background": "http://lgfp.one/WWX7",
+    "logo": "http://lgfp.one/WWX7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Globo TV Rede Amazônica Parintins — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/350665.m3u8"
+    "description": "[ARG] ESPN Extra — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434361.m3u8"
   }
 }

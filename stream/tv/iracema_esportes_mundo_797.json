@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "[FR] CANAL+ Sport 5",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/435342.m3u8",
+      "title": "DAZN 1 (HLS)",
+      "url": "http://88.212.7.14/live/test_cai_hevc/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

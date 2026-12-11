@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_261",
     "type": "tv",
-    "name": "[ES] Movistar LaLiga 4",
-    "poster": "http://lgfp.one/WSH5",
-    "background": "http://lgfp.one/WSH5",
-    "logo": "http://lgfp.one/WSH5",
+    "name": "[DE] DAZN EVENT 5",
+    "poster": "http://lgfp.one/WQE2",
+    "background": "http://lgfp.one/WQE2",
+    "logo": "http://lgfp.one/WQE2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar LaLiga 4 — futufc_all.json",
+    "description": "[DE] DAZN EVENT 5 — meu_futebol.json",
     "url": ""
   }
 }

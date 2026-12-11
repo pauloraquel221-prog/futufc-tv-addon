@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1377",
     "type": "tv",
-    "name": "[USA] FOX SPORTS WEST",
-    "poster": "http://lgfp.one/WGV3",
-    "background": "http://lgfp.one/WGV3",
-    "logo": "http://lgfp.one/WGV3",
+    "name": "[DE] DAZN EVENT 3",
+    "poster": "http://lgfp.one/WQD9",
+    "background": "http://lgfp.one/WQD9",
+    "logo": "http://lgfp.one/WQD9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX SPORTS WEST — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 3 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356960.m3u8"
   }
 }

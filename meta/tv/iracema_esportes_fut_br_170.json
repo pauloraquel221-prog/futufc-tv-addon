@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_170",
     "type": "tv",
-    "name": "ESPN FHD",
-    "poster": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
-    "background": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
-    "logo": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+    "name": "Premiere 3 FHD",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "ESPN FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71911.ts"
+    "description": "Premiere 3 FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72241.ts"
   }
 }

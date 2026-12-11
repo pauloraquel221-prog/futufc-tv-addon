@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_43",
     "type": "tv",
-    "name": "Premiere 7 4K",
-    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
-    "background": "http://clbtw.net/static/logos/canais/premiere.png",
-    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+    "name": "ESPN 2 4K",
+    "poster": "http://clbtw.net/static/logos/canais/espn2.png",
+    "background": "http://clbtw.net/static/logos/canais/espn2.png",
+    "logo": "http://clbtw.net/static/logos/canais/espn2.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Premiere 7 4K — meu_futebol.json",
-    "url": ""
+    "description": "ESPN 2 4K — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30280.m3u8"
   }
 }

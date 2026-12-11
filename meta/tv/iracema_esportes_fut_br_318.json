@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_318",
     "type": "tv",
-    "name": "[FR] beINsports 6 MAX",
-    "poster": "http://lgfp.one/WVH8",
-    "background": "http://lgfp.one/WVH8",
-    "logo": "http://lgfp.one/WVH8",
+    "name": "SporTV 4K",
+    "poster": "http://clbtw.net/static/logos/canais/sportv.png",
+    "background": "http://clbtw.net/static/logos/canais/sportv.png",
+    "logo": "http://clbtw.net/static/logos/canais/sportv.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] beINsports 6 MAX — futufc_all.json",
+    "description": "SporTV 4K — futufc_all.json",
     "url": ""
   }
 }

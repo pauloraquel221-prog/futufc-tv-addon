@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_316",
     "type": "tv",
-    "name": "[FR] BeIn Sports Max 9",
-    "poster": "http://lgfp.one/WTR5",
-    "background": "http://lgfp.one/WTR5",
-    "logo": "http://lgfp.one/WTR5",
+    "name": "SporTV 4K",
+    "poster": "http://lgfp.one/OOJ1",
+    "background": "http://lgfp.one/OOJ1",
+    "logo": "http://lgfp.one/OOJ1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] BeIn Sports Max 9 — futufc_all.json",
-    "url": ""
+    "description": "SporTV 4K — meu_futebol.json",
+    "url": "http://138.204.86.4:8080/CAZE_TV/playlist.m3u8"
   }
 }

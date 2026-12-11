@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_545",
     "type": "tv",
-    "name": "GLOBO TV MORENA CORUMBÁ",
-    "poster": "http://lgfp.one/QCG8",
-    "background": "http://lgfp.one/QCG8",
-    "logo": "http://lgfp.one/QCG8",
+    "name": "GLOBO CURITIBA",
+    "poster": "http://lgfp.one/ORR0",
+    "background": "http://lgfp.one/ORR0",
+    "logo": "http://lgfp.one/ORR0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "GLOBO TV MORENA CORUMBÁ — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331710.m3u8"
+    "description": "GLOBO CURITIBA — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/353.m3u8"
   }
 }

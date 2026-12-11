@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_804",
     "type": "tv",
-    "name": "DAZN 1 (M3U)",
-    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_dazn.svg",
-    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_dazn.svg",
-    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_dazn.svg",
+    "name": "Globo TV Diario Mogi das Cruzes SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "DAZN 1 (M3U) — iracema_esportes_tv_td.json",
-    "url": "http://191.97.49.82:8001/play/a00m/index.m3u8"
+    "description": "Globo TV Diario Mogi das Cruzes SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/97597.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1271",
     "type": "tv",
-    "name": "[TR] SPORT SMART 2",
-    "poster": "http://lgfp.one/WYP7",
-    "background": "http://lgfp.one/WYP7",
-    "logo": "http://lgfp.one/WYP7",
+    "name": "[DE] DAZN EVENT 14",
+    "poster": "http://lgfp.one/WQC2",
+    "background": "http://lgfp.one/WQC2",
+    "logo": "http://lgfp.one/WQC2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[TR] SPORT SMART 2 — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 14 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433971.m3u8"
   }
 }

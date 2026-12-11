@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_939",
     "type": "tv",
-    "name": "[DE] Auto Motor Sport",
-    "poster": "http://lgfp.one/WPW9",
-    "background": "http://lgfp.one/WPW9",
-    "logo": "http://lgfp.one/WPW9",
+    "name": "Globo TV TEM Itapetininga FHD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] Auto Motor Sport — futufc_all.json",
-    "url": ""
+    "description": "Globo TV TEM Itapetininga FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/91435.ts"
   }
 }

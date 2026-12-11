@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_289",
     "type": "tv",
-    "name": "[FR] beIN Sport MAX 5",
-    "poster": "http://lgfp.one/WVG9",
-    "background": "http://lgfp.one/WVG9",
-    "logo": "http://lgfp.one/WVG9",
+    "name": "[DE] DAZN Fast+ FHD",
+    "poster": "http://lgfp.one/WPY6",
+    "background": "http://lgfp.one/WPY6",
+    "logo": "http://lgfp.one/WPY6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] beIN Sport MAX 5 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435299.m3u8"
+    "description": "[DE] DAZN Fast+ FHD — iracema_esportes_tv.json",
+    "url": ""
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1117",
     "type": "tv",
-    "name": "Caze TV FHD",
-    "poster": "https://img.faz-o-eli.online/cazetv.png",
-    "background": "https://img.faz-o-eli.online/cazetv.png",
-    "logo": "https://img.faz-o-eli.online/cazetv.png",
+    "name": "[ZA] SuperSport WWE",
+    "poster": "http://lgfp.one/WOK0",
+    "background": "http://lgfp.one/WOK0",
+    "logo": "http://lgfp.one/WOK0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Caze TV FHD — meu_futebol.json",
+    "description": "[ZA] SuperSport WWE — iracema_esportes_tv_combate_ppv.json",
     "url": ""
   }
 }

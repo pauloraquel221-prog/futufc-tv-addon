@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_929",
     "type": "tv",
-    "name": "[CA] TSN 2",
-    "poster": "http://lgfp.one/WNH8",
-    "background": "http://lgfp.one/WNH8",
-    "logo": "http://lgfp.one/WNH8",
+    "name": "Globo TV Sudoeste",
+    "poster": "http://lgfp.one/QCG9",
+    "background": "http://lgfp.one/QCG9",
+    "logo": "http://lgfp.one/QCG9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[CA] TSN 2 — iracema_esportes_tv.json",
-    "url": ""
+    "description": "Globo TV Sudoeste — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/329761.m3u8"
   }
 }

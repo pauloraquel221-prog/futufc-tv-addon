@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1365",
     "type": "tv",
-    "name": "[USA] FOX SPORTS SOUTH",
-    "poster": "http://lgfp.one/WGU7",
-    "background": "http://lgfp.one/WGU7",
-    "logo": "http://lgfp.one/WGU7",
+    "name": "[DE] DAZN EVENT 28",
+    "poster": "http://lgfp.one/WQD7",
+    "background": "http://lgfp.one/WQD7",
+    "logo": "http://lgfp.one/WQD7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX SPORTS SOUTH — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 28 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357665.m3u8"
   }
 }

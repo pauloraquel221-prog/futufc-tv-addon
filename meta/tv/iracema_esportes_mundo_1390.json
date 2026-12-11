@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1390",
     "type": "tv",
-    "name": "SBT",
-    "poster": "http://lgfp.one/SGW6",
-    "background": "http://lgfp.one/SGW6",
-    "logo": "http://lgfp.one/SGW6",
+    "name": "ESPN 4 4K",
+    "poster": "http://clbtw.net/static/logos/canais/foxsports1.png",
+    "background": "http://clbtw.net/static/logos/canais/foxsports1.png",
+    "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SBT — futufc_all.json",
+    "description": "ESPN 4 4K — futufc_all.json",
     "url": ""
   }
 }

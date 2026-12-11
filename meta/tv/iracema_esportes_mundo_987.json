@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_987",
     "type": "tv",
-    "name": "[DE] HBO MAX EVENT 1",
-    "poster": "http://lgfp.one/WRF9",
-    "background": "http://lgfp.one/WRF9",
-    "logo": "http://lgfp.one/WRF9",
+    "name": "[USA] FOX Sports Florida",
+    "poster": "http://lgfp.one/WGT8",
+    "background": "http://lgfp.one/WGT8",
+    "logo": "http://lgfp.one/WGT8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] HBO MAX EVENT 1 — meu_futebol.json",
+    "description": "[USA] FOX Sports Florida — meu_futebol.json",
     "url": ""
   }
 }

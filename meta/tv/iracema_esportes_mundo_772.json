@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_772",
     "type": "tv",
-    "name": "[DE] RTL+ Sport Event 2",
-    "poster": "http://lgfp.one/WQA9",
-    "background": "http://lgfp.one/WQA9",
-    "logo": "http://lgfp.one/WQA9",
+    "name": "[PT] DAZN 3",
+    "poster": "http://lgfp.one/WOA1",
+    "background": "http://lgfp.one/WOA1",
+    "logo": "http://lgfp.one/WOA1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] RTL+ Sport Event 2 — futufc_all.json",
-    "url": ""
+    "description": "[PT] DAZN 3 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433411.m3u8"
   }
 }

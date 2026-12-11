@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1045",
     "type": "tv",
-    "name": "[PT] Record TV",
-    "poster": "http://lgfp.one/WNT6",
-    "background": "http://lgfp.one/WNT6",
-    "logo": "http://lgfp.one/WNT6",
+    "name": "[USA] FOX SPORTS WEST",
+    "poster": "http://lgfp.one/WGV2",
+    "background": "http://lgfp.one/WGV2",
+    "logo": "http://lgfp.one/WGV2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[PT] Record TV — futufc_all.json",
+    "description": "[USA] FOX SPORTS WEST — meu_futebol.json",
     "url": ""
   }
 }

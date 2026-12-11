@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_501",
     "type": "tv",
-    "name": "[ZA] SuperSport Grandstand",
-    "poster": "http://lgfp.one/WOK4",
-    "background": "http://lgfp.one/WOK4",
-    "logo": "http://lgfp.one/WOK4",
+    "name": "[DE] Sky Sport Premier League FHD",
+    "poster": "http://lgfp.one/WPS4",
+    "background": "http://lgfp.one/WPS4",
+    "logo": "http://lgfp.one/WPS4",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ZA] SuperSport Grandstand — futufc_all.json",
+    "description": "[DE] Sky Sport Premier League FHD — futufc_all.json",
     "url": ""
   }
 }

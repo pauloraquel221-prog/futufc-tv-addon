@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1092",
     "type": "tv",
-    "name": "[DE] Sport 1",
-    "poster": "http://lgfp.one/WPU1",
-    "background": "http://lgfp.one/WPU1",
-    "logo": "http://lgfp.one/WPU1",
+    "name": "SBT Nacional",
+    "poster": "http://lgfp.one/RMZ2",
+    "background": "http://lgfp.one/RMZ2",
+    "logo": "http://lgfp.one/RMZ2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] Sport 1 — futufc_all.json",
-    "url": ""
+    "description": "SBT Nacional — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434279.m3u8"
   }
 }

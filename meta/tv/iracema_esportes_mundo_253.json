@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_253",
     "type": "tv",
-    "name": "[ES] Movistar La Resistencia",
-    "poster": "http://lgfp.one/WSU7",
-    "background": "http://lgfp.one/WSU7",
-    "logo": "http://lgfp.one/WSU7",
+    "name": "[DE] DAZN EVENT 3",
+    "poster": "http://lgfp.one/WQD9",
+    "background": "http://lgfp.one/WQD9",
+    "logo": "http://lgfp.one/WQD9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar La Resistencia — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434657.m3u8"
+    "description": "[DE] DAZN EVENT 3 — futufc_all.json",
+    "url": ""
   }
 }

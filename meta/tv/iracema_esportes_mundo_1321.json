@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1321",
     "type": "tv",
-    "name": "Premiere 3 HD",
-    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
-    "background": "http://clbtw.net/static/logos/canais/premiere.png",
-    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+    "name": "Combate FHD [H265]",
+    "poster": "http://lgfp.one/WRH2",
+    "background": "http://lgfp.one/WRH2",
+    "logo": "http://lgfp.one/WRH2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Premiere 3 HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72243.ts"
+    "description": "Combate FHD [H265] — iracema_esportes_tv_combate_ppv.json",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71845.ts"
   }
 }

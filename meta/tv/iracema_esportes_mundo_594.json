@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_594",
     "type": "tv",
-    "name": "[USA] PPV UFC FIGHT PASS",
-    "poster": "http://lgfp.one/WHB0",
-    "background": "http://lgfp.one/WHB0",
-    "logo": "http://lgfp.one/WHB0",
+    "name": "[ES] Movistar LaLiga",
+    "poster": "http://lgfp.one/WSH2",
+    "background": "http://lgfp.one/WSH2",
+    "logo": "http://lgfp.one/WSH2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] PPV UFC FIGHT PASS — iracema_esportes_tv_combate_ppv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431600.m3u8"
+    "description": "[ES] Movistar LaLiga — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435711.m3u8"
   }
 }

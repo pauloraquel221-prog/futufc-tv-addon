@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1213",
     "type": "tv",
-    "name": "[PT] Kombat Sport",
-    "poster": "http://lgfp.one/WNR0",
-    "background": "http://lgfp.one/WNR0",
-    "logo": "http://lgfp.one/WNR0",
+    "name": "SBT TV Jornal PE",
+    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[PT] Kombat Sport — futufc_all.json",
-    "url": ""
+    "description": "SBT TV Jornal PE — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/347184.m3u8"
   }
 }

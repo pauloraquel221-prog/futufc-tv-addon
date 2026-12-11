@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_63",
     "type": "tv",
-    "name": "PREMIERE MOSAICO",
-    "poster": "http://lgfp.one/AXJ",
-    "background": "http://lgfp.one/AXJ",
-    "logo": "http://lgfp.one/AXJ",
+    "name": "ESPN 4 FHD",
+    "poster": "http://clbtw.net/static/logos/canais/foxsports1.png",
+    "background": "http://clbtw.net/static/logos/canais/foxsports1.png",
+    "logo": "http://clbtw.net/static/logos/canais/foxsports1.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "PREMIERE MOSAICO — meu_futebol.json",
-    "url": ""
+    "description": "ESPN 4 FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71957.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_308",
     "type": "tv",
-    "name": "[FR] BeIn Sports Max 5",
-    "poster": "http://lgfp.one/WTR1",
-    "background": "http://lgfp.one/WTR1",
-    "logo": "http://lgfp.one/WTR1",
+    "name": "SporTV 4K",
+    "poster": "http://clbtw.net/static/logos/canais/sportv.png",
+    "background": "http://clbtw.net/static/logos/canais/sportv.png",
+    "logo": "http://clbtw.net/static/logos/canais/sportv.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] BeIn Sports Max 5 — futufc_all.json",
-    "url": ""
+    "description": "SporTV 4K — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131188.ts"
   }
 }

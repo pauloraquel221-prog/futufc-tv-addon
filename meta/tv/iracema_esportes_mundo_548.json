@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_548",
     "type": "tv",
-    "name": "Eurosport 1 Hungary",
-    "poster": "https://i.imgur.com/olQJgm7.png",
-    "background": "https://i.imgur.com/olQJgm7.png",
-    "logo": "https://i.imgur.com/olQJgm7.png",
+    "name": "[ES] FOX SPORTS 3",
+    "poster": "http://lgfp.one/WSF5",
+    "background": "http://lgfp.one/WSF5",
+    "logo": "http://lgfp.one/WSF5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Eurosport 1 Hungary — iracema_esportes_tv_td.json",
-    "url": "http://88.212.7.14/live/esp1_hun/index.m3u8"
+    "description": "[ES] FOX SPORTS 3 — futufc_all.json",
+    "url": ""
   }
 }

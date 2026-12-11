@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_816",
     "type": "tv",
-    "name": "DAZN 3",
-    "poster": "http://lgfp.one/XQX",
-    "background": "http://lgfp.one/XQX",
-    "logo": "http://lgfp.one/XQX",
+    "name": "Globo TV Gazeta Alagoas SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "DAZN 3 — futufc_all.json",
-    "url": ""
+    "description": "Globo TV Gazeta Alagoas SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131142.ts"
   }
 }

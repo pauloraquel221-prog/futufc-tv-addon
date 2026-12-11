@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1185",
     "type": "tv",
-    "name": "[FR] RMC Sport News",
-    "poster": "http://lgfp.one/WVJ8",
-    "background": "http://lgfp.one/WVJ8",
-    "logo": "http://lgfp.one/WVJ8",
+    "name": "SBT Thathi Vale FHD",
+    "poster": "http://lgfp.one/RMZ7",
+    "background": "http://lgfp.one/RMZ7",
+    "logo": "http://lgfp.one/RMZ7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] RMC Sport News — futufc_all.json",
+    "description": "SBT Thathi Vale FHD — iracema_esportes_tv.json",
     "url": ""
   }
 }

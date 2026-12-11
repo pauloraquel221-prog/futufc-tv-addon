@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_286",
     "type": "tv",
-    "name": "[FR] beIN Sport MAX 10",
-    "poster": "http://lgfp.one/WVG7",
-    "background": "http://lgfp.one/WVG7",
-    "logo": "http://lgfp.one/WVG7",
+    "name": "Sportv 3",
+    "poster": "http://lgfp.one/OOK2",
+    "background": "http://lgfp.one/OOK2",
+    "logo": "http://lgfp.one/OOK2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] beIN Sport MAX 10 — futufc_all.json",
-    "url": ""
+    "description": "Sportv 3 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30292.m3u8"
   }
 }

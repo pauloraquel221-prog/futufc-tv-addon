@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_34",
     "type": "tv",
-    "name": "[CA] SportsNet Pacific",
-    "poster": "http://lgfp.one/WNF2",
-    "background": "http://lgfp.one/WNF2",
-    "logo": "http://lgfp.one/WNF2",
+    "name": "[AU] Fox Sports 506",
+    "poster": "http://lgfp.one/WRW5",
+    "background": "http://lgfp.one/WRW5",
+    "logo": "http://lgfp.one/WRW5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[CA] SportsNet Pacific — iracema_esportes_tv.json",
-    "url": ""
+    "description": "[AU] Fox Sports 506 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434415.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_699",
     "type": "tv",
-    "name": "UFC 24H",
-    "poster": "http://lgfp.one/OOK7",
-    "background": "http://lgfp.one/OOK7",
-    "logo": "http://lgfp.one/OOK7",
+    "name": "[FR] BeIn Sports Max 4",
+    "poster": "http://lgfp.one/WTR0",
+    "background": "http://lgfp.one/WTR0",
+    "logo": "http://lgfp.one/WTR0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "UFC 24H — iracema_esportes_tv_combate_ppv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/227562.m3u8"
+    "description": "[FR] BeIn Sports Max 4 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434880.m3u8"
   }
 }

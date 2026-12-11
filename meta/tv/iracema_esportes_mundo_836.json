@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_836",
     "type": "tv",
-    "name": "[UK] Premier Sports 1",
-    "poster": "http://lgfp.one/WWV3",
-    "background": "http://lgfp.one/WWV3",
-    "logo": "http://lgfp.one/WWV3",
+    "name": "[TR] beIN Movies Action",
+    "poster": "http://lgfp.one/WZR6",
+    "background": "http://lgfp.one/WZR6",
+    "logo": "http://lgfp.one/WZR6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] Premier Sports 1 — futufc_all.json",
-    "url": ""
+    "description": "[TR] beIN Movies Action — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434359.m3u8"
   }
 }

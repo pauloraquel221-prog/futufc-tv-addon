@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_880",
     "type": "tv",
-    "name": "[USA] NBC SPORTS PHILADELFIA VIP",
-    "poster": "http://lgfp.one/WEE3",
-    "background": "http://lgfp.one/WEE3",
-    "logo": "http://lgfp.one/WEE3",
+    "name": "[TR] beIN Sports Haber",
+    "poster": "http://lgfp.one/WXT9",
+    "background": "http://lgfp.one/WXT9",
+    "logo": "http://lgfp.one/WXT9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] NBC SPORTS PHILADELFIA VIP — futufc_all.json",
-    "url": ""
+    "description": "[TR] beIN Sports Haber — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436304.m3u8"
   }
 }

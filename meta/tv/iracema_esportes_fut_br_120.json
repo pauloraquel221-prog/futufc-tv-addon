@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_120",
     "type": "tv",
-    "name": "ESPN 2 4K",
-    "poster": "http://clbtw.net/static/logos/canais/espn2.png",
-    "background": "http://clbtw.net/static/logos/canais/espn2.png",
-    "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+    "name": "ESPN SD",
+    "poster": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+    "background": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+    "logo": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "ESPN 2 4K — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71921.ts"
+    "description": "ESPN SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71914.ts"
   }
 }

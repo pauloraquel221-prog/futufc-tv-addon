@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_232",
     "type": "tv",
-    "name": "[ES] FOX SPORTS 3",
-    "poster": "http://lgfp.one/WSF5",
-    "background": "http://lgfp.one/WSF5",
-    "logo": "http://lgfp.one/WSF5",
+    "name": "[DE] DAZN EVENT 29",
+    "poster": "http://lgfp.one/WQD8",
+    "background": "http://lgfp.one/WQD8",
+    "logo": "http://lgfp.one/WQD8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] FOX SPORTS 3 — iracema_esportes_tv.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 29 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433968.m3u8"
   }
 }

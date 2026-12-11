@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1205",
     "type": "tv",
-    "name": "[IT] Sky Sport NBA HD",
-    "poster": "http://lgfp.one/WXO3",
-    "background": "http://lgfp.one/WXO3",
-    "logo": "http://lgfp.one/WXO3",
+    "name": "SBT TV Alterosa HD",
+    "poster": "http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png",
+    "background": "http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png",
+    "logo": "http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[IT] Sky Sport NBA HD — futufc_all.json",
+    "description": "SBT TV Alterosa HD — iracema_esportes_tv.json",
     "url": ""
   }
 }

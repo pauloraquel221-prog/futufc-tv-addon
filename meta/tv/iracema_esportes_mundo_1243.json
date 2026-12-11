@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1243",
     "type": "tv",
-    "name": "GLOBO TV SANTA CRUZ",
-    "poster": "http://lgfp.one/ASP",
-    "background": "http://lgfp.one/ASP",
-    "logo": "http://lgfp.one/ASP",
+    "name": "[24H] UFC 24H",
+    "poster": "http://lgfp.one/OOK7",
+    "background": "http://lgfp.one/OOK7",
+    "logo": "http://lgfp.one/OOK7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "GLOBO TV SANTA CRUZ — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/382.m3u8"
+    "description": "[24H] UFC 24H — iracema_esportes_tv.json",
+    "url": ""
   }
 }

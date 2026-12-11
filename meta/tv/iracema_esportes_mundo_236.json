@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_236",
     "type": "tv",
-    "name": "[ES] Movistar Clasicos",
-    "poster": "http://lgfp.one/WSQ1",
-    "background": "http://lgfp.one/WSQ1",
-    "logo": "http://lgfp.one/WSQ1",
+    "name": "[DE] DAZN EVENT 29",
+    "poster": "http://lgfp.one/WQC8",
+    "background": "http://lgfp.one/WQC8",
+    "logo": "http://lgfp.one/WQC8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar Clasicos — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434611.m3u8"
+    "description": "[DE] DAZN EVENT 29 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433958.m3u8"
   }
 }

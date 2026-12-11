@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_746",
     "type": "tv",
-    "name": "[DE] Edge Sport",
-    "poster": "http://lgfp.one/WPT2",
-    "background": "http://lgfp.one/WPT2",
-    "logo": "http://lgfp.one/WPT2",
+    "name": "[IT] ACI Sport TV",
+    "poster": "http://lgfp.one/WWY9",
+    "background": "http://lgfp.one/WWY9",
+    "logo": "http://lgfp.one/WWY9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] Edge Sport — futufc_all.json",
-    "url": ""
+    "description": "[IT] ACI Sport TV — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431526.m3u8"
   }
 }

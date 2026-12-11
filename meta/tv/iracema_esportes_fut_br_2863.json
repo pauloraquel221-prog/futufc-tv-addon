@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2863",
+    "type": "tv",
+    "name": "[FR] beINsports 8 MAX",
+    "poster": "http://lgfp.one/WVH7",
+    "background": "http://lgfp.one/WVH7",
+    "logo": "http://lgfp.one/WVH7",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[FR] beINsports 8 MAX — meu_futebol.json",
+    "url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8"
+  }
+}

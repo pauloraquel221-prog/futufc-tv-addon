@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_469",
     "type": "tv",
-    "name": "GLOBO NEWS [FHD]",
-    "poster": "http://lgfp.one/VNB",
-    "background": "http://lgfp.one/VNB",
-    "logo": "http://lgfp.one/VNB",
+    "name": "TNT Sports Box Office (HLS)",
+    "poster": "http://lgfp.one/WYP7",
+    "background": "http://lgfp.one/WYP7",
+    "logo": "http://lgfp.one/WYP7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "GLOBO NEWS [FHD] — iracema_esportes_tv_td.json",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/30196.m3u8"
+    "description": "TNT Sports Box Office (HLS) — iracema_esportes_tv.json",
+    "url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5be1be871843b56328bc3ef1/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel"
   }
 }

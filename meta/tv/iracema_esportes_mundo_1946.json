@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_1946",
+    "type": "tv",
+    "name": "[DE] RTL+ Sport Event 3",
+    "poster": "http://lgfp.one/WPI1",
+    "background": "http://lgfp.one/WPI1",
+    "logo": "http://lgfp.one/WPI1",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "[DE] RTL+ Sport Event 3 — iracema_esportes_tv.json",
+    "url": "https://tvpi.travny.workers.dev/tvp2.m3u"
+  }
+}

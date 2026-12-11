@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1519",
     "type": "tv",
-    "name": "SportyNet 4 SD",
-    "poster": "https://img.faz-o-eli.online/sportynet.png",
-    "background": "https://img.faz-o-eli.online/sportynet.png",
-    "logo": "https://img.faz-o-eli.online/sportynet.png",
+    "name": "Premiere 7 4K",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SportyNet 4 SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184586.ts"
+    "description": "Premiere 7 4K — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103477.ts"
   }
 }

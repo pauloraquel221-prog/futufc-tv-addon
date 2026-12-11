@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_124",
     "type": "tv",
-    "name": "ESPN 2 HD",
-    "poster": "http://clbtw.net/static/logos/canais/espn2.png",
-    "background": "http://clbtw.net/static/logos/canais/espn2.png",
-    "logo": "http://clbtw.net/static/logos/canais/espn2.png",
+    "name": "[ARG] ESPN Extra",
+    "poster": "http://lgfp.one/WWX7",
+    "background": "http://lgfp.one/WWX7",
+    "logo": "http://lgfp.one/WWX7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "ESPN 2 HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71922.ts"
+    "description": "[ARG] ESPN Extra — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434361.m3u8"
   }
 }

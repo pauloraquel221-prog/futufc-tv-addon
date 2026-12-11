@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_556",
     "type": "tv",
-    "name": "FOX SPORTS 2",
-    "poster": "http://lgfp.one/AOC",
-    "background": "http://lgfp.one/AOC",
-    "logo": "http://lgfp.one/AOC",
+    "name": "[ES] LaLiga TV Hypermotion",
+    "poster": "http://lgfp.one/WSF9",
+    "background": "http://lgfp.one/WSF9",
+    "logo": "http://lgfp.one/WSF9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "FOX SPORTS 2 — futufc_all.json",
+    "description": "[ES] LaLiga TV Hypermotion — futufc_all.json",
     "url": ""
   }
 }

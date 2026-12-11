@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_223",
     "type": "tv",
-    "name": "[ES] DAZN F1",
-    "poster": "http://lgfp.one/WSE2",
-    "background": "http://lgfp.one/WSE2",
-    "logo": "http://lgfp.one/WSE2",
+    "name": "[DE] DAZN EVENT 26",
+    "poster": "http://lgfp.one/WQD5",
+    "background": "http://lgfp.one/WQD5",
+    "logo": "http://lgfp.one/WQD5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] DAZN F1 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434492.m3u8"
+    "description": "[DE] DAZN EVENT 26 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433980.m3u8"
   }
 }

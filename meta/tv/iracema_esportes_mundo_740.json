@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_740",
     "type": "tv",
-    "name": "[DE] DYN SPORT 5",
-    "poster": "http://lgfp.one/WQL4",
-    "background": "http://lgfp.one/WQL4",
-    "logo": "http://lgfp.one/WQL4",
+    "name": "[FR] DAZN 2 LEAUGE 1",
+    "poster": "http://lgfp.one/WVK2",
+    "background": "http://lgfp.one/WVK2",
+    "logo": "http://lgfp.one/WVK2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] DYN SPORT 5 — futufc_all.json",
+    "description": "[FR] DAZN 2 LEAUGE 1 — futufc_all.json",
     "url": ""
   }
 }

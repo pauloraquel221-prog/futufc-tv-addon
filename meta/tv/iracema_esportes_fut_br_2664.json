@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2664",
+    "type": "tv",
+    "name": "[ES] beIN Sports ñ",
+    "poster": "http://lgfp.one/WSE4",
+    "background": "http://lgfp.one/WSE4",
+    "logo": "http://lgfp.one/WSE4",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[ES] beIN Sports ñ — meu_futebol.json",
+    "url": "http://92.114.85.87:8014/play/a00a/index.m3u8"
+  }
+}

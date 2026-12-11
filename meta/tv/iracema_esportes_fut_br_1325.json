@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1325",
     "type": "tv",
-    "name": "[USA] CBS Sports Network",
-    "poster": "http://lgfp.one/WGF5",
-    "background": "http://lgfp.one/WGF5",
-    "logo": "http://lgfp.one/WGF5",
+    "name": "[DE] DAZN EVENT 22",
+    "poster": "http://lgfp.one/WQD1",
+    "background": "http://lgfp.one/WQD1",
+    "logo": "http://lgfp.one/WQD1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] CBS Sports Network — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 22 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433909.m3u8"
   }
 }

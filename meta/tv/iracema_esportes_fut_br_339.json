@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_339",
     "type": "tv",
-    "name": "[UK] TNT Sports 3",
-    "poster": "http://lgfp.one/WWX6",
-    "background": "http://lgfp.one/WWX6",
-    "logo": "http://lgfp.one/WWX6",
+    "name": "Canal Goat FHD",
+    "poster": "http://lgfp.one/WRG5",
+    "background": "http://lgfp.one/WRG5",
+    "logo": "http://lgfp.one/WRG5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[UK] TNT Sports 3 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435726.m3u8"
+    "description": "Canal Goat FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434254.m3u8"
   }
 }

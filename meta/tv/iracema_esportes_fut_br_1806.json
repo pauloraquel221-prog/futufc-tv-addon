@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_1806",
+    "type": "tv",
+    "name": "Combate SD",
+    "poster": "http://lgfp.one/WRH4",
+    "background": "http://lgfp.one/WRH4",
+    "logo": "http://lgfp.one/WRH4",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "Combate SD — meu_futebol.json",
+    "url": "http://185.57.68.33:80/110/index.m3u8"
+  }
+}

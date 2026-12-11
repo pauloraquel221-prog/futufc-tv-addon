@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1180",
     "type": "tv",
-    "name": "[FR] RMC Sport 4",
-    "poster": "http://lgfp.one/WVJ3",
-    "background": "http://lgfp.one/WVJ3",
-    "logo": "http://lgfp.one/WVJ3",
+    "name": "SBT TAMBAU PB",
+    "poster": "http://lgfp.one/RMZ2",
+    "background": "http://lgfp.one/RMZ2",
+    "logo": "http://lgfp.one/RMZ2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] RMC Sport 4 — futufc_all.json",
+    "description": "SBT TAMBAU PB — iracema_esportes_tv.json",
     "url": ""
   }
 }

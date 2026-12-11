@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_921",
     "type": "tv",
-    "name": "[CA] SportsNet PPV",
-    "poster": "http://lgfp.one/WNF3",
-    "background": "http://lgfp.one/WNF3",
-    "logo": "http://lgfp.one/WNF3",
+    "name": "GLOBO TV SERGIPE",
+    "poster": "http://lgfp.one/ASG",
+    "background": "http://lgfp.one/ASG",
+    "logo": "http://lgfp.one/ASG",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[CA] SportsNet PPV — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433203.m3u8"
+    "description": "GLOBO TV SERGIPE — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/359.m3u8"
   }
 }

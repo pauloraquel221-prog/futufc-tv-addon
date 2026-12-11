@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Eleven Sports (M3U8)",
-      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
+      "title": "[UK] Sky Sports News",
+      "url": "http://178.134.1.158:8081/eurosport/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

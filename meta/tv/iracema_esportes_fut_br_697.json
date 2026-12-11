@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_697",
     "type": "tv",
-    "name": "[DE] DAZN 1 Bar FHD",
-    "poster": "http://lgfp.one/WPY2",
-    "background": "http://lgfp.one/WPY2",
-    "logo": "http://lgfp.one/WPY2",
+    "name": "Globo Rede Bahia SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN 1 Bar FHD — iracema_esportes_tv.json",
-    "url": ""
+    "description": "Globo Rede Bahia SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72024.ts"
   }
 }

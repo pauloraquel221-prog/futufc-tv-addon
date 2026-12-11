@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_425",
     "type": "tv",
-    "name": "[UK] Sky Sports Mix",
-    "poster": "http://lgfp.one/WWW7",
-    "background": "http://lgfp.one/WWW7",
-    "logo": "http://lgfp.one/WWW7",
+    "name": "[DE] Sky Sport Bundesliga 10",
+    "poster": "http://lgfp.one/WQF1",
+    "background": "http://lgfp.one/WQF1",
+    "logo": "http://lgfp.one/WQF1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] Sky Sports Mix — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435717.m3u8"
+    "description": "[DE] Sky Sport Bundesliga 10 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433981.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2100",
+    "type": "tv",
+    "name": "[DE] DYN SPORT 5",
+    "poster": "http://clbtw.net/static/logos/canais/combate.png",
+    "background": "http://clbtw.net/static/logos/canais/combate.png",
+    "logo": "http://clbtw.net/static/logos/canais/combate.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[DE] DYN SPORT 5 — iracema_esportes_tv.json",
+    "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U"
+  }
+}

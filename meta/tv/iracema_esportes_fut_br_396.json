@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_396",
     "type": "tv",
-    "name": "Space",
-    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/space-logoworld.png",
-    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/space-logoworld.png",
-    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/space-logoworld.png",
+    "name": "[UK] TNT Sports 5",
+    "poster": "http://lgfp.one/WTH2",
+    "background": "http://lgfp.one/WTH2",
+    "logo": "http://lgfp.one/WTH2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Space — iracema_esportes_tv_td.json",
-    "url": "http://45.171.64.30:6060/play/a04n/index.m3u8"
+    "description": "[UK] TNT Sports 5 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435728.m3u8"
   }
 }

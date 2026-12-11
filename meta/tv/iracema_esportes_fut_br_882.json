@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_882",
     "type": "tv",
-    "name": "Outros Eventos | Esportes",
-    "poster": "http://lgfp.one/RNZ0",
-    "background": "http://lgfp.one/RNZ0",
-    "logo": "http://lgfp.one/RNZ0",
+    "name": "Globo TV Morena FHD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Outros Eventos | Esportes — futufc_all.json",
-    "url": ""
+    "description": "Globo TV Morena FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72076.ts"
   }
 }

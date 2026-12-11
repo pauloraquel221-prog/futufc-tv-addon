@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1061",
     "type": "tv",
-    "name": "[DE] Sky Sport Bundesliga 3",
-    "poster": "http://lgfp.one/WQF6",
-    "background": "http://lgfp.one/WQF6",
-    "logo": "http://lgfp.one/WQF6",
+    "name": "SBT Curitiba Rede Massa",
+    "poster": "http://lgfp.one/RMZ2",
+    "background": "http://lgfp.one/RMZ2",
+    "logo": "http://lgfp.one/RMZ2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] Sky Sport Bundesliga 3 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433986.m3u8"
+    "description": "SBT Curitiba Rede Massa — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/348108.m3u8"
   }
 }

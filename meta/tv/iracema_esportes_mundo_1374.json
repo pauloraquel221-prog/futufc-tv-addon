@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1374",
     "type": "tv",
-    "name": "Prime Video 3",
-    "poster": "http://lgfp.one/DPF4",
-    "background": "http://lgfp.one/DPF4",
-    "logo": "http://lgfp.one/DPF4",
+    "name": "ESPN 3 4K",
+    "poster": "http://clbtw.net/static/logos/canais/espn.png",
+    "background": "http://clbtw.net/static/logos/canais/espn.png",
+    "logo": "http://clbtw.net/static/logos/canais/espn.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Prime Video 3 — futufc_all.json",
+    "description": "ESPN 3 4K — futufc_all.json",
     "url": ""
   }
 }

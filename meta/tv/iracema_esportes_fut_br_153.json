@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_153",
     "type": "tv",
-    "name": "ESPN 5 4K",
-    "poster": "http://clbtw.net/static/logos/canais/foxsports2.png",
-    "background": "http://clbtw.net/static/logos/canais/foxsports2.png",
-    "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
+    "name": "Premiere 2 4K",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "ESPN 5 4K — meu_futebol.json",
+    "description": "Premiere 2 4K — futufc_all.json",
     "url": ""
   }
 }

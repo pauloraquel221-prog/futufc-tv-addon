@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_680",
     "type": "tv",
-    "name": "SBT TV Alterosa HD",
-    "poster": "http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png",
-    "background": "http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png",
-    "logo": "http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png",
+    "name": "Globo Rede Amazonica Amapa SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SBT TV Alterosa HD — futufc_all.json",
-    "url": ""
+    "description": "Globo Rede Amazonica Amapa SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/133057.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_360",
     "type": "tv",
-    "name": "HBO Max 15",
-    "poster": "http://lgfp.one/MXO9",
-    "background": "http://lgfp.one/MXO9",
-    "logo": "http://lgfp.one/MXO9",
+    "name": "Caze TV FHD",
+    "poster": "https://img.faz-o-eli.online/cazetv.png",
+    "background": "https://img.faz-o-eli.online/cazetv.png",
+    "logo": "https://img.faz-o-eli.online/cazetv.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "HBO Max 15 — futufc_all.json",
+    "description": "Caze TV FHD — futufc_all.json",
     "url": ""
   }
 }

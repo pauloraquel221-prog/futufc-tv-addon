@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_lutas_ppv_33",
     "type": "tv",
-    "name": "[USA] PFL MMA",
-    "poster": "http://lgfp.one/WHK0",
-    "background": "http://lgfp.one/WHK0",
-    "logo": "http://lgfp.one/WHK0",
+    "name": "Combate SD",
+    "poster": "http://lgfp.one/WHB0",
+    "background": "http://lgfp.one/WHB0",
+    "logo": "http://lgfp.one/WHB0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "UFC, MMA & Lutas",
       "Ao Vivo"
     ],
-    "description": "[USA] PFL MMA — iracema_esportes_tv_combate_ppv.json",
-    "url": ""
+    "description": "Combate SD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431600.m3u8"
   }
 }

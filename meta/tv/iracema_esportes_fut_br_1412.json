@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1412",
     "type": "tv",
-    "name": "[USA] Women's Sports Network",
-    "poster": "http://lgfp.one/WHL5",
-    "background": "http://lgfp.one/WHL5",
-    "logo": "http://lgfp.one/WHL5",
+    "name": "[DE] DAZN EVENT INFO",
+    "poster": "http://lgfp.one/WQE7",
+    "background": "http://lgfp.one/WQE7",
+    "logo": "http://lgfp.one/WQE7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] Women's Sports Network — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT INFO — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433977.m3u8"
   }
 }

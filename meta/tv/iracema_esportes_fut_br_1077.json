@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1077",
     "type": "tv",
-    "name": "[DE] Sky Sport F1",
-    "poster": "http://lgfp.one/WPS0",
-    "background": "http://lgfp.one/WPS0",
-    "logo": "http://lgfp.one/WPS0",
+    "name": "SBT Interior SP",
+    "poster": "http://lgfp.one/RMZ2",
+    "background": "http://lgfp.one/RMZ2",
+    "logo": "http://lgfp.one/RMZ2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] Sky Sport F1 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433850.m3u8"
+    "description": "SBT Interior SP — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/379588.m3u8"
   }
 }

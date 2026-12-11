@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_917",
     "type": "tv",
-    "name": "[CA] SportsNet One",
-    "poster": "http://lgfp.one/WNE8",
-    "background": "http://lgfp.one/WNE8",
-    "logo": "http://lgfp.one/WNE8",
+    "name": "GLOBO TV SANTA CRUZ",
+    "poster": "http://lgfp.one/ASF",
+    "background": "http://lgfp.one/ASF",
+    "logo": "http://lgfp.one/ASF",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[CA] SportsNet One — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433199.m3u8"
+    "description": "GLOBO TV SANTA CRUZ — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/382.m3u8"
   }
 }

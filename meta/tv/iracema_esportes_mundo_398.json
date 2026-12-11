@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_398",
     "type": "tv",
-    "name": "[TR] beIN Sports 5",
-    "poster": "http://lgfp.one/WXT9",
-    "background": "http://lgfp.one/WXT9",
-    "logo": "http://lgfp.one/WXT9",
+    "name": "[DE] Sky Sport 5",
+    "poster": "http://lgfp.one/WPX7",
+    "background": "http://lgfp.one/WPX7",
+    "logo": "http://lgfp.one/WPX7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[TR] beIN Sports 5 — futufc_all.json",
+    "description": "[DE] Sky Sport 5 — meu_futebol.json",
     "url": ""
   }
 }

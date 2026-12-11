@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_841",
     "type": "tv",
-    "name": "SportyNet 1 4K",
-    "poster": "http://lgfp.one/OOK2",
-    "background": "http://lgfp.one/OOK2",
-    "logo": "http://lgfp.one/OOK2",
+    "name": "Globo TV Integracao Uberaba FHD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SportyNet 1 4K — futufc_all.json",
-    "url": ""
+    "description": "Globo TV Integracao Uberaba FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/133052.ts"
   }
 }

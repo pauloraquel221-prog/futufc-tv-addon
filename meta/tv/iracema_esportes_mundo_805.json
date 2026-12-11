@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_805",
     "type": "tv",
-    "name": "[FR] RMC Sport 6",
-    "poster": "http://lgfp.one/WVJ5",
-    "background": "http://lgfp.one/WVJ5",
-    "logo": "http://lgfp.one/WVJ5",
+    "name": "[PT] SPORT TV 5 FHD",
+    "poster": "http://lgfp.one/WOB2",
+    "background": "http://lgfp.one/WOB2",
+    "logo": "http://lgfp.one/WOB2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] RMC Sport 6 — futufc_all.json",
+    "description": "[PT] SPORT TV 5 FHD — meu_futebol.json",
     "url": ""
   }
 }

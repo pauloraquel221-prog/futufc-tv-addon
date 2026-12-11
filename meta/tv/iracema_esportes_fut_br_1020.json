@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1020",
     "type": "tv",
-    "name": "[DE] More Than Sports TV",
-    "poster": "http://lgfp.one/WPT6",
-    "background": "http://lgfp.one/WPT6",
-    "logo": "http://lgfp.one/WPT6",
+    "name": "SBT Bahia (TV ARATU)",
+    "poster": "http://lgfp.one/SGW6",
+    "background": "http://lgfp.one/SGW6",
+    "logo": "http://lgfp.one/SGW6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] More Than Sports TV — futufc_all.json",
-    "url": ""
+    "description": "SBT Bahia (TV ARATU) — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/358389.m3u8"
   }
 }

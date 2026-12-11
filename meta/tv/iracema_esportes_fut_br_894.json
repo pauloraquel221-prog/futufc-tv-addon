@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_894",
     "type": "tv",
-    "name": "[AU] Fox Sports 504",
-    "poster": "http://lgfp.one/WTL6",
-    "background": "http://lgfp.one/WTL6",
-    "logo": "http://lgfp.one/WTL6",
+    "name": "Globo TV Paraiba FHD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[AU] Fox Sports 504 — iracema_esportes_tv.json",
-    "url": ""
+    "description": "Globo TV Paraiba FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306779.ts"
   }
 }

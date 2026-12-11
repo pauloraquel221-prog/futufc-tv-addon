@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_759",
     "type": "tv",
-    "name": "[DE] Magenta Sport 20",
-    "poster": "http://lgfp.one/WQI3",
-    "background": "http://lgfp.one/WQI3",
-    "logo": "http://lgfp.one/WQI3",
+    "name": "[IT] Sky Sport Max HD",
+    "poster": "http://lgfp.one/WXO2",
+    "background": "http://lgfp.one/WXO2",
+    "logo": "http://lgfp.one/WXO2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] Magenta Sport 20 — futufc_all.json",
+    "description": "[IT] Sky Sport Max HD — futufc_all.json",
     "url": ""
   }
 }

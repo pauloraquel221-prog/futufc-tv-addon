@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1306",
     "type": "tv",
-    "name": "OneFootball 1 SD",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Combate FHD",
+    "poster": "http://clbtw.net/static/logos/canais/combate.png",
+    "background": "http://clbtw.net/static/logos/canais/combate.png",
+    "logo": "http://clbtw.net/static/logos/canais/combate.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "OneFootball 1 SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/185802.ts"
+    "description": "Combate FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71842.ts"
   }
 }

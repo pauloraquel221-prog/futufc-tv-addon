@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_3070",
+    "type": "tv",
+    "name": "Globo Rede Bahia TV Oeste SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "Globo Rede Bahia TV Oeste SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306612.ts"
+  }
+}

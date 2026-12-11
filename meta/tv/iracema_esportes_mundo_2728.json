@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_2728",
+    "type": "tv",
+    "name": "[USA] PPV 02",
+    "poster": "http://lgfp.one/WGZ5",
+    "background": "http://lgfp.one/WGZ5",
+    "logo": "http://lgfp.one/WGZ5",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "[USA] PPV 02 — meu_futebol.json",
+    "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8"
+  }
+}

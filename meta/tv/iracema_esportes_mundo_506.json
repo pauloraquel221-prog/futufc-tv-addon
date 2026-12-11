@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_506",
     "type": "tv",
-    "name": "[ZA] SuperSport Tennis",
-    "poster": "http://lgfp.one/WOK8",
-    "background": "http://lgfp.one/WOK8",
-    "logo": "http://lgfp.one/WOK8",
+    "name": "[DE] Sky Sport Top Event FHD",
+    "poster": "http://lgfp.one/WPS6",
+    "background": "http://lgfp.one/WPS6",
+    "logo": "http://lgfp.one/WPS6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ZA] SuperSport Tennis — futufc_all.json",
+    "description": "[DE] Sky Sport Top Event FHD — meu_futebol.json",
     "url": ""
   }
 }

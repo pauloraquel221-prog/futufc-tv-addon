@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_624",
     "type": "tv",
-    "name": "ESPN 3 4K",
-    "poster": "http://clbtw.net/static/logos/canais/espn.png",
-    "background": "http://clbtw.net/static/logos/canais/espn.png",
-    "logo": "http://clbtw.net/static/logos/canais/espn.png",
+    "name": "[ES] Movistar Liga De Campeones 4",
+    "poster": "http://lgfp.one/WSH8",
+    "background": "http://lgfp.one/WSH8",
+    "logo": "http://lgfp.one/WSH8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "ESPN 3 4K — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103504.ts"
+    "description": "[ES] Movistar Liga De Campeones 4 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433197.m3u8"
   }
 }

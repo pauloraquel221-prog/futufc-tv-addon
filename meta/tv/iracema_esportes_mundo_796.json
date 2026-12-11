@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_796",
     "type": "tv",
-    "name": "[FR] CANAL+ Sport 4",
-    "poster": "http://lgfp.one/WVL1",
-    "background": "http://lgfp.one/WVL1",
-    "logo": "http://lgfp.one/WVL1",
+    "name": "[PT] SPORT TV 4 FHD",
+    "poster": "http://lgfp.one/WOB1",
+    "background": "http://lgfp.one/WOB1",
+    "logo": "http://lgfp.one/WOB1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] CANAL+ Sport 4 — futufc_all.json",
-    "url": ""
+    "description": "[PT] SPORT TV 4 FHD — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/364751.m3u8"
   }
 }

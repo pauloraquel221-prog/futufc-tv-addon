@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_669",
     "type": "tv",
-    "name": "SBT SERGIPE -TV APERIPER HD",
-    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "name": "Globo RBS TV Uruguaiana SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SBT SERGIPE -TV APERIPER HD — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/379588.m3u8"
+    "description": "Globo RBS TV Uruguaiana SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306679.ts"
   }
 }

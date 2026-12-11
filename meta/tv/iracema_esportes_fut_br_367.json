@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_367",
     "type": "tv",
-    "name": "HBO Max 3",
-    "poster": "http://lgfp.one/BJV0",
-    "background": "http://lgfp.one/BJV0",
-    "logo": "http://lgfp.one/BJV0",
+    "name": "GE TV",
+    "poster": "http://lgfp.one/PXD3",
+    "background": "http://lgfp.one/PXD3",
+    "logo": "http://lgfp.one/PXD3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "HBO Max 3 — futufc_all.json",
-    "url": ""
+    "description": "GE TV — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356960.m3u8"
   }
 }

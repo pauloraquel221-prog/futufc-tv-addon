@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1272",
     "type": "tv",
-    "name": "[TR] Sports TV",
-    "poster": "http://lgfp.one/WYP8",
-    "background": "http://lgfp.one/WYP8",
-    "logo": "http://lgfp.one/WYP8",
+    "name": "[DE] DAZN EVENT 13",
+    "poster": "http://lgfp.one/WQC1",
+    "background": "http://lgfp.one/WQC1",
+    "logo": "http://lgfp.one/WQC1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[TR] Sports TV — futufc_all.json",
+    "description": "[DE] DAZN EVENT 13 — futufc_all.json",
     "url": ""
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_417",
     "type": "tv",
-    "name": "Band Arapuan PB",
-    "poster": "http://lgfp.one/QAU8",
-    "background": "http://lgfp.one/QAU8",
-    "logo": "http://lgfp.one/QAU8",
+    "name": "[UK] TNT Sports 9",
+    "poster": "http://lgfp.one/WWX9",
+    "background": "http://lgfp.one/WWX9",
+    "logo": "http://lgfp.one/WWX9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Band Arapuan PB — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330635.m3u8"
+    "description": "[UK] TNT Sports 9 — futufc_all.json",
+    "url": ""
   }
 }

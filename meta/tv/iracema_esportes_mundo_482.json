@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_482",
     "type": "tv",
-    "name": "[USA] FOX SPORTS TENNESSEE",
-    "poster": "http://lgfp.one/WGV2",
-    "background": "http://lgfp.one/WGV2",
-    "logo": "http://lgfp.one/WGV2",
+    "name": "[DE] Sky Sport Golf FHD",
+    "poster": "http://lgfp.one/WPS1",
+    "background": "http://lgfp.one/WPS1",
+    "logo": "http://lgfp.one/WPS1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX SPORTS TENNESSEE — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport Golf FHD — meu_futebol.json",
+    "url": "http://92.114.85.87:8014/play/a004/index.m3u8"
   }
 }

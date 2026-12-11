@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_248",
     "type": "tv",
-    "name": "[ES] Movistar Estrenos",
-    "poster": "http://lgfp.one/WSQ5",
-    "background": "http://lgfp.one/WSQ5",
-    "logo": "http://lgfp.one/WSQ5",
+    "name": "[DE] DAZN EVENT 30",
+    "poster": "http://lgfp.one/WQE0",
+    "background": "http://lgfp.one/WQE0",
+    "logo": "http://lgfp.one/WQE0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar Estrenos — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434615.m3u8"
+    "description": "[DE] DAZN EVENT 30 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357664.m3u8"
   }
 }

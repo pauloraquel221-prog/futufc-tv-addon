@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_119",
     "type": "tv",
-    "name": "ESPN 2 (United States) HD (720p)",
-    "poster": "https://i.imgur.com/00tsvjE.png",
-    "background": "https://i.imgur.com/00tsvjE.png",
-    "logo": "https://i.imgur.com/00tsvjE.png",
+    "name": "ESPN EXTRA",
+    "poster": "http://lgfp.one/ANY",
+    "background": "http://lgfp.one/ANY",
+    "logo": "http://lgfp.one/ANY",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "ESPN 2 (United States) HD (720p) — iracema_esportes_tv_td.json",
-    "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
+    "description": "ESPN EXTRA — futufc_all.json",
+    "url": ""
   }
 }

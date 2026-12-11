@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1298",
     "type": "tv",
-    "name": "[UK] Sky Sports Football",
-    "poster": "http://lgfp.one/WWW3",
-    "background": "http://lgfp.one/WWW3",
-    "logo": "http://lgfp.one/WWW3",
+    "name": "[DE] DAZN EVENT 17",
+    "poster": "http://lgfp.one/WQC5",
+    "background": "http://lgfp.one/WQC5",
+    "logo": "http://lgfp.one/WQC5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[UK] Sky Sports Football — futufc_all.json",
+    "description": "[DE] DAZN EVENT 17 — futufc_all.json",
     "url": ""
   }
 }

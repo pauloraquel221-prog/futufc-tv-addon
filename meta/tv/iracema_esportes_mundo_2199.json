@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_2199",
+    "type": "tv",
+    "name": "[UK] Premier Sports 1",
+    "poster": "http://clbtw.net/static/logos/canais/sportv.png",
+    "background": "http://clbtw.net/static/logos/canais/sportv.png",
+    "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "[UK] Premier Sports 1 — iracema_esportes_tv.json",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131132.ts"
+  }
+}

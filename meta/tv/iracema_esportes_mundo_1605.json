@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_1605",
+    "type": "tv",
+    "name": "SporTV 4K",
+    "poster": "http://lgfp.one/OOJ1",
+    "background": "http://lgfp.one/OOJ1",
+    "logo": "http://lgfp.one/OOJ1",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "SporTV 4K — meu_futebol.json",
+    "url": "http://138.204.86.4:8080/CAZE_TV/playlist.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_808",
     "type": "tv",
-    "name": "[FR] RMC Sport News",
-    "poster": "http://lgfp.one/WVJ8",
-    "background": "http://lgfp.one/WVJ8",
-    "logo": "http://lgfp.one/WVJ8",
+    "name": "[PT] SPORT TV 6",
+    "poster": "http://lgfp.one/WNV7",
+    "background": "http://lgfp.one/WNV7",
+    "logo": "http://lgfp.one/WNV7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] RMC Sport News — futufc_all.json",
+    "description": "[PT] SPORT TV 6 — meu_futebol.json",
     "url": ""
   }
 }

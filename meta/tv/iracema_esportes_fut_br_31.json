@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_31",
     "type": "tv",
-    "name": "Premiere 5 FHD [H265]",
-    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
-    "background": "http://clbtw.net/static/logos/canais/premiere.png",
-    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
+    "name": "ESPN 1",
+    "poster": "http://lgfp.one/AOA",
+    "background": "http://lgfp.one/AOA",
+    "logo": "http://lgfp.one/AOA",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Premiere 5 FHD [H265] — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72250.ts"
+    "description": "ESPN 1 — futufc_all.json",
+    "url": ""
   }
 }

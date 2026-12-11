@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_474",
     "type": "tv",
-    "name": "[USA] FOX SPORTS SOUTHEAST",
-    "poster": "http://lgfp.one/WGU8",
-    "background": "http://lgfp.one/WGU8",
-    "logo": "http://lgfp.one/WGU8",
+    "name": "[DE] Sky Sport Bundesliga FHD",
+    "poster": "http://lgfp.one/WQH0",
+    "background": "http://lgfp.one/WQH0",
+    "logo": "http://lgfp.one/WQH0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX SPORTS SOUTHEAST — futufc_all.json",
+    "description": "[DE] Sky Sport Bundesliga FHD — futufc_all.json",
     "url": ""
   }
 }

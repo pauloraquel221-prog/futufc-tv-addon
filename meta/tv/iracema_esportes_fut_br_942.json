@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_942",
     "type": "tv",
-    "name": "[DE] DYN SPORT 11",
-    "poster": "http://lgfp.one/WQJ5",
-    "background": "http://lgfp.one/WQJ5",
-    "logo": "http://lgfp.one/WQJ5",
+    "name": "Globo TV TEM Sao Jose do Rio Preto FHD",
+    "poster": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
+    "background": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
+    "logo": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DYN SPORT 11 — futufc_all.json",
-    "url": ""
+    "description": "Globo TV TEM Sao Jose do Rio Preto FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131155.ts"
   }
 }

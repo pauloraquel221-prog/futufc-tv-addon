@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_235",
     "type": "tv",
-    "name": "[DE] HBO MAX EVENT 1",
-    "poster": "http://lgfp.one/WRF9",
-    "background": "http://lgfp.one/WRF9",
-    "logo": "http://lgfp.one/WRF9",
+    "name": "Premiere 7 4K",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] HBO MAX EVENT 1 — meu_futebol.json",
-    "url": ""
+    "description": "Premiere 7 4K — meu_futebol.json",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72266.ts"
   }
 }

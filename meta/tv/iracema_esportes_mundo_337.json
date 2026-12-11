@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_337",
     "type": "tv",
-    "name": "[IT] Sky Sport 24 HD",
-    "poster": "http://lgfp.one/WXO1",
-    "background": "http://lgfp.one/WXO1",
-    "logo": "http://lgfp.one/WXO1",
+    "name": "[DE] EUROSPORT 360 15",
+    "poster": "http://lgfp.one/WRJ1",
+    "background": "http://lgfp.one/WRJ1",
+    "logo": "http://lgfp.one/WRJ1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[IT] Sky Sport 24 HD — futufc_all.json",
-    "url": ""
+    "description": "[DE] EUROSPORT 360 15 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30291.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_103",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 4",
-    "poster": "http://lgfp.one/WQE1",
-    "background": "http://lgfp.one/WQE1",
-    "logo": "http://lgfp.one/WQE1",
+    "name": "[CA] TSN 5",
+    "poster": "http://lgfp.one/WNI1",
+    "background": "http://lgfp.one/WNI1",
+    "logo": "http://lgfp.one/WNI1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN EVENT 4 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433971.m3u8"
+    "description": "[CA] TSN 5 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433957.m3u8"
   }
 }

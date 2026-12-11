@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Eurosport 1 (M3U8)",
-      "url": "http://178.134.1.158:8081/eurosport/index.m3u8",
+      "title": "Combate 4K",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184048.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

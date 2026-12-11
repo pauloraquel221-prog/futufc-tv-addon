@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1395",
     "type": "tv",
-    "name": "[USA] PX Sports",
-    "poster": "http://lgfp.one/WEI7",
-    "background": "http://lgfp.one/WEI7",
-    "logo": "http://lgfp.one/WEI7",
+    "name": "[DE] DAZN EVENT 6",
+    "poster": "http://lgfp.one/WQE3",
+    "background": "http://lgfp.one/WQE3",
+    "logo": "http://lgfp.one/WQE3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] PX Sports — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 6 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433850.m3u8"
   }
 }

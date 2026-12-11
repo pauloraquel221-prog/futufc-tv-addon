@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_2763",
+    "type": "tv",
+    "name": "[USA] PPV 16",
+    "poster": "http://lgfp.one/WHA8",
+    "background": "http://lgfp.one/WHA8",
+    "logo": "http://lgfp.one/WHA8",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "[USA] PPV 16 — meu_futebol.json",
+    "url": "http://190.108.93.180:8000/play/a032/index.m3u8"
+  }
+}

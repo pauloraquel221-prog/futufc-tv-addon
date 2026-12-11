@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_852",
     "type": "tv",
-    "name": "[UK] TNT Sports 5",
-    "poster": "http://lgfp.one/WWX8",
-    "background": "http://lgfp.one/WWX8",
-    "logo": "http://lgfp.one/WWX8",
+    "name": "[TR] beIN Movies Turk",
+    "poster": "http://lgfp.one/WXS1",
+    "background": "http://lgfp.one/WXS1",
+    "logo": "http://lgfp.one/WXS1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] TNT Sports 5 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435728.m3u8"
+    "description": "[TR] beIN Movies Turk — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433438.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_446",
     "type": "tv",
-    "name": "[USA] FOX Sport 2",
-    "poster": "http://lgfp.one/WGT3",
-    "background": "http://lgfp.one/WGT3",
-    "logo": "http://lgfp.one/WGT3",
+    "name": "[DE] Sky Sport Bundesliga 4",
+    "poster": "http://lgfp.one/WQF8",
+    "background": "http://lgfp.one/WQF8",
+    "logo": "http://lgfp.one/WQF8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX Sport 2 — futufc_all.json",
+    "description": "[DE] Sky Sport Bundesliga 4 — futufc_all.json",
     "url": ""
   }
 }

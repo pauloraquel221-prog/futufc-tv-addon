@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_802",
     "type": "tv",
-    "name": "DAZN 02",
-    "poster": "http://lgfp.one/XQR",
-    "background": "http://lgfp.one/XQR",
-    "logo": "http://lgfp.one/XQR",
+    "name": "Globo TV Diario Mogi das Cruzes FHD",
+    "poster": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
+    "background": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
+    "logo": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "DAZN 02 — futufc_all.json",
-    "url": ""
+    "description": "Globo TV Diario Mogi das Cruzes FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131100.ts"
   }
 }

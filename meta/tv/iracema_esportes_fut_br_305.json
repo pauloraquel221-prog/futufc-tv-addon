@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_305",
     "type": "tv",
-    "name": "[FR] BeIn Sports Max 4",
-    "poster": "http://lgfp.one/WTR0",
-    "background": "http://lgfp.one/WTR0",
-    "logo": "http://lgfp.one/WTR0",
+    "name": "SporTV 4 FHD",
+    "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+    "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+    "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] BeIn Sports Max 4 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434880.m3u8"
+    "description": "SporTV 4 FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330083.m3u8"
   }
 }

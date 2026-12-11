@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1387",
     "type": "tv",
-    "name": "[USA] NBC SPORTS NETWORK VIP",
-    "poster": "http://lgfp.one/WEE2",
-    "background": "http://lgfp.one/WEE2",
-    "logo": "http://lgfp.one/WEE2",
+    "name": "[DE] DAZN EVENT 5",
+    "poster": "http://lgfp.one/WQE2",
+    "background": "http://lgfp.one/WQE2",
+    "logo": "http://lgfp.one/WQE2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] NBC SPORTS NETWORK VIP — futufc_all.json",
+    "description": "[DE] DAZN EVENT 5 — meu_futebol.json",
     "url": ""
   }
 }

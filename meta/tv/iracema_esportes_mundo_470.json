@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_470",
     "type": "tv",
-    "name": "[USA] FOX SPORTS SAN DIEGO HD",
-    "poster": "http://lgfp.one/WGU6",
-    "background": "http://lgfp.one/WGU6",
-    "logo": "http://lgfp.one/WGU6",
+    "name": "[DE] Sky Sport Bundesliga FHD",
+    "poster": "http://lgfp.one/WQH0",
+    "background": "http://lgfp.one/WQH0",
+    "logo": "http://lgfp.one/WQH0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX SPORTS SAN DIEGO HD — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport Bundesliga FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434617.m3u8"
   }
 }

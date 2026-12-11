@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_lutas_ppv_83",
+    "type": "tv",
+    "name": "UFC Fight Pass 2",
+    "poster": "http://lgfp.one/DYS4",
+    "background": "http://lgfp.one/DYS4",
+    "logo": "http://lgfp.one/DYS4",
+    "posterShape": "landscape",
+    "genres": [
+      "UFC, MMA & Lutas",
+      "Ao Vivo"
+    ],
+    "description": "UFC Fight Pass 2 — meu_futebol.json",
+    "url": "http://190.61.101.11:7050/play/a06t/index.m3u8"
+  }
+}

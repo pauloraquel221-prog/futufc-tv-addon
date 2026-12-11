@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_538",
     "type": "tv",
-    "name": "DAZN 4",
-    "poster": "https://i.imgur.com/jT1eKIi.png",
-    "background": "https://i.imgur.com/jT1eKIi.png",
-    "logo": "https://i.imgur.com/jT1eKIi.png",
+    "name": "[ES] Eurosport 1",
+    "poster": "http://lgfp.one/WSF3",
+    "background": "http://lgfp.one/WSF3",
+    "logo": "http://lgfp.one/WSF3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "DAZN 4 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132331.m3u8"
+    "description": "[ES] Eurosport 1 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434503.m3u8"
   }
 }

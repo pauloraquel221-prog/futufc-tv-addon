@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1266",
     "type": "tv",
-    "name": "HBO Max 1",
-    "poster": "http://lgfp.one/BJU8",
-    "background": "http://lgfp.one/BJU8",
-    "logo": "http://lgfp.one/BJU8",
+    "name": "[ES] ESPN Deportes",
+    "poster": "http://lgfp.one/WSF1",
+    "background": "http://lgfp.one/WSF1",
+    "logo": "http://lgfp.one/WSF1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "HBO Max 1 — futufc_all.json",
+    "description": "[ES] ESPN Deportes — futufc_all.json",
     "url": ""
   }
 }

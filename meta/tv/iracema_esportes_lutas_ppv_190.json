@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_lutas_ppv_190",
+    "type": "tv",
+    "name": "[USA] PPV 15",
+    "poster": "http://lgfp.one/WHA7",
+    "background": "http://lgfp.one/WHA7",
+    "logo": "http://lgfp.one/WHA7",
+    "posterShape": "landscape",
+    "genres": [
+      "UFC, MMA & Lutas",
+      "Ao Vivo"
+    ],
+    "description": "[USA] PPV 15 — meu_futebol.json",
+    "url": "http://158.172.217.18:8000/play/a00d/index.m3u8"
+  }
+}

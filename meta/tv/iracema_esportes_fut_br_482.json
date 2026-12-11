@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_482",
     "type": "tv",
-    "name": "Globo RBS TV POA",
-    "poster": "http://lgfp.one/RUU4",
-    "background": "http://lgfp.one/RUU4",
-    "logo": "http://lgfp.one/RUU4",
+    "name": "[USA] Off the Record",
+    "poster": "http://lgfp.one/WIK4",
+    "background": "http://lgfp.one/WIK4",
+    "logo": "http://lgfp.one/WIK4",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Globo RBS TV POA — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/364754.m3u8"
+    "description": "[USA] Off the Record — futufc_all.json",
+    "url": ""
   }
 }

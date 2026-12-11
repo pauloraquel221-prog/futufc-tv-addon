@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_828",
     "type": "tv",
-    "name": "[TR] SPORT SMART 1",
-    "poster": "http://lgfp.one/WYP6",
-    "background": "http://lgfp.one/WYP6",
-    "logo": "http://lgfp.one/WYP6",
+    "name": "[TR] BeIn Gurme",
+    "poster": "http://lgfp.one/WOB1",
+    "background": "http://lgfp.one/WOB1",
+    "logo": "http://lgfp.one/WOB1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[TR] SPORT SMART 1 — futufc_all.json",
-    "url": ""
+    "description": "[TR] BeIn Gurme — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433421.m3u8"
   }
 }

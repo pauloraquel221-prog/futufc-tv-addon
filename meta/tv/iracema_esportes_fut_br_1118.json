@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1118",
     "type": "tv",
-    "name": "[ES] Movistar Estrenos",
-    "poster": "http://lgfp.one/WSQ5",
-    "background": "http://lgfp.one/WSQ5",
-    "logo": "http://lgfp.one/WSQ5",
+    "name": "SBT PERNAMBUCO",
+    "poster": "http://lgfp.one/SGW6",
+    "background": "http://lgfp.one/SGW6",
+    "logo": "http://lgfp.one/SGW6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar Estrenos — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434615.m3u8"
+    "description": "SBT PERNAMBUCO — iracema_esportes_tv.json",
+    "url": ""
   }
 }

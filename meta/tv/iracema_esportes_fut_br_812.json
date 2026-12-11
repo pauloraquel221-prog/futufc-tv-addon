@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_812",
     "type": "tv",
-    "name": "DAZN 2 FHD",
-    "poster": "http://clbtw.net/static/logos/canais/dazn.png",
-    "background": "http://clbtw.net/static/logos/canais/dazn.png",
-    "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+    "name": "Globo TV Fronteira Presidente Prudente SD",
+    "poster": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
+    "background": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
+    "logo": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "DAZN 2 FHD — futufc_all.json",
-    "url": ""
+    "description": "Globo TV Fronteira Presidente Prudente SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131177.ts"
   }
 }

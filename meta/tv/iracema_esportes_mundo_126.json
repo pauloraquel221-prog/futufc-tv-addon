@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_126",
     "type": "tv",
-    "name": "[DE] EUROSPORT 360 1",
-    "poster": "http://lgfp.one/WRI5",
-    "background": "http://lgfp.one/WRI5",
-    "logo": "http://lgfp.one/WRI5",
+    "name": "[DE] DAZN EVENT 1",
+    "poster": "http://lgfp.one/WQB7",
+    "background": "http://lgfp.one/WQB7",
+    "logo": "http://lgfp.one/WQB7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] EUROSPORT 360 1 — iracema_esportes_tv.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 1 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433973.m3u8"
   }
 }

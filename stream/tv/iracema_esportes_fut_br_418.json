@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "Band Bahia",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/321926.m3u8",
+      "title": "Prime Video 1",
+      "url": "https://tvpi.travny.workers.dev/tvpdokument.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

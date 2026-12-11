@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_2757",
+    "type": "tv",
+    "name": "[USA] PPV 14",
+    "poster": "http://lgfp.one/WHA6",
+    "background": "http://lgfp.one/WHA6",
+    "logo": "http://lgfp.one/WHA6",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "[USA] PPV 14 — meu_futebol.json",
+    "url": "http://45.5.117.57:8200/play/a032/index.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_667",
     "type": "tv",
-    "name": "ESPN Latin America Mexico (1080p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "name": "[FR] beIN Sport MAX 5",
+    "poster": "http://lgfp.one/WVG9",
+    "background": "http://lgfp.one/WVG9",
+    "logo": "http://lgfp.one/WVG9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "ESPN Latin America Mexico (1080p) — iracema_esportes_tv_td.json",
-    "url": "http://168.228.44.241:9997/play/a06p/index.m3u8"
+    "description": "[FR] beIN Sport MAX 5 — futufc_all.json",
+    "url": ""
   }
 }

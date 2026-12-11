@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_788",
     "type": "tv",
-    "name": "[FR] CANAL+ Sport 1",
-    "poster": "http://lgfp.one/WVK7",
-    "background": "http://lgfp.one/WVK7",
-    "logo": "http://lgfp.one/WVK7",
+    "name": "[PT] SPORT TV 2 FHD",
+    "poster": "http://lgfp.one/WOA9",
+    "background": "http://lgfp.one/WOA9",
+    "logo": "http://lgfp.one/WOA9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] CANAL+ Sport 1 — futufc_all.json",
+    "description": "[PT] SPORT TV 2 FHD — meu_futebol.json",
     "url": ""
   }
 }

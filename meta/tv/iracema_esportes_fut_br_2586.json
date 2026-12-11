@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2586",
+    "type": "tv",
+    "name": "[DE] Sky Sport Bundesliga 5",
+    "poster": "http://lgfp.one/WQG0",
+    "background": "http://lgfp.one/WQG0",
+    "logo": "http://lgfp.one/WQG0",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[DE] Sky Sport Bundesliga 5 — meu_futebol.json",
+    "url": "http://89.201.163.244:8080/hls/hdmi.m3u8"
+  }
+}

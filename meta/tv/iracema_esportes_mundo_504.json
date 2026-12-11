@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_504",
     "type": "tv",
-    "name": "[ZA] SuperSport PSL",
-    "poster": "http://lgfp.one/WOK6",
-    "background": "http://lgfp.one/WOK6",
-    "logo": "http://lgfp.one/WOK6",
+    "name": "[DE] Sky Sport Top Event FHD",
+    "poster": "http://lgfp.one/WPS6",
+    "background": "http://lgfp.one/WPS6",
+    "logo": "http://lgfp.one/WPS6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ZA] SuperSport PSL — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport Top Event FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433410.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1415",
     "type": "tv",
-    "name": "[ZA] Azam Sports 3",
-    "poster": "http://lgfp.one/WOJ5",
-    "background": "http://lgfp.one/WOJ5",
-    "logo": "http://lgfp.one/WOJ5",
+    "name": "[DE] DAZN Fast+ FHD",
+    "poster": "http://lgfp.one/WPY6",
+    "background": "http://lgfp.one/WPY6",
+    "logo": "http://lgfp.one/WPY6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ZA] Azam Sports 3 — futufc_all.json",
+    "description": "[DE] DAZN Fast+ FHD — iracema_esportes_tv.json",
     "url": ""
   }
 }

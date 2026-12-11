@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1007",
     "type": "tv",
-    "name": "[DE] Magenta Sport 16",
-    "poster": "http://lgfp.one/WQH9",
-    "background": "http://lgfp.one/WQH9",
-    "logo": "http://lgfp.one/WQH9",
+    "name": "SBT Allamanda RO",
+    "poster": "http://gstaticontent.com/images/2449a2b4976db3d6d8efdbd249a40971.png",
+    "background": "http://gstaticontent.com/images/2449a2b4976db3d6d8efdbd249a40971.png",
+    "logo": "http://gstaticontent.com/images/2449a2b4976db3d6d8efdbd249a40971.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] Magenta Sport 16 — futufc_all.json",
-    "url": ""
+    "description": "SBT Allamanda RO — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/360390.m3u8"
   }
 }

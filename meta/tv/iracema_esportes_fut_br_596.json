@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_596",
     "type": "tv",
-    "name": "SBT Alterosa",
-    "poster": "http://lgfp.one/SGW6",
-    "background": "http://lgfp.one/SGW6",
-    "logo": "http://lgfp.one/SGW6",
+    "name": "Globo News 4K",
+    "poster": "http://clbtw.net/static/logos/canais/globonews.png",
+    "background": "http://clbtw.net/static/logos/canais/globonews.png",
+    "logo": "http://clbtw.net/static/logos/canais/globonews.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SBT Alterosa — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/296293.m3u8"
+    "description": "Globo News 4K — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90248.ts"
   }
 }

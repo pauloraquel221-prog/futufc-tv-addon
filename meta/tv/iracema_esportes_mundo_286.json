@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_286",
     "type": "tv",
-    "name": "[FR] beIN Sport MAX 10",
-    "poster": "http://lgfp.one/WVG7",
-    "background": "http://lgfp.one/WVG7",
-    "logo": "http://lgfp.one/WVG7",
+    "name": "[DE] DAZN EVENT INFO",
+    "poster": "http://lgfp.one/WQE7",
+    "background": "http://lgfp.one/WQE7",
+    "logo": "http://lgfp.one/WQE7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] beIN Sport MAX 10 — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT INFO — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433977.m3u8"
   }
 }

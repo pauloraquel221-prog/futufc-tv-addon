@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_430",
     "type": "tv",
-    "name": "[UK] Sky Sports NFL",
-    "poster": "http://lgfp.one/WWW9",
-    "background": "http://lgfp.one/WWW9",
-    "logo": "http://lgfp.one/WWW9",
+    "name": "[DE] Sky Sport Bundesliga 2",
+    "poster": "http://lgfp.one/WQF4",
+    "background": "http://lgfp.one/WQF4",
+    "logo": "http://lgfp.one/WQF4",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] Sky Sports NFL — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport Bundesliga 2 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434494.m3u8"
   }
 }

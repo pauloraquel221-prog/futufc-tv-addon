@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1510",
     "type": "tv",
-    "name": "SportyNet 3 4K",
-    "poster": "http://lgfp.one/OOJ1",
-    "background": "http://lgfp.one/OOJ1",
-    "logo": "http://lgfp.one/OOJ1",
+    "name": "Premiere 6 4K",
+    "poster": "http://clbtw.net/static/logos/canais/espn2.png",
+    "background": "http://clbtw.net/static/logos/canais/espn2.png",
+    "logo": "http://clbtw.net/static/logos/canais/espn2.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SportyNet 3 4K — futufc_all.json",
-    "url": ""
+    "description": "Premiere 6 4K — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356966.m3u8"
   }
 }

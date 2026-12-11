@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1159",
     "type": "tv",
-    "name": "[FR] BFM Sport",
-    "poster": "http://lgfp.one/WTS5",
-    "background": "http://lgfp.one/WTS5",
-    "logo": "http://lgfp.one/WTS5",
+    "name": "SBT RS HD",
+    "poster": "http://clbtw.net/static/logos/canais/sbt.png",
+    "background": "http://clbtw.net/static/logos/canais/sbt.png",
+    "logo": "http://clbtw.net/static/logos/canais/sbt.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] BFM Sport — futufc_all.json",
-    "url": ""
+    "description": "SBT RS HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/75028.ts"
   }
 }

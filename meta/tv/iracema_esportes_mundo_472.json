@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_472",
     "type": "tv",
-    "name": "[USA] FOX SPORTS SOUTH",
-    "poster": "http://lgfp.one/WGU7",
-    "background": "http://lgfp.one/WGU7",
-    "logo": "http://lgfp.one/WGU7",
+    "name": "[DE] Sky Sport Bundesliga FHD",
+    "poster": "http://lgfp.one/WQH0",
+    "background": "http://lgfp.one/WQH0",
+    "logo": "http://lgfp.one/WQH0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX SPORTS SOUTH — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport Bundesliga FHD — meu_futebol.json",
+    "url": "http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8"
   }
 }

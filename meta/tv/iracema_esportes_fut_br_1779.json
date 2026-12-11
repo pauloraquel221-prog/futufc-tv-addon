@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_1779",
+    "type": "tv",
+    "name": "Combate FHD",
+    "poster": "http://lgfp.one/WRH1",
+    "background": "http://lgfp.one/WRH1",
+    "logo": "http://lgfp.one/WRH1",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "Combate FHD — meu_futebol.json",
+    "url": "http://45.186.106.207:8000/play/a08v/index.m3u8"
+  }
+}

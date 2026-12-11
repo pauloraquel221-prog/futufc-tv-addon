@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_591",
     "type": "tv",
-    "name": "[USA] ESPN News",
-    "poster": "http://lgfp.one/WDH1",
-    "background": "http://lgfp.one/WDH1",
-    "logo": "http://lgfp.one/WDH1",
+    "name": "[ES] Movistar Golf",
+    "poster": "http://lgfp.one/WSH1",
+    "background": "http://lgfp.one/WSH1",
+    "logo": "http://lgfp.one/WSH1",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] ESPN News — meu_futebol.json",
+    "description": "[ES] Movistar Golf — futufc_all.json",
     "url": ""
   }
 }

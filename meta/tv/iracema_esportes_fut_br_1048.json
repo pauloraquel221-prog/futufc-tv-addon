@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1048",
     "type": "tv",
-    "name": "[DE] Sky Sport 7",
-    "poster": "http://lgfp.one/WPX9",
-    "background": "http://lgfp.one/WPX9",
-    "logo": "http://lgfp.one/WPX9",
+    "name": "SBT CENTRAL",
+    "poster": "http://lgfp.one/SGW6",
+    "background": "http://lgfp.one/SGW6",
+    "logo": "http://lgfp.one/SGW6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] Sky Sport 7 — iracema_esportes_tv.json",
-    "url": ""
+    "description": "SBT CENTRAL — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356696.m3u8"
   }
 }

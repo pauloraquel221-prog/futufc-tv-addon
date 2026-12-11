@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_230",
     "type": "tv",
-    "name": "[ES] Eurosport 2",
-    "poster": "http://lgfp.one/WSF4",
-    "background": "http://lgfp.one/WSF4",
-    "logo": "http://lgfp.one/WSF4",
+    "name": "[DE] DAZN EVENT 27",
+    "poster": "http://lgfp.one/WQD6",
+    "background": "http://lgfp.one/WQD6",
+    "logo": "http://lgfp.one/WQD6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] Eurosport 2 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434504.m3u8"
+    "description": "[DE] DAZN EVENT 27 — futufc_all.json",
+    "url": ""
   }
 }

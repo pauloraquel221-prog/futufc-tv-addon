@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1230",
     "type": "tv",
-    "name": "[PT] SPORT TV NBA",
-    "poster": "http://lgfp.one/WNV9",
-    "background": "http://lgfp.one/WNV9",
-    "logo": "http://lgfp.one/WNV9",
+    "name": "SBT VTV Santos Campinas FHD",
+    "poster": "http://lgfp.one/RMZ2",
+    "background": "http://lgfp.one/RMZ2",
+    "logo": "http://lgfp.one/RMZ2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[PT] SPORT TV NBA — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433369.m3u8"
+    "description": "SBT VTV Santos Campinas FHD — iracema_esportes_tv.json",
+    "url": ""
   }
 }

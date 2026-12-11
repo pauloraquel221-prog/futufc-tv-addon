@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2893",
+    "type": "tv",
+    "name": "[FR] CANAL+ Sport 3",
+    "poster": "http://lgfp.one/WVK9",
+    "background": "http://lgfp.one/WVK9",
+    "logo": "http://lgfp.one/WVK9",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[FR] CANAL+ Sport 3 — meu_futebol.json",
+    "url": "http://181.78.49.113:9999/play/a06h/index.m3u8"
+  }
+}

@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "DAZN 1 (HLS)",
-      "url": "http://88.212.7.14/live/test_cai_hevc/playlist.m3u8",
+      "title": "Globo TV Diario Mogi das Cruzes HD",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/97596.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

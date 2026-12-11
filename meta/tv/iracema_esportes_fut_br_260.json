@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_260",
     "type": "tv",
-    "name": "[DE] HBO MAX EVENT 21",
-    "poster": "http://lgfp.one/WRH2",
-    "background": "http://lgfp.one/WRH2",
-    "logo": "http://lgfp.one/WRH2",
+    "name": "Premiere Clubes 4K",
+    "poster": "http://clbtw.net/static/logos/canais/premiere.png",
+    "background": "http://clbtw.net/static/logos/canais/premiere.png",
+    "logo": "http://clbtw.net/static/logos/canais/premiere.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] HBO MAX EVENT 21 — futufc_all.json",
-    "url": ""
+    "description": "Premiere Clubes 4K — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/227562.m3u8"
   }
 }

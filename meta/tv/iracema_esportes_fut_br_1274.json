@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1274",
     "type": "tv",
-    "name": "[TR] TRT Sport 2",
-    "poster": "http://lgfp.one/WZD4",
-    "background": "http://lgfp.one/WZD4",
-    "logo": "http://lgfp.one/WZD4",
+    "name": "[DE] DAZN EVENT 15",
+    "poster": "http://lgfp.one/WQC3",
+    "background": "http://lgfp.one/WQC3",
+    "logo": "http://lgfp.one/WQC3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[TR] TRT Sport 2 — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 15 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433953.m3u8"
   }
 }

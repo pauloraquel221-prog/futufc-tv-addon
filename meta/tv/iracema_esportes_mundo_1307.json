@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1307",
     "type": "tv",
-    "name": "Outros Eventos | Esportes",
-    "poster": "http://lgfp.one/RNZ0",
-    "background": "http://lgfp.one/RNZ0",
-    "logo": "http://lgfp.one/RNZ0",
+    "name": "Combate 4K",
+    "poster": "http://lgfp.one/WRH0",
+    "background": "http://lgfp.one/WRH0",
+    "logo": "http://lgfp.one/WRH0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "Outros Eventos | Esportes — futufc_all.json",
-    "url": ""
+    "description": "Combate 4K — meu_futebol.json",
+    "url": "http://181.78.197.59:8000/play/a081/index.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1363",
     "type": "tv",
-    "name": "[USA] FOX SPORTS SAN DIEGO HD",
-    "poster": "http://lgfp.one/WGU6",
-    "background": "http://lgfp.one/WGU6",
-    "logo": "http://lgfp.one/WGU6",
+    "name": "[DE] DAZN EVENT 28",
+    "poster": "http://lgfp.one/WQD7",
+    "background": "http://lgfp.one/WQD7",
+    "logo": "http://lgfp.one/WQD7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX SPORTS SAN DIEGO HD — futufc_all.json",
+    "description": "[DE] DAZN EVENT 28 — iracema_esportes_tv.json",
     "url": ""
   }
 }

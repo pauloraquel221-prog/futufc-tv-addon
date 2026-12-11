@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_658",
     "type": "tv",
-    "name": "SBT Ribeirao Preto HD",
-    "poster": "http://clbtw.net/static/logos/canais/sbt.png",
-    "background": "http://clbtw.net/static/logos/canais/sbt.png",
-    "logo": "http://clbtw.net/static/logos/canais/sbt.png",
+    "name": "Globo RBS TV Santa Cruz do Sul SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SBT Ribeirao Preto HD — futufc_all.json",
-    "url": ""
+    "description": "Globo RBS TV Santa Cruz do Sul SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306609.ts"
   }
 }

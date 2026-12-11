@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2669",
+    "type": "tv",
+    "name": "[ES] beIN Sports Xtra ñ",
+    "poster": "http://lgfp.one/WSD7",
+    "background": "http://lgfp.one/WSD7",
+    "logo": "http://lgfp.one/WSD7",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[ES] beIN Sports Xtra ñ — meu_futebol.json",
+    "url": "http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8"
+  }
+}

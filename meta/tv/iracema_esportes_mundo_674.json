@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_674",
     "type": "tv",
-    "name": "SporTV 2 FHD",
-    "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
-    "background": "http://clbtw.net/static/logos/canais/sportv2.png",
-    "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+    "name": "[FR] beIN Sport Max 6",
+    "poster": "http://lgfp.one/WVH0",
+    "background": "http://lgfp.one/WVH0",
+    "logo": "http://lgfp.one/WVH0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SporTV 2 FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72321.ts"
+    "description": "[FR] beIN Sport Max 6 — futufc_all.json",
+    "url": ""
   }
 }

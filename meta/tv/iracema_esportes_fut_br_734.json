@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_734",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 24",
-    "poster": "http://lgfp.one/WQD3",
-    "background": "http://lgfp.one/WQD3",
-    "logo": "http://lgfp.one/WQD3",
+    "name": "Globo RPC TV Ponta Grossa HD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN EVENT 24 — iracema_esportes_tv.json",
-    "url": ""
+    "description": "Globo RPC TV Ponta Grossa HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72037.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_826",
     "type": "tv",
-    "name": "NSPORTS 24HRS",
-    "poster": "http://lgfp.one/SBS9",
-    "background": "http://lgfp.one/SBS9",
-    "logo": "http://lgfp.one/SBS9",
+    "name": "Globo TV Grande Rio HD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "NSPORTS 24HRS — futufc_all.json",
-    "url": ""
+    "description": "Globo TV Grande Rio HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306768.ts"
   }
 }

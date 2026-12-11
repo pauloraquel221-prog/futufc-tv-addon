@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1332",
     "type": "tv",
-    "name": "[USA] Fight Sport HD",
-    "poster": "http://lgfp.one/WET4",
-    "background": "http://lgfp.one/WET4",
-    "logo": "http://lgfp.one/WET4",
+    "name": "[DE] DAZN EVENT 23",
+    "poster": "http://lgfp.one/WQD2",
+    "background": "http://lgfp.one/WQD2",
+    "logo": "http://lgfp.one/WQD2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] Fight Sport HD — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431004.m3u8"
+    "description": "[DE] DAZN EVENT 23 — futufc_all.json",
+    "url": ""
   }
 }

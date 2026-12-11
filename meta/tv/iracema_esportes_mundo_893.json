@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_893",
     "type": "tv",
-    "name": "[ZA] Azam Sport 2",
-    "poster": "http://lgfp.one/WOL4",
-    "background": "http://lgfp.one/WOL4",
-    "logo": "http://lgfp.one/WOL4",
+    "name": "[TR] Eurosport 1",
+    "poster": "http://lgfp.one/WXU4",
+    "background": "http://lgfp.one/WXU4",
+    "logo": "http://lgfp.one/WXU4",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ZA] Azam Sport 2 — futufc_all.json",
-    "url": ""
+    "description": "[TR] Eurosport 1 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436305.m3u8"
   }
 }

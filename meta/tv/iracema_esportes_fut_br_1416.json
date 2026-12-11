@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1416",
     "type": "tv",
-    "name": "[ZA] Azam Sports 4",
-    "poster": "http://lgfp.one/WOJ6",
-    "background": "http://lgfp.one/WOJ6",
-    "logo": "http://lgfp.one/WOJ6",
+    "name": "[DE] DAZN EVENT INFO",
+    "poster": "http://lgfp.one/WQD7",
+    "background": "http://lgfp.one/WQD7",
+    "logo": "http://lgfp.one/WQD7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ZA] Azam Sports 4 — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT INFO — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433967.m3u8"
   }
 }

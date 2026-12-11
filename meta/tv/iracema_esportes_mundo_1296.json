@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1296",
     "type": "tv",
-    "name": "OneFootball 01",
-    "poster": "http://lgfp.one/ROC2",
-    "background": "http://lgfp.one/ROC2",
-    "logo": "http://lgfp.one/ROC2",
+    "name": "[USA] UFC",
+    "poster": "http://lgfp.one/WHN6",
+    "background": "http://lgfp.one/WHN6",
+    "logo": "http://lgfp.one/WHN6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "OneFootball 01 — futufc_all.json",
-    "url": ""
+    "description": "[USA] UFC — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436305.m3u8"
   }
 }

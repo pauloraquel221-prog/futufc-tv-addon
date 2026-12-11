@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1020",
     "type": "tv",
-    "name": "[DE] HBO MAX EVENT 25",
-    "poster": "http://lgfp.one/WRH6",
-    "background": "http://lgfp.one/WRH6",
-    "logo": "http://lgfp.one/WRH6",
+    "name": "[USA] FOX SPORTS SAN DIEGO HD",
+    "poster": "http://lgfp.one/WGU5",
+    "background": "http://lgfp.one/WGU5",
+    "logo": "http://lgfp.one/WGU5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] HBO MAX EVENT 25 — futufc_all.json",
+    "description": "[USA] FOX SPORTS SAN DIEGO HD — meu_futebol.json",
     "url": ""
   }
 }

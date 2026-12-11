@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_2910",
+    "type": "tv",
+    "name": "Globo Brasilia FHD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "Globo Brasilia FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131151.ts"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_315",
     "type": "tv",
-    "name": "[FR] BeIn Sports Max 7",
-    "poster": "http://lgfp.one/WTR3",
-    "background": "http://lgfp.one/WTR3",
-    "logo": "http://lgfp.one/WTR3",
+    "name": "[DE] EUROSPORT 360 10",
+    "poster": "http://lgfp.one/WRI6",
+    "background": "http://lgfp.one/WRI6",
+    "logo": "http://lgfp.one/WRI6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] BeIn Sports Max 7 — futufc_all.json",
+    "description": "[DE] EUROSPORT 360 10 — meu_futebol.json",
     "url": ""
   }
 }

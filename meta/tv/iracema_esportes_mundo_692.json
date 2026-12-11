@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_692",
     "type": "tv",
-    "name": "SporTV 4K",
-    "poster": "http://clbtw.net/static/logos/canais/sportv.png",
-    "background": "http://clbtw.net/static/logos/canais/sportv.png",
-    "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+    "name": "[FR] beIN SPORTS 7 MAX",
+    "poster": "http://lgfp.one/WVI0",
+    "background": "http://lgfp.one/WVI0",
+    "logo": "http://lgfp.one/WVI0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SporTV 4K — meu_futebol.json",
+    "description": "[FR] beIN SPORTS 7 MAX — futufc_all.json",
     "url": ""
   }
 }

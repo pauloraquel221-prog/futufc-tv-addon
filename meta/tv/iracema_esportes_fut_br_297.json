@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_297",
     "type": "tv",
-    "name": "[FR] beIN SPORTS 6 MAX",
-    "poster": "http://lgfp.one/WVH9",
-    "background": "http://lgfp.one/WVH9",
-    "logo": "http://lgfp.one/WVH9",
+    "name": "SporTV 4 4K",
+    "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
+    "background": "http://clbtw.net/static/logos/canais/sportv2.png",
+    "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] beIN SPORTS 6 MAX — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435309.m3u8"
+    "description": "SporTV 4 4K — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276093.ts"
   }
 }

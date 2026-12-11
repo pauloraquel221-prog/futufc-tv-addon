@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_86",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 23",
-    "poster": "http://lgfp.one/WQD2",
-    "background": "http://lgfp.one/WQD2",
-    "logo": "http://lgfp.one/WQD2",
+    "name": "[CA] TSN 1",
+    "poster": "http://lgfp.one/WNH7",
+    "background": "http://lgfp.one/WNH7",
+    "logo": "http://lgfp.one/WNH7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] DAZN EVENT 23 — iracema_esportes_tv.json",
-    "url": ""
+    "description": "[CA] TSN 1 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434525.m3u8"
   }
 }

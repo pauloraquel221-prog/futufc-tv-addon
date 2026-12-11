@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_369",
     "type": "tv",
-    "name": "[PT] SPORT TV 7",
-    "poster": "http://lgfp.one/WNV8",
-    "background": "http://lgfp.one/WNV8",
-    "logo": "http://lgfp.one/WNV8",
+    "name": "[DE] EUROSPORT 360 9",
+    "poster": "http://lgfp.one/WRJ9",
+    "background": "http://lgfp.one/WRJ9",
+    "logo": "http://lgfp.one/WRJ9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[PT] SPORT TV 7 — futufc_all.json",
-    "url": ""
+    "description": "[DE] EUROSPORT 360 9 — iracema_esportes_tv.json",
+    "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8"
   }
 }

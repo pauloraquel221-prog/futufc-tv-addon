@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_111",
     "type": "tv",
-    "name": "ESPN",
-    "poster": "https://commons.wikimedia.org/wiki/File:Espn.png",
-    "background": "https://commons.wikimedia.org/wiki/File:Espn.png",
-    "logo": "https://commons.wikimedia.org/wiki/File:Espn.png",
+    "name": "ESPN EXTRA",
+    "poster": "http://lgfp.one/ROI5",
+    "background": "http://lgfp.one/ROI5",
+    "logo": "http://lgfp.one/ROI5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "ESPN — iracema_esportes_tv_td.json",
-    "url": "http://181.78.197.59:8000/play/a07z/index.m3u8"
+    "description": "ESPN EXTRA — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357890.m3u8"
   }
 }

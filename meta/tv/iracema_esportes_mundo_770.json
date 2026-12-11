@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_770",
     "type": "tv",
-    "name": "[DE] RTL+ Sport Event 1",
-    "poster": "http://lgfp.one/WQA7",
-    "background": "http://lgfp.one/WQA7",
-    "logo": "http://lgfp.one/WQA7",
+    "name": "[IT] Sky Sport Uno FHD",
+    "poster": "http://lgfp.one/WXO5",
+    "background": "http://lgfp.one/WXO5",
+    "logo": "http://lgfp.one/WXO5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] RTL+ Sport Event 1 — futufc_all.json",
+    "description": "[IT] Sky Sport Uno FHD — futufc_all.json",
     "url": ""
   }
 }

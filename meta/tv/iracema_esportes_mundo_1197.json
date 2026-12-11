@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1197",
     "type": "tv",
-    "name": "GLOBO TV GAZETA SUL ES",
-    "poster": "http://lgfp.one/ASI",
-    "background": "http://lgfp.one/ASI",
-    "logo": "http://lgfp.one/ASI",
+    "name": "DAZN 9",
+    "poster": "http://lgfp.one/XQY",
+    "background": "http://lgfp.one/XQY",
+    "logo": "http://lgfp.one/XQY",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "GLOBO TV GAZETA SUL ES — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/372.m3u8"
+    "description": "DAZN 9 — iracema_esportes_tv.json",
+    "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
   }
 }

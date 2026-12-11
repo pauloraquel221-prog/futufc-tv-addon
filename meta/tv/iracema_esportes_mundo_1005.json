@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1005",
     "type": "tv",
-    "name": "[DE] HBO MAX EVENT 19",
-    "poster": "http://lgfp.one/WRG9",
-    "background": "http://lgfp.one/WRG9",
-    "logo": "http://lgfp.one/WRG9",
+    "name": "[USA] FOX Sports OHIO",
+    "poster": "http://lgfp.one/WGU2",
+    "background": "http://lgfp.one/WGU2",
+    "logo": "http://lgfp.one/WGU2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] HBO MAX EVENT 19 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434259.m3u8"
+    "description": "[USA] FOX Sports OHIO — meu_futebol.json",
+    "url": ""
   }
 }

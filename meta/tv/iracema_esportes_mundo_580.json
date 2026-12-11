@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_580",
     "type": "tv",
-    "name": "[ARG] ESPN Premium",
-    "poster": "http://lgfp.one/WRR2",
-    "background": "http://lgfp.one/WRR2",
-    "logo": "http://lgfp.one/WRR2",
+    "name": "[ES] Movistar Estrenos",
+    "poster": "http://lgfp.one/WSQ5",
+    "background": "http://lgfp.one/WSQ5",
+    "logo": "http://lgfp.one/WSQ5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ARG] ESPN Premium — meu_futebol.json",
-    "url": ""
+    "description": "[ES] Movistar Estrenos — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434615.m3u8"
   }
 }

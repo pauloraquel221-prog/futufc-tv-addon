@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2038",
+    "type": "tv",
+    "name": "[DE] DYN SPORT 15",
+    "poster": "http://lgfp.one/WSF1",
+    "background": "http://lgfp.one/WSF1",
+    "logo": "http://lgfp.one/WSF1",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[DE] DYN SPORT 15 — iracema_esportes_tv.json",
+    "url": "https://raw.githubusercontent.com/travino/tvpi/main/streams/tvp1.m3u"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_291",
     "type": "tv",
-    "name": "[FR] beIN Sport Max 6",
-    "poster": "http://lgfp.one/WVH0",
-    "background": "http://lgfp.one/WVH0",
-    "logo": "http://lgfp.one/WVH0",
+    "name": "[DE] DAZN Fast+ FHD",
+    "poster": "http://lgfp.one/WQD8",
+    "background": "http://lgfp.one/WQD8",
+    "logo": "http://lgfp.one/WQD8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[FR] beIN Sport Max 6 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435300.m3u8"
+    "description": "[DE] DAZN Fast+ FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433968.m3u8"
   }
 }

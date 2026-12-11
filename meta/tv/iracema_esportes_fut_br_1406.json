@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1406",
     "type": "tv",
-    "name": "[USA] SportsNet One",
-    "poster": "http://lgfp.one/WCW6",
-    "background": "http://lgfp.one/WCW6",
-    "logo": "http://lgfp.one/WCW6",
+    "name": "[DE] DAZN EVENT 8",
+    "poster": "http://lgfp.one/WQE5",
+    "background": "http://lgfp.one/WQE5",
+    "logo": "http://lgfp.one/WQE5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[USA] SportsNet One — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN EVENT 8 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433853.m3u8"
   }
 }

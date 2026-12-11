@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1216",
     "type": "tv",
-    "name": "[PT] SPORT TV 1 FHD",
-    "poster": "http://lgfp.one/WOA8",
-    "background": "http://lgfp.one/WOA8",
-    "logo": "http://lgfp.one/WOA8",
+    "name": "Sbt TV Serra Dourada",
+    "poster": "http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png",
+    "background": "http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png",
+    "logo": "http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[PT] SPORT TV 1 FHD — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433418.m3u8"
+    "description": "Sbt TV Serra Dourada — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433962.m3u8"
   }
 }

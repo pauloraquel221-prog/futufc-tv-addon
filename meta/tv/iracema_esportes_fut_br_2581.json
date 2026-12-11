@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2581",
+    "type": "tv",
+    "name": "[DE] Sky Sport Bundesliga 4",
+    "poster": "http://lgfp.one/WQF8",
+    "background": "http://lgfp.one/WQF8",
+    "logo": "http://lgfp.one/WQF8",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[DE] Sky Sport Bundesliga 4 — meu_futebol.json",
+    "url": "http://149.100.11.252:8000/play/a065/index.m3u8"
+  }
+}

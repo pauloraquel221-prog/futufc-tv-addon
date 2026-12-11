@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1241",
     "type": "tv",
-    "name": "[TR] beIN Movies Action 2",
-    "poster": "http://lgfp.one/WXR8",
-    "background": "http://lgfp.one/WXR8",
-    "logo": "http://lgfp.one/WXR8",
+    "name": "[DE] DAZN 2 Bar FHD",
+    "poster": "http://lgfp.one/WPY4",
+    "background": "http://lgfp.one/WPY4",
+    "logo": "http://lgfp.one/WPY4",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[TR] beIN Movies Action 2 — futufc_all.json",
-    "url": ""
+    "description": "[DE] DAZN 2 Bar FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433952.m3u8"
   }
 }

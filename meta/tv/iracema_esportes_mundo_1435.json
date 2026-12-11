@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1435",
     "type": "tv",
-    "name": "SBT Nacional",
-    "poster": "http://lgfp.one/SGW6",
-    "background": "http://lgfp.one/SGW6",
-    "logo": "http://lgfp.one/SGW6",
+    "name": "ESPN EXTRA",
+    "poster": "http://lgfp.one/ANY",
+    "background": "http://lgfp.one/ANY",
+    "logo": "http://lgfp.one/ANY",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SBT Nacional — futufc_all.json",
+    "description": "ESPN EXTRA — futufc_all.json",
     "url": ""
   }
 }

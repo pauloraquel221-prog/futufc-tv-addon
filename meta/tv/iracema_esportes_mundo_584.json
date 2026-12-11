@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_584",
     "type": "tv",
-    "name": "[ES] ESPN 3",
-    "poster": "http://lgfp.one/WSF0",
-    "background": "http://lgfp.one/WSF0",
-    "logo": "http://lgfp.one/WSF0",
+    "name": "[ES] Movistar Indie",
+    "poster": "http://lgfp.one/WSQ6",
+    "background": "http://lgfp.one/WSQ6",
+    "logo": "http://lgfp.one/WSQ6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[ES] ESPN 3 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434500.m3u8"
+    "description": "[ES] Movistar Indie — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434616.m3u8"
   }
 }

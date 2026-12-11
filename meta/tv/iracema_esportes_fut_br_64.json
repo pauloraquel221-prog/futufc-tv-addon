@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_64",
     "type": "tv",
-    "name": "Universal Premiere",
-    "poster": "http://lgfp.one/OOL2",
-    "background": "http://lgfp.one/OOL2",
-    "logo": "http://lgfp.one/OOL2",
+    "name": "ESPN 4 4K",
+    "poster": "http://lgfp.one/WDH8",
+    "background": "http://lgfp.one/WDH8",
+    "logo": "http://lgfp.one/WDH8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Universal Premiere — meu_futebol.json",
-    "url": ""
+    "description": "ESPN 4 4K — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430628.m3u8"
   }
 }

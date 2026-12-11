@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_599",
     "type": "tv",
-    "name": "SBT AMAZONAS",
-    "poster": "http://lgfp.one/SGW6",
-    "background": "http://lgfp.one/SGW6",
-    "logo": "http://lgfp.one/SGW6",
+    "name": "Globo News HD",
+    "poster": "http://clbtw.net/static/logos/canais/globonews.png",
+    "background": "http://clbtw.net/static/logos/canais/globonews.png",
+    "logo": "http://clbtw.net/static/logos/canais/globonews.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "SBT AMAZONAS — futufc_all.json",
-    "url": ""
+    "description": "Globo News HD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71999.ts"
   }
 }

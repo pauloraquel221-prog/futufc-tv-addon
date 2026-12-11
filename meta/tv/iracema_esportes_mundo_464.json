@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_464",
     "type": "tv",
-    "name": "[USA] FOX Sports OHIO",
-    "poster": "http://lgfp.one/WGU3",
-    "background": "http://lgfp.one/WGU3",
-    "logo": "http://lgfp.one/WGU3",
+    "name": "[DE] Sky Sport Bundesliga 8",
+    "poster": "http://lgfp.one/WQG6",
+    "background": "http://lgfp.one/WQG6",
+    "logo": "http://lgfp.one/WQG6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[USA] FOX Sports OHIO — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport Bundesliga 8 — meu_futebol.json",
+    "url": "http://181.78.49.113:9999/play/a01i/index.m3u8"
   }
 }

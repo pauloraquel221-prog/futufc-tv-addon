@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_2500",
+    "type": "tv",
+    "name": "Астрахань.Ru Sport (720p)",
+    "poster": "http://lgfp.one/WWV6",
+    "background": "http://lgfp.one/WWV6",
+    "logo": "http://lgfp.one/WWV6",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "Ao Vivo"
+    ],
+    "description": "Астрахань.Ru Sport (720p) — iracema_esportes_tv.json",
+    "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
+  }
+}

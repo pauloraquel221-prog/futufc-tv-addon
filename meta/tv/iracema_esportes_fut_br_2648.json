@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_2648",
+    "type": "tv",
+    "name": "[DE] Sky Sport VIP",
+    "poster": "http://lgfp.one/WPI4",
+    "background": "http://lgfp.one/WPI4",
+    "logo": "http://lgfp.one/WPI4",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[DE] Sky Sport VIP — meu_futebol.json",
+    "url": "http://92.114.85.87:8014/play/a00a/index.m3u8"
+  }
+}

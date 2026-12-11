@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_388",
     "type": "tv",
-    "name": "[TR] beIN Sports 1",
-    "poster": "http://lgfp.one/WXS9",
-    "background": "http://lgfp.one/WXS9",
-    "logo": "http://lgfp.one/WXS9",
+    "name": "[DE] Sky Sport 3",
+    "poster": "http://lgfp.one/WPX5",
+    "background": "http://lgfp.one/WPX5",
+    "logo": "http://lgfp.one/WPX5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[TR] beIN Sports 1 — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport 3 — iracema_esportes_tv.json",
+    "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/59b722526996084038c01e1b/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=734&deviceId=59b722526996084038c01e1b&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false"
   }
 }

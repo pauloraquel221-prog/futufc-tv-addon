@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_47",
     "type": "tv",
-    "name": "[CA] TSN 4",
-    "poster": "http://lgfp.one/WNI0",
-    "background": "http://lgfp.one/WNI0",
-    "logo": "http://lgfp.one/WNI0",
+    "name": "[AU] Fox Sports 507",
+    "poster": "http://lgfp.one/WTM0",
+    "background": "http://lgfp.one/WTM0",
+    "logo": "http://lgfp.one/WTM0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[CA] TSN 4 — iracema_esportes_tv.json",
+    "description": "[AU] Fox Sports 507 — futufc_all.json",
     "url": ""
   }
 }

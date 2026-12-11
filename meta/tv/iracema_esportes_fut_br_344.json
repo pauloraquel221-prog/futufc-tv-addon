@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_344",
     "type": "tv",
-    "name": "[UK] TNT Sports 5",
-    "poster": "http://lgfp.one/WWX8",
-    "background": "http://lgfp.one/WWX8",
-    "logo": "http://lgfp.one/WWX8",
+    "name": "Canal Goat SD",
+    "poster": "https://img.faz-o-eli.online/combate.png",
+    "background": "https://img.faz-o-eli.online/combate.png",
+    "logo": "https://img.faz-o-eli.online/combate.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[UK] TNT Sports 5 — futufc_all.json",
-    "url": ""
+    "description": "Canal Goat SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218847.ts"
   }
 }

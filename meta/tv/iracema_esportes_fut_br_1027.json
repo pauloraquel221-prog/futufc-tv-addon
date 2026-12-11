@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1027",
     "type": "tv",
-    "name": "[DE] RTL+ Sport Event 4",
-    "poster": "http://lgfp.one/WQB1",
-    "background": "http://lgfp.one/WQB1",
-    "logo": "http://lgfp.one/WQB1",
+    "name": "SBT BELEM",
+    "poster": "http://lgfp.one/SGW6",
+    "background": "http://lgfp.one/SGW6",
+    "logo": "http://lgfp.one/SGW6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[DE] RTL+ Sport Event 4 — futufc_all.json",
-    "url": ""
+    "description": "SBT BELEM — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/303874.m3u8"
   }
 }

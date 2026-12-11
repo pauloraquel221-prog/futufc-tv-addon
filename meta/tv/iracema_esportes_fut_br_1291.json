@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1291",
     "type": "tv",
-    "name": "[UK] Sky Sports Box Office",
-    "poster": "http://lgfp.one/WWV9",
-    "background": "http://lgfp.one/WWV9",
-    "logo": "http://lgfp.one/WWV9",
+    "name": "[DE] DAZN EVENT 18",
+    "poster": "http://lgfp.one/WQC6",
+    "background": "http://lgfp.one/WQC6",
+    "logo": "http://lgfp.one/WQC6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[UK] Sky Sports Box Office — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435709.m3u8"
+    "description": "[DE] DAZN EVENT 18 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433902.m3u8"
   }
 }

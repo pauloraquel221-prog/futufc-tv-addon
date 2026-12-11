@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1401",
     "type": "tv",
-    "name": "SBT BELEM",
-    "poster": "http://lgfp.one/RMZ2",
-    "background": "http://lgfp.one/RMZ2",
-    "logo": "http://lgfp.one/RMZ2",
+    "name": "ESPN 5 FHD",
+    "poster": "http://clbtw.net/static/logos/canais/foxsports2.png",
+    "background": "http://clbtw.net/static/logos/canais/foxsports2.png",
+    "logo": "http://clbtw.net/static/logos/canais/foxsports2.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SBT BELEM — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/333098.m3u8"
+    "description": "ESPN 5 FHD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71952.ts"
   }
 }

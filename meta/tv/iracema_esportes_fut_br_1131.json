@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1131",
     "type": "tv",
-    "name": "[ES] Movistar LaLiga 4",
-    "poster": "http://lgfp.one/WSH5",
-    "background": "http://lgfp.one/WSH5",
-    "logo": "http://lgfp.one/WSH5",
+    "name": "SBT PiauÍ",
+    "poster": "http://lgfp.one/RMZ2",
+    "background": "http://lgfp.one/RMZ2",
+    "logo": "http://lgfp.one/RMZ2",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[ES] Movistar LaLiga 4 — futufc_all.json",
-    "url": ""
+    "description": "SBT PiauÍ — meu_futebol.json",
+    "url": "http://79.127.238.228:14173/"
   }
 }

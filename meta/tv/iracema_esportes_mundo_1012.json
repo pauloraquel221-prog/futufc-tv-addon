@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1012",
     "type": "tv",
-    "name": "[DE] HBO MAX EVENT 21",
-    "poster": "http://lgfp.one/WRH2",
-    "background": "http://lgfp.one/WRH2",
-    "logo": "http://lgfp.one/WRH2",
+    "name": "[USA] FOX SPORTS OKLAHOMA",
+    "poster": "http://lgfp.one/WGU3",
+    "background": "http://lgfp.one/WGU3",
+    "logo": "http://lgfp.one/WGU3",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[DE] HBO MAX EVENT 21 — futufc_all.json",
+    "description": "[USA] FOX SPORTS OKLAHOMA — meu_futebol.json",
     "url": ""
   }
 }

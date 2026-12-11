@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_631",
     "type": "tv",
-    "name": "ESPN 4 (Brazil) (1080p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+    "name": "[ES] Movistar Liga De Campeones 5",
+    "poster": "http://lgfp.one/WSH9",
+    "background": "http://lgfp.one/WSH9",
+    "logo": "http://lgfp.one/WSH9",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "ESPN 4 (Brazil) (1080p) — iracema_esportes_tv_td.json",
-    "url": "http://181.78.197.59:8000/play/a07n/index.m3u8"
+    "description": "[ES] Movistar Liga De Campeones 5 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/353837.m3u8"
   }
 }

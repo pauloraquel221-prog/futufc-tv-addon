@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_1725",
+    "type": "tv",
+    "name": "[USA] PPV 13",
+    "poster": "http://lgfp.one/WHA5",
+    "background": "http://lgfp.one/WHA5",
+    "logo": "http://lgfp.one/WHA5",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[USA] PPV 13 — meu_futebol.json",
+    "url": "http://45.171.64.30:6060/play/a00w/index.m3u8"
+  }
+}

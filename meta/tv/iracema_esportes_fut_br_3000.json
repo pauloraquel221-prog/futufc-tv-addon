@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_3000",
+    "type": "tv",
+    "name": "[IL] Yes Sport 3",
+    "poster": "http://lgfp.one/WVJ3",
+    "background": "http://lgfp.one/WVJ3",
+    "logo": "http://lgfp.one/WVJ3",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "Ao Vivo"
+    ],
+    "description": "[IL] Yes Sport 3 — meu_futebol.json",
+    "url": "http://168.228.44.241:9997/play/a00c/index.m3u8"
+  }
+}

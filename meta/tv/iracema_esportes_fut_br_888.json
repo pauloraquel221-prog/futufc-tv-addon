@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_888",
     "type": "tv",
-    "name": "[AU] Fox Sports 501",
-    "poster": "http://lgfp.one/WTL3",
-    "background": "http://lgfp.one/WTL3",
-    "logo": "http://lgfp.one/WTL3",
+    "name": "Globo TV Morena SD",
+    "poster": "http://clbtw.net/static/logos/canais/globo.png",
+    "background": "http://clbtw.net/static/logos/canais/globo.png",
+    "logo": "http://clbtw.net/static/logos/canais/globo.png",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[AU] Fox Sports 501 — iracema_esportes_tv.json",
-    "url": ""
+    "description": "Globo TV Morena SD — CLBTW",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131122.ts"
   }
 }

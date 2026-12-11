@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1389",
     "type": "tv",
-    "name": "SBT",
-    "poster": "http://lgfp.one/SGW6",
-    "background": "http://lgfp.one/SGW6",
-    "logo": "http://lgfp.one/SGW6",
+    "name": "ESPN 4K",
+    "poster": "http://lgfp.one/WEL0",
+    "background": "http://lgfp.one/WEL0",
+    "logo": "http://lgfp.one/WEL0",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "SBT — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/358387.m3u8"
+    "description": "ESPN 4K — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430920.m3u8"
   }
 }

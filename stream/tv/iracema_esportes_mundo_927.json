@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "FUTUFC • Ao Vivo",
-      "title": "ČT Sport (720p)",
-      "url": "http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8",
+      "title": "[UK] Sky Sports Mix",
+      "url": "http://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/216/stream.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_608",
     "type": "tv",
-    "name": "ESPN 1",
-    "poster": "http://lgfp.one/AOA",
-    "background": "http://lgfp.one/AOA",
-    "logo": "http://lgfp.one/AOA",
+    "name": "[ES] Movistar Liga De Campeones 2 FHD",
+    "poster": "http://lgfp.one/WSH6",
+    "background": "http://lgfp.one/WSH6",
+    "logo": "http://lgfp.one/WSH6",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "ESPN 1 — meu_futebol.json",
-    "url": ""
+    "description": "[ES] Movistar Liga De Campeones 2 FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434526.m3u8"
   }
 }

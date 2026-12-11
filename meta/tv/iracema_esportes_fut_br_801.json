@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_801",
     "type": "tv",
-    "name": "DAZN 02",
-    "poster": "http://lgfp.one/XQR",
-    "background": "http://lgfp.one/XQR",
-    "logo": "http://lgfp.one/XQR",
+    "name": "Globo TV Diário Mogi",
+    "poster": "http://lgfp.one/VGA",
+    "background": "http://lgfp.one/VGA",
+    "logo": "http://lgfp.one/VGA",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "DAZN 02 — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132324.m3u8"
+    "description": "Globo TV Diário Mogi — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/317633.m3u8"
   }
 }

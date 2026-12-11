@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_439",
     "type": "tv",
-    "name": "Band Sports 4K",
-    "poster": "http://clbtw.net/static/logos/canais/bandsports.png",
-    "background": "http://clbtw.net/static/logos/canais/bandsports.png",
-    "logo": "http://clbtw.net/static/logos/canais/bandsports.png",
+    "name": "Prime Video 4",
+    "poster": "http://lgfp.one/DPF5",
+    "background": "http://lgfp.one/DPF5",
+    "logo": "http://lgfp.one/DPF5",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "Band Sports 4K — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103525.ts"
+    "description": "Prime Video 4 — meu_futebol.json",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71789.ts"
   }
 }

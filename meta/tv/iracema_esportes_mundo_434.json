@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_434",
     "type": "tv",
-    "name": "[UK] Sky Sports Racing",
-    "poster": "http://lgfp.one/WWX1",
-    "background": "http://lgfp.one/WWX1",
-    "logo": "http://lgfp.one/WWX1",
+    "name": "[DE] Sky Sport Bundesliga 2",
+    "poster": "http://lgfp.one/WQF4",
+    "background": "http://lgfp.one/WQF4",
+    "logo": "http://lgfp.one/WQF4",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] Sky Sports Racing — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport Bundesliga 2 — meu_futebol.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433438.m3u8"
   }
 }

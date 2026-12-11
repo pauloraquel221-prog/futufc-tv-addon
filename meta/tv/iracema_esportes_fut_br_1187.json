@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1187",
     "type": "tv",
-    "name": "[FR] TRACE Sport Stars",
-    "poster": "http://lgfp.one/WVG5",
-    "background": "http://lgfp.one/WVG5",
-    "logo": "http://lgfp.one/WVG5",
+    "name": "SBT Thathi Vale FHD",
+    "poster": "http://lgfp.one/RMZ7",
+    "background": "http://lgfp.one/RMZ7",
+    "logo": "http://lgfp.one/RMZ7",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Futebol Brasil",
       "Ao Vivo"
     ],
-    "description": "[FR] TRACE Sport Stars — futufc_all.json",
-    "url": ""
+    "description": "SBT Thathi Vale FHD — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434277.m3u8"
   }
 }

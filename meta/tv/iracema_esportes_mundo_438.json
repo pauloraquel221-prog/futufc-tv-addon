@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_438",
     "type": "tv",
-    "name": "[UK] Sky Sports+",
-    "poster": "http://lgfp.one/WWV7",
-    "background": "http://lgfp.one/WWV7",
-    "logo": "http://lgfp.one/WWV7",
+    "name": "[DE] Sky Sport Bundesliga 4",
+    "poster": "http://lgfp.one/WQF8",
+    "background": "http://lgfp.one/WQF8",
+    "logo": "http://lgfp.one/WQF8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "[UK] Sky Sports+ — futufc_all.json",
-    "url": ""
+    "description": "[DE] Sky Sport Bundesliga 4 — iracema_esportes_tv.json",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433988.m3u8"
   }
 }

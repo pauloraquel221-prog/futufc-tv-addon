@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_664",
     "type": "tv",
-    "name": "ESPN FHD",
-    "poster": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
-    "background": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
-    "logo": "http://gstaticontent.com/images/0b9dad1ec9b996957e97803d52ac4aff.png",
+    "name": "[FR] beIN Sport MAX 4",
+    "poster": "http://lgfp.one/WVG8",
+    "background": "http://lgfp.one/WVG8",
+    "logo": "http://lgfp.one/WVG8",
     "posterShape": "landscape",
     "genres": [
-      "Esportes",
+      "Esportes Mundo",
       "Ao Vivo"
     ],
-    "description": "ESPN FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71911.ts"
+    "description": "[FR] beIN Sport MAX 4 — meu_futebol.json",
+    "url": ""
   }
 }
