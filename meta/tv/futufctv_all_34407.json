@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34407",
     "type": "tv",
-    "name": "GolTV (M3U8)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[USA] ESPN 2",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GolTV (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://23.237.104.106:8080/USA_GOLTV/index.m3u8"
+    "description": "[USA] ESPN 2 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/430620.ts"
   }
 }

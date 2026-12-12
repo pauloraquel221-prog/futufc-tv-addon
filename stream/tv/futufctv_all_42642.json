@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TV7 Colmar (576p)",
+      "url": "https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

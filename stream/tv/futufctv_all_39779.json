@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Canale 5 (HLS)",
+      "url": "https://5db313b643fd8.streamlock.net/WLTV/WLTV/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34474",
     "type": "tv",
-    "name": "RTL (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[USA] METV",
+    "poster": "http://lgfp.one/WDN7",
+    "background": "http://lgfp.one/WDN7",
+    "logo": "http://lgfp.one/WDN7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RTL (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://github.com/Tundrak/IPTV-Italia/raw/main/ipradioita.m3u"
+    "description": "[USA] METV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/430687.ts"
   }
 }

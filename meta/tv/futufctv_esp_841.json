@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_841",
     "type": "tv",
-    "name": "[TR] beIN Sports Haber",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "name": "[DE] Magenta Sport 15",
+    "poster": "http://lgfp.one/WQH8",
+    "background": "http://lgfp.one/WQH8",
+    "logo": "http://lgfp.one/WQH8",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[TR] beIN Sports Haber — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436304.ts"
+    "description": "[DE] Magenta Sport 15 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434008.ts"
   }
 }

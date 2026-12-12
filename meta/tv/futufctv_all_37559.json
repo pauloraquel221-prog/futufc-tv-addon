@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37559",
     "type": "tv",
-    "name": "Loverseny kozvetites (420p)",
-    "poster": "https://i.imgur.com/IGajR6G.png",
-    "background": "https://i.imgur.com/IGajR6G.png",
-    "logo": "https://i.imgur.com/IGajR6G.png",
+    "name": "UFC Fight Pass (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Loverseny kozvetites (420p) — FUTUFCTV (sports.m3u)",
-    "url": "http://87.229.103.60:1935/liverelay/loverseny2.sdp/playlist.m3u8"
+    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/c3efe335c4a9c787d62aae0a01bc002c.m3u8"
   }
 }

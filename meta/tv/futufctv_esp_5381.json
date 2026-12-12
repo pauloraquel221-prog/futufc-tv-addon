@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5381",
     "type": "tv",
-    "name": "Sportsnet Ontario (HLS)",
+    "name": "Sportsnet West (M3U8)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet Ontario (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://master.starmena-cloud.com/hls/yemenshabab.m3u8"
+    "description": "Sportsnet West (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://208.86.19.13:81/16.stream/index.m3u8"
   }
 }

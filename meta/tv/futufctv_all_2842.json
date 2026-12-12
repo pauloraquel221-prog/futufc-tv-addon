@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2842",
     "type": "tv",
-    "name": "CURTA! SD",
-    "poster": "https://img.onetv.plus/icones_channels/Curta_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Curta_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Curta_HD.png",
+    "name": "Globo Rede Amazonas Arquemes [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CURTA! SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/235751.ts"
+    "description": "Globo Rede Amazonas Arquemes [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/354000.ts"
   }
 }

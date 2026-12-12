@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_465",
     "type": "tv",
-    "name": "AGROMAIS HD",
-    "poster": "https://img.onetv.plus/icones_channels/AgroMais.png",
-    "background": "https://img.onetv.plus/icones_channels/AgroMais.png",
-    "logo": "https://img.onetv.plus/icones_channels/AgroMais.png",
+    "name": "Gloob SD",
+    "poster": "http://clbtw.net/static/logos/canais/gloob.png",
+    "background": "http://clbtw.net/static/logos/canais/gloob.png",
+    "logo": "http://clbtw.net/static/logos/canais/gloob.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "AGROMAIS HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/674104.ts"
+    "description": "Gloob SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131117.ts"
   }
 }

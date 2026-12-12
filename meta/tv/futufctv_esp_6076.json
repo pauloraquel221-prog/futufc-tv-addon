@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6076",
     "type": "tv",
-    "name": "Sport TV 7 (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "name": "DirecTV Sports+ (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sport TV 7 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/VCQ4ADX96VH4G8PY7URBWRQU/31948/index.m3u8"
+    "description": "DirecTV Sports+ (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://snhls-i.akamaihd.net/hls/live/249774/internal_live/master.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_796",
     "type": "tv",
-    "name": "DISCOVERY KIDS SD",
-    "poster": "https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png",
+    "name": "SporTV 2 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DISCOVERY KIDS SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438327.ts"
+    "description": "SporTV 2 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103472.ts"
   }
 }

@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_48",
     "type": "tv",
-    "name": "ESPN 5 HD",
+    "name": "ESPN FHD [H265]",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ESPN 5 HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/437944.ts"
+    "description": "ESPN FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71912.ts"
   }
 }

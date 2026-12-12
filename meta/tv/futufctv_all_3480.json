@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3480",
     "type": "tv",
-    "name": "Johnny Test",
-    "poster": "https://image.tmdb.org/t/p/w500/mAoSwO1WtJQmISby9EBomF5Ybcf.png",
-    "background": "https://image.tmdb.org/t/p/w500/mAoSwO1WtJQmISby9EBomF5Ybcf.png",
-    "logo": "https://image.tmdb.org/t/p/w500/mAoSwO1WtJQmISby9EBomF5Ybcf.png",
+    "name": "SBT Guajará PA [FHD]",
+    "poster": "http://lgfp.one/SGW6",
+    "background": "http://lgfp.one/SGW6",
+    "logo": "http://lgfp.one/SGW6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Johnny Test — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2342658.ts"
+    "description": "SBT Guajará PA [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/360381.ts"
   }
 }

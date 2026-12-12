@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33604",
     "type": "tv",
-    "name": "CBS (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "name": "[DE] wetter.com TV",
+    "poster": "http://lgfp.one/WPF9",
+    "background": "http://lgfp.one/WPF9",
+    "logo": "http://lgfp.one/WPF9",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CBS (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://stream.revma.ihrhls.com/zc4732/hls.m3u8"
+    "description": "[DE] wetter.com TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433729.ts"
   }
 }

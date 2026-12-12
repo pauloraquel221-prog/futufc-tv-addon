@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_306",
     "type": "tv",
-    "name": "SPORTV 1 UHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "name": "NFL [HD]",
+    "poster": "http://lgfp.one/WKP",
+    "background": "http://lgfp.one/WKP",
+    "logo": "http://lgfp.one/WKP",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "SPORTV 1 UHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/809250.ts"
+    "description": "NFL [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/126459.ts"
   }
 }

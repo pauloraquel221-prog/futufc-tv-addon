@@ -1,28 +1,16 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
-      "title": "TNT Sports 1",
-      "url": "https://papacito.cfd/m3u/uk434344/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoidWs0MzQzNDQiLCJpYXQiOjE3OTI5NjMwNjUsImV4cCI6MTc5Mjk5MTg2NSwiaXAiOiIxMDQuMjIuMTE1LjI0In0.Iyf5IS_EgaEspM9_nP5LHjrq59Sj173PqUvfMwhMSgY",
-      "bufferConfig": {
-        "initialBufferSec": 2,
-        "oscillationBufferSec": 5,
-        "maxBufferSec": 8,
-        "minBufferToPlaySec": 2,
-        "stallBufferSec": 5,
-        "adaptiveOnStall": true,
-        "reconnectOnError": true,
-        "keepAlive": true
-      },
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Fox Deportes (M3U)",
+      "url": "http://stream.flynetwifi.com:1935/live/mobile-074/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "User-Agent": "IPTVSmartersPro",
             "Accept": "*/*",
-            "Connection": "keep-alive",
-            "Referer": "https://papacito.cfd/",
-            "Origin": "https://papacito.cfd"
+            "Connection": "keep-alive"
           }
         }
       }

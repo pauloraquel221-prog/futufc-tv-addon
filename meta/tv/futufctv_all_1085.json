@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1085",
     "type": "tv",
-    "name": "MAX 3 HD³",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+    "name": "[24H] As Visoes da Raven",
+    "poster": "http://24horas.cc:80/images/27b7cc0e3877f799e884a73051abc2b3.jpg",
+    "background": "http://24horas.cc:80/images/27b7cc0e3877f799e884a73051abc2b3.jpg",
+    "logo": "http://24horas.cc:80/images/27b7cc0e3877f799e884a73051abc2b3.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MAX 3 HD³ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1773401.ts"
+    "description": "[24H] As Visoes da Raven — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135558.ts"
   }
 }

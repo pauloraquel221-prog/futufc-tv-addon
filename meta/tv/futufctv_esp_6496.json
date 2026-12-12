@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6496",
     "type": "tv",
-    "name": "DD Sports (1080p)",
-    "poster": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
-    "background": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
-    "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+    "name": "TNT Novelas Colombia (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "DD Sports (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+    "description": "TNT Novelas Colombia (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://190.61.47.54:8000/play/a02f/index.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33149",
     "type": "tv",
-    "name": "Fox Deportes (RTMP)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "[ES] Enfamilia",
+    "poster": "http://lgfp.one/WTB2",
+    "background": "http://lgfp.one/WTB2",
+    "logo": "http://lgfp.one/WTB2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Fox Deportes (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/france3.m3u8"
+    "description": "[ES] Enfamilia — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434722.ts"
   }
 }

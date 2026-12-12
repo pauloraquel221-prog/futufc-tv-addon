@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34032",
     "type": "tv",
-    "name": "Sport TV 7 (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "name": "[DE] Rakuten TV Family Movies Germany",
+    "poster": "http://lgfp.one/WQW7",
+    "background": "http://lgfp.one/WQW7",
+    "logo": "http://lgfp.one/WQW7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sport TV 7 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/chunklist_b546000_slENG.m3u8"
+    "description": "[DE] Rakuten TV Family Movies Germany — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434157.ts"
   }
 }

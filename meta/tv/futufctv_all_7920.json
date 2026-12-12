@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_7920",
     "type": "tv",
-    "name": "[UK] MUTV",
-    "poster": "http://lgfp.one/WWV2",
-    "background": "http://lgfp.one/WWV2",
-    "logo": "http://lgfp.one/WWV2",
+    "name": "[DE] OK 54",
+    "poster": "http://lgfp.one/WOX5",
+    "background": "http://lgfp.one/WOX5",
+    "logo": "http://lgfp.one/WOX5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[UK] MUTV — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435702.ts"
+    "description": "[DE] OK 54 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433645.ts"
   }
 }

@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6304",
     "type": "tv",
-    "name": "Cosmote Sport (RTMP)",
+    "name": "S Sport (M3U8)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Cosmote Sport (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8"
+    "description": "S Sport (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network480.m3u8"
   }
 }

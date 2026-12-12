@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6549",
     "type": "tv",
-    "name": "Max Sport 1 (1080p)",
-    "poster": "https://i.imgur.com/0ohnpql.png",
-    "background": "https://i.imgur.com/0ohnpql.png",
-    "logo": "https://i.imgur.com/0ohnpql.png",
+    "name": "Canal+ Sport 7 SK",
+    "poster": "https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245",
+    "background": "https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Max Sport 1 (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://hls127.freeott.top:8080/BG_MAX_Sport_1_HD/video.m3u8"
+    "description": "Canal+ Sport 7 SK — FUTUFCTV (sports.m3u)",
+    "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0"
   }
 }

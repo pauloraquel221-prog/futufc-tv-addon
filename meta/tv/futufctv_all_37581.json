@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37581",
     "type": "tv",
-    "name": "Multivision Sports (720p) [Not 24/7]",
-    "poster": "https://i.imgur.com/wLjSSo2.jpg",
-    "background": "https://i.imgur.com/wLjSSo2.jpg",
-    "logo": "https://i.imgur.com/wLjSSo2.jpg",
+    "name": "UFC Fight Pass (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Multivision Sports (720p) [Not 24/7] — FUTUFCTV (sports.m3u)",
-    "url": "https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8"
+    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/73ea825bd3026c47c2cb59577fa60e50.m3u8"
   }
 }

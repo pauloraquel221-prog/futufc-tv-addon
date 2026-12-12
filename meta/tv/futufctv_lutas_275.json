@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_lutas_275",
     "type": "tv",
-    "name": "Fight Channel (RTMP)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "name": "UFC (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "Fight Channel (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "https://epg.pw/stream/d72db43480be3de20743e55242f31efa1baff7dd904f17b53c17a194f415d287.m3u8"
+    "description": "UFC (M3U8) — FUTUFCTV (gerada_preview.m3u)",
+    "url": "https://family-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/0426b7a3-6dd5-4a24-ac4c-22227a2b2f9d/4.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23777",
     "type": "tv",
-    "name": "UNIVERSAL CHANNEL [FHD]",
-    "poster": "http://lgfp.one/APN",
-    "background": "http://lgfp.one/APN",
-    "logo": "http://lgfp.one/APN",
+    "name": "HBO Signature SD",
+    "poster": "http://vaiagora.vip/static/logos/canais/hbosignature.png",
+    "background": "http://vaiagora.vip/static/logos/canais/hbosignature.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/hbosignature.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "UNIVERSAL CHANNEL [FHD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/290.ts"
+    "description": "HBO Signature SD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72137.ts"
   }
 }

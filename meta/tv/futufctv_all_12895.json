@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12895",
     "type": "tv",
-    "name": "[PT] Nos Studios",
-    "poster": "http://lgfp.one/WNS9",
-    "background": "http://lgfp.one/WNS9",
-    "logo": "http://lgfp.one/WNS9",
+    "name": "SPORTV 3 [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[PT] Nos Studios — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433339.ts"
+    "description": "SPORTV 3 [FHD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/554.ts"
   }
 }

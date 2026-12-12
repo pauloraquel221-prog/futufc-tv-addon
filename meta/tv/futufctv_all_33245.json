@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33245",
     "type": "tv",
-    "name": "Discovery Theater",
-    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/00b50f9bc248.png",
-    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/00b50f9bc248.png",
-    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/00b50f9bc248.png",
+    "name": "[BO] RTP",
+    "poster": "http://lgfp.one/WSB6",
+    "background": "http://lgfp.one/WSB6",
+    "logo": "http://lgfp.one/WSB6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Discovery Theater — FUTUFCTV (lista1.m3u)",
-    "url": "http://38.87.224.19:2220/play/a03z/index.m3u8"
+    "description": "[BO] RTP — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434466.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33665",
     "type": "tv",
-    "name": "ESPN 3 (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[DE] 3sat",
+    "poster": "http://lgfp.one/WPM0",
+    "background": "http://lgfp.one/WPM0",
+    "logo": "http://lgfp.one/WPM0",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 3 (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://45.186.106.207:8000/play/a08v/index.m3u8"
+    "description": "[DE] 3sat — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433790.ts"
   }
 }

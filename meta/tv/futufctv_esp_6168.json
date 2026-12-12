@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6168",
     "type": "tv",
-    "name": "Setanta Sports+ (RTMP)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "name": "Eleven Sports (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Setanta Sports+ (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8"
+    "description": "Eleven Sports (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "http://92.114.85.87:8002/play/a00e/index.m3u8"
   }
 }

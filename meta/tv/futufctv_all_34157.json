@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34157",
     "type": "tv",
-    "name": "Setanta Sports+ (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "name": "[DE] EUROSPORT 360 2",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Setanta Sports+ (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://linear-12.frequency.stream/dist/plex/12/hls/master/playlist.m3u8"
+    "description": "[DE] EUROSPORT 360 2 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434282.ts"
   }
 }

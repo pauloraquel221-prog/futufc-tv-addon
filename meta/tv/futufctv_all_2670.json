@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2670",
     "type": "tv",
-    "name": "DISCOVERY KIDS HD",
-    "poster": "https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png",
+    "name": "DOG TV [HD]",
+    "poster": "http://lgfp.one/VRC",
+    "background": "http://lgfp.one/VRC",
+    "logo": "http://lgfp.one/VRC",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DISCOVERY KIDS HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438325.ts"
+    "description": "DOG TV [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/32425.ts"
   }
 }

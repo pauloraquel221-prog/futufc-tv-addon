@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33194",
     "type": "tv",
-    "name": "Disney Channel Latin America Panregional HD (1080p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "name": "[ES] TVE La 2",
+    "poster": "http://lgfp.one/WTF7",
+    "background": "http://lgfp.one/WTF7",
+    "logo": "http://lgfp.one/WTF7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Disney Channel Latin America Panregional HD (1080p) — FUTUFCTV (lista.m3u)",
-    "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8"
+    "description": "[ES] TVE La 2 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434767.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37429",
     "type": "tv",
-    "name": "Belarus-5 Internet (1080p) [Not 24/7]",
-    "poster": "https://i.imgur.com/NJsRFud.png",
-    "background": "https://i.imgur.com/NJsRFud.png",
-    "logo": "https://i.imgur.com/NJsRFud.png",
+    "name": "Pluto TV Sport",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Belarus-5 Internet (1080p) [Not 24/7] — FUTUFCTV (sports.m3u)",
-    "url": "https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8"
+    "description": "Pluto TV Sport — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8"
   }
 }

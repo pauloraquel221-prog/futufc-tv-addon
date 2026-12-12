@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_615",
     "type": "tv",
-    "name": "XSPORTS HD",
-    "poster": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
-    "background": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
-    "logo": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
+    "name": "Multishow FHD [H265]",
+    "poster": "http://clbtw.net/static/logos/canais/multishow.png",
+    "background": "http://clbtw.net/static/logos/canais/multishow.png",
+    "logo": "http://clbtw.net/static/logos/canais/multishow.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "XSPORTS HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/828934.ts"
+    "description": "Multishow FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131107.ts"
   }
 }

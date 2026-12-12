@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6125",
     "type": "tv",
-    "name": "Eleven Sports 3 (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "DAZN 3 (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Eleven Sports 3 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8"
+    "description": "DAZN 3 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://61.221.215.25:8800/hls/1/index.m3u8"
   }
 }

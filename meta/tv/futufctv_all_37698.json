@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37698",
     "type": "tv",
-    "name": "Star Sports 3 (576p)",
-    "poster": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_3/images/LOGO_HD/image.png",
-    "background": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_3/images/LOGO_HD/image.png",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_3/images/LOGO_HD/image.png",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Star Sports 3 (576p) — FUTUFCTV (sports.m3u)",
-    "url": "http://103.151.60.162:2122/play/a029/index.m3u8?hls"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6089",
     "type": "tv",
-    "name": "RMC Sport (RTMP)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "TNT Sports Ultimate (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "RMC Sport (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "http://wz6.dnip.com.br/rvicosahd//rvicosahd.stream/playlist.m3u8"
+    "description": "TNT Sports Ultimate (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8"
   }
 }

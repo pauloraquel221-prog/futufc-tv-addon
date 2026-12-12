@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_5751",
     "type": "tv",
-    "name": "Sport TV (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "name": "UFC (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sport TV (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8"
+    "description": "UFC (M3U8) — FUTUFCTV (gerada_preview.m3u)",
+    "url": "https://reality-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6233/228208ef-d17f-4825-a278-eccf505de378/4.m3u8"
   }
 }

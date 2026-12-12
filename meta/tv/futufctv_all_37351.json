@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_all_37351",
     "type": "tv",
-    "name": "Tooncast Argentina (720p)",
+    "name": "Africa 24 Sport (1080p)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Tooncast Argentina (720p) — FUTUFCTV (ativo_us.m3u)",
-    "url": "http://45.134.141.161:2200/ARG/Tooncast/index.m3u8"
+    "description": "Africa 24 Sport (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8"
   }
 }

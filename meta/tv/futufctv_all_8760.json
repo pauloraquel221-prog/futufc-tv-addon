@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8760",
     "type": "tv",
-    "name": "[ES] XTRM",
-    "poster": "http://lgfp.one/WSL4",
-    "background": "http://lgfp.one/WSL4",
-    "logo": "http://lgfp.one/WSL4",
+    "name": "[USA] CGTN News",
+    "poster": "http://lgfp.one/WDC3",
+    "background": "http://lgfp.one/WDC3",
+    "logo": "http://lgfp.one/WDC3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[ES] XTRM — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434564.ts"
+    "description": "[USA] CGTN News — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430573.ts"
   }
 }

@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_all_37889",
     "type": "tv",
-    "name": "Flow Sports",
+    "name": "Sportsnet West (M3U8)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Flow Sports — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Sportsnet West (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://tmaxapp.site/sportsnetwest.m3u8"
   }
 }

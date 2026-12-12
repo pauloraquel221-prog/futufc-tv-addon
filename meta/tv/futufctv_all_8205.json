@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8205",
     "type": "tv",
-    "name": "[FR] Canal+ Box Office",
-    "poster": "http://lgfp.one/WTV0",
-    "background": "http://lgfp.one/WTV0",
-    "logo": "http://lgfp.one/WTV0",
+    "name": "[DE] RTL+ 3 [EVENT ONLY]",
+    "poster": "http://lgfp.one/WQA0",
+    "background": "http://lgfp.one/WQA0",
+    "logo": "http://lgfp.one/WQA0",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] Canal+ Box Office — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434920.ts"
+    "description": "[DE] RTL+ 3 [EVENT ONLY] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433930.ts"
   }
 }

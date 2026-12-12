@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1030",
     "type": "tv",
-    "name": "GLOBO ES - TV GAZETA VITORIA SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "[24H] A Turma do Pateta",
+    "poster": "http://24horas.cc:80/images/a4729ab4b20cadd32d9d22d66e883479.jpg",
+    "background": "http://24horas.cc:80/images/a4729ab4b20cadd32d9d22d66e883479.jpg",
+    "logo": "http://24horas.cc:80/images/a4729ab4b20cadd32d9d22d66e883479.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO ES - TV GAZETA VITORIA SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1601662.ts"
+    "description": "[24H] A Turma do Pateta — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138812.ts"
   }
 }

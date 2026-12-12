@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6770",
     "type": "tv",
-    "name": "Art Sport 1",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "SporTV",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Art Sport 1 — FUTUFCTV (Guia Global FUTUFCTV)",
+    "description": "SporTV — FUTUFCTV (Guia Global FUTUFCTV)",
     "url": ""
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1654",
     "type": "tv",
-    "name": "[USA] CBS Sports Network",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "name": "ESPN EXTRA [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[USA] CBS Sports Network — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431385.ts"
+    "description": "ESPN EXTRA [HD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/260.ts"
   }
 }

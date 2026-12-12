@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34237",
     "type": "tv",
-    "name": "Match TV (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[ZA] Trace Brasil",
+    "poster": "http://lgfp.one/WOI5",
+    "background": "http://lgfp.one/WOI5",
+    "logo": "http://lgfp.one/WOI5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Match TV (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "http://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/tracks-v1a1/mono.m3u8"
+    "description": "[ZA] Trace Brasil — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433495.ts"
   }
 }

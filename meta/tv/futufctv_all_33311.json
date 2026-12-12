@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33311",
     "type": "tv",
-    "name": "ID HD",
-    "poster": "https://commons.wikimedia.org/wiki/File:ID_HD_logo_2017.jpg",
-    "background": "https://commons.wikimedia.org/wiki/File:ID_HD_logo_2017.jpg",
-    "logo": "https://commons.wikimedia.org/wiki/File:ID_HD_logo_2017.jpg",
+    "name": "[ARG] Canal 7 Santiago del Estero HD",
+    "poster": "http://lgfp.one/WRO5",
+    "background": "http://lgfp.one/WRO5",
+    "logo": "http://lgfp.one/WRO5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ID HD — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "http://181.224.200.5:2277/play/a00m/index.m3u8"
+    "description": "[ARG] Canal 7 Santiago del Estero HD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434335.ts"
   }
 }

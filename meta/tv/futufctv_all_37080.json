@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37080",
     "type": "tv",
-    "name": "France 24 Espanol (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[PT] CNBC",
+    "poster": "http://lgfp.one/WNO3",
+    "background": "http://lgfp.one/WNO3",
+    "logo": "http://lgfp.one/WNO3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "France 24 Espanol (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "https://a-cdn.klowdtv.com/live2/france24sp_720p/playlist.m3u8"
+    "description": "[PT] CNBC — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433293.ts"
   }
 }

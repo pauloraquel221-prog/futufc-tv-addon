@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6210",
     "type": "tv",
-    "name": "Arena Sport 2 (HLS)",
+    "name": "TV3 Sport (M3U)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Arena Sport 2 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+    "description": "TV3 Sport (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://m3u-tvb.pages.dev/ics.m3u8"
   }
 }

@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5061",
     "type": "tv",
-    "name": "UFC.tv (M3U)",
+    "name": "UFC Fight Pass (M3U8)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "UFC.tv (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://209.126.116.177:2086/UFCNET/android/chunk_Auth=ix08xZ^@6Qg7xc=1/playlist.m3u8"
+    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/6ec2f5062bbe7e2e8f144c3862e3d56b.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_5516",
     "type": "tv",
-    "name": "Fox Sports (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "TVA Sports 1 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://vod.cdn.iutpcdn.com/LIVE/H01/CANAL522/PROFILE03.m3u8"
+    "description": "TVA Sports 1 (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://srv-7-streaming.iptvin.site:8080/espn_classic/video.m3u8?token=7762fa43b13d2b940b51611ff914136bf340eda5-9356285355-1676455885-1676412685"
   }
 }

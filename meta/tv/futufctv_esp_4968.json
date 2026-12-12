@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_4968",
     "type": "tv",
-    "name": "UFC (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "Sky News Extra 3 (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "UFC (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://31.220.41.111/LiveEdgeTesting/UnivisionTDNLA/chunklist_w1325476343.m3u8"
+    "description": "Sky News Extra 3 (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8"
   }
 }

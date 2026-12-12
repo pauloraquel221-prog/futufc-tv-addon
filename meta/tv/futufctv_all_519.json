@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_519",
     "type": "tv",
-    "name": "CNN INTERNACIONAL HD",
-    "poster": "https://img.onetv.plus/icones_channels/CNN_INTERNATIONAL.png",
-    "background": "https://img.onetv.plus/icones_channels/CNN_INTERNATIONAL.png",
-    "logo": "https://img.onetv.plus/icones_channels/CNN_INTERNATIONAL.png",
+    "name": "HBO Mundi HD",
+    "poster": "https://i.imgur.com/plzN5Pl.png",
+    "background": "https://i.imgur.com/plzN5Pl.png",
+    "logo": "https://i.imgur.com/plzN5Pl.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CNN INTERNACIONAL HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234166.ts"
+    "description": "HBO Mundi HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72123.ts"
   }
 }

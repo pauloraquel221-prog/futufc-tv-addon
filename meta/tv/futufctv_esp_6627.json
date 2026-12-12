@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6627",
     "type": "tv",
-    "name": "Tigo Sports (El Salvador) (1080p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "name": "Pluto TV E-Sports",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Tigo Sports (El Salvador) (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://45.167.2.101:8000/play/a0pp/index.m3u8"
+    "description": "Pluto TV E-Sports — FUTUFCTV (sports.m3u)",
+    "url": "https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37879",
     "type": "tv",
-    "name": "CBS Sports",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "name": "Sportsnet West (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CBS Sports — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Sportsnet West (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/b709a0154e8d0c95bfa28f23c2b47e3e.m3u8"
   }
 }

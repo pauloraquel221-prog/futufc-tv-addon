@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6271",
     "type": "tv",
-    "name": "Nova Sport 1 (M3U)",
+    "name": "Arena Sport 2 (HLS)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Nova Sport 1 (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://github.com/iprtl/m3u/raw/live/Streams/sicnoticias.m3u8"
+    "description": "Arena Sport 2 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8"
   }
 }

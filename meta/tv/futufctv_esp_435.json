@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_435",
     "type": "tv",
-    "name": "NBA SPORT HD 2",
-    "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-    "background": "https://img.onetv.plus/icones_channels/NBA.png",
-    "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+    "name": "US1: NBA League Pass 12 [HD]",
+    "poster": "http://lgfp.one/XHW3",
+    "background": "http://lgfp.one/XHW3",
+    "logo": "http://lgfp.one/XHW3",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "NBA SPORT HD 2 — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/1770182.ts"
+    "description": "US1: NBA League Pass 12 [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/440829.ts"
   }
 }

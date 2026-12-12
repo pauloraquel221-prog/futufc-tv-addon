@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12064",
     "type": "tv",
-    "name": "[USA] Beneath the Light",
-    "poster": "http://lgfp.one/WKN8",
-    "background": "http://lgfp.one/WKN8",
-    "logo": "http://lgfp.one/WKN8",
+    "name": "ESPN EXTRA [SD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[USA] Beneath the Light — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/432508.ts"
+    "description": "ESPN EXTRA [SD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/270.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1207",
     "type": "tv",
-    "name": "CANAL GOAT 06 HD¹",
-    "poster": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
-    "background": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
-    "logo": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
+    "name": "[24H] Digimon Savers",
+    "poster": "http://24horas.cc:80/images/2e6c2f8a940dc1fbfd3b95c85cbd77e4.jpg",
+    "background": "http://24horas.cc:80/images/2e6c2f8a940dc1fbfd3b95c85cbd77e4.jpg",
+    "logo": "http://24horas.cc:80/images/2e6c2f8a940dc1fbfd3b95c85cbd77e4.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL GOAT 06 HD¹ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1774563.ts"
+    "description": "[24H] Digimon Savers — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137621.ts"
   }
 }

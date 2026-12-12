@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_4956",
     "type": "tv",
-    "name": "UFC (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "San Marino RTV Sport (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "UFC (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228143/index.m3u8"
+    "description": "San Marino RTV Sport (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8"
   }
 }

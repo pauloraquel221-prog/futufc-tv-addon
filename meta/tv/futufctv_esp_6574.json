@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6574",
     "type": "tv",
-    "name": "PTV Sports (1080p)",
-    "poster": "https://i.imgur.com/CPm6GHA.png",
-    "background": "https://i.imgur.com/CPm6GHA.png",
-    "logo": "https://i.imgur.com/CPm6GHA.png",
+    "name": "ESPN 3 Latin America (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "PTV Sports (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://103.250.28.74:8000/play/a019/index.m3u8"
+    "description": "ESPN 3 Latin America (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34348",
     "type": "tv",
-    "name": "Match4 (RTMP)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[USA] Bloomberg TV",
+    "poster": "http://lgfp.one/WDB1",
+    "background": "http://lgfp.one/WDB1",
+    "logo": "http://lgfp.one/WDB1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Match4 (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "http://141.94.193.53:80/MAX4_HD/index.m3u8"
+    "description": "[USA] Bloomberg TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/430561.ts"
   }
 }

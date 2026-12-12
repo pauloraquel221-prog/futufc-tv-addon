@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37388",
     "type": "tv",
-    "name": "TV8 (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "Fox Business Network (480p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TV8 (720p) — FUTUFCTV (ativo_it.m3u)",
-    "url": "http://102.129.186.182:81/tv8/index.m3u8"
+    "description": "Fox Business Network (480p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8"
   }
 }

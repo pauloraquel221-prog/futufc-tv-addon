@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1070",
     "type": "tv",
-    "name": "APPLE TV HD",
-    "poster": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
-    "background": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
-    "logo": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
+    "name": "[24H] As Aventura de Tom e Jerry",
+    "poster": "http://24horas.cc:80/images/f92a4bffb8fd1442d666ee69b4fd4c5c.jpg",
+    "background": "http://24horas.cc:80/images/f92a4bffb8fd1442d666ee69b4fd4c5c.jpg",
+    "logo": "http://24horas.cc:80/images/f92a4bffb8fd1442d666ee69b4fd4c5c.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "APPLE TV HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1605474.ts"
+    "description": "[24H] As Aventura de Tom e Jerry — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/136815.ts"
   }
 }

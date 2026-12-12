@@ -1,28 +1,16 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
-      "title": "Nova Sport 1 (HLS)",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "bufferConfig": {
-        "initialBufferSec": 2,
-        "oscillationBufferSec": 5,
-        "maxBufferSec": 8,
-        "minBufferToPlaySec": 2,
-        "stallBufferSec": 5,
-        "adaptiveOnStall": true,
-        "reconnectOnError": true,
-        "keepAlive": true
-      },
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Arena Sport 2 (HLS)",
+      "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "User-Agent": "IPTVSmartersPro",
             "Accept": "*/*",
-            "Connection": "keep-alive",
-            "Referer": "https://cdn.global.elektamedia.com/",
-            "Origin": "https://cdn.global.elektamedia.com"
+            "Connection": "keep-alive"
           }
         }
       }

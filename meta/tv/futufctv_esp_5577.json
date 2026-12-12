@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5577",
     "type": "tv",
-    "name": "Fox Sports 3 (HLS)",
+    "name": "Fox Sports (HLS)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports 3 (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://delivery.cdn.rcs.net.ar/mnp/fox_sport2_hls/playlist.m3u8"
+    "description": "Fox Sports (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://vevoplaylist-live.hls.adaptive.level3.net/vevo/ch3/04/prog_index.m3u8"
   }
 }

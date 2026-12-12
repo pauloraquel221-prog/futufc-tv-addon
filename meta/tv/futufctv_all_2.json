@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2",
     "type": "tv",
-    "name": "ANIMAL PLANET 4K",
-    "poster": "https://img.onetv.plus/icones_channels/Animal_Planet_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Animal_Planet_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Animal_Planet_HD.png",
+    "name": "A&E FHD",
+    "poster": "http://clbtw.net/static/logos/canais/a%26e.png",
+    "background": "http://clbtw.net/static/logos/canais/a%26e.png",
+    "logo": "http://clbtw.net/static/logos/canais/a%26e.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ANIMAL PLANET 4K — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/231448.ts"
+    "description": "A&E FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71760.ts"
   }
 }

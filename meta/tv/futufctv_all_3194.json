@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3194",
     "type": "tv",
-    "name": "SBT RN HD",
-    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "name": "JOVEM PAN NEWS [FHD]",
+    "poster": "http://lgfp.one/VPE",
+    "background": "http://lgfp.one/VPE",
+    "logo": "http://lgfp.one/VPE",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SBT RN HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2335184.ts"
+    "description": "JOVEM PAN NEWS [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/98166.ts"
   }
 }

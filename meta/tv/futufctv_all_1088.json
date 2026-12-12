@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1088",
     "type": "tv",
-    "name": "MAX 4 HD²",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+    "name": "[24H] Baby Looney Tunes",
+    "poster": "http://24horas.cc:80/images/35ebc55951f82fd4acc95299a716393d.jpg",
+    "background": "http://24horas.cc:80/images/35ebc55951f82fd4acc95299a716393d.jpg",
+    "logo": "http://24horas.cc:80/images/35ebc55951f82fd4acc95299a716393d.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MAX 4 HD² — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1773380.ts"
+    "description": "[24H] Baby Looney Tunes — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138813.ts"
   }
 }

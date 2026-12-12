@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1516",
     "type": "tv",
-    "name": "Tokyo Ghoul",
-    "poster": "https://image.tmdb.org/t/p/w500/9u3baMv9AZ9znK9ecPjQQVoyEl8.png",
-    "background": "https://image.tmdb.org/t/p/w500/9u3baMv9AZ9znK9ecPjQQVoyEl8.png",
-    "logo": "https://image.tmdb.org/t/p/w500/9u3baMv9AZ9znK9ecPjQQVoyEl8.png",
+    "name": "[24H] Os Smurfs",
+    "poster": "http://24horas.cc:80/images/3268421e5f7a6d716d9b29f0a688edd4.jpg",
+    "background": "http://24horas.cc:80/images/3268421e5f7a6d716d9b29f0a688edd4.jpg",
+    "logo": "http://24horas.cc:80/images/3268421e5f7a6d716d9b29f0a688edd4.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Tokyo Ghoul — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342505.ts"
+    "description": "[24H] Os Smurfs — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/136817.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1439",
     "type": "tv",
-    "name": "Liga da Justica",
-    "poster": "https://image.tmdb.org/t/p/w500/zJMIKC0gDVh8MLhYZhLkFsRrZa4.png",
-    "background": "https://image.tmdb.org/t/p/w500/zJMIKC0gDVh8MLhYZhLkFsRrZa4.png",
-    "logo": "https://image.tmdb.org/t/p/w500/zJMIKC0gDVh8MLhYZhLkFsRrZa4.png",
+    "name": "[24H] O Maskara",
+    "poster": "http://24horas.cc:80/images/82216aa32f85f763bb831e8c05e6c37c.jpg",
+    "background": "http://24horas.cc:80/images/82216aa32f85f763bb831e8c05e6c37c.jpg",
+    "logo": "http://24horas.cc:80/images/82216aa32f85f763bb831e8c05e6c37c.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Liga da Justica — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342428.ts"
+    "description": "[24H] O Maskara — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/145380.ts"
   }
 }

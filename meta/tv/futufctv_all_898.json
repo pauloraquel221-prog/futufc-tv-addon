@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_898",
     "type": "tv",
-    "name": "HBO XTREME FHD",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_XTREME_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_XTREME_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_XTREME_HD.png",
+    "name": "TNT SD [LEG]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO XTREME FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438123.ts"
+    "description": "TNT SD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90672.ts"
   }
 }

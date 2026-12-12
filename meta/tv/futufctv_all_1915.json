@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1915",
     "type": "tv",
-    "name": "GLOBO AL - GAZETA DE ALAGOAS HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "[24H] [Musicas] Top 100 Spotify 2023",
+    "poster": "http://24horas.cc:80/images/1355579d41e116191e150a6c66b8ff97.png",
+    "background": "http://24horas.cc:80/images/1355579d41e116191e150a6c66b8ff97.png",
+    "logo": "http://24horas.cc:80/images/1355579d41e116191e150a6c66b8ff97.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO AL - GAZETA DE ALAGOAS HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/234198.ts"
+    "description": "[24H] [Musicas] Top 100 Spotify 2023 — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/253783.ts"
   }
 }

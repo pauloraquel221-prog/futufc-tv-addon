@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33274",
     "type": "tv",
-    "name": "Stingray Classica",
-    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/stingray-classica-official.svg",
-    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/stingray-classica-official.svg",
-    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/stingray-classica-official.svg",
+    "name": "[ARG] Bravo TV",
+    "poster": "http://lgfp.one/WRK8",
+    "background": "http://lgfp.one/WRK8",
+    "logo": "http://lgfp.one/WRK8",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Stingray Classica — FUTUFCTV (lista1.m3u)",
-    "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8"
+    "description": "[ARG] Bravo TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434298.ts"
   }
 }

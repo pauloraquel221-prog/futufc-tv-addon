@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3500",
     "type": "tv",
-    "name": "O Novo Show do Pica-Pau",
-    "poster": "https://image.tmdb.org/t/p/w500/cns7dHsouZO1p4daS6WQFIIA5a3.png",
-    "background": "https://image.tmdb.org/t/p/w500/cns7dHsouZO1p4daS6WQFIIA5a3.png",
-    "logo": "https://image.tmdb.org/t/p/w500/cns7dHsouZO1p4daS6WQFIIA5a3.png",
+    "name": "SBT RJ [FHD]",
+    "poster": "http://lgfp.one/SGW6",
+    "background": "http://lgfp.one/SGW6",
+    "logo": "http://lgfp.one/SGW6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "O Novo Show do Pica-Pau — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2342678.ts"
+    "description": "SBT RJ [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/50875.ts"
   }
 }

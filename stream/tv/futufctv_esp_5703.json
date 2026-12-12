@@ -1,28 +1,16 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
-      "title": "Sky Sports Tennis",
-      "url": "https://papacito.cfd/m3u/now-s34434/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoibm93LXMzNDQzNCIsImlhdCI6MTc5Mjk4Mjg5OSwiZXhwIjoxNzkzMDExNjk5LCJpcCI6IjE3Mi43MC4xMjYuMzIifQ.6HHkWepX93kT3vZUpzIJ-2bV1ses25u2acP5nMJ-Hsg",
-      "bufferConfig": {
-        "initialBufferSec": 2,
-        "oscillationBufferSec": 5,
-        "maxBufferSec": 8,
-        "minBufferToPlaySec": 2,
-        "stallBufferSec": 5,
-        "adaptiveOnStall": true,
-        "reconnectOnError": true,
-        "keepAlive": true
-      },
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Fox Deportes (M3U)",
+      "url": "http://23.237.104.106:8080/USA_FOX_DEPORTES/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "User-Agent": "IPTVSmartersPro",
             "Accept": "*/*",
-            "Connection": "keep-alive",
-            "Referer": "https://papacito.cfd/",
-            "Origin": "https://papacito.cfd"
+            "Connection": "keep-alive"
           }
         }
       }

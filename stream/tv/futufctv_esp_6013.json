@@ -1,28 +1,16 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
-      "title": "DirecTV Sports+ (M3U8)",
-      "url": "https://snhls-i.akamaihd.net/hls/live/249774/internal_live/master.m3u8",
-      "bufferConfig": {
-        "initialBufferSec": 2,
-        "oscillationBufferSec": 5,
-        "maxBufferSec": 8,
-        "minBufferToPlaySec": 2,
-        "stallBufferSec": 5,
-        "adaptiveOnStall": true,
-        "reconnectOnError": true,
-        "keepAlive": true
-      },
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Claro Sports 2 (HLS)",
+      "url": "https://stitcher.pluto.tv/stitch/hls/channel/6320d2755e54db000783fd87/master.m3u8?deviceType=web&servertSideAds=false&deviceMake=safari&deviceVersion=1&deviceId=spencer&appVersion=1&deviceDNT=0&deviceModel=web&sid=5c994790-62bc-11ef-843f-be5cd951c95a",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "User-Agent": "IPTVSmartersPro",
             "Accept": "*/*",
-            "Connection": "keep-alive",
-            "Referer": "https://snhls-i.akamaihd.net/",
-            "Origin": "https://snhls-i.akamaihd.net"
+            "Connection": "keep-alive"
           }
         }
       }

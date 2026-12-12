@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1414",
     "type": "tv",
-    "name": "Btv HD",
-    "poster": "http://top-logos.xyz/pt/benficatv.png",
-    "background": "http://top-logos.xyz/pt/benficatv.png",
-    "logo": "http://top-logos.xyz/pt/benficatv.png",
+    "name": "[24H] Mister Brau",
+    "poster": "http://24horas.cc:80/images/0451a159ca67980f36e1b44b714cf241.jpg",
+    "background": "http://24horas.cc:80/images/0451a159ca67980f36e1b44b714cf241.jpg",
+    "logo": "http://24horas.cc:80/images/0451a159ca67980f36e1b44b714cf241.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Btv HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2341275.ts"
+    "description": "[24H] Mister Brau — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138951.ts"
   }
 }

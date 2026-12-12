@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37460",
     "type": "tv",
-    "name": "DraftKings Network (1080p)",
-    "poster": "https://i.imgur.com/SFYhgrt.png",
-    "background": "https://i.imgur.com/SFYhgrt.png",
-    "logo": "https://i.imgur.com/SFYhgrt.png",
+    "name": "Strongman Champions League",
+    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DraftKings Network (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8"
+    "description": "Strongman Champions League — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://cb4748b76e2c4b11bb5790666256964b.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_StrongmanChampionsLeague/playlist.m3u8"
   }
 }

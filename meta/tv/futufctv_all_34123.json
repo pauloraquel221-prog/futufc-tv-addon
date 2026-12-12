@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34123",
     "type": "tv",
-    "name": "Viasat Sport (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Discovery Channel",
+    "poster": "http://lgfp.one/WRF8",
+    "background": "http://lgfp.one/WRF8",
+    "logo": "http://lgfp.one/WRF8",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Viasat Sport (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v3a1/index.m3u8"
+    "description": "[DE] Discovery Channel — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434248.ts"
   }
 }

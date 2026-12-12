@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_104",
     "type": "tv",
-    "name": "GLOBO PR - RPC CASCAVEL SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "CNN Brasil FHD",
+    "poster": "http://clbtw.net/static/logos/canais/cnn.png",
+    "background": "http://clbtw.net/static/logos/canais/cnn.png",
+    "logo": "http://clbtw.net/static/logos/canais/cnn.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO PR - RPC CASCAVEL SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235289.ts"
+    "description": "CNN Brasil FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71837.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1804",
     "type": "tv",
-    "name": "USP FM 93.7 - SP",
-    "poster": "https://cdn.instant.audio/images/logos/radiosaovivo-net/usp.png",
-    "background": "https://cdn.instant.audio/images/logos/radiosaovivo-net/usp.png",
-    "logo": "https://cdn.instant.audio/images/logos/radiosaovivo-net/usp.png",
+    "name": "[24H] X Men Evolution",
+    "poster": "http://24horas.cc:80/images/a5edc13c2a48f92a040982a7a207a0fc.jpg",
+    "background": "http://24horas.cc:80/images/a5edc13c2a48f92a040982a7a207a0fc.jpg",
+    "logo": "http://24horas.cc:80/images/a5edc13c2a48f92a040982a7a207a0fc.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "USP FM 93.7 - SP — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2386502.ts"
+    "description": "[24H] X Men Evolution — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138943.ts"
   }
 }

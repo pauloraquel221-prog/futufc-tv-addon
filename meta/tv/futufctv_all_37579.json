@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37579",
     "type": "tv",
-    "name": "Movistar Deportes (1080p)",
-    "poster": "https://i.imgur.com/Zt3iE86.png",
-    "background": "https://i.imgur.com/Zt3iE86.png",
-    "logo": "https://i.imgur.com/Zt3iE86.png",
+    "name": "UFC Fight Pass (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Movistar Deportes (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://45.4.1.201:8000/play/a13e/index.m3u8"
+    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/ce18dc4a0969cfd9c6972f6e68e5abc7.m3u8"
   }
 }

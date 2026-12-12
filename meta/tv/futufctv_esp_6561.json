@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6561",
     "type": "tv",
-    "name": "NFL Network (720p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
+    "name": "Digi Sport 2 HD (1080i)",
+    "poster": "https://i.imgur.com/KWDUi3v.png",
+    "background": "https://i.imgur.com/KWDUi3v.png",
+    "logo": "https://i.imgur.com/KWDUi3v.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "NFL Network (720p) — FUTUFCTV (sports.m3u)",
-    "url": "http://198.58.104.90:8989/nfl/index.m3u8"
+    "description": "Digi Sport 2 HD (1080i) — FUTUFCTV (sports.m3u)",
+    "url": "https://lbgo.bozztv.com/ssh101/ssh101/digisport222/playlist.m3u8"
   }
 }

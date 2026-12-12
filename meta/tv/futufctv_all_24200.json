@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_24200",
     "type": "tv",
-    "name": "[24H] Escolinha do Professor Raimundo",
-    "poster": "http://lgfp.one/CUR7",
-    "background": "http://lgfp.one/CUR7",
-    "logo": "http://lgfp.one/CUR7",
+    "name": "Warner Channel HD",
+    "poster": "http://vaiagora.vip/static/logos/canais/warner.png",
+    "background": "http://vaiagora.vip/static/logos/canais/warner.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/warner.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[24H] Escolinha do Professor Raimundo — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/227659.ts"
+    "description": "Warner Channel HD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72433.ts"
   }
 }

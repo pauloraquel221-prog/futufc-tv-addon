@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6694",
     "type": "tv",
-    "name": "ESPN 2",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "Tigo Sports+ (1280p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ESPN 2 — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Tigo Sports+ (1280p) — FUTUFCTV (sports.m3u)",
+    "url": "https://stmv7.voxtvhd.com.br/xxvideo/xxvideo/playlist.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1869",
     "type": "tv",
-    "name": "17:00 ELCHE x SEVILLA 4",
-    "poster": "https://img.onetv.plus/icones_channels/CazeTV.png",
-    "background": "https://img.onetv.plus/icones_channels/CazeTV.png",
-    "logo": "https://img.onetv.plus/icones_channels/CazeTV.png",
+    "name": "[24H] American Dad",
+    "poster": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/xnFFz3etm1vftF0ns8RMHA8XdqT.jpg",
+    "background": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/xnFFz3etm1vftF0ns8RMHA8XdqT.jpg",
+    "logo": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/xnFFz3etm1vftF0ns8RMHA8XdqT.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "17:00 ELCHE x SEVILLA 4 — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2409826.ts"
+    "description": "[24H] American Dad — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/223832.ts"
   }
 }

@@ -1,28 +1,16 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
-      "title": "Eleven Sports 3 (HLS)",
-      "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8",
-      "bufferConfig": {
-        "initialBufferSec": 2,
-        "oscillationBufferSec": 5,
-        "maxBufferSec": 8,
-        "minBufferToPlaySec": 2,
-        "stallBufferSec": 5,
-        "adaptiveOnStall": true,
-        "reconnectOnError": true,
-        "keepAlive": true
-      },
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] PRIME EVENT 6",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/434209.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "User-Agent": "IPTVSmartersPro",
             "Accept": "*/*",
-            "Connection": "keep-alive",
-            "Referer": "https://stream.4fun.tv:8889/",
-            "Origin": "https://stream.4fun.tv:8889"
+            "Connection": "keep-alive"
           }
         }
       }

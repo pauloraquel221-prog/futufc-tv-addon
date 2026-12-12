@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1451",
     "type": "tv",
-    "name": "DAN DA DAN",
-    "poster": "https://image.tmdb.org/t/p/w500/A9jO4m2vVmvuEhTMf6E6sK16kMp.png",
-    "background": "https://image.tmdb.org/t/p/w500/A9jO4m2vVmvuEhTMf6E6sK16kMp.png",
-    "logo": "https://image.tmdb.org/t/p/w500/A9jO4m2vVmvuEhTMf6E6sK16kMp.png",
+    "name": "[24H] Operacao Fronteira America do Sul",
+    "poster": "http://24horas.cc:80/images/9349faf92a2b3164a37f6ef863b4ebbe.jpg",
+    "background": "http://24horas.cc:80/images/9349faf92a2b3164a37f6ef863b4ebbe.jpg",
+    "logo": "http://24horas.cc:80/images/9349faf92a2b3164a37f6ef863b4ebbe.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DAN DA DAN — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342440.ts"
+    "description": "[24H] Operacao Fronteira America do Sul — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/139304.ts"
   }
 }

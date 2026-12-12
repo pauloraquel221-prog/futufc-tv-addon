@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1554",
     "type": "tv",
-    "name": "Vidrados",
-    "poster": "https://img.onetv.plus/icones_channels/VIDRADOS.png",
-    "background": "https://img.onetv.plus/icones_channels/VIDRADOS.png",
-    "logo": "https://img.onetv.plus/icones_channels/VIDRADOS.png",
+    "name": "[24H] Pokemon [S21]",
+    "poster": "http://24horas.cc:80/images/f71cde6285b43fb9846df83a3a9f06a4.jpg",
+    "background": "http://24horas.cc:80/images/f71cde6285b43fb9846df83a3a9f06a4.jpg",
+    "logo": "http://24horas.cc:80/images/f71cde6285b43fb9846df83a3a9f06a4.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Vidrados — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342543.ts"
+    "description": "[24H] Pokemon [S21] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138811.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_4",
     "type": "tv",
-    "name": "BAND SP 4K",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "name": "A&E HD",
+    "poster": "http://clbtw.net/static/logos/canais/a%26e.png",
+    "background": "http://clbtw.net/static/logos/canais/a%26e.png",
+    "logo": "http://clbtw.net/static/logos/canais/a%26e.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "BAND SP 4K — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/231450.ts"
+    "description": "A&E HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71762.ts"
   }
 }

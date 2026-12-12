@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37587",
     "type": "tv",
-    "name": "NFL Network (720p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
+    "name": "UFC Fight Pass (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "NFL Network (720p) — FUTUFCTV (sports.m3u)",
-    "url": "http://198.58.104.90:8989/nfl/index.m3u8"
+    "description": "UFC Fight Pass (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://89.187.181.239:25461/live/RENO87/AaBbCc54321/706.m3u8"
   }
 }

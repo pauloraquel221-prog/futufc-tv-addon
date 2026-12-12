@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2944",
     "type": "tv",
-    "name": "APPLE TV FHD",
-    "poster": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
-    "background": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
-    "logo": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
+    "name": "GLOBO TV GAZETA VITORIA [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "APPLE TV FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/1605475.ts"
+    "description": "GLOBO TV GAZETA VITORIA [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/401.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2836",
     "type": "tv",
-    "name": "RUNTIME CINE ESPANTO",
-    "poster": "http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png",
-    "background": "http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png",
-    "logo": "http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png",
+    "name": "Globo RBS TV POA [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RUNTIME CINE ESPANTO — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/231440.ts"
+    "description": "Globo RBS TV POA [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/364753.ts"
   }
 }

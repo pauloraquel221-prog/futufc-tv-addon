@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_298",
     "type": "tv",
-    "name": "BAND SPORTS HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "name": "FORMULA 1 TV",
+    "poster": "http://lgfp.one/PLG6",
+    "background": "http://lgfp.one/PLG6",
+    "logo": "http://lgfp.one/PLG6",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "BAND SPORTS HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/232866.ts"
+    "description": "FORMULA 1 TV — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/319468.ts"
   }
 }

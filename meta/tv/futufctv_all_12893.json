@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12893",
     "type": "tv",
-    "name": "[PT] nickelodeon",
-    "poster": "http://lgfp.one/WNS7",
-    "background": "http://lgfp.one/WNS7",
-    "logo": "http://lgfp.one/WNS7",
+    "name": "SPORTV 2 [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[PT] nickelodeon — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433337.ts"
+    "description": "SPORTV 2 [HD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/557.ts"
   }
 }

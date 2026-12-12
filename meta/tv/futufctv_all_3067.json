@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3067",
     "type": "tv",
-    "name": "CANAL GOAT 01 HD²",
-    "poster": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
-    "background": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
-    "logo": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
+    "name": "GLOBO VERDE MARES [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL GOAT 01 HD² — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/1774550.ts"
+    "description": "GLOBO VERDE MARES [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/333837.ts"
   }
 }

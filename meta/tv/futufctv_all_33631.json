@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33631",
     "type": "tv",
-    "name": "TVA Sports 2 (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Sport Digital HD",
+    "poster": "http://lgfp.one/WPI6",
+    "background": "http://lgfp.one/WPI6",
+    "logo": "http://lgfp.one/WPI6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TVA Sports 2 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://digicom.hls.iptvdc.com/motorstv/index.m3u8"
+    "description": "[DE] Sport Digital HD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433756.ts"
   }
 }

@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5347",
     "type": "tv",
-    "name": "Sportsnet West (RTMP)",
+    "name": "Sportsnet East (RTMP)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet West (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://217.11.177.56/streams/media/o2tv_720x576/index.m3u8"
+    "description": "Sportsnet East (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://epg.pw/stream/b6b92f839830c390d9993d50373c9c129f5ca5df860a215269e5e4c611fffea8.m3u8"
   }
 }

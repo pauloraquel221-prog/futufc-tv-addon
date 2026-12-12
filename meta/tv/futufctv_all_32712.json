@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32712",
     "type": "tv",
-    "name": "Sportsnet+ (RTMP)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[FR] Top Sante",
+    "poster": "http://lgfp.one/WUW6",
+    "background": "http://lgfp.one/WUW6",
+    "logo": "http://lgfp.one/WUW6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet+ (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://localhost:8898/iptvsubstv.m3u?&pkid=0&tmp=0&portal=1&channel=407"
+    "description": "[FR] Top Sante — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/435196.ts"
   }
 }

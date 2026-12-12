@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3154",
     "type": "tv",
-    "name": "BBC SD",
-    "poster": "https://www.hatchwise.com/wp-content/uploads/2023/03/BBC-Logo-768x432-1.jpeg",
-    "background": "https://www.hatchwise.com/wp-content/uploads/2023/03/BBC-Logo-768x432-1.jpeg",
-    "logo": "https://www.hatchwise.com/wp-content/uploads/2023/03/BBC-Logo-768x432-1.jpeg",
+    "name": "HBO PLUS [SD]",
+    "poster": "http://lgfp.one/AVU",
+    "background": "http://lgfp.one/AVU",
+    "logo": "http://lgfp.one/AVU",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "BBC SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2053443.ts"
+    "description": "HBO PLUS [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/482.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1803",
     "type": "tv",
-    "name": "[USA] FOX SPORTS OKLAHOMA",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "[IL] Eurosport 1",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[USA] FOX SPORTS OKLAHOMA — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431534.ts"
+    "description": "[IL] Eurosport 1 — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/436489.ts"
   }
 }

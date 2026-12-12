@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_lutas_294",
     "type": "tv",
-    "name": "Canal Combate",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "name": "MMA-TV.com (1080p)",
+    "poster": "https://i.imgur.com/QhdxNsB.png",
+    "background": "https://i.imgur.com/QhdxNsB.png",
+    "logo": "https://i.imgur.com/QhdxNsB.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "Canal Combate — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "MMA-TV.com (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8"
   }
 }

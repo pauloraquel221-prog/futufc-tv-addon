@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_24093",
     "type": "tv",
-    "name": "[24H] Cocorico",
-    "poster": "http://lgfp.one/OJK8",
-    "background": "http://lgfp.one/OJK8",
-    "logo": "http://lgfp.one/OJK8",
+    "name": "Telecine Pipoca FHD",
+    "poster": "http://vaiagora.vip/static/logos/canais/telecinepipoca.png",
+    "background": "http://vaiagora.vip/static/logos/canais/telecinepipoca.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/telecinepipoca.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[24H] Cocorico — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/227566.ts"
+    "description": "Telecine Pipoca FHD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72358.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_922",
     "type": "tv",
-    "name": "MEGAPIX FHD",
-    "poster": "https://img.onetv.plus/icones_channels/MEGAPIX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/MEGAPIX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/MEGAPIX_HD.png",
+    "name": "TV Brasil 4K",
+    "poster": "http://clbtw.net/static/logos/canais/tvbrasil.png",
+    "background": "http://clbtw.net/static/logos/canais/tvbrasil.png",
+    "logo": "http://clbtw.net/static/logos/canais/tvbrasil.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MEGAPIX FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438176.ts"
+    "description": "TV Brasil 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103463.ts"
   }
 }

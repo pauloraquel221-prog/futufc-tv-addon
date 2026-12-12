@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23513",
     "type": "tv",
-    "name": "Rock TV [HD]",
-    "poster": "http://lgfp.one/PZO1",
-    "background": "http://lgfp.one/PZO1",
-    "logo": "http://lgfp.one/PZO1",
+    "name": "Globo News 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Rock TV [HD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/329706.ts"
+    "description": "Globo News 4K — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/90248.ts"
   }
 }

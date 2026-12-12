@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37580",
     "type": "tv",
-    "name": "MSG (720p)",
-    "poster": "https://i.imgur.com/SEQFh0P.png",
-    "background": "https://i.imgur.com/SEQFh0P.png",
-    "logo": "https://i.imgur.com/SEQFh0P.png",
+    "name": "UFC Fight Pass (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MSG (720p) — FUTUFCTV (sports.m3u)",
-    "url": "http://23.237.104.106:8080/USA_MSG/index.m3u8"
+    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/13c9047c5ef4eff4d9b97c7d2b2d478f.m3u8"
   }
 }

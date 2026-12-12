@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12602",
     "type": "tv",
-    "name": "[CA] CTV 2 Vancouver",
-    "poster": "http://lgfp.one/WMP6",
-    "background": "http://lgfp.one/WMP6",
-    "logo": "http://lgfp.one/WMP6",
+    "name": "Paramount+ 01 [HD][2]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] CTV 2 Vancouver — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433046.ts"
+    "description": "Paramount+ 01 [HD][2] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/379544.ts"
   }
 }

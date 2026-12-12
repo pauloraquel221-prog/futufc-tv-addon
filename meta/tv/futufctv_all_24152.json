@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_24152",
     "type": "tv",
-    "name": "[24H] DPA - Detetives do Predio Azul",
-    "poster": "http://lgfp.one/RNC2",
-    "background": "http://lgfp.one/RNC2",
-    "logo": "http://lgfp.one/RNC2",
+    "name": "TV Brasil 4K",
+    "poster": "http://vaiagora.vip/static/logos/canais/tvbrasil.png",
+    "background": "http://vaiagora.vip/static/logos/canais/tvbrasil.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/tvbrasil.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[24H] DPA - Detetives do Predio Azul — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/356721.ts"
+    "description": "TV Brasil 4K — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/103463.ts"
   }
 }

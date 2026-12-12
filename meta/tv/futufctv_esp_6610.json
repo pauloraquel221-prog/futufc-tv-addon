@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6610",
     "type": "tv",
-    "name": "Sport TV (1080p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "name": "Jiangsu Sports & Leisure Channel (576p)",
+    "poster": "https://www.tvchinese.net/uploads/tv/jsty.jpg",
+    "background": "https://www.tvchinese.net/uploads/tv/jsty.jpg",
+    "logo": "https://www.tvchinese.net/uploads/tv/jsty.jpg",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sport TV (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://178.124.179.122:8080/SportTV/mpegts"
+    "description": "Jiangsu Sports & Leisure Channel (576p) — FUTUFCTV (sports.m3u)",
+    "url": "http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1089",
     "type": "tv",
-    "name": "MAX 4 HD³",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+    "name": "[24H] Bake Off Brasil Celebridades",
+    "poster": "http://24horas.cc:80/images/b1a988fde961ed66ca8aebfb62a849dd.jpg",
+    "background": "http://24horas.cc:80/images/b1a988fde961ed66ca8aebfb62a849dd.jpg",
+    "logo": "http://24horas.cc:80/images/b1a988fde961ed66ca8aebfb62a849dd.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MAX 4 HD³ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1773402.ts"
+    "description": "[24H] Bake Off Brasil Celebridades — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138017.ts"
   }
 }

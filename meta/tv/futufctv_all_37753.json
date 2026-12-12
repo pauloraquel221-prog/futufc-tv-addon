@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37753",
     "type": "tv",
-    "name": "Voyo Sport 1 (1080i)",
-    "poster": "https://static.wikia.nocookie.net/logopedia/images/a/a3/VoyoSport1.svg",
-    "background": "https://static.wikia.nocookie.net/logopedia/images/a/a3/VoyoSport1.svg",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a3/VoyoSport1.svg",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Voyo Sport 1 (1080i) — FUTUFCTV (sports.m3u)",
-    "url": "https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/16677.m3u8"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://sonyent.pc.cdn.bitgravity.com/sonyent/live/food_food.smil/chunklist_b1300000.m3u8"
   }
 }

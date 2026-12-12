@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3578",
     "type": "tv",
-    "name": "Meu Nome e Farah",
-    "poster": "https://image.tmdb.org/t/p/w500/v9Pq4jRuKMdCdwDaqEX8oM1TM3s.png",
-    "background": "https://image.tmdb.org/t/p/w500/v9Pq4jRuKMdCdwDaqEX8oM1TM3s.png",
-    "logo": "https://image.tmdb.org/t/p/w500/v9Pq4jRuKMdCdwDaqEX8oM1TM3s.png",
+    "name": "TCM [HD]",
+    "poster": "http://lgfp.one/ARF",
+    "background": "http://lgfp.one/ARF",
+    "logo": "http://lgfp.one/ARF",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Meu Nome e Farah — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2342988.ts"
+    "description": "TCM [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/339.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12757",
     "type": "tv",
-    "name": "[CA] SportsNet Ontario UHD",
-    "poster": "http://lgfp.one/WNF1",
-    "background": "http://lgfp.one/WNF1",
-    "logo": "http://lgfp.one/WNF1",
+    "name": "RECORDTV SP [SD]",
+    "poster": "http://lgfp.one/AHK",
+    "background": "http://lgfp.one/AHK",
+    "logo": "http://lgfp.one/AHK",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] SportsNet Ontario UHD — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433201.ts"
+    "description": "RECORDTV SP [SD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/67.ts"
   }
 }

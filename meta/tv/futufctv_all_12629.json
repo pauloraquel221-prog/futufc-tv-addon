@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12629",
     "type": "tv",
-    "name": "[CA] E!",
-    "poster": "http://lgfp.one/WMS3",
-    "background": "http://lgfp.one/WMS3",
-    "logo": "http://lgfp.one/WMS3",
+    "name": "PREMIERE 5 [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] E! — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433073.ts"
+    "description": "PREMIERE 5 [FHD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/528.ts"
   }
 }

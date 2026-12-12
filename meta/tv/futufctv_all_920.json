@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_920",
     "type": "tv",
-    "name": "MEGAPIX SD",
-    "poster": "https://img.onetv.plus/icones_channels/MEGAPIX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/MEGAPIX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/MEGAPIX_HD.png",
+    "name": "TV Aparecida HD",
+    "poster": "http://clbtw.net/static/logos/canais/aparecida.png",
+    "background": "http://clbtw.net/static/logos/canais/aparecida.png",
+    "logo": "http://clbtw.net/static/logos/canais/aparecida.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MEGAPIX SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438180.ts"
+    "description": "TV Aparecida HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72396.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6459",
     "type": "tv",
-    "name": "Arena Sport 1 Premium (Slovenia)",
-    "poster": "https://i.imgur.com/csv6YsL.png",
-    "background": "https://i.imgur.com/csv6YsL.png",
-    "logo": "https://i.imgur.com/csv6YsL.png",
+    "name": "FTF Sports (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Arena Sport 1 Premium (Slovenia) — FUTUFCTV (sports.m3u)",
-    "url": "http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vhWLdkJ_3C0RZgs4W19uhl8S3kU0l__4SxERjFMDgcT6"
+    "description": "FTF Sports (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://a-cdn.klowdtv.com/live2/ftf_720p/playlist.m3u8"
   }
 }

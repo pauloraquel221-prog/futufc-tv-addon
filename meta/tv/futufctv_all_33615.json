@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33615",
     "type": "tv",
-    "name": "Sportsnet 360 (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Campus TV",
+    "poster": "http://lgfp.one/WPH0",
+    "background": "http://lgfp.one/WPH0",
+    "logo": "http://lgfp.one/WPH0",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet 360 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8"
+    "description": "[DE] Campus TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433740.ts"
   }
 }

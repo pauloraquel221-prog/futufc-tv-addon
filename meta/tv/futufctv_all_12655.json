@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12655",
     "type": "tv",
-    "name": "[CA] Global TV News",
-    "poster": "http://lgfp.one/WMU9",
-    "background": "http://lgfp.one/WMU9",
-    "logo": "http://lgfp.one/WMU9",
+    "name": "Prime Video 1 [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] Global TV News — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433099.ts"
+    "description": "Prime Video 1 [FHD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/208972.ts"
   }
 }

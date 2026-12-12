@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33410",
     "type": "tv",
-    "name": "Bayres TV (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Nat Geo",
+    "poster": "http://lgfp.one/WOM5",
+    "background": "http://lgfp.one/WOM5",
+    "logo": "http://lgfp.one/WOM5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Bayres TV (720p) — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8"
+    "description": "[DE] Nat Geo — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433535.ts"
   }
 }

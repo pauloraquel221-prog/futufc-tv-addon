@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6557",
     "type": "tv",
-    "name": "N Sports (1080p)",
-    "poster": "https://i.imgur.com/7QnJojr.png",
-    "background": "https://i.imgur.com/7QnJojr.png",
-    "logo": "https://i.imgur.com/7QnJojr.png",
+    "name": "CRTV Sports and Entertainment SD (360p)",
+    "poster": "https://i.imgur.com/DiIei9F.png",
+    "background": "https://i.imgur.com/DiIei9F.png",
+    "logo": "https://i.imgur.com/DiIei9F.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "N Sports (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt.m3u8"
+    "description": "CRTV Sports and Entertainment SD (360p) — FUTUFCTV (sports.m3u)",
+    "url": "https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8"
   }
 }

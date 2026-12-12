@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_662",
     "type": "tv",
-    "name": "ESPN 6 FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "OFF FHD [H265]",
+    "poster": "http://clbtw.net/static/logos/canais/off.png",
+    "background": "http://clbtw.net/static/logos/canais/off.png",
+    "logo": "http://clbtw.net/static/logos/canais/off.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 6 FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/437948.ts"
+    "description": "OFF FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72210.ts"
   }
 }

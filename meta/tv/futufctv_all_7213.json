@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_7213",
     "type": "tv",
-    "name": "[TR] Kay TV",
-    "poster": "http://lgfp.one/WYF8",
-    "background": "http://lgfp.one/WYF8",
-    "logo": "http://lgfp.one/WYF8",
+    "name": "[FR] beIN Sport MAX 10",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[TR] Kay TV — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436073.ts"
+    "description": "[FR] beIN Sport MAX 10 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435297.ts"
   }
 }

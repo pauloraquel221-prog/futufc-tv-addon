@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_9439",
     "type": "tv",
-    "name": "[DE] BILD+ TV [EVENT ONLY]",
-    "poster": "http://lgfp.one/WPM5",
-    "background": "http://lgfp.one/WPM5",
-    "logo": "http://lgfp.one/WPM5",
+    "name": "[USA] CBS 2 KTVN RENO VIP",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[DE] BILD+ TV [EVENT ONLY] — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433795.ts"
+    "description": "[USA] CBS 2 KTVN RENO VIP — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431252.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37523",
     "type": "tv",
-    "name": "FloHockey (1080p)",
-    "poster": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png",
-    "background": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png",
-    "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png",
+    "name": "Informações em Breve",
+    "poster": "http://clbtw.net/static/logos/canais/jogos.png",
+    "background": "http://clbtw.net/static/logos/canais/jogos.png",
+    "logo": "http://clbtw.net/static/logos/canais/jogos.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "FloHockey (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8"
+    "description": "Informações em Breve — FUTUFCTV (meu_futebol_clbtw.m3u)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317693.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_5320",
     "type": "tv",
-    "name": "Sportsnet West (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "CBS (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet West (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://localhost:8898/tsf4mst.m3u?&pkid=0&tmp=1&portal=1&channel=http://37.187.162.224:1557/live/drenbox16/kJdjsAImAT/4031.ts"
+    "description": "CBS (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://medias.sgr.globo.com/hls/vCBNRJ/vCBNRJ.m3u8"
   }
 }

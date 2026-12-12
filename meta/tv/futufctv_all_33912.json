@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33912",
     "type": "tv",
-    "name": "DirecTV Sports (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] DYN SPORT 22 [ONLY DURING MATCH]",
+    "poster": "http://lgfp.one/WQK7",
+    "background": "http://lgfp.one/WQK7",
+    "logo": "http://lgfp.one/WQK7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DirecTV Sports (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "http://23.111.184.195:8140/radio.mp3.m3u?n=525fe15b31f160553eac"
+    "description": "[DE] DYN SPORT 22 [ONLY DURING MATCH] — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434037.ts"
   }
 }

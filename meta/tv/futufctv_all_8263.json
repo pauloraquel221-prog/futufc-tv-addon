@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8263",
     "type": "tv",
-    "name": "[FR] Chasse & Pêche",
-    "poster": "http://lgfp.one/WUA8",
-    "background": "http://lgfp.one/WUA8",
-    "logo": "http://lgfp.one/WUA8",
+    "name": "[DE] Sky Sport Bundesliga 4",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] Chasse & Pêche — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434978.ts"
+    "description": "[DE] Sky Sport Bundesliga 4 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433988.ts"
   }
 }

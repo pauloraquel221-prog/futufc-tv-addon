@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1882",
     "type": "tv",
-    "name": "[CA] SportsNet Ontario UHD",
-    "poster": "http://lgfp.one/WNF1",
-    "background": "http://lgfp.one/WNF1",
-    "logo": "http://lgfp.one/WNF1",
+    "name": "[UK] Sky Store Bollywood FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[CA] SportsNet Ontario UHD — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433201.ts"
+    "description": "[UK] Sky Store Bollywood FHD — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/435600.ts"
   }
 }

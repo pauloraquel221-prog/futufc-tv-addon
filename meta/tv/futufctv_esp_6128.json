@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6128",
     "type": "tv",
-    "name": "Viaplay Sport (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "Sport TV 1 (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Viaplay Sport (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "http://amiko.kazaktelekom.com/iptv/75LBH2GAEC367T/9258/index.m3u8"
+    "description": "Sport TV 1 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8?checkedby:iptvcat.com"
   }
 }

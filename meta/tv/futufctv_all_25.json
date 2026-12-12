@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_25",
     "type": "tv",
-    "name": "TELECINE PREMIUM 4K",
-    "poster": "https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",
+    "name": "Arte 1 SD",
+    "poster": "http://clbtw.net/static/logos/canais/arte1.png",
+    "background": "http://clbtw.net/static/logos/canais/arte1.png",
+    "logo": "http://clbtw.net/static/logos/canais/arte1.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TELECINE PREMIUM 4K — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/231473.ts"
+    "description": "Arte 1 SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71780.ts"
   }
 }

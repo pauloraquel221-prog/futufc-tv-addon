@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33663",
     "type": "tv",
-    "name": "ESPN 2 (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[DE] ZDF info",
+    "poster": "http://lgfp.one/WPL8",
+    "background": "http://lgfp.one/WPL8",
+    "logo": "http://lgfp.one/WPL8",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 2 (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "http://45.5.117.57:8200/play/a032/index.m3u8"
+    "description": "[DE] ZDF info — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433788.ts"
   }
 }

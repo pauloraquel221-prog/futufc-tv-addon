@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TNT Sports 1",
+      "url": "https://papacito.cfd/m3u/uk434344/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoidWs0MzQzNDQiLCJpYXQiOjE3OTI5NjMwNjUsImV4cCI6MTc5Mjk5MTg2NSwiaXAiOiIxMDQuMjIuMTE1LjI0In0.Iyf5IS_EgaEspM9_nP5LHjrq59Sj173PqUvfMwhMSgY",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

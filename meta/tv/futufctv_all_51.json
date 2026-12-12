@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_51",
     "type": "tv",
-    "name": "GLOBO BA - BAHIA HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "BIS HD",
+    "poster": "http://clbtw.net/static/logos/canais/bis.png",
+    "background": "http://clbtw.net/static/logos/canais/bis.png",
+    "logo": "http://clbtw.net/static/logos/canais/bis.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO BA - BAHIA HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234208.ts"
+    "description": "BIS HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71808.ts"
   }
 }

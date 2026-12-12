@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_990",
     "type": "tv",
-    "name": "TNT NOVELAS SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "name": "[24H] A Casa da Coruja",
+    "poster": "http://gstaticontent.com/images/28cda78d0e5f72916a5e5dd8431a9499.jpg",
+    "background": "http://gstaticontent.com/images/28cda78d0e5f72916a5e5dd8431a9499.jpg",
+    "logo": "http://gstaticontent.com/images/28cda78d0e5f72916a5e5dd8431a9499.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TNT NOVELAS SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/236047.ts"
+    "description": "[24H] A Casa da Coruja — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/151948.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6227",
     "type": "tv",
-    "name": "Polsat Sport (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "Setanta Sports+ (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Polsat Sport (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "http://92.114.85.87:8014/play/a00g/index.m3u8"
+    "description": "Setanta Sports+ (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BD/bein_sports_hd_7ade2467.m3u8"
   }
 }

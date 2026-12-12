@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37464",
     "type": "tv",
-    "name": "El-Heddaf TV (1080p)",
-    "poster": "https://i.imgur.com/cDkIDIA.png",
-    "background": "https://i.imgur.com/cDkIDIA.png",
-    "logo": "https://i.imgur.com/cDkIDIA.png",
+    "name": "Strongman Champions League (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "El-Heddaf TV (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8"
+    "description": "Strongman Champions League (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8"
   }
 }

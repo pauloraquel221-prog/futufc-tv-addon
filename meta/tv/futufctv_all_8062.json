@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8062",
     "type": "tv",
-    "name": "[IT] Sky Cinema Uno FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "name": "[DE] RTL UP FHD",
+    "poster": "http://lgfp.one/WPL7",
+    "background": "http://lgfp.one/WPL7",
+    "logo": "http://lgfp.one/WPL7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[IT] Sky Cinema Uno FHD — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435844.ts"
+    "description": "[DE] RTL UP FHD — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433787.ts"
   }
 }

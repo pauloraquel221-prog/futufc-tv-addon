@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3093",
     "type": "tv",
-    "name": "SPORTYNET 03 HD⁴",
-    "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "name": "HBO FAMILY [FHD]",
+    "poster": "http://lgfp.one/AVE",
+    "background": "http://lgfp.one/AVE",
+    "logo": "http://lgfp.one/AVE",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SPORTYNET 03 HD⁴ — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/1774576.ts"
+    "description": "HBO FAMILY [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/464.ts"
   }
 }

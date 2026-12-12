@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6747",
     "type": "tv",
-    "name": "Polsat Sport 1",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "UFC PPV",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Polsat Sport 1 — FUTUFCTV (Guia Global FUTUFCTV)",
+    "description": "UFC PPV — FUTUFCTV (Guia Global FUTUFCTV)",
     "url": ""
   }
 }

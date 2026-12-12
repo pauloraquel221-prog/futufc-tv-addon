@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_919",
     "type": "tv",
-    "name": "FILM&ARTS FHD",
-    "poster": "https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png",
-    "background": "https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png",
-    "logo": "https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png",
+    "name": "TV Aparecida FHD [H265]",
+    "poster": "http://clbtw.net/static/logos/canais/aparecida.png",
+    "background": "http://clbtw.net/static/logos/canais/aparecida.png",
+    "logo": "http://clbtw.net/static/logos/canais/aparecida.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "FILM&ARTS FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438171.ts"
+    "description": "TV Aparecida FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72395.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_9561",
     "type": "tv",
-    "name": "[DE] RTL+ 10 [EVENT ONLY]",
-    "poster": "http://lgfp.one/WPY7",
-    "background": "http://lgfp.one/WPY7",
-    "logo": "http://lgfp.one/WPY7",
+    "name": "[USA] CBS NEWS VIP",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[DE] RTL+ 10 [EVENT ONLY] — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433917.ts"
+    "description": "[USA] CBS NEWS VIP — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431374.ts"
   }
 }

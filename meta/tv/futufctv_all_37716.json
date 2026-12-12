@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37716",
     "type": "tv",
-    "name": "Tennis Channel +2 (720p)",
-    "poster": "https://i.imgur.com/tsljAnY.png",
-    "background": "https://i.imgur.com/tsljAnY.png",
-    "logo": "https://i.imgur.com/tsljAnY.png",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Tennis Channel +2 (720p) — FUTUFCTV (sports.m3u)",
-    "url": "https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://51.15.8.16:8081/lolind2/sonyten1hd/playlist.m3u8"
   }
 }

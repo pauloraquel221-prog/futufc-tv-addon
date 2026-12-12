@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6552",
     "type": "tv",
-    "name": "Max Sport 4 (1080p)",
-    "poster": "https://i.imgur.com/7IxXX6f.png",
-    "background": "https://i.imgur.com/7IxXX6f.png",
-    "logo": "https://i.imgur.com/7IxXX6f.png",
+    "name": "Canal+ Sport SK",
+    "poster": "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304",
+    "background": "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Max Sport 4 (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://hls127.freeott.top:8080/BG_MAX_Sport_4_HD/video.m3u8"
+    "description": "Canal+ Sport SK — FUTUFCTV (sports.m3u)",
+    "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0"
   }
 }

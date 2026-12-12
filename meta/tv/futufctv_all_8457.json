@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8457",
     "type": "tv",
-    "name": "[FR] Sony One Hits Comedie",
-    "poster": "http://lgfp.one/WUU2",
-    "background": "http://lgfp.one/WUU2",
-    "logo": "http://lgfp.one/WUU2",
+    "name": "[DE] Sky Cinema 24",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] Sony One Hits Comedie — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435172.ts"
+    "description": "[DE] Sky Cinema 24 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434182.ts"
   }
 }

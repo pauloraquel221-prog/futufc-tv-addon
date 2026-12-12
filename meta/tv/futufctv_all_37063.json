@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37063",
     "type": "tv",
-    "name": "CBS News Los Angeles",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "name": "[PT] Bom Som Channel",
+    "poster": "http://lgfp.one/WNM6",
+    "background": "http://lgfp.one/WNM6",
+    "logo": "http://lgfp.one/WNM6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CBS News Los Angeles — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "https://dai.google.com/linear/hls/pa/event/K_2aA7OVRTacJJli1oSi8w/stream/42e4ec14-fe53-469b-bc85-677ed0b245f4:ATL/variant/344ab3b460bc514714f94805d600b130/bandwidth/2121247.m3u8"
+    "description": "[PT] Bom Som Channel — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433276.ts"
   }
 }

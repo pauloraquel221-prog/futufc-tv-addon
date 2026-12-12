@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2761",
     "type": "tv",
-    "name": "HBO PLUS HD",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png",
+    "name": "GE TV [FHD]",
+    "poster": "http://lgfp.one/PXD3",
+    "background": "http://lgfp.one/PXD3",
+    "logo": "http://lgfp.one/PXD3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO PLUS HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438101.ts"
+    "description": "GE TV [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/327797.ts"
   }
 }

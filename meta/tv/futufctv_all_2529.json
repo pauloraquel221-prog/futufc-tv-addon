@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2529",
     "type": "tv",
-    "name": "ESPN 5 SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "Canal Goat [SD]",
+    "poster": "http://lgfp.one/ORP2",
+    "background": "http://lgfp.one/ORP2",
+    "logo": "http://lgfp.one/ORP2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 5 SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/437946.ts"
+    "description": "Canal Goat [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/246833.ts"
   }
 }

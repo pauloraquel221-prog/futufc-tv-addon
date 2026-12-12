@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5354",
     "type": "tv",
-    "name": "Sportsnet Ontario (M3U8)",
+    "name": "Sportsnet East (HLS)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet Ontario (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://ch.iptvmate.net/3a6229350e827086f1e78f35b0b00245.m3u8"
+    "description": "Sportsnet East (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://iptv.tvfix.org/hls/tvbkf.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_5873",
     "type": "tv",
-    "name": "ESPN 6 (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "TVA Sports 1 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ESPN 6 (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://stream.zeno.fm/0c2setohoirtv.m3u"
+    "description": "TVA Sports 1 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://hls.savoir.media/live/stream.m3u8"
   }
 }

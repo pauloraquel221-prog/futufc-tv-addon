@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37674",
     "type": "tv",
-    "name": "Sport (Uzbekistan)",
-    "poster": "https://i.imgur.com/2WJE9CM.png",
-    "background": "https://i.imgur.com/2WJE9CM.png",
-    "logo": "https://i.imgur.com/2WJE9CM.png",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sport (Uzbekistan) — FUTUFCTV (sports.m3u)",
-    "url": "https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://triangle.iptv.digijadoo.net/live/colors_hd/chunks.m3u8"
   }
 }

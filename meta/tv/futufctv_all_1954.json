@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1954",
     "type": "tv",
-    "name": "GLOBO PR - RPC CURITIBA SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "RecordTV RS HD",
+    "poster": "http://gstaticontent.com/images/772255b867c746a532039ecd6dbc6a72.png",
+    "background": "http://gstaticontent.com/images/772255b867c746a532039ecd6dbc6a72.png",
+    "logo": "http://gstaticontent.com/images/772255b867c746a532039ecd6dbc6a72.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO PR - RPC CURITIBA SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/732575.ts"
+    "description": "RecordTV RS HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72974.ts"
   }
 }

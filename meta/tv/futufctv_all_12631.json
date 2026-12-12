@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12631",
     "type": "tv",
-    "name": "[CA] Evasion (FR)",
-    "poster": "http://lgfp.one/WMS5",
-    "background": "http://lgfp.one/WMS5",
-    "logo": "http://lgfp.one/WMS5",
+    "name": "PREMIERE 5 [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] Evasion (FR) — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433075.ts"
+    "description": "PREMIERE 5 [HD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/534.ts"
   }
 }

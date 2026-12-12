@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6698",
     "type": "tv",
-    "name": "ESPN 6",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "TVP Sport (1080p)",
+    "poster": "https://i.imgur.com/JUZDOCO.png",
+    "background": "https://i.imgur.com/JUZDOCO.png",
+    "logo": "https://i.imgur.com/JUZDOCO.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ESPN 6 — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "TVP Sport (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://57.128.210.196:8080/134/index.m3u8"
   }
 }

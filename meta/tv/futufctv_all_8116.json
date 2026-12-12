@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8116",
     "type": "tv",
-    "name": "[FR] 13eme Rue",
-    "poster": "http://lgfp.one/WTM1",
-    "background": "http://lgfp.one/WTM1",
-    "logo": "http://lgfp.one/WTM1",
+    "name": "[DE] Sky Cinema Highlights FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] 13eme Rue — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434831.ts"
+    "description": "[DE] Sky Cinema Highlights FHD — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433841.ts"
   }
 }

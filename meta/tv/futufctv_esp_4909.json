@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_4909",
     "type": "tv",
-    "name": "Premiere 6 4K",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "name": "DAZN Heldinnen x Pluto TV",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Premiere 6 4K — FUTUFCTV (meu_futebol_clbtw.m3u)",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103478.ts"
+    "description": "DAZN Heldinnen x Pluto TV — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8"
   }
 }

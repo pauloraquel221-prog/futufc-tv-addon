@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6488",
     "type": "tv",
-    "name": "Canal+ Sport (1080p) [Geo-blocked]",
-    "poster": "https://i.imgur.com/EOXnU15.png",
-    "background": "https://i.imgur.com/EOXnU15.png",
-    "logo": "https://i.imgur.com/EOXnU15.png",
+    "name": "Arena Sport 2",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Canal+ Sport (1080p) [Geo-blocked] — FUTUFCTV (sports.m3u)",
-    "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8"
+    "description": "Arena Sport 2 — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8"
   }
 }

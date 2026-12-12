@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_9572",
     "type": "tv",
-    "name": "[DE] RTL+ 20 [EVENT ONLY]",
-    "poster": "http://lgfp.one/WPZ8",
-    "background": "http://lgfp.one/WPZ8",
-    "logo": "http://lgfp.one/WPZ8",
+    "name": "[USA] CBS Sports Network",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[DE] RTL+ 20 [EVENT ONLY] — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433928.ts"
+    "description": "[USA] CBS Sports Network — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431385.ts"
   }
 }

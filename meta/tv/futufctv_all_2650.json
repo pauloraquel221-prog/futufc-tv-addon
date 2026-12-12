@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2650",
     "type": "tv",
-    "name": "REDE SUPER HD",
-    "poster": "https://img.onetv.plus/icones_channels/Rede_Super.png",
-    "background": "https://img.onetv.plus/icones_channels/Rede_Super.png",
-    "logo": "https://img.onetv.plus/icones_channels/Rede_Super.png",
+    "name": "DISNEY+ 02 [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "REDE SUPER HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/676759.ts"
+    "description": "DISNEY+ 02 [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/300941.ts"
   }
 }

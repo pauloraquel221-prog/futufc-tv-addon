@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5567",
     "type": "tv",
-    "name": "Fox Sports 1 (HLS)",
+    "name": "Fox Sports (RTMP)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports 1 (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://livecdn.fptplay.net/qnetlive/foxsports2_2000.stream/chunklist.m3u8"
+    "description": "Fox Sports (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37389",
     "type": "tv",
-    "name": "5Plus (1080p)",
-    "poster": "https://i.imgur.com/L3RA9Lv.png",
-    "background": "https://i.imgur.com/L3RA9Lv.png",
-    "logo": "https://i.imgur.com/L3RA9Lv.png",
+    "name": "Fox Business Network (576p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "5Plus (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://89.33.29.115:8080/sportplus/index.m3u8"
+    "description": "Fox Business Network (576p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://tvsen6.aynaott.com/foxbusiness/index.m3u8"
   }
 }

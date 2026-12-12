@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3666",
     "type": "tv",
-    "name": "Nativa FM 95.3 - SP",
-    "poster": "https://cdn.instant.audio/images/logos/radiosaovivo-net/nativa-sao-paulo.png",
-    "background": "https://cdn.instant.audio/images/logos/radiosaovivo-net/nativa-sao-paulo.png",
-    "logo": "https://cdn.instant.audio/images/logos/radiosaovivo-net/nativa-sao-paulo.png",
+    "name": "TV Gazin [FHD]",
+    "poster": "http://lgfp.one/RER3",
+    "background": "http://lgfp.one/RER3",
+    "logo": "http://lgfp.one/RER3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Nativa FM 95.3 - SP — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2386491.ts"
+    "description": "TV Gazin [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/350668.ts"
   }
 }

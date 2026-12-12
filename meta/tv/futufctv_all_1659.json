@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1659",
     "type": "tv",
-    "name": "Aeroporto Miami",
-    "poster": "https://image.tmdb.org/t/p/w500/7J9qJsEmaOqYZkmGKMTYYeMr2Q2.png",
-    "background": "https://image.tmdb.org/t/p/w500/7J9qJsEmaOqYZkmGKMTYYeMr2Q2.png",
-    "logo": "https://image.tmdb.org/t/p/w500/7J9qJsEmaOqYZkmGKMTYYeMr2Q2.png",
+    "name": "[24H] Super Choque",
+    "poster": "http://24horas.cc:80/images/ffce88154ba1c36897d01c26a4629b54.jpg",
+    "background": "http://24horas.cc:80/images/ffce88154ba1c36897d01c26a4629b54.jpg",
+    "logo": "http://24horas.cc:80/images/ffce88154ba1c36897d01c26a4629b54.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Aeroporto Miami — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342942.ts"
+    "description": "[24H] Super Choque — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140535.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8209",
     "type": "tv",
-    "name": "[FR] CANAL+ Docs",
-    "poster": "http://lgfp.one/WTV4",
-    "background": "http://lgfp.one/WTV4",
-    "logo": "http://lgfp.one/WTV4",
+    "name": "[DE] RTL+ 7 [EVENT ONLY]",
+    "poster": "http://lgfp.one/WQA4",
+    "background": "http://lgfp.one/WQA4",
+    "logo": "http://lgfp.one/WQA4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] CANAL+ Docs — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434924.ts"
+    "description": "[DE] RTL+ 7 [EVENT ONLY] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433934.ts"
   }
 }

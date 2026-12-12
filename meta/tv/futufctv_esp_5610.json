@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5610",
     "type": "tv",
-    "name": "Fox Sports Premium (M3U)",
+    "name": "Fox Sports 1 (M3U)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports Premium (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://delivery.cdn.rcs.net.ar/anevia/live/localdisk/ESPN3/SA_HLS/ESPN3.m3u8"
+    "description": "Fox Sports 1 (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://cdn-cf.fite.tv/linear/fite247/playlist.m3u8"
   }
 }

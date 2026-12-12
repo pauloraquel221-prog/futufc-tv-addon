@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1735",
     "type": "tv",
-    "name": "Vis A Vis",
-    "poster": "https://image.tmdb.org/t/p/w500/6XVPDagSr5B9JR4XOWwVRX5oiOi.png",
-    "background": "https://image.tmdb.org/t/p/w500/6XVPDagSr5B9JR4XOWwVRX5oiOi.png",
-    "logo": "https://image.tmdb.org/t/p/w500/6XVPDagSr5B9JR4XOWwVRX5oiOi.png",
+    "name": "[24H] To de Graca [S01]",
+    "poster": "http://24horas.cc:80/images/8817e6705ba7075d6979b21a7e95cae2.jpg",
+    "background": "http://24horas.cc:80/images/8817e6705ba7075d6979b21a7e95cae2.jpg",
+    "logo": "http://24horas.cc:80/images/8817e6705ba7075d6979b21a7e95cae2.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Vis A Vis — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2343018.ts"
+    "description": "[24H] To de Graca [S01] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137178.ts"
   }
 }

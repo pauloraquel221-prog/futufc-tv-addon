@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33687",
     "type": "tv",
-    "name": "ESPN 4 (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[DE] labor14",
+    "poster": "http://lgfp.one/WPO2",
+    "background": "http://lgfp.one/WPO2",
+    "logo": "http://lgfp.one/WPO2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 4 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
+    "description": "[DE] labor14 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433812.ts"
   }
 }

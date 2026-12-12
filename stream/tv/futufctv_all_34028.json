@@ -1,28 +1,16 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
-      "title": "Sport TV 7 (HLS)",
-      "url": "https://ssai.aniview.com/api/v1/hls/stream.m3u8?AV_WIDTH=1920&AV_HEIGHT=1080&AV_APPNAME=neotv+&AV_APPPKGNAME=com.neotv.app&AVS_SSAIID=69ee044381070c5365044514",
-      "bufferConfig": {
-        "initialBufferSec": 2,
-        "oscillationBufferSec": 5,
-        "maxBufferSec": 8,
-        "minBufferToPlaySec": 2,
-        "stallBufferSec": 5,
-        "adaptiveOnStall": true,
-        "reconnectOnError": true,
-        "keepAlive": true
-      },
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] Rakuten TV Action Movies Germany",
+      "url": "http://4kplay33.icu/live/76626mhc/grw21928/434153.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "User-Agent": "IPTVSmartersPro",
             "Accept": "*/*",
-            "Connection": "keep-alive",
-            "Referer": "https://ssai.aniview.com/",
-            "Origin": "https://ssai.aniview.com"
+            "Connection": "keep-alive"
           }
         }
       }

@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6296",
     "type": "tv",
-    "name": "Premier Sport 1 (HLS)",
+    "name": "Polsat Sport 3 (HLS)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Premier Sport 1 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/Premier1.m3u8"
+    "description": "Polsat Sport 3 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8"
   }
 }

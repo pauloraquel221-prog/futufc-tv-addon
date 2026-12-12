@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1344",
     "type": "tv",
-    "name": "Sky News HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "name": "[24H] Jornada nas Estrelas Enterprise [S03]",
+    "poster": "http://24horas.cc:80/images/67d742234338eba360da747fd56b9cca.jpg",
+    "background": "http://24horas.cc:80/images/67d742234338eba360da747fd56b9cca.jpg",
+    "logo": "http://24horas.cc:80/images/67d742234338eba360da747fd56b9cca.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sky News HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2341204.ts"
+    "description": "[24H] Jornada nas Estrelas Enterprise [S03] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/139302.ts"
   }
 }

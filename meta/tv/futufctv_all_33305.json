@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33305",
     "type": "tv",
-    "name": "Discovery Theater HD",
-    "poster": "https://commons.wikimedia.org/wiki/File:2015_Discovery_theater_HD_logo.png",
-    "background": "https://commons.wikimedia.org/wiki/File:2015_Discovery_theater_HD_logo.png",
-    "logo": "https://commons.wikimedia.org/wiki/File:2015_Discovery_theater_HD_logo.png",
+    "name": "[ARG] Canal 79 Mar del Plata",
+    "poster": "http://lgfp.one/WRN9",
+    "background": "http://lgfp.one/WRN9",
+    "logo": "http://lgfp.one/WRN9",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Discovery Theater HD — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "http://181.224.200.5:2277/play/a0bj/index.m3u8"
+    "description": "[ARG] Canal 79 Mar del Plata — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434329.ts"
   }
 }

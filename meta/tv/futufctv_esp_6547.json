@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6547",
     "type": "tv",
-    "name": "Jiangsu Sports & Leisure Channel (576p)",
-    "poster": "https://www.tvchinese.net/uploads/tv/jsty.jpg",
-    "background": "https://www.tvchinese.net/uploads/tv/jsty.jpg",
-    "logo": "https://www.tvchinese.net/uploads/tv/jsty.jpg",
+    "name": "Canal+ Sport 5 SK",
+    "poster": "https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829",
+    "background": "https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Jiangsu Sports & Leisure Channel (576p) — FUTUFCTV (sports.m3u)",
-    "url": "http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY"
+    "description": "Canal+ Sport 5 SK — FUTUFCTV (sports.m3u)",
+    "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0"
   }
 }

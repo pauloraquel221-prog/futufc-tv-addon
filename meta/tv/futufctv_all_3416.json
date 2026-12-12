@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3416",
     "type": "tv",
-    "name": "Babylon 5",
-    "poster": "https://image.tmdb.org/t/p/w500/rvERK2E0o0fFxLxqumH3hSUfsU1.png",
-    "background": "https://image.tmdb.org/t/p/w500/rvERK2E0o0fFxLxqumH3hSUfsU1.png",
-    "logo": "https://image.tmdb.org/t/p/w500/rvERK2E0o0fFxLxqumH3hSUfsU1.png",
+    "name": "RecordTV Vila Real [FHD]",
+    "poster": "http://lgfp.one/UWG9",
+    "background": "http://lgfp.one/UWG9",
+    "logo": "http://lgfp.one/UWG9",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Babylon 5 — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2342532.ts"
+    "description": "RecordTV Vila Real [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/355099.ts"
   }
 }

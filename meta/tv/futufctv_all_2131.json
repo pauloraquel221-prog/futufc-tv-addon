@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2131",
     "type": "tv",
-    "name": "GLOBO AM - REDE AMAZONICA ITACOATIARA SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "RecordTV Paulista FHD",
+    "poster": "http://clbtw.net/static/logos/canais/record.png",
+    "background": "http://clbtw.net/static/logos/canais/record.png",
+    "logo": "http://clbtw.net/static/logos/canais/record.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO AM - REDE AMAZONICA ITACOATIARA SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/235450.ts"
+    "description": "RecordTV Paulista FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/350063.ts"
   }
 }

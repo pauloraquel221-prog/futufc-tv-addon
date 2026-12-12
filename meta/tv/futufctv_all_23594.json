@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23594",
     "type": "tv",
-    "name": "SBT [HD]",
-    "poster": "http://lgfp.one/SGW6",
-    "background": "http://lgfp.one/SGW6",
-    "logo": "http://lgfp.one/SGW6",
+    "name": "Globo RPC TV Ponta Grossa HD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SBT [HD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/358387.ts"
+    "description": "Globo RPC TV Ponta Grossa HD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72037.ts"
   }
 }

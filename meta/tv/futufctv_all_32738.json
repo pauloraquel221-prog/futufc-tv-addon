@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32738",
     "type": "tv",
-    "name": "TVA Sports (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[FR] TV78",
+    "poster": "http://lgfp.one/WUZ2",
+    "background": "http://lgfp.one/WUZ2",
+    "logo": "http://lgfp.one/WUZ2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TVA Sports (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://cdn.tv-rds.workers.dev/CosmoteSport3.m3u8"
+    "description": "[FR] TV78 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/435222.ts"
   }
 }

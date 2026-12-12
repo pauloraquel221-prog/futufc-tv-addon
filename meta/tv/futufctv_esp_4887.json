@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_4887",
     "type": "tv",
-    "name": "Paramount Channel HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "name": "Eurosport 1",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Paramount Channel HD — FUTUFCTV (meu_futebol_clbtw.m3u)",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72219.ts"
+    "description": "Eurosport 1 — FUTUFCTV (deportes_chile.m3u)",
+    "url": "http://45.134.141.161:2200/ARG/Eurosport_1_HD/index.m3u8"
   }
 }

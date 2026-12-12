@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1009",
     "type": "tv",
-    "name": "MUSIC BOX BRAZIL HD",
-    "poster": "https://img.onetv.plus/icones_channels/Music_Box_Brazil_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Music_Box_Brazil_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Music_Box_Brazil_HD.png",
+    "name": "[24H] A Familia Urso",
+    "poster": "http://24horas.cc:80/images/0479e0a8acffc051b5c5f9361961c803.jpg",
+    "background": "http://24horas.cc:80/images/0479e0a8acffc051b5c5f9361961c803.jpg",
+    "logo": "http://24horas.cc:80/images/0479e0a8acffc051b5c5f9361961c803.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MUSIC BOX BRAZIL HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235703.ts"
+    "description": "[24H] A Familia Urso — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135544.ts"
   }
 }

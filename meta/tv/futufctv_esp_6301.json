@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6301",
     "type": "tv",
-    "name": "Sport 1 (RTMP)",
+    "name": "Polsat Sport Premium 1 (HLS)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sport 1 (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_CN/variant.m3u8"
+    "description": "Polsat Sport Premium 1 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8"
   }
 }

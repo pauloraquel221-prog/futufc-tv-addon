@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34774",
     "type": "tv",
-    "name": "Super TV (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[USA] Weather Channel",
+    "poster": "http://lgfp.one/WER7",
+    "background": "http://lgfp.one/WER7",
+    "logo": "http://lgfp.one/WER7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Super TV (720p) — FUTUFCTV (listag.m3u)",
-    "url": "http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8"
+    "description": "[USA] Weather Channel — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/430987.ts"
   }
 }

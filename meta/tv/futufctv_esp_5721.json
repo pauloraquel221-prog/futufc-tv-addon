@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5721",
     "type": "tv",
-    "name": "Fox Sports 3 HD ARG",
+    "name": "Fox Deportes (HLS)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports 3 HD ARG — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108829"
+    "description": "Fox Deportes (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8)"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6718",
     "type": "tv",
-    "name": "Sportsnet 360",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "TNT Sports 1 (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet 360 — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "TNT Sports 1 (M3U8) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "http://cdn.balelbrus.com/bigteisti20/08946942/index.m3u8?token=eG1lbnRzMnx8V0RnNU1EZ3hNek16TURZMWVBPT0="
   }
 }

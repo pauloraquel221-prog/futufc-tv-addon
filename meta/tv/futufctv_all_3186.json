@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3186",
     "type": "tv",
-    "name": "SBT INTERIOR FHD",
-    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "name": "IMPD [FHD]",
+    "poster": "http://lgfp.one/ROV9",
+    "background": "http://lgfp.one/ROV9",
+    "logo": "http://lgfp.one/ROV9",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SBT INTERIOR FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2335176.ts"
+    "description": "IMPD [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/358391.ts"
   }
 }

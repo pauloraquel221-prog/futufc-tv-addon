@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37704",
     "type": "tv",
-    "name": "Sukan RTM (1080p) [Geo-blocked]",
-    "poster": "https://i.imgur.com/1pYYSu2.png",
-    "background": "https://i.imgur.com/1pYYSu2.png",
-    "logo": "https://i.imgur.com/1pYYSu2.png",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sukan RTM (1080p) [Geo-blocked] — FUTUFCTV (sports.m3u)",
-    "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:sukan/manifest.mpd"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://nicls1-lh.akamaihd.net/i/ddnews_1@409133/master.m3u8"
   }
 }

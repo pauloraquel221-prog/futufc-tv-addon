@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37586",
     "type": "tv",
-    "name": "NFL Channel (720p)",
-    "poster": "https://i.imgur.com/mPGtwAP.png",
-    "background": "https://i.imgur.com/mPGtwAP.png",
-    "logo": "https://i.imgur.com/mPGtwAP.png",
+    "name": "UFC Fight Pass (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "NFL Channel (720p) — FUTUFCTV (sports.m3u)",
-    "url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8"
+    "description": "UFC Fight Pass (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://89.187.181.239:25461/live/RENO87/AaBbCc54321/711.m3u8"
   }
 }

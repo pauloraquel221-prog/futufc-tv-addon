@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1528",
     "type": "tv",
-    "name": "Dois Homens e Meio",
-    "poster": "https://image.tmdb.org/t/p/w500/2eSEPBwlrmytTbR399bfxrvCbj4.png",
-    "background": "https://image.tmdb.org/t/p/w500/2eSEPBwlrmytTbR399bfxrvCbj4.png",
-    "logo": "https://image.tmdb.org/t/p/w500/2eSEPBwlrmytTbR399bfxrvCbj4.png",
+    "name": "[24H] Peppa Pig",
+    "poster": "http://24horas.cc:80/images/351ddd0a28cd0dbdef00035885154cae.jpg",
+    "background": "http://24horas.cc:80/images/351ddd0a28cd0dbdef00035885154cae.jpg",
+    "logo": "http://24horas.cc:80/images/351ddd0a28cd0dbdef00035885154cae.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Dois Homens e Meio — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342517.ts"
+    "description": "[24H] Peppa Pig — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135548.ts"
   }
 }

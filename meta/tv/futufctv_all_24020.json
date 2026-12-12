@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_24020",
     "type": "tv",
-    "name": "[24H] Brasil visto de cima 1",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "Space FHD [H265]",
+    "poster": "http://vaiagora.vip/static/logos/canais/space.png",
+    "background": "http://vaiagora.vip/static/logos/canais/space.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/space.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[24H] Brasil visto de cima 1 — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/380633.ts"
+    "description": "Space FHD [H265] — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72318.ts"
   }
 }

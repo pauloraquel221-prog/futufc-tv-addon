@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1096",
     "type": "tv",
-    "name": "[DE] Sky Replay",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "name": "[USA] NBA Toronto Raptors",
+    "poster": "http://lgfp.one/WFL2",
+    "background": "http://lgfp.one/WFL2",
+    "logo": "http://lgfp.one/WFL2",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[DE] Sky Replay — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433848.ts"
+    "description": "[USA] NBA Toronto Raptors — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431182.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_406",
     "type": "tv",
-    "name": "ELEVEN SPORTS 6 SD",
-    "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
-    "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
-    "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
+    "name": "[24H] Futebol de Rua",
+    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ELEVEN SPORTS 6 SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/233163.ts"
+    "description": "[24H] Futebol de Rua — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/337547.ts"
   }
 }

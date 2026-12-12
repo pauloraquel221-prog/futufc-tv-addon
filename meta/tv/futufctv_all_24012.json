@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_24012",
     "type": "tv",
-    "name": "[24H] Bob O Construtor",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "SBT RS HD",
+    "poster": "http://vaiagora.vip/static/logos/canais/sbt.png",
+    "background": "http://vaiagora.vip/static/logos/canais/sbt.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[24H] Bob O Construtor — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/337543.ts"
+    "description": "SBT RS HD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/75028.ts"
   }
 }

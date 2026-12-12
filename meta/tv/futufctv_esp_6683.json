@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6683",
     "type": "tv",
-    "name": "Canal Combate",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "name": "Star Sports Select 1 HD (1080p)",
+    "poster": "https://i.imgur.com/Mh9tKPx.png",
+    "background": "https://i.imgur.com/Mh9tKPx.png",
+    "logo": "https://i.imgur.com/Mh9tKPx.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Canal Combate — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Star Sports Select 1 HD (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://103.151.60.162:2122/play/a026/index.m3u8?hls"
   }
 }

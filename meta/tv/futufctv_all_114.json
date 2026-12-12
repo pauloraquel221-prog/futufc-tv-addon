@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_114",
     "type": "tv",
-    "name": "GLOBO PR - RPC MARINGÁ HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Copa do Brasil 1 HD",
+    "poster": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+    "background": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
+    "logo": "http://gstaticontent.com/images/9a2901b02f405b562056854b5ab87abb.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO PR - RPC MARINGÁ HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235306.ts"
+    "description": "Copa do Brasil 1 HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/150499.ts"
   }
 }

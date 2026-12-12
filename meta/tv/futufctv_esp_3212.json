@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_3212",
     "type": "tv",
-    "name": "[USA] F1",
-    "poster": "http://lgfp.one/WLE1",
-    "background": "http://lgfp.one/WLE1",
-    "logo": "http://lgfp.one/WLE1",
+    "name": "Premiere 4 FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[USA] F1 — FUTUFCTV (16-oneplayfastpro)",
-    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/432671.ts"
+    "description": "Premiere 4 FHD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72245.ts"
   }
 }

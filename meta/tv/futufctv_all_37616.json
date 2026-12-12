@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37616",
     "type": "tv",
-    "name": "PokerGo",
-    "poster": "https://i.imgur.com/1603HED.png",
-    "background": "https://i.imgur.com/1603HED.png",
-    "logo": "https://i.imgur.com/1603HED.png",
+    "name": "UFC Fight Pass (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "PokerGo — FUTUFCTV (sports.m3u)",
-    "url": "https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8"
+    "description": "UFC Fight Pass (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://92.50.128.180/utv/1358/index.m3u8"
   }
 }

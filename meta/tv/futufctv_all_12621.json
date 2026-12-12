@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12621",
     "type": "tv",
-    "name": "[CA] Discovery Science",
-    "poster": "http://lgfp.one/WMR5",
-    "background": "http://lgfp.one/WMR5",
-    "logo": "http://lgfp.one/WMR5",
+    "name": "PREMIERE 3 [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] Discovery Science — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433065.ts"
+    "description": "PREMIERE 3 [FHD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/526.ts"
   }
 }

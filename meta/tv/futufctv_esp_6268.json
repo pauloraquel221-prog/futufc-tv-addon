@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6268",
     "type": "tv",
-    "name": "Nova Sport (HLS)",
+    "name": "Arena Sport 1 (RTMP)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Nova Sport (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_radio_five_live.m3u8"
+    "description": "Arena Sport 1 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://rtmp.win:3842/live/recme1live.m3u8"
   }
 }

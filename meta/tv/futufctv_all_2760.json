@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2760",
     "type": "tv",
-    "name": "HBO PLUS SD",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png",
+    "name": "Fórmula 1 TV [HD]",
+    "poster": "http://lgfp.one/VPI",
+    "background": "http://lgfp.one/VPI",
+    "logo": "http://lgfp.one/VPI",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO PLUS SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438103.ts"
+    "description": "Fórmula 1 TV [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/116346.ts"
   }
 }

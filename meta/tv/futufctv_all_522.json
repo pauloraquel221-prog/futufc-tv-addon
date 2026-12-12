@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_522",
     "type": "tv",
-    "name": "GLOBO NEWS HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "HBO Mundi SD [LEG]",
+    "poster": "https://i.imgur.com/plzN5Pl.png",
+    "background": "https://i.imgur.com/plzN5Pl.png",
+    "logo": "https://i.imgur.com/plzN5Pl.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO NEWS HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234180.ts"
+    "description": "HBO Mundi SD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90693.ts"
   }
 }

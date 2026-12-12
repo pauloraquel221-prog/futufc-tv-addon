@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_9423",
     "type": "tv",
-    "name": "[DE] Sonnenklar TV",
-    "poster": "http://lgfp.one/WPK9",
-    "background": "http://lgfp.one/WPK9",
-    "logo": "http://lgfp.one/WPK9",
+    "name": "[USA] CBS 19 WLTX COLUMBIA VIP",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[DE] Sonnenklar TV — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433779.ts"
+    "description": "[USA] CBS 19 WLTX COLUMBIA VIP — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431236.ts"
   }
 }

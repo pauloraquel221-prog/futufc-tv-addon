@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_899",
     "type": "tv",
-    "name": "A&E SD",
-    "poster": "https://iconape.com/wp-content/files/xr/285585/png/285585.png",
-    "background": "https://iconape.com/wp-content/files/xr/285585/png/285585.png",
-    "logo": "https://iconape.com/wp-content/files/xr/285585/png/285585.png",
+    "name": "TNT Series 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "A&E SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438133.ts"
+    "description": "TNT Series 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72382.ts"
   }
 }

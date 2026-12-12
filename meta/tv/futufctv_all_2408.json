@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2408",
     "type": "tv",
-    "name": "CANAL SONY SD LEGENDADO",
-    "poster": "https://img.onetv.plus/icones_channels/SONY_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/SONY_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/SONY_HD.png",
+    "name": "ANIMAL PLANET [SD]",
+    "poster": "http://lgfp.one/AMA",
+    "background": "http://lgfp.one/AMA",
+    "logo": "http://lgfp.one/AMA",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL SONY SD LEGENDADO — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/235851.ts"
+    "description": "ANIMAL PLANET [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/194.ts"
   }
 }

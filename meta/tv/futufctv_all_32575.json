@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32575",
     "type": "tv",
-    "name": "CBS (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "name": "[FR] ITV Un Village Français",
+    "poster": "http://lgfp.one/WUI9",
+    "background": "http://lgfp.one/WUI9",
+    "logo": "http://lgfp.one/WUI9",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CBS (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://cbsn-dal.cbsnstream.cbsnews.com/out/v1/ffa98bbf7d2b4c038c229bd4d9122708/master.m3u8"
+    "description": "[FR] ITV Un Village Français — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/435059.ts"
   }
 }

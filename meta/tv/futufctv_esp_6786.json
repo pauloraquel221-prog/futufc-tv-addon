@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6786",
     "type": "tv",
-    "name": "Abu Dhabi Sports 1",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "FOX Sports 2",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Abu Dhabi Sports 1 — FUTUFCTV (Guia Global FUTUFCTV)",
+    "description": "FOX Sports 2 — FUTUFCTV (Guia Global FUTUFCTV)",
     "url": ""
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33808",
     "type": "tv",
-    "name": "Tigo Sports (RTMP)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] RTL+ 6 [EVENT ONLY]",
+    "poster": "http://lgfp.one/WQA3",
+    "background": "http://lgfp.one/WQA3",
+    "logo": "http://lgfp.one/WQA3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Tigo Sports (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8"
+    "description": "[DE] RTL+ 6 [EVENT ONLY] — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433933.ts"
   }
 }

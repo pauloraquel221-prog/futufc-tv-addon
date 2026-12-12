@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Nova Sport (HLS)",
+      "url": "https://20043.live.streamtheworld.com/OC_BADAJOZAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Aradioestadio-noche",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

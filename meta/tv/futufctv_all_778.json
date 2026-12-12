@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_778",
     "type": "tv",
-    "name": "REDE SUPER FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Rede_Super.png",
-    "background": "https://img.onetv.plus/icones_channels/Rede_Super.png",
-    "logo": "https://img.onetv.plus/icones_channels/Rede_Super.png",
+    "name": "SBT Rede Massa PR HD",
+    "poster": "http://clbtw.net/static/logos/canais/sbt.png",
+    "background": "http://clbtw.net/static/logos/canais/sbt.png",
+    "logo": "http://clbtw.net/static/logos/canais/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "REDE SUPER FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/676758.ts"
+    "description": "SBT Rede Massa PR HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72305.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37284",
     "type": "tv",
-    "name": "France 24 Español (360p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "ANTENA 1 FM",
+    "poster": "http://lgfp.one/SBB1",
+    "background": "http://lgfp.one/SBB1",
+    "logo": "http://lgfp.one/SBB1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "France 24 Español (360p) — FUTUFCTV (ativo_fr.m3u)",
-    "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_500.m3u8"
+    "description": "ANTENA 1 FM — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/370859.ts"
   }
 }

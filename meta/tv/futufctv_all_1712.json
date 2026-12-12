@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1712",
     "type": "tv",
-    "name": "Origem",
-    "poster": "https://image.tmdb.org/t/p/w500/uyMBLkWUBgwysZf29Ty1DhwKIIP.png",
-    "background": "https://image.tmdb.org/t/p/w500/uyMBLkWUBgwysZf29Ty1DhwKIIP.png",
-    "logo": "https://image.tmdb.org/t/p/w500/uyMBLkWUBgwysZf29Ty1DhwKIIP.png",
+    "name": "[24H] The Archie Show",
+    "poster": "http://24horas.cc:80/images/09f349cfeee3339b9539889673f0c45c.jpg",
+    "background": "http://24horas.cc:80/images/09f349cfeee3339b9539889673f0c45c.jpg",
+    "logo": "http://24horas.cc:80/images/09f349cfeee3339b9539889673f0c45c.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Origem — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342995.ts"
+    "description": "[24H] The Archie Show — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/145947.ts"
   }
 }

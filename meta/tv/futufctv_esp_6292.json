@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6292",
     "type": "tv",
-    "name": "Premier Sport (HLS)",
+    "name": "Polsat Sport 1 (RTMP)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Premier Sport (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://stream.kdlc.click/hls/0/stream.m3u8"
+    "description": "Polsat Sport 1 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8"
   }
 }

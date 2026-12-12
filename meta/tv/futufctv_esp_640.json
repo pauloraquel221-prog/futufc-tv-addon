@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_640",
     "type": "tv",
-    "name": "ESPN 3 [FHD][H265]",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[FR] RMC Sport LIVE 9",
+    "poster": "http://lgfp.one/WVJ7",
+    "background": "http://lgfp.one/WVJ7",
+    "logo": "http://lgfp.one/WVJ7",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ESPN 3 [FHD][H265] — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30277.ts"
+    "description": "[FR] RMC Sport LIVE 9 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435327.ts"
   }
 }

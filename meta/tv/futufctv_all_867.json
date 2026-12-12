@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_867",
     "type": "tv",
-    "name": "TELECINE PIPOCA HD",
-    "poster": "https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png",
+    "name": "Telecine Pipoca HD [LEG]",
+    "poster": "http://clbtw.net/static/logos/canais/telecinepipoca.png",
+    "background": "http://clbtw.net/static/logos/canais/telecinepipoca.png",
+    "logo": "http://clbtw.net/static/logos/canais/telecinepipoca.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TELECINE PIPOCA HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438065.ts"
+    "description": "Telecine Pipoca HD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90658.ts"
   }
 }

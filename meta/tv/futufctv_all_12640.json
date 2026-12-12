@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12640",
     "type": "tv",
-    "name": "[CA] Frissons TV",
-    "poster": "http://lgfp.one/WMT4",
-    "background": "http://lgfp.one/WMT4",
-    "logo": "http://lgfp.one/WMT4",
+    "name": "PREMIERE 7 [SD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] Frissons TV — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433084.ts"
+    "description": "PREMIERE 7 [SD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/543.ts"
   }
 }

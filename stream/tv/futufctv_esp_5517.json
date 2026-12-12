@@ -1,28 +1,16 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
-      "title": "Fox Sports (HLS)",
-      "url": "http://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8",
-      "bufferConfig": {
-        "initialBufferSec": 2,
-        "oscillationBufferSec": 5,
-        "maxBufferSec": 8,
-        "minBufferToPlaySec": 2,
-        "stallBufferSec": 5,
-        "adaptiveOnStall": true,
-        "reconnectOnError": true,
-        "keepAlive": true
-      },
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TVA Sports 1 (RTMP)",
+      "url": "http://srv-2-streaming.iptvin.site:8080/TVA-Sports-1/video.m3u8?token=cec5696c347271e6d7c7f729bd9a213957950933-9356285355-1676455885-1676412685",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "User-Agent": "IPTVSmartersPro",
             "Accept": "*/*",
-            "Connection": "keep-alive",
-            "Referer": "http://static.france24.com/",
-            "Origin": "http://static.france24.com"
+            "Connection": "keep-alive"
           }
         }
       }

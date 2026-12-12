@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_730",
     "type": "tv",
-    "name": "CAZE TV 5 HD¹",
-    "poster": "http://32q0d.xyz/images/caze.png",
-    "background": "http://32q0d.xyz/images/caze.png",
-    "logo": "http://32q0d.xyz/images/caze.png",
+    "name": "Premiere 8 FHD [H265]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CAZE TV 5 HD¹ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1773459.ts"
+    "description": "Premiere 8 FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/180161.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37593",
     "type": "tv",
-    "name": "Oman Sports TV (1080p) [Not 24/7]",
-    "poster": "https://i.imgur.com/1omi7p8.png",
-    "background": "https://i.imgur.com/1omi7p8.png",
-    "logo": "https://i.imgur.com/1omi7p8.png",
+    "name": "UFC Fight Pass (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Oman Sports TV (1080p) [Not 24/7] — FUTUFCTV (sports.m3u)",
-    "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8"
+    "description": "UFC Fight Pass (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://stream.ppv.to/live/ryan-garner-vs-michael-magnesi/index.m3u8"
   }
 }

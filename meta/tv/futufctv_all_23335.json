@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23335",
     "type": "tv",
-    "name": "PREMIERE 2 [FHD][H265]",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "name": "CNN Brasil HD",
+    "poster": "http://vaiagora.vip/static/logos/canais/cnn.png",
+    "background": "http://vaiagora.vip/static/logos/canais/cnn.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/cnn.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "PREMIERE 2 [FHD][H265] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/30284.ts"
+    "description": "CNN Brasil HD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71839.ts"
   }
 }

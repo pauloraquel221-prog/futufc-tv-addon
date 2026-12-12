@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37597",
     "type": "tv",
-    "name": "PBR RidePass (720p)",
-    "poster": "https://i.imgur.com/gUxH97E.png",
-    "background": "https://i.imgur.com/gUxH97E.png",
-    "logo": "https://i.imgur.com/gUxH97E.png",
+    "name": "UFC Fight Pass (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "PBR RidePass (720p) — FUTUFCTV (sports.m3u)",
-    "url": "https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8"
+    "description": "UFC Fight Pass (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://a16e00c6.ucomist.net/iptv/UPKY3Y8BF6KNX8/2544/index.m3u8"
   }
 }

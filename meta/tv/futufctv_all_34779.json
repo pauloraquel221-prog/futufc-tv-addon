@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34779",
     "type": "tv",
-    "name": "TV Sonata",
-    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvsoneta.png",
-    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvsoneta.png",
-    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvsoneta.png",
+    "name": "[USA] WGN TV 9 Chicago HD",
+    "poster": "http://lgfp.one/WES2",
+    "background": "http://lgfp.one/WES2",
+    "logo": "http://lgfp.one/WES2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TV Sonata — FUTUFCTV (listag.m3u)",
-    "url": "https://video04.logicahost.com.br/isonata/isonata/playlist.m3u8"
+    "description": "[USA] WGN TV 9 Chicago HD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/430992.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3575",
     "type": "tv",
-    "name": "Louco por Voce",
-    "poster": "https://image.tmdb.org/t/p/w500/6WhPlHt88Z14aUZ8Vb8VVkaRTTl.png",
-    "background": "https://image.tmdb.org/t/p/w500/6WhPlHt88Z14aUZ8Vb8VVkaRTTl.png",
-    "logo": "https://image.tmdb.org/t/p/w500/6WhPlHt88Z14aUZ8Vb8VVkaRTTl.png",
+    "name": "TBS [HD]",
+    "poster": "http://lgfp.one/AQO",
+    "background": "http://lgfp.one/AQO",
+    "logo": "http://lgfp.one/AQO",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Louco por Voce — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2342985.ts"
+    "description": "TBS [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/321.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1874",
     "type": "tv",
-    "name": "[CA] SportsNet",
-    "poster": "http://lgfp.one/WNE3",
-    "background": "http://lgfp.one/WNE3",
-    "logo": "http://lgfp.one/WNE3",
+    "name": "[UK] Sky Select Premiere 14 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[CA] SportsNet — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433193.ts"
+    "description": "[UK] Sky Select Premiere 14 4K — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/435592.ts"
   }
 }

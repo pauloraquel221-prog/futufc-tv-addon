@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2772",
     "type": "tv",
-    "name": "A&E SD",
-    "poster": "https://iconape.com/wp-content/files/xr/285585/png/285585.png",
-    "background": "https://iconape.com/wp-content/files/xr/285585/png/285585.png",
-    "logo": "https://iconape.com/wp-content/files/xr/285585/png/285585.png",
+    "name": "Globo Inter PT [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "A&E SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438133.ts"
+    "description": "Globo Inter PT [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/376609.ts"
   }
 }

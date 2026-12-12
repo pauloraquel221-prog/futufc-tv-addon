@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12926",
     "type": "tv",
-    "name": "[PT] STAR Channel",
-    "poster": "http://lgfp.one/WNW0",
-    "background": "http://lgfp.one/WNW0",
-    "logo": "http://lgfp.one/WNW0",
+    "name": "TBS [SD]",
+    "poster": "http://lgfp.one/ARN",
+    "background": "http://lgfp.one/ARN",
+    "logo": "http://lgfp.one/ARN",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[PT] STAR Channel — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433370.ts"
+    "description": "TBS [SD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/347.ts"
   }
 }

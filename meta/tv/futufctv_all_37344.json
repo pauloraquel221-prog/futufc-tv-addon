@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37344",
     "type": "tv",
-    "name": "Warner Channel Colombia (1080p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "RedBull TV Español",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/red-bull-tv.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/red-bull-tv.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/red-bull-tv.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Warner Channel Colombia (1080p) — FUTUFCTV (ativo_us.m3u)",
-    "url": "http://38.134.250.110:8000/play/a029/index.m3u8"
+    "description": "RedBull TV Español — FUTUFCTV (deportes_chile.m3u)",
+    "url": "https://freqsyndlin.redbull.com/957/rbtv/hls/master/playlist.m3u8"
   }
 }

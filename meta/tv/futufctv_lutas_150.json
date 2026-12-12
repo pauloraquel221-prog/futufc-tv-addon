@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_lutas_150",
     "type": "tv",
-    "name": "Combate SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "name": "UFC",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "Combate SD — FUTUFCTV (meu_futebol_clbtw.m3u)",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71846.ts"
+    "description": "UFC — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jmp2.uk/plu-67921b873de7c8cf94233f52.m3u8"
   }
 }

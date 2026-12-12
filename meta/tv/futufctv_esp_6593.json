@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6593",
     "type": "tv",
-    "name": "Sony Sports Ten 3 Hindi (576p)",
-    "poster": "https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540",
-    "background": "https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540",
-    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540",
+    "name": "Eurosport 2 Russia (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sony Sports Ten 3 Hindi (576p) — FUTUFCTV (sports.m3u)",
-    "url": "http://103.151.60.162:2122/play/a01t/index.m3u8?hls"
+    "description": "Eurosport 2 Russia (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://stream.mcquack.net/192/index.m3u8"
   }
 }

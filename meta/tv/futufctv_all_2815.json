@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2815",
     "type": "tv",
-    "name": "UNIVERSAL CHANNEL HD",
-    "poster": "https://img.onetv.plus/icones_channels/Universal_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Universal_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Universal_HD.png",
+    "name": "Globo NSC TV Chapeco [SD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "UNIVERSAL CHANNEL HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438226.ts"
+    "description": "Globo NSC TV Chapeco [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330655.ts"
   }
 }

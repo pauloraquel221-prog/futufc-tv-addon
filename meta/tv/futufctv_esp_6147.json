@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6147",
     "type": "tv",
-    "name": "TV3 Sport (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "Sport TV+ (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "TV3 Sport (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://m3u-tvb.pages.dev/ics.m3u8"
+    "description": "Sport TV+ (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://rtmp.tvpro-online.ru/hls/ch1.m3u8"
   }
 }

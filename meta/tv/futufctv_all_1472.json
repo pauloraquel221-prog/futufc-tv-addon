@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1472",
     "type": "tv",
-    "name": "Hells Paradise L",
-    "poster": "https://image.tmdb.org/t/p/w500/12gap9DNVqPvhwrAoa6W4mJj1Po.png",
-    "background": "https://image.tmdb.org/t/p/w500/12gap9DNVqPvhwrAoa6W4mJj1Po.png",
-    "logo": "https://image.tmdb.org/t/p/w500/12gap9DNVqPvhwrAoa6W4mJj1Po.png",
+    "name": "[24H] Os Herculoides",
+    "poster": "http://24horas.cc:80/images/2d51ddbe094c7f9e988509a30349383c.jpg",
+    "background": "http://24horas.cc:80/images/2d51ddbe094c7f9e988509a30349383c.jpg",
+    "logo": "http://24horas.cc:80/images/2d51ddbe094c7f9e988509a30349383c.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Hells Paradise L — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342461.ts"
+    "description": "[24H] Os Herculoides — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137164.ts"
   }
 }

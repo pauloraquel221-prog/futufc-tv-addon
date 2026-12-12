@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33250",
     "type": "tv",
-    "name": "History Channel 2",
-    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/history2latinamerica-us.png",
-    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/history2latinamerica-us.png",
-    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/history2latinamerica-us.png",
+    "name": "[BO] TDT Multimedia",
+    "poster": "http://lgfp.one/WSC1",
+    "background": "http://lgfp.one/WSC1",
+    "logo": "http://lgfp.one/WSC1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "History Channel 2 — FUTUFCTV (lista1.m3u)",
-    "url": "http://177.234.218.66:8084/play/a07z/index.m3u8"
+    "description": "[BO] TDT Multimedia — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434471.ts"
   }
 }

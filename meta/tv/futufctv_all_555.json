@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_555",
     "type": "tv",
-    "name": "HBO HD LEGENDADO",
-    "poster": "http://www.tmsimg.com/assets/s76101_ll_h3_aa.png",
-    "background": "http://www.tmsimg.com/assets/s76101_ll_h3_aa.png",
-    "logo": "http://www.tmsimg.com/assets/s76101_ll_h3_aa.png",
+    "name": "HBO Xtreme SD",
+    "poster": "https://i.imgur.com/K9TvnMc.png",
+    "background": "https://i.imgur.com/K9TvnMc.png",
+    "logo": "https://i.imgur.com/K9TvnMc.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO HD LEGENDADO — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235834.ts"
+    "description": "HBO Xtreme SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72141.ts"
   }
 }

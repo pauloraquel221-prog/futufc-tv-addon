@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1846",
     "type": "tv",
-    "name": "24H-Titãs Encontro",
-    "poster": "https://www.eventim.com.br/obj/media/BR-eventim/galery/222x222/t/01_TITAS_Eventim_222x222_3.jpg",
-    "background": "https://www.eventim.com.br/obj/media/BR-eventim/galery/222x222/t/01_TITAS_Eventim_222x222_3.jpg",
-    "logo": "https://www.eventim.com.br/obj/media/BR-eventim/galery/222x222/t/01_TITAS_Eventim_222x222_3.jpg",
+    "name": "League Cup HD",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "24H-Titãs Encontro — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2386578.ts"
+    "description": "League Cup HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/203510.ts"
   }
 }

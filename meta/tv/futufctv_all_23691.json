@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23691",
     "type": "tv",
-    "name": "TNT [SD]",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "name": "Gloob 4K",
+    "poster": "http://vaiagora.vip/static/logos/canais/gloob.png",
+    "background": "http://vaiagora.vip/static/logos/canais/gloob.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/gloob.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TNT [SD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/341.ts"
+    "description": "Gloob 4K — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/103498.ts"
   }
 }

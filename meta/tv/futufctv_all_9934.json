@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_9934",
     "type": "tv",
-    "name": "[ZA] 1KZN TV",
-    "poster": "http://lgfp.one/WOB3",
-    "background": "http://lgfp.one/WOB3",
-    "logo": "http://lgfp.one/WOB3",
+    "name": "[USA] FOX LOCAL Washington DC",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[ZA] 1KZN TV — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433423.ts"
+    "description": "[USA] FOX LOCAL Washington DC — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431747.ts"
   }
 }

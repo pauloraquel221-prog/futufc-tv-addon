@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6381",
     "type": "tv",
-    "name": "PK Sports (720p)",
+    "name": "Win Sports+ (RTMP)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "PK Sports (720p) — FUTUFCTV (listag.m3u)",
-    "url": "https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8"
+    "description": "Win Sports+ (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8"
   }
 }

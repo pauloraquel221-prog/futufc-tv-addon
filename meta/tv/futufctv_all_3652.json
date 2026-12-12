@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3652",
     "type": "tv",
-    "name": "Alvorada FM 94.9 - MG",
-    "poster": "https://cdn.instant.audio/images/logos/radiosaovivo-net/alvorada-bh.png",
-    "background": "https://cdn.instant.audio/images/logos/radiosaovivo-net/alvorada-bh.png",
-    "logo": "https://cdn.instant.audio/images/logos/radiosaovivo-net/alvorada-bh.png",
+    "name": "TV Câmara [FHD]",
+    "poster": "http://lgfp.one/PNF1",
+    "background": "http://lgfp.one/PNF1",
+    "logo": "http://lgfp.one/PNF1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Alvorada FM 94.9 - MG — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2386477.ts"
+    "description": "TV Câmara [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/320390.ts"
   }
 }

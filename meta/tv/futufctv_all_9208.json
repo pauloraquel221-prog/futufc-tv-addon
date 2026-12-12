@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_9208",
     "type": "tv",
-    "name": "[DE] Ballermann TV",
-    "poster": "http://lgfp.one/WOP4",
-    "background": "http://lgfp.one/WOP4",
-    "logo": "http://lgfp.one/WOP4",
+    "name": "[USA] HBO East",
+    "poster": "http://lgfp.one/WEV1",
+    "background": "http://lgfp.one/WEV1",
+    "logo": "http://lgfp.one/WEV1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[DE] Ballermann TV — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433564.ts"
+    "description": "[USA] HBO East — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431021.ts"
   }
 }

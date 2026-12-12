@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1447",
     "type": "tv",
-    "name": "Bleach",
-    "poster": "https://image.tmdb.org/t/p/w500/c9iFgEgSsQae88d8jsF7O9otxg6.png",
-    "background": "https://image.tmdb.org/t/p/w500/c9iFgEgSsQae88d8jsF7O9otxg6.png",
-    "logo": "https://image.tmdb.org/t/p/w500/c9iFgEgSsQae88d8jsF7O9otxg6.png",
+    "name": "[24H] O Show do Garfield",
+    "poster": "http://24horas.cc:80/images/48abed8eb145763b5fd75a8e29304261.jpg",
+    "background": "http://24horas.cc:80/images/48abed8eb145763b5fd75a8e29304261.jpg",
+    "logo": "http://24horas.cc:80/images/48abed8eb145763b5fd75a8e29304261.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Bleach — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342436.ts"
+    "description": "[24H] O Show do Garfield — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137429.ts"
   }
 }

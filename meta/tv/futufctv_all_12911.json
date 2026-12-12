@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12911",
     "type": "tv",
-    "name": "[PT] RTP Notícias",
-    "poster": "http://lgfp.one/WNU5",
-    "background": "http://lgfp.one/WNU5",
-    "logo": "http://lgfp.one/WNU5",
+    "name": "SPORTYNET 3",
+    "poster": "http://lgfp.one/OOJ1",
+    "background": "http://lgfp.one/OOJ1",
+    "logo": "http://lgfp.one/OOJ1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[PT] RTP Notícias — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433355.ts"
+    "description": "SPORTYNET 3 — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/234038.ts"
   }
 }

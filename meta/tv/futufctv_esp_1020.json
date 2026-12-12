@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1020",
     "type": "tv",
-    "name": "[AU] Sports First",
-    "poster": "http://lgfp.one/WTK9",
-    "background": "http://lgfp.one/WTK9",
-    "logo": "http://lgfp.one/WTK9",
+    "name": "[USA] Paramount Network",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[AU] Sports First — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434819.ts"
+    "description": "[USA] Paramount Network — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431028.ts"
   }
 }

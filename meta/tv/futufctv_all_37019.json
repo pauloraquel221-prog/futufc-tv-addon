@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37019",
     "type": "tv",
-    "name": "SYFY (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[CA] TV5 Quebec",
+    "poster": "http://lgfp.one/WNI2",
+    "background": "http://lgfp.one/WNI2",
+    "logo": "http://lgfp.one/WNI2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SYFY (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "http://tvsen7.aynascope.net/syfy/index.m3u8"
+    "description": "[CA] TV5 Quebec — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433232.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23512",
     "type": "tv",
-    "name": "Rock BR TV [FHD]",
-    "poster": "http://lgfp.one/RNW4",
-    "background": "http://lgfp.one/RNW4",
-    "logo": "http://lgfp.one/RNW4",
+    "name": "Globo Minas SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Rock BR TV [FHD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/357596.ts"
+    "description": "Globo Minas SD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/131209.ts"
   }
 }

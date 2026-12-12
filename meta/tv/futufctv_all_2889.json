@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2889",
     "type": "tv",
-    "name": "NBA TV HD 1",
-    "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-    "background": "https://img.onetv.plus/icones_channels/NBA.png",
-    "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+    "name": "Globo TV ANHANGUERA PALMAS [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "NBA TV HD 1 — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/1770183.ts"
+    "description": "Globo TV ANHANGUERA PALMAS [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330283.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37547",
     "type": "tv",
-    "name": "Inter TV (Italy) (1080p)",
-    "poster": "https://i.imgur.com/FUTqh2L.png",
-    "background": "https://i.imgur.com/FUTqh2L.png",
-    "logo": "https://i.imgur.com/FUTqh2L.png",
+    "name": "UFC (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Inter TV (Italy) (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8"
+    "description": "UFC (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://rt-usa.secure.footprint.net/1105.m3u8"
   }
 }

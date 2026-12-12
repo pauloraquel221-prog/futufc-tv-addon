@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_3246",
     "type": "tv",
-    "name": "[CA] TVA Sports 2",
-    "poster": "http://lgfp.one/WNI6",
-    "background": "http://lgfp.one/WNI6",
-    "logo": "http://lgfp.one/WNI6",
+    "name": "SporTV 2 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[CA] TVA Sports 2 — FUTUFCTV (16-oneplayfastpro)",
-    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/433236.ts"
+    "description": "SporTV 2 4K — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/103472.ts"
   }
 }

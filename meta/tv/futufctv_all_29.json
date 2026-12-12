@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_29",
     "type": "tv",
-    "name": "VIVA 4K",
-    "poster": "http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",
-    "background": "http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",
-    "logo": "http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",
+    "name": "AXN FHD [LEG]",
+    "poster": "http://clbtw.net/static/logos/canais/axn.png",
+    "background": "http://clbtw.net/static/logos/canais/axn.png",
+    "logo": "http://clbtw.net/static/logos/canais/axn.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "VIVA 4K — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/231478.ts"
+    "description": "AXN FHD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90716.ts"
   }
 }

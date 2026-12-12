@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6675",
     "type": "tv",
-    "name": "Polsat Sport News (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "Sport+ Qazaqstan (1080p)",
+    "poster": "https://i.imgur.com/vIV7x6n.png",
+    "background": "https://i.imgur.com/vIV7x6n.png",
+    "logo": "https://i.imgur.com/vIV7x6n.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Polsat Sport News (M3U) — FUTUFCTV (ufc_lista.m3u)",
-    "url": "http://fr01.spr24.net/19140/index.m3u8?token=BQF9PmuRpcxUqR"
+    "description": "Sport+ Qazaqstan (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://fs.uplink.kz/sport+/mono.m3u8?token=onlinetv"
   }
 }

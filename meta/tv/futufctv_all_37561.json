@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37561",
     "type": "tv",
-    "name": "MadeinBO TV (1080p)",
-    "poster": "https://i.imgur.com/47X44DD.png",
-    "background": "https://i.imgur.com/47X44DD.png",
-    "logo": "https://i.imgur.com/47X44DD.png",
+    "name": "UFC Fight Pass (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MadeinBO TV (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://srvx1.selftv.video/dmchannel/live/playlist.m3u8"
+    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/fd407a1e7e9f8fbe0418c2a7e5e9cc3c.m3u8"
   }
 }

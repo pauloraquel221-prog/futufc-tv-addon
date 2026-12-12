@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5424",
     "type": "tv",
-    "name": "TVA Sports (M3U)",
+    "name": "Sportsnet Ontario (M3U)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "TVA Sports (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://vodkk.rctiplus.com/hls/2021-07/kk_280721_doraemon_manusia_di_negeri_hijau_720p/720p.m3u8"
+    "description": "Sportsnet Ontario (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://localhost:8898/tsf4mst.m3u?&pkid=0&tmp=1&portal=1&channel=http://37.187.162.224:1557/live/drenbox16/kJdjsAImAT/4034.ts"
   }
 }

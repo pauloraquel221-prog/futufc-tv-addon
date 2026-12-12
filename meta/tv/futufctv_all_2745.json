@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2745",
     "type": "tv",
-    "name": "TELECINE TOUCH SD",
-    "poster": "https://img.onetv.plus/icones_channels/Telecine_Touch_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Telecine_Touch_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Telecine_Touch_HD.png",
+    "name": "FOOD NETWORK [FHD][H265]",
+    "poster": "http://lgfp.one/VMY",
+    "background": "http://lgfp.one/VMY",
+    "logo": "http://lgfp.one/VMY",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TELECINE TOUCH SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438079.ts"
+    "description": "FOOD NETWORK [FHD][H265] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30193.ts"
   }
 }

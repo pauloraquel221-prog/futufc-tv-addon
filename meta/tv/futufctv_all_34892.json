@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34892",
     "type": "tv",
-    "name": "PLEX TV",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[USA] NFL Red Zone",
+    "poster": "http://lgfp.one/WFD5",
+    "background": "http://lgfp.one/WFD5",
+    "logo": "http://lgfp.one/WFD5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "PLEX TV — FUTUFCTV (listag.m3u)",
-    "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8"
+    "description": "[USA] NFL Red Zone — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/431105.ts"
   }
 }

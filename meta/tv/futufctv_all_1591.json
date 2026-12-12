@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1591",
     "type": "tv",
-    "name": "Gargulas",
-    "poster": "https://image.tmdb.org/t/p/w500/1MWe4KpBlESSZ8bizA7E8IYdXdl.png",
-    "background": "https://image.tmdb.org/t/p/w500/1MWe4KpBlESSZ8bizA7E8IYdXdl.png",
-    "logo": "https://image.tmdb.org/t/p/w500/1MWe4KpBlESSZ8bizA7E8IYdXdl.png",
+    "name": "[24H] Shaman King",
+    "poster": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/5O1ovLYTkJvisM6d8PgbKq0nQGO.jpg",
+    "background": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/5O1ovLYTkJvisM6d8PgbKq0nQGO.jpg",
+    "logo": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/5O1ovLYTkJvisM6d8PgbKq0nQGO.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Gargulas — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342642.ts"
+    "description": "[24H] Shaman King — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/162377.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6599",
     "type": "tv",
-    "name": "Sport 2 (Ukraine) (1080p)",
-    "poster": "https://i.imgur.com/vk0j1mY.png",
-    "background": "https://i.imgur.com/vk0j1mY.png",
-    "logo": "https://i.imgur.com/vk0j1mY.png",
+    "name": "Extreme Sports Channel (576p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sport 2 (Ukraine) (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://stream.mcquack.net/392/index.m3u8"
+    "description": "Extreme Sports Channel (576p) — FUTUFCTV (sports.m3u)",
+    "url": "http://46.32.176.50/extremesport/index.m3u8"
   }
 }

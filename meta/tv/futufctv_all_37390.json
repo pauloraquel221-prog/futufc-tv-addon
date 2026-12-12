@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37390",
     "type": "tv",
-    "name": "5Stars (1080p)",
-    "poster": "https://i.imgur.com/IQtAKIa.png",
-    "background": "https://i.imgur.com/IQtAKIa.png",
-    "logo": "https://i.imgur.com/IQtAKIa.png",
+    "name": "FOX LOCAL Los Angeles",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "5Stars (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://89.33.29.115:8080/IL_5Stars/index.m3u8"
+    "description": "FOX LOCAL Los Angeles — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8"
   }
 }

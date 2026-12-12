@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5406",
     "type": "tv",
-    "name": "TVA Sports (M3U8)",
+    "name": "Sportsnet West (RTMP)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "TVA Sports (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://ch.iptvmate.net/ec5b807487c1fa65b06cdf1867044c70.m3u8"
+    "description": "Sportsnet West (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://epg.pw/stream/d8ea0e185eab979c4a2545cf65fc91a4c2457329319ec5c2921176bf36ff2c33.m3u8"
   }
 }

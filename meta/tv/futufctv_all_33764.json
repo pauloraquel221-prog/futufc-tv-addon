@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33764",
     "type": "tv",
-    "name": "Claro Sports 1 (RTMP)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] SPORTEUROPE TV 25",
+    "poster": "http://lgfp.one/WPV9",
+    "background": "http://lgfp.one/WPV9",
+    "logo": "http://lgfp.one/WPV9",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Claro Sports 1 (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8"
+    "description": "[DE] SPORTEUROPE TV 25 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433889.ts"
   }
 }

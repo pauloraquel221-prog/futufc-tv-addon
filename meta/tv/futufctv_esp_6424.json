@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6424",
     "type": "tv",
-    "name": "TNT SD (576p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "name": "ESPN Latin America Colombia (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "TNT SD (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "http://stream.mcquack.net/135/index.m3u8"
+    "description": "ESPN Latin America Colombia (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "http://190.61.47.54:8000/play/a004/index.m3u8"
   }
 }

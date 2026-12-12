@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6354",
     "type": "tv",
-    "name": "RAI Sport (HLS)",
+    "name": "Premier Sport (RTMP)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "RAI Sport (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8"
+    "description": "Premier Sport (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8"
   }
 }

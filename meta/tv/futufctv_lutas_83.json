@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_lutas_83",
     "type": "tv",
-    "name": "[CA] Fight Network",
-    "poster": "http://lgfp.one/WMS7",
-    "background": "http://lgfp.one/WMS7",
-    "logo": "http://lgfp.one/WMS7",
+    "name": "Combate 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "[CA] Fight Network — FUTUFCTV (16-oneplayfastpro)",
-    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/433077.ts"
+    "description": "Combate 4K — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71844.ts"
   }
 }

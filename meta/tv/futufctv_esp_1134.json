@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1134",
     "type": "tv",
-    "name": "[DE] RTL+ Sport Event 6",
-    "poster": "http://lgfp.one/WQB3",
-    "background": "http://lgfp.one/WQB3",
-    "logo": "http://lgfp.one/WQB3",
+    "name": "[USA] CBS 13 WGME PORTLAND/AUBURN VIP",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[DE] RTL+ Sport Event 6 — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433943.ts"
+    "description": "[USA] CBS 13 WGME PORTLAND/AUBURN VIP — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431220.ts"
   }
 }

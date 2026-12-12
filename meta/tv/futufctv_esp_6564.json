@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6564",
     "type": "tv",
-    "name": "Pluto TV E-Sports",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "name": "Eleven Sports 3 (1080p)",
+    "poster": "https://i.imgur.com/bWjGol4.png",
+    "background": "https://i.imgur.com/bWjGol4.png",
+    "logo": "https://i.imgur.com/bWjGol4.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Pluto TV E-Sports — FUTUFCTV (sports.m3u)",
-    "url": "https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8"
+    "description": "Eleven Sports 3 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://92.114.85.87:8002/play/a00g/index.m3u8"
   }
 }

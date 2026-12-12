@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2386",
     "type": "tv",
-    "name": "CNN BRASIL HD",
-    "poster": "https://img.onetv.plus/icones_channels/CNN_brasil_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/CNN_brasil_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/CNN_brasil_HD.png",
+    "name": "A&E [HD]",
+    "poster": "http://lgfp.one/APV",
+    "background": "http://lgfp.one/APV",
+    "logo": "http://lgfp.one/APV",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CNN BRASIL HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/234155.ts"
+    "description": "A&E [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/299.ts"
   }
 }

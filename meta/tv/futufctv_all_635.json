@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_635",
     "type": "tv",
-    "name": "SPORTV 2 UHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "name": "NBA League Pass 5 FHD",
+    "poster": "https://i.imgur.com/ynW8fZF.png",
+    "background": "https://i.imgur.com/ynW8fZF.png",
+    "logo": "https://i.imgur.com/ynW8fZF.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SPORTV 2 UHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/809248.ts"
+    "description": "NBA League Pass 5 FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/141487.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37180",
     "type": "tv",
-    "name": "BTA TV (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[PT] TVCine Top",
+    "poster": "http://lgfp.one/WNY3",
+    "background": "http://lgfp.one/WNY3",
+    "logo": "http://lgfp.one/WNY3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "BTA TV (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8"
+    "description": "[PT] TVCine Top — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433393.ts"
   }
 }

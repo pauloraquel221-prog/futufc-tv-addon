@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37688",
     "type": "tv",
-    "name": "Sportivnyy (1080p)",
-    "poster": "https://i.imgur.com/ujS6mMo.png",
-    "background": "https://i.imgur.com/ujS6mMo.png",
-    "logo": "https://i.imgur.com/ujS6mMo.png",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sportivnyy (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://live-3.otcnet.ru/sportivny/index.m3u8"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://tv4.chang55.com/live2/tv4ch20.stream/chunks.m3u8"
   }
 }

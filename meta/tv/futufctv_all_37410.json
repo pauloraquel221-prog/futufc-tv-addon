@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37410",
     "type": "tv",
-    "name": "Barca TV",
-    "poster": "https://i.imgur.com/d8x7c8i.png",
-    "background": "https://i.imgur.com/d8x7c8i.png",
-    "logo": "https://i.imgur.com/d8x7c8i.png",
+    "name": "KTV Sport (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Barca TV — FUTUFCTV (sports.m3u)",
-    "url": "https://live20.bozztv.com/dvrfl06/astv/astv-barca/index.m3u8"
+    "description": "KTV Sport (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_lutas_291",
     "type": "tv",
-    "name": "UFC (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "Fight Network (1080p)",
+    "poster": "https://i.imgur.com/vlKPZHR.png",
+    "background": "https://i.imgur.com/vlKPZHR.png",
+    "logo": "https://i.imgur.com/vlKPZHR.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "UFC (HLS) — FUTUFCTV (ufc_lista.m3u)",
-    "url": "https://jmp2.uk/plu-66ed3eb27358ce000830df49.m3u8"
+    "description": "Fight Network (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8"
   }
 }

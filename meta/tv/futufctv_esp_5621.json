@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5621",
     "type": "tv",
-    "name": "Fox Deportes (M3U8)",
+    "name": "Fox Sports 1 (M3U)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Deportes (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://khala.futlivehd.com/global/fox_deportes_usa/index.m3u8?token=ba52bc36100914152975d640a92a6f477c62ba44-3b-1795696213-1795642213"
+    "description": "Fox Sports 1 (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://xcm.budtv-ultra.com:9000/budtv/budtvline/8Y3ymUpJESps/278590.m3u8"
   }
 }

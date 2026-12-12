@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_819",
     "type": "tv",
-    "name": "ARTE1 HD",
-    "poster": "https://img.onetv.plus/icones_channels/Arte_1_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Arte_1_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Arte_1_HD.png",
+    "name": "Disney + 3 SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ARTE1 HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/437962.ts"
+    "description": "Disney + 3 SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142037.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33414",
     "type": "tv",
-    "name": "BVC",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] OTVA",
+    "poster": "http://lgfp.one/WOM9",
+    "background": "http://lgfp.one/WOM9",
+    "logo": "http://lgfp.one/WOM9",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "BVC — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8"
+    "description": "[DE] OTVA — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433539.ts"
   }
 }

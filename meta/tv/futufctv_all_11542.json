@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_11542",
     "type": "tv",
-    "name": "[USA] Pools",
-    "poster": "http://lgfp.one/WIN6",
-    "background": "http://lgfp.one/WIN6",
-    "logo": "http://lgfp.one/WIN6",
+    "name": "[PT] RTP Notícias",
+    "poster": "http://lgfp.one/WNU5",
+    "background": "http://lgfp.one/WNU5",
+    "logo": "http://lgfp.one/WNU5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[USA] Pools — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431986.ts"
+    "description": "[PT] RTP Notícias — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433355.ts"
   }
 }

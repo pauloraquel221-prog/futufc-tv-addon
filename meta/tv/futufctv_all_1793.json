@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1793",
     "type": "tv",
-    "name": "Nativa FM 95.3 - SP",
-    "poster": "https://cdn.instant.audio/images/logos/radiosaovivo-net/nativa-sao-paulo.png",
-    "background": "https://cdn.instant.audio/images/logos/radiosaovivo-net/nativa-sao-paulo.png",
-    "logo": "https://cdn.instant.audio/images/logos/radiosaovivo-net/nativa-sao-paulo.png",
+    "name": "[24H] Vai Que Cola [S01]",
+    "poster": "http://24horas.cc:80/images/2c3afaf02f2e9a5907129b6b166bee29.jpg",
+    "background": "http://24horas.cc:80/images/2c3afaf02f2e9a5907129b6b166bee29.jpg",
+    "logo": "http://24horas.cc:80/images/2c3afaf02f2e9a5907129b6b166bee29.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Nativa FM 95.3 - SP — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2386491.ts"
+    "description": "[24H] Vai Que Cola [S01] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137440.ts"
   }
 }

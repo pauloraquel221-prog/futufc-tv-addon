@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34220",
     "type": "tv",
-    "name": "Polsat Sport 2 (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[ZA] NuView TV",
+    "poster": "http://lgfp.one/WOG8",
+    "background": "http://lgfp.one/WOG8",
+    "logo": "http://lgfp.one/WOG8",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Polsat Sport 2 (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://raw.githubusercontent.com/travino/tvpi/main/streams/tvp1.m3u"
+    "description": "[ZA] NuView TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433478.ts"
   }
 }

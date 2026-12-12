@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23797",
     "type": "tv",
-    "name": "VIVA [HD]",
-    "poster": "http://lgfp.one/AJD",
-    "background": "http://lgfp.one/AJD",
-    "logo": "http://lgfp.one/AJD",
+    "name": "ID 4K",
+    "poster": "http://vaiagora.vip/static/logos/canais/id.png",
+    "background": "http://vaiagora.vip/static/logos/canais/id.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/id.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "VIVA [HD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/114.ts"
+    "description": "ID 4K — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/90243.ts"
   }
 }

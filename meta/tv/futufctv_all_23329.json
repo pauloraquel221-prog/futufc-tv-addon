@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23329",
     "type": "tv",
-    "name": "Play TV [HD]",
-    "poster": "http://lgfp.one/SBR3",
-    "background": "http://lgfp.one/SBR3",
-    "logo": "http://lgfp.one/SBR3",
+    "name": "Cinemax FHD [H265]",
+    "poster": "http://vaiagora.vip/static/logos/canais/cinemax.png",
+    "background": "http://vaiagora.vip/static/logos/canais/cinemax.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/cinemax.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Play TV [HD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/371311.ts"
+    "description": "Cinemax FHD [H265] — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71834.ts"
   }
 }

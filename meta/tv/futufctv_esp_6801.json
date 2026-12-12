@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6801",
     "type": "tv",
-    "name": "beIN Sports 3",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "name": "RMC Sport 1",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "beIN Sports 3 — FUTUFCTV (Guia Global FUTUFCTV)",
+    "description": "RMC Sport 1 — FUTUFCTV (Guia Global FUTUFCTV)",
     "url": ""
   }
 }

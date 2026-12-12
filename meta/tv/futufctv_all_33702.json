@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33702",
     "type": "tv",
-    "name": "ESPN 5 (RTMP)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[DE] VOX FHD",
+    "poster": "http://lgfp.one/WPP7",
+    "background": "http://lgfp.one/WPP7",
+    "logo": "http://lgfp.one/WPP7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 5 (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "http://rtmp.info:8081/iqtv/envivo/playlist.m3u8?PlaylistM3UCL"
+    "description": "[DE] VOX FHD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433827.ts"
   }
 }

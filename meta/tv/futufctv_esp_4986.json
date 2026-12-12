@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_4986",
     "type": "tv",
-    "name": "UFC Fight Pass (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "Strongman Champions League (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://ch.iptvmate.net/c3efe335c4a9c787d62aae0a01bc002c.m3u8"
+    "description": "Strongman Champions League (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://rightsboosterltd-scl-1-gb.samsung.wurl.tv/playlist.m3u8"
   }
 }

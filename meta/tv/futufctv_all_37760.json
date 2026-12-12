@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37760",
     "type": "tv",
-    "name": "World Poker Tour Poland (1080p)",
-    "poster": "https://i.imgur.com/98kLMjj.png",
-    "background": "https://i.imgur.com/98kLMjj.png",
-    "logo": "https://i.imgur.com/98kLMjj.png",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "World Poker Tour Poland (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://83.167.253.110:5000/live/discovery/playlist.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_5773",
     "type": "tv",
-    "name": "Setanta Sports (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "name": "CLARO SPORTS MX/C.A.",
+    "poster": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "background": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "logo": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Setanta Sports (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://hls.simon.ua/live-HD/live/playlist.m3u8"
+    "description": "CLARO SPORTS MX/C.A. — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://dai.google.com/linear/hls/event/_OKWx76jT7mivD6d-25QAw/master.m3u8"
   }
 }

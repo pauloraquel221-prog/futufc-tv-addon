@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33309",
     "type": "tv",
-    "name": "History Channel HD",
-    "poster": "https://commons.wikimedia.org/wiki/File:History_(2021).svg",
-    "background": "https://commons.wikimedia.org/wiki/File:History_(2021).svg",
-    "logo": "https://commons.wikimedia.org/wiki/File:History_(2021).svg",
+    "name": "[ARG] Canal 7 Neuquén FHD",
+    "poster": "http://lgfp.one/WRO3",
+    "background": "http://lgfp.one/WRO3",
+    "logo": "http://lgfp.one/WRO3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "History Channel HD — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "http://181.224.200.5:2277/play/a02b/index.m3u8"
+    "description": "[ARG] Canal 7 Neuquén FHD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434333.ts"
   }
 }

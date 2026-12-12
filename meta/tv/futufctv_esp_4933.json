@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_4933",
     "type": "tv",
-    "name": "SporTV 2 SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "name": "Jordan Sport (1080p) [Geo-blocked]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "SporTV 2 SD — FUTUFCTV (meu_futebol_clbtw.m3u)",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72324.ts"
+    "description": "Jordan Sport (1080p) [Geo-blocked] — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8"
   }
 }

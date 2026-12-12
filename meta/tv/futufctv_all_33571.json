@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33571",
     "type": "tv",
-    "name": "Sport TV (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "name": "[DE] Sachsen fernsehen",
+    "poster": "http://lgfp.one/WPC6",
+    "background": "http://lgfp.one/WPC6",
+    "logo": "http://lgfp.one/WPC6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sport TV (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8"
+    "description": "[DE] Sachsen fernsehen — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433696.ts"
   }
 }

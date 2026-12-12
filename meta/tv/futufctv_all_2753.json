@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2753",
     "type": "tv",
-    "name": "HBO 2 FHD",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_2_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_2_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_2_HD.png",
+    "name": "FUTSAL 1 [HD]",
+    "poster": "http://lgfp.one/RRS1",
+    "background": "http://lgfp.one/RRS1",
+    "logo": "http://lgfp.one/RRS1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO 2 FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438087.ts"
+    "description": "FUTSAL 1 [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/360894.ts"
   }
 }

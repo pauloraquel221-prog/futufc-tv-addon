@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37486",
     "type": "tv",
-    "name": "ESPN8: The Ocho (1080p)",
-    "poster": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",
-    "background": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",
-    "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",
+    "name": "Türkmenistan Sport (406p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN8: The Ocho (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8"
+    "description": "Türkmenistan Sport (406p) [Not 24/7] — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://alpha.tv.online.tm/legacyhls/ch004.m3u8"
   }
 }

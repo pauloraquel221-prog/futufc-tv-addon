@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2729",
     "type": "tv",
-    "name": "DISCOVERY WORLD FHD",
-    "poster": "https://img.onetv.plus/icones_channels/DISCOVERY_WORLD.png",
-    "background": "https://img.onetv.plus/icones_channels/DISCOVERY_WORLD.png",
-    "logo": "https://img.onetv.plus/icones_channels/DISCOVERY_WORLD.png",
+    "name": "FIFA TV + 3 [HD]",
+    "poster": "http://lgfp.one/SEQ4",
+    "background": "http://lgfp.one/SEQ4",
+    "logo": "http://lgfp.one/SEQ4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DISCOVERY WORLD FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438025.ts"
+    "description": "FIFA TV + 3 [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/375048.ts"
   }
 }

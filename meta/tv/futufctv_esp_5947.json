@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_5947",
     "type": "tv",
-    "name": "Claro Sports 2 (RTMP)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "ESPN 7 (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Claro Sports 2 (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "http://38.224.22.255:8000/play/a05d/index.m3u8"
+    "description": "ESPN 7 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://envivo.cncity.live/hls/envivo.m3u8"
   }
 }

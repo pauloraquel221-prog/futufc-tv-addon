@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2063",
     "type": "tv",
-    "name": "GLOBO SP - TEM SOROCABA FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "[24H] Doug O Robo Curioso",
+    "poster": "http://24horas.cc:80/images/8dfdccb274dacd4dc63b5c2240a948bd.jpg",
+    "background": "http://24horas.cc:80/images/8dfdccb274dacd4dc63b5c2240a948bd.jpg",
+    "logo": "http://24horas.cc:80/images/8dfdccb274dacd4dc63b5c2240a948bd.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO SP - TEM SOROCABA FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/235435.ts"
+    "description": "[24H] Doug O Robo Curioso — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306843.ts"
   }
 }

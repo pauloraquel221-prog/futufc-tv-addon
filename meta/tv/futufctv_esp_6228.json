@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6228",
     "type": "tv",
-    "name": "Polsat Sport 1 (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "Setanta Sports+ (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Polsat Sport 1 (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://tvpi.travny.workers.dev/tvphistoria.m3u"
+    "description": "Setanta Sports+ (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BD/star_sports_1_hindi_b4d51c45.m3u8"
   }
 }

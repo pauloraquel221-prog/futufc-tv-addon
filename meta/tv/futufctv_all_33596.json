@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33596",
     "type": "tv",
-    "name": "UFC Network (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "[DE] TVA Ostbayern",
+    "poster": "http://lgfp.one/WPF1",
+    "background": "http://lgfp.one/WPF1",
+    "logo": "http://lgfp.one/WPF1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "UFC Network (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/playlist.m3u8"
+    "description": "[DE] TVA Ostbayern — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433721.ts"
   }
 }

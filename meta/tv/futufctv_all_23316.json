@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23316",
     "type": "tv",
-    "name": "Paramount Channel [HD]",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "name": "Canal Sony SD [LEG]",
+    "poster": "http://vaiagora.vip/static/logos/canais/sony.png",
+    "background": "http://vaiagora.vip/static/logos/canais/sony.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/sony.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Paramount Channel [HD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/300931.ts"
+    "description": "Canal Sony SD [LEG] — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/90711.ts"
   }
 }

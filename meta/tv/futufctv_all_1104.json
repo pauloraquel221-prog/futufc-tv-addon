@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1104",
     "type": "tv",
-    "name": "MAX 9 HD³",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+    "name": "[24H] Big Mouth",
+    "poster": "http://24horas.cc:80/images/3f2cd66e7cf5e2ce94a79080d66974dd.jpg",
+    "background": "http://24horas.cc:80/images/3f2cd66e7cf5e2ce94a79080d66974dd.jpg",
+    "logo": "http://24horas.cc:80/images/3f2cd66e7cf5e2ce94a79080d66974dd.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MAX 9 HD³ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1773407.ts"
+    "description": "[24H] Big Mouth — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135560.ts"
   }
 }

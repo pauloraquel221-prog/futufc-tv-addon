@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1272",
     "type": "tv",
-    "name": "TOONCAST SD",
-    "poster": "https://img.nnl.pw/draco/tooncast.png",
-    "background": "https://img.nnl.pw/draco/tooncast.png",
-    "logo": "https://img.nnl.pw/draco/tooncast.png",
+    "name": "[24H] Formiga Atomica",
+    "poster": "http://24horas.cc:80/images/585195c7010576f3063ce0452e4e86f7.jpg",
+    "background": "http://24horas.cc:80/images/585195c7010576f3063ce0452e4e86f7.jpg",
+    "logo": "http://24horas.cc:80/images/585195c7010576f3063ce0452e4e86f7.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TOONCAST SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1774628.ts"
+    "description": "[24H] Formiga Atomica — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135545.ts"
   }
 }

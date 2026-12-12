@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1223",
     "type": "tv",
-    "name": "SPORTYNET 04 HD³",
-    "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "name": "[24H] Doug",
+    "poster": "http://24horas.cc:80/images/979b036ffcad37c3f06e64e36d31daa4.jpg",
+    "background": "http://24horas.cc:80/images/979b036ffcad37c3f06e64e36d31daa4.jpg",
+    "logo": "http://24horas.cc:80/images/979b036ffcad37c3f06e64e36d31daa4.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SPORTYNET 04 HD³ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1774579.ts"
+    "description": "[24H] Doug — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135552.ts"
   }
 }

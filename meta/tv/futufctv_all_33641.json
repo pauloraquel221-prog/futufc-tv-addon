@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33641",
     "type": "tv",
-    "name": "TSN 3 (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] One 1 Music TV",
+    "poster": "http://lgfp.one/WPJ6",
+    "background": "http://lgfp.one/WPJ6",
+    "logo": "http://lgfp.one/WPJ6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TSN 3 (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8"
+    "description": "[DE] One 1 Music TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433766.ts"
   }
 }

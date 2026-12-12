@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_579",
     "type": "tv",
-    "name": "SYFY HD LEGENDADO",
-    "poster": "http://www.tmsimg.com/assets/s104739_ll_h3_aa.png",
-    "background": "http://www.tmsimg.com/assets/s104739_ll_h3_aa.png",
-    "logo": "http://www.tmsimg.com/assets/s104739_ll_h3_aa.png",
+    "name": "Lifetime FHD [H265]",
+    "poster": "http://clbtw.net/static/logos/canais/lifetime.png",
+    "background": "http://clbtw.net/static/logos/canais/lifetime.png",
+    "logo": "http://clbtw.net/static/logos/canais/lifetime.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SYFY HD LEGENDADO — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235780.ts"
+    "description": "Lifetime FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72155.ts"
   }
 }

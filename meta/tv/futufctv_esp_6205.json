@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6205",
     "type": "tv",
-    "name": "Arena Sport 1 (RTMP)",
+    "name": "Viasat Sport (HLS)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Arena Sport 1 (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "https://rtmp.win:3842/live/recme1live.m3u8"
+    "description": "Viasat Sport (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v2a1/index.m3u8"
   }
 }

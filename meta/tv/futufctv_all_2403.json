@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2403",
     "type": "tv",
-    "name": "AMC FHD LEGENDADO",
-    "poster": "https://img.onetv.plus/icones_channels/AMC_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/AMC_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/AMC_HD.png",
+    "name": "AMC [HD]",
+    "poster": "http://lgfp.one/APW",
+    "background": "http://lgfp.one/APW",
+    "logo": "http://lgfp.one/APW",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "AMC FHD LEGENDADO — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/235856.ts"
+    "description": "AMC [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/300.ts"
   }
 }

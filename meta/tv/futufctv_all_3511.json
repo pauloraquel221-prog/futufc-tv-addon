@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3511",
     "type": "tv",
-    "name": "Peixonauta",
-    "poster": "https://image.tmdb.org/t/p/w500/w71hgz9xMI8ePGHh2DlqlpsSsqk.png",
-    "background": "https://image.tmdb.org/t/p/w500/w71hgz9xMI8ePGHh2DlqlpsSsqk.png",
-    "logo": "https://image.tmdb.org/t/p/w500/w71hgz9xMI8ePGHh2DlqlpsSsqk.png",
+    "name": "SBT SP [SD]",
+    "poster": "http://lgfp.one/SGW6",
+    "background": "http://lgfp.one/SGW6",
+    "logo": "http://lgfp.one/SGW6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Peixonauta — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2342689.ts"
+    "description": "SBT SP [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/174142.ts"
   }
 }

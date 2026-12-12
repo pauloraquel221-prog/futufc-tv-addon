@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2727",
     "type": "tv",
-    "name": "DISCOVERY WORLD SD",
-    "poster": "https://img.onetv.plus/icones_channels/DISCOVERY_WORLD.png",
-    "background": "https://img.onetv.plus/icones_channels/DISCOVERY_WORLD.png",
-    "logo": "https://img.onetv.plus/icones_channels/DISCOVERY_WORLD.png",
+    "name": "FCF TV 3 [SD]",
+    "poster": "http://lgfp.one/AOM3",
+    "background": "http://lgfp.one/AOM3",
+    "logo": "http://lgfp.one/AOM3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DISCOVERY WORLD SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438029.ts"
+    "description": "FCF TV 3 [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/197708.ts"
   }
 }

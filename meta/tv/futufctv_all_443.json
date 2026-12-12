@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_443",
     "type": "tv",
-    "name": "SBT GO - SERRA DOURADA HD",
-    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "name": "Globo TV TEM Sao Jose do Rio Preto HD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SBT GO - SERRA DOURADA HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235967.ts"
+    "description": "Globo TV TEM Sao Jose do Rio Preto HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/91434.ts"
   }
 }

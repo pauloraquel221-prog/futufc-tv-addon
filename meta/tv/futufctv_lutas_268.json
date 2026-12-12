@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_lutas_268",
     "type": "tv",
-    "name": "UFC (M3U8)",
+    "name": "UFC.tv (M3U)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
@@ -11,7 +11,7 @@
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "UFC (M3U8) — FUTUFCTV (gerada_preview.m3u)",
-    "url": "https://family-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/0426b7a3-6dd5-4a24-ac4c-22227a2b2f9d/4.m3u8"
+    "description": "UFC.tv (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://209.126.116.177:2086/UFCNET/android/chunk_Auth=ix08xZ^@6Qg7xc=1/playlist.m3u8"
   }
 }

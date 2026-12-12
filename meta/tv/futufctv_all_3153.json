@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3153",
     "type": "tv",
-    "name": "FUEL TV FHD",
-    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlLHCIJXYPSPASCfSb8PQmROqQDpsuumt61Q&s",
-    "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlLHCIJXYPSPASCfSb8PQmROqQDpsuumt61Q&s",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlLHCIJXYPSPASCfSb8PQmROqQDpsuumt61Q&s",
+    "name": "HBO PLUS [HD]",
+    "poster": "http://lgfp.one/AVO",
+    "background": "http://lgfp.one/AVO",
+    "logo": "http://lgfp.one/AVO",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "FUEL TV FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2053440.ts"
+    "description": "HBO PLUS [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/475.ts"
   }
 }

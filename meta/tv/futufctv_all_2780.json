@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2780",
     "type": "tv",
-    "name": "AXN FHD",
-    "poster": "https://img.onetv.plus/icones_channels/AXN_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/AXN_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/AXN_HD.png",
+    "name": "GLOBO INTER TV DOS VALES [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "AXN FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438141.ts"
+    "description": "GLOBO INTER TV DOS VALES [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/373.ts"
   }
 }

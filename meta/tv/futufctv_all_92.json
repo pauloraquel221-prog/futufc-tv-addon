@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_92",
     "type": "tv",
-    "name": "GLOBO RS - RBS TV PORTO ALEGRE SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Cartoon Network SD",
+    "poster": "http://clbtw.net/static/logos/canais/cartoon.png",
+    "background": "http://clbtw.net/static/logos/canais/cartoon.png",
+    "logo": "http://clbtw.net/static/logos/canais/cartoon.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO RS - RBS TV PORTO ALEGRE SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234254.ts"
+    "description": "Cartoon Network SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71832.ts"
   }
 }

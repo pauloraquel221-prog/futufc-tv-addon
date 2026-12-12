@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1798",
     "type": "tv",
-    "name": "Rádio Globo FM 98.1 - RJ",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "[24H] Vai Que Cola [S06]",
+    "poster": "http://24horas.cc:80/images/2c3afaf02f2e9a5907129b6b166bee29.jpg",
+    "background": "http://24horas.cc:80/images/2c3afaf02f2e9a5907129b6b166bee29.jpg",
+    "logo": "http://24horas.cc:80/images/2c3afaf02f2e9a5907129b6b166bee29.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Rádio Globo FM 98.1 - RJ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2386496.ts"
+    "description": "[24H] Vai Que Cola [S06] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137445.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_971",
     "type": "tv",
-    "name": "CURTA! FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Curta_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Curta_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Curta_HD.png",
+    "name": "Warner Channel HD [LEG]",
+    "poster": "http://clbtw.net/static/logos/canais/warner.png",
+    "background": "http://clbtw.net/static/logos/canais/warner.png",
+    "logo": "http://clbtw.net/static/logos/canais/warner.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CURTA! FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235753.ts"
+    "description": "Warner Channel HD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90649.ts"
   }
 }

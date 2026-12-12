@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2673",
     "type": "tv",
-    "name": "GLOOB HD",
-    "poster": "https://img.onetv.plus/icones_channels/GLOOB_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/GLOOB_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/GLOOB_HD.png",
+    "name": "DSports [FHD]",
+    "poster": "http://lgfp.one/RBB2",
+    "background": "http://lgfp.one/RBB2",
+    "logo": "http://lgfp.one/RBB2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOOB HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438331.ts"
+    "description": "DSports [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/347182.ts"
   }
 }

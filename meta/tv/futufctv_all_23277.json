@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23277",
     "type": "tv",
-    "name": "MEGAPIX [FHD]",
-    "poster": "http://lgfp.one/APE",
-    "background": "http://lgfp.one/APE",
-    "logo": "http://lgfp.one/APE",
+    "name": "BIS 4K",
+    "poster": "http://vaiagora.vip/static/logos/canais/bis.png",
+    "background": "http://vaiagora.vip/static/logos/canais/bis.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/bis.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MEGAPIX [FHD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/281.ts"
+    "description": "BIS 4K — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/103527.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1871",
     "type": "tv",
-    "name": "[CA] One Soccer",
-    "poster": "http://lgfp.one/WNB7",
-    "background": "http://lgfp.one/WNB7",
-    "logo": "http://lgfp.one/WNB7",
+    "name": "[UK] Sky Select Premiere 11 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[CA] One Soccer — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433167.ts"
+    "description": "[UK] Sky Select Premiere 11 4K — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/435589.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2758",
     "type": "tv",
-    "name": "HBO MUNDI HD",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MUNDI_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MUNDI_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MUNDI_HD.png",
+    "name": "FUTURA [SD]",
+    "poster": "http://lgfp.one/AHJ",
+    "background": "http://lgfp.one/AHJ",
+    "logo": "http://lgfp.one/AHJ",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO MUNDI HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438107.ts"
+    "description": "FUTURA [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/66.ts"
   }
 }

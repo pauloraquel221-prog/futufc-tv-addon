@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1221",
     "type": "tv",
-    "name": "SPORTYNET 04 HD¹",
-    "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "name": "[24H] Donas de Casa Desesperadas",
+    "poster": "http://24horas.cc:80/images/75b60e1acc620bbfb020d682827c9519.jpg",
+    "background": "http://24horas.cc:80/images/75b60e1acc620bbfb020d682827c9519.jpg",
+    "logo": "http://24horas.cc:80/images/75b60e1acc620bbfb020d682827c9519.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SPORTYNET 04 HD¹ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1774577.ts"
+    "description": "[24H] Donas de Casa Desesperadas — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138789.ts"
   }
 }

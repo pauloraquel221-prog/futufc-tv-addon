@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3214",
     "type": "tv",
-    "name": "Rtp Noticias HD",
-    "poster": "https://i.imgur.com/ZtCm9wM.jpeg",
-    "background": "https://i.imgur.com/ZtCm9wM.jpeg",
-    "logo": "https://i.imgur.com/ZtCm9wM.jpeg",
+    "name": "MLS [HD]",
+    "poster": "http://lgfp.one/OOK3",
+    "background": "http://lgfp.one/OOK3",
+    "logo": "http://lgfp.one/OOK3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Rtp Noticias HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2341201.ts"
+    "description": "MLS [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/289592.ts"
   }
 }

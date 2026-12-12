@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6520",
     "type": "tv",
-    "name": "ESPN (United States) HD (720p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "Alfa Sport (1080p) [Not 24/7]",
+    "poster": "https://i.imgur.com/vhMPYIW.png",
+    "background": "https://i.imgur.com/vhMPYIW.png",
+    "logo": "https://i.imgur.com/vhMPYIW.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ESPN (United States) HD (720p) — FUTUFCTV (sports.m3u)",
-    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+    "description": "Alfa Sport (1080p) [Not 24/7] — FUTUFCTV (sports.m3u)",
+    "url": "https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_328",
     "type": "tv",
-    "name": "RECORD SP - SÃO PAULO FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Record_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Record_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "name": "Globo Rede Amazonica Boa Vista HD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RECORD SP - SÃO PAULO FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235933.ts"
+    "description": "Globo Rede Amazonica Boa Vista HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/93588.ts"
   }
 }

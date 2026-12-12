@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6208",
     "type": "tv",
-    "name": "Arena Sport 2 (HLS)",
+    "name": "Viasat Sport Premium (HLS)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Arena Sport 2 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8"
+    "description": "Viasat Sport Premium (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "http://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/322/stream.m3u8"
   }
 }

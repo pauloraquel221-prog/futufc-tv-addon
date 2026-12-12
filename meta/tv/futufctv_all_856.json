@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_856",
     "type": "tv",
-    "name": "DISCOVERY WORLD FHD",
-    "poster": "https://img.onetv.plus/icones_channels/DISCOVERY_WORLD.png",
-    "background": "https://img.onetv.plus/icones_channels/DISCOVERY_WORLD.png",
-    "logo": "https://img.onetv.plus/icones_channels/DISCOVERY_WORLD.png",
+    "name": "Telecine Fun FHD [H265]",
+    "poster": "http://clbtw.net/static/logos/canais/telecinefun.png",
+    "background": "http://clbtw.net/static/logos/canais/telecinefun.png",
+    "logo": "http://clbtw.net/static/logos/canais/telecinefun.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DISCOVERY WORLD FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438025.ts"
+    "description": "Telecine Fun FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72355.ts"
   }
 }

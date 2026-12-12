@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33291",
     "type": "tv",
-    "name": "Star Channel Latin America Central America (1080p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
+    "name": "[ARG] Canal 3 Pinamar",
+    "poster": "http://lgfp.one/WRM5",
+    "background": "http://lgfp.one/WRM5",
+    "logo": "http://lgfp.one/WRM5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Star Channel Latin America Central America (1080p) — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://streamer.metronethn.com/StarChannel/index.m3u8"
+    "description": "[ARG] Canal 3 Pinamar — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434315.ts"
   }
 }

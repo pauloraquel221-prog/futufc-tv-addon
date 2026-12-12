@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8",
     "type": "tv",
-    "name": "DISCOVERY H&H 4K",
-    "poster": "https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png",
-    "background": "https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png",
-    "logo": "https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png",
+    "name": "AgroMais FHD [H265]",
+    "poster": "http://www.acstatic.co/logos/canais/agromais.png",
+    "background": "http://www.acstatic.co/logos/canais/agromais.png",
+    "logo": "http://www.acstatic.co/logos/canais/agromais.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DISCOVERY H&H 4K — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/231456.ts"
+    "description": "AgroMais FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71765.ts"
   }
 }

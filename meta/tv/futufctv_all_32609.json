@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32609",
     "type": "tv",
-    "name": "Sportsnet East (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[FR] Motus TV",
+    "poster": "http://lgfp.one/WUM3",
+    "background": "http://lgfp.one/WUM3",
+    "logo": "http://lgfp.one/WUM3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet East (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://rogerslive-i.akamaihd.net/hls/live/202799/event/index.m3u8?sd=10&rebase=on"
+    "description": "[FR] Motus TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/435093.ts"
   }
 }

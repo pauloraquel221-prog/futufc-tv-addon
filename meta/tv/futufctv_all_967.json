@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_967",
     "type": "tv",
-    "name": "RUNTIME ROMANCE",
-    "poster": "http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png",
-    "background": "http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png",
-    "logo": "http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png",
+    "name": "Warner Channel FHD",
+    "poster": "http://clbtw.net/static/logos/canais/warner.png",
+    "background": "http://clbtw.net/static/logos/canais/warner.png",
+    "logo": "http://clbtw.net/static/logos/canais/warner.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RUNTIME ROMANCE — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/231445.ts"
+    "description": "Warner Channel FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72431.ts"
   }
 }

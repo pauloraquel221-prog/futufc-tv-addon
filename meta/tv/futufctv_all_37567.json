@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37567",
     "type": "tv",
-    "name": "Match! Ultra (1080p)",
-    "poster": "https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg",
-    "background": "https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg",
-    "logo": "https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg",
+    "name": "UFC Fight Pass (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Match! Ultra (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://31.148.5.241/kanal_3/index.m3u8"
+    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/d5a4ecf87d202d43229cc4be4b6baa5f.m3u8"
   }
 }

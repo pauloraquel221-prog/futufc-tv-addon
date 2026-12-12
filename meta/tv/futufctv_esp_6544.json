@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6544",
     "type": "tv",
-    "name": "Fubo Sports Network (1080p)",
-    "poster": "https://i.imgur.com/qFNRJLb.png",
-    "background": "https://i.imgur.com/qFNRJLb.png",
-    "logo": "https://i.imgur.com/qFNRJLb.png",
+    "name": "Canal+ Sport 2 SK",
+    "poster": "https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739",
+    "background": "https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fubo Sports Network (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://dnf08l6u6uxnz.cloudfront.net/master.m3u8"
+    "description": "Canal+ Sport 2 SK — FUTUFCTV (sports.m3u)",
+    "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0"
   }
 }

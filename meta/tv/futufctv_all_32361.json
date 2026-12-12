@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32361",
     "type": "tv",
-    "name": "UFC Fight Pass (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "[FR] Africa 24 Sport",
+    "poster": "http://lgfp.one/WTN5",
+    "background": "http://lgfp.one/WTN5",
+    "logo": "http://lgfp.one/WTN5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "UFC Fight Pass (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://pgatour-roku.amagi.tv/playlist.m3u8"
+    "description": "[FR] Africa 24 Sport — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434845.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_753",
     "type": "tv",
-    "name": "ELEVEN SPORTS 6 SD",
-    "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
-    "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
-    "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
+    "name": "RecordTV RJ SD",
+    "poster": "http://clbtw.net/static/logos/canais/record.png",
+    "background": "http://clbtw.net/static/logos/canais/record.png",
+    "logo": "http://clbtw.net/static/logos/canais/record.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ELEVEN SPORTS 6 SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/233163.ts"
+    "description": "RecordTV RJ SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/96526.ts"
   }
 }

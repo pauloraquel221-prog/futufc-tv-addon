@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8118",
     "type": "tv",
-    "name": "[FR] 6ter",
-    "poster": "http://lgfp.one/WTM3",
-    "background": "http://lgfp.one/WTM3",
-    "logo": "http://lgfp.one/WTM3",
+    "name": "[DE] SKY CRIME FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] 6ter — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434833.ts"
+    "description": "[DE] SKY CRIME FHD — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433843.ts"
   }
 }

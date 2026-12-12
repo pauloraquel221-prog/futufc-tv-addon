@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33058",
     "type": "tv",
-    "name": "Fox Sports 1 (RTMP)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "[ES] Runtime Crimen",
+    "poster": "http://lgfp.one/WSS1",
+    "background": "http://lgfp.one/WSS1",
+    "logo": "http://lgfp.one/WSS1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports 1 (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://60.251.59.180:8501/.m3u8"
+    "description": "[ES] Runtime Crimen — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434631.ts"
   }
 }

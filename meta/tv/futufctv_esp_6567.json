@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6567",
     "type": "tv",
-    "name": "Pluto TV Sport (Sweden)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "name": "ERT Sports 2 (1080p)",
+    "poster": "https://i.imgur.com/b2SNQPi.png",
+    "background": "https://i.imgur.com/b2SNQPi.png",
+    "logo": "https://i.imgur.com/b2SNQPi.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Pluto TV Sport (Sweden) — FUTUFCTV (sports.m3u)",
-    "url": "https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8"
+    "description": "ERT Sports 2 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://hbbtvapp.ert.gr/stream.php/v/vid_ertplay2_mpeg.2ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_7909",
     "type": "tv",
-    "name": "[UK] Eurosport 1",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "name": "[DE] N24 Doku",
+    "poster": "http://lgfp.one/WOW4",
+    "background": "http://lgfp.one/WOW4",
+    "logo": "http://lgfp.one/WOW4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[UK] Eurosport 1 — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435691.ts"
+    "description": "[DE] N24 Doku — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433634.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8210",
     "type": "tv",
-    "name": "[FR] Canal+ Domo",
-    "poster": "http://lgfp.one/WTV5",
-    "background": "http://lgfp.one/WTV5",
-    "logo": "http://lgfp.one/WTV5",
+    "name": "[DE] RTL+ 8 [EVENT ONLY]",
+    "poster": "http://lgfp.one/WQA5",
+    "background": "http://lgfp.one/WQA5",
+    "logo": "http://lgfp.one/WQA5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] Canal+ Domo — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434925.ts"
+    "description": "[DE] RTL+ 8 [EVENT ONLY] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433935.ts"
   }
 }

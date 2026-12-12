@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33487",
     "type": "tv",
-    "name": "IP Noticias (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] HSE Trend",
+    "poster": "http://lgfp.one/WOU2",
+    "background": "http://lgfp.one/WOU2",
+    "logo": "http://lgfp.one/WOU2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "IP Noticias (720p) — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://twitch-m3u8.bastypro112.workers.dev/argentina_12tw/index.m3u8"
+    "description": "[DE] HSE Trend — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433612.ts"
   }
 }

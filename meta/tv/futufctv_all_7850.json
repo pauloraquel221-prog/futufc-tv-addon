@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_7850",
     "type": "tv",
-    "name": "[UK] TBN",
-    "poster": "http://lgfp.one/WWO2",
-    "background": "http://lgfp.one/WWO2",
-    "logo": "http://lgfp.one/WWO2",
+    "name": "[DE] Canal+ Golf",
+    "poster": "http://lgfp.one/WOQ5",
+    "background": "http://lgfp.one/WOQ5",
+    "logo": "http://lgfp.one/WOQ5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[UK] TBN — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435632.ts"
+    "description": "[DE] Canal+ Golf — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433575.ts"
   }
 }

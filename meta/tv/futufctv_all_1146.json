@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1146",
     "type": "tv",
-    "name": "TVE SD",
-    "poster": "https://img.onetv.plus/icones_channels/TVE.png",
-    "background": "https://img.onetv.plus/icones_channels/TVE.png",
-    "logo": "https://img.onetv.plus/icones_channels/TVE.png",
+    "name": "[24H] Castelo Ra-Tim-Bum",
+    "poster": "http://24horas.cc:80/images/7de3999db0c3121c450fb94c8e672336.jpg",
+    "background": "http://24horas.cc:80/images/7de3999db0c3121c450fb94c8e672336.jpg",
+    "logo": "http://24horas.cc:80/images/7de3999db0c3121c450fb94c8e672336.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TVE SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1773701.ts"
+    "description": "[24H] Castelo Ra-Tim-Bum — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138728.ts"
   }
 }

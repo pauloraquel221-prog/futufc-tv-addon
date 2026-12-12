@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_166",
     "type": "tv",
-    "name": "GLOBO SC - NSC CRICIÚMA FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Discovery World FHD",
+    "poster": "http://clbtw.net/static/logos/canais/discoveryworld.png",
+    "background": "http://clbtw.net/static/logos/canais/discoveryworld.png",
+    "logo": "http://clbtw.net/static/logos/canais/discoveryworld.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO SC - NSC CRICIÚMA FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235379.ts"
+    "description": "Discovery World FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71887.ts"
   }
 }

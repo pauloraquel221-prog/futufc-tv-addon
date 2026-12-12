@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_230",
     "type": "tv",
-    "name": "GLOBO BA - SAO FRANCISCO FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Formula 1 TV HD",
+    "poster": "https://imgur.com/a/jyyyawL",
+    "background": "https://imgur.com/a/jyyyawL",
+    "logo": "https://imgur.com/a/jyyyawL",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO BA - SAO FRANCISCO FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235506.ts"
+    "description": "Formula 1 TV HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71949.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_35558",
     "type": "tv",
-    "name": "TVE Bahia",
-    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tve.png",
-    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tve.png",
-    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tve.png",
+    "name": "[USA] Today All Day",
+    "poster": "http://lgfp.one/WHS1",
+    "background": "http://lgfp.one/WHS1",
+    "logo": "http://lgfp.one/WHS1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TVE Bahia — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8"
+    "description": "[USA] Today All Day — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/431771.ts"
   }
 }

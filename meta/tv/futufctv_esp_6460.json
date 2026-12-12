@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6460",
     "type": "tv",
-    "name": "Astrahan.Ru Sport (720p)",
-    "poster": "https://i.imgur.com/BKaEtqL.png",
-    "background": "https://i.imgur.com/BKaEtqL.png",
-    "logo": "https://i.imgur.com/BKaEtqL.png",
+    "name": "ESPN Premium HD (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Astrahan.Ru Sport (720p) — FUTUFCTV (sports.m3u)",
-    "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
+    "description": "ESPN Premium HD (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "http://158.172.155.130:8000/play/a0ao/index.m3u8"
   }
 }

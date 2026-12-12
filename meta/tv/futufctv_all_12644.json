@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12644",
     "type": "tv",
-    "name": "[CA] Game Show Network",
-    "poster": "http://lgfp.one/WMT8",
-    "background": "http://lgfp.one/WMT8",
-    "logo": "http://lgfp.one/WMT8",
+    "name": "Premiere 8 [SD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] Game Show Network — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433088.ts"
+    "description": "Premiere 8 [SD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/329729.ts"
   }
 }

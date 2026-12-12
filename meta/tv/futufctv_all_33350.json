@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33350",
     "type": "tv",
-    "name": "ESPN 4 HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[ARG] Neox TV HD",
+    "poster": "http://lgfp.one/WRS4",
+    "background": "http://lgfp.one/WRS4",
+    "logo": "http://lgfp.one/WRS4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 4 HD — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "http://181.78.0.107:8006/play/a07k/index.m3u8"
+    "description": "[ARG] Neox TV HD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434374.ts"
   }
 }

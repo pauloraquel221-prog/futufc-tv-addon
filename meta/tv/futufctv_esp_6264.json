@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6264",
     "type": "tv",
-    "name": "Nova Sport (M3U)",
+    "name": "Arena Sport 1 (M3U8)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Nova Sport (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "http://streams.fluxfm.de/passport/aac-64/audio/play.m3u"
+    "description": "Arena Sport 1 (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8"
   }
 }

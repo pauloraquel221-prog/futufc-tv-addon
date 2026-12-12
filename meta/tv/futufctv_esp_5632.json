@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5632",
     "type": "tv",
-    "name": "Fox Deportes (M3U8)",
+    "name": "Fox Sports 1 (HLS)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Deportes (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://ch.iptvmate.net/2a0504b006b090e86a7ba99c6069a485.m3u8"
+    "description": "Fox Sports 1 (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://51.222.85.85:81/hls/loco/index.m3u8"
   }
 }

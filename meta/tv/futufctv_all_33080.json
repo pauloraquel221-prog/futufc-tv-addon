@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33080",
     "type": "tv",
-    "name": "Fox Sports 3 (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "[ES] iBuen Viaje",
+    "poster": "http://lgfp.one/WSU3",
+    "background": "http://lgfp.one/WSU3",
+    "logo": "http://lgfp.one/WSU3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports 3 (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://31.220.41.111:80/LiveEdgeTesting/_definst_/FoxSports3SD/playlist.m3u8?token="
+    "description": "[ES] iBuen Viaje — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434653.ts"
   }
 }

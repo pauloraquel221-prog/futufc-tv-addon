@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33736",
     "type": "tv",
-    "name": "Claro Sports (M3U8)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Warner TV Serie FHD",
+    "poster": "http://lgfp.one/WPT1",
+    "background": "http://lgfp.one/WPT1",
+    "logo": "http://lgfp.one/WPT1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Claro Sports (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://45.228.234.9:8000/play/a06i/index.m3u8"
+    "description": "[DE] Warner TV Serie FHD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433861.ts"
   }
 }

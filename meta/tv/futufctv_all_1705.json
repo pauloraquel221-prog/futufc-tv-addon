@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1705",
     "type": "tv",
-    "name": "Meu Nome e Farah",
-    "poster": "https://image.tmdb.org/t/p/w500/v9Pq4jRuKMdCdwDaqEX8oM1TM3s.png",
-    "background": "https://image.tmdb.org/t/p/w500/v9Pq4jRuKMdCdwDaqEX8oM1TM3s.png",
-    "logo": "https://image.tmdb.org/t/p/w500/v9Pq4jRuKMdCdwDaqEX8oM1TM3s.png",
+    "name": "[24H] Ta Puxado",
+    "poster": "http://24horas.cc:80/images/3daec235aae4221c826efc523a750ca6.jpg",
+    "background": "http://24horas.cc:80/images/3daec235aae4221c826efc523a750ca6.jpg",
+    "logo": "http://24horas.cc:80/images/3daec235aae4221c826efc523a750ca6.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Meu Nome e Farah — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342988.ts"
+    "description": "[24H] Ta Puxado — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140756.ts"
   }
 }

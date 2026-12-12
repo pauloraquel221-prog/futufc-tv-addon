@@ -1,28 +1,16 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
-      "title": "S Sport (M3U)",
-      "url": "https://raw.githubusercontent.com/efendikral54-max/M3u-Listem/refs/heads/main/IPTVSevenler.m3u",
-      "bufferConfig": {
-        "initialBufferSec": 2,
-        "oscillationBufferSec": 5,
-        "maxBufferSec": 8,
-        "minBufferToPlaySec": 2,
-        "stallBufferSec": 5,
-        "adaptiveOnStall": true,
-        "reconnectOnError": true,
-        "keepAlive": true
-      },
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Setanta Sports Ukraine (M3U)",
+      "url": "http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "User-Agent": "IPTVSmartersPro",
             "Accept": "*/*",
-            "Connection": "keep-alive",
-            "Referer": "https://raw.githubusercontent.com/",
-            "Origin": "https://raw.githubusercontent.com"
+            "Connection": "keep-alive"
           }
         }
       }

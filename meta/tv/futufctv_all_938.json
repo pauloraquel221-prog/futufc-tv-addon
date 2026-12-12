@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_938",
     "type": "tv",
-    "name": "TNT SÉRIES SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "name": "TV Novo Tempo 4K",
+    "poster": "http://clbtw.net/static/logos/canais/novotempo.png",
+    "background": "http://clbtw.net/static/logos/canais/novotempo.png",
+    "logo": "http://clbtw.net/static/logos/canais/novotempo.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TNT SÉRIES SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438222.ts"
+    "description": "TV Novo Tempo 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103459.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1531",
     "type": "tv",
-    "name": "Kenan e Kel",
-    "poster": "https://image.tmdb.org/t/p/w500/hr2i30SDXvJ7LyVDCH4WdsBXAui.png",
-    "background": "https://image.tmdb.org/t/p/w500/hr2i30SDXvJ7LyVDCH4WdsBXAui.png",
-    "logo": "https://image.tmdb.org/t/p/w500/hr2i30SDXvJ7LyVDCH4WdsBXAui.png",
+    "name": "[24H] Phineas e Ferb",
+    "poster": "http://24horas.cc:80/images/7dfb661865dc2936600db7c08f2ad87d.jpg",
+    "background": "http://24horas.cc:80/images/7dfb661865dc2936600db7c08f2ad87d.jpg",
+    "logo": "http://24horas.cc:80/images/7dfb661865dc2936600db7c08f2ad87d.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Kenan e Kel — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342520.ts"
+    "description": "[24H] Phineas e Ferb — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135499.ts"
   }
 }

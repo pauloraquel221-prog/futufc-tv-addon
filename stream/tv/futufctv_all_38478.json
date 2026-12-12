@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Sky Sports Tennis",
+      "url": "https://papacito.cfd/m3u/now-s34434/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoibm93LXMzNDQzNCIsImlhdCI6MTc5Mjk4Mjg5OSwiZXhwIjoxNzkzMDExNjk5LCJpcCI6IjE3Mi43MC4xMjYuMzIifQ.6HHkWepX93kT3vZUpzIJ-2bV1ses25u2acP5nMJ-Hsg",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

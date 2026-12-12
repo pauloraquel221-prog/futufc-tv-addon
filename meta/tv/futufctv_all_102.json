@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_102",
     "type": "tv",
-    "name": "GLOBO MG - EPTV SUL DE MINAS HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Cinemax SD",
+    "poster": "http://clbtw.net/static/logos/canais/cinemax.png",
+    "background": "http://clbtw.net/static/logos/canais/cinemax.png",
+    "logo": "http://clbtw.net/static/logos/canais/cinemax.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO MG - EPTV SUL DE MINAS HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/794235.ts"
+    "description": "Cinemax SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71836.ts"
   }
 }

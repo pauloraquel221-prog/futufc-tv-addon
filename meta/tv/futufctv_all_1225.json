@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1225",
     "type": "tv",
-    "name": "SPORTYNET 06 HD¹",
-    "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "name": "[24H] Dragon Ball GT",
+    "poster": "http://24horas.cc:80/images/3e4e0cb675028ef55ca2dfd740c829e3.jpg",
+    "background": "http://24horas.cc:80/images/3e4e0cb675028ef55ca2dfd740c829e3.jpg",
+    "logo": "http://24horas.cc:80/images/3e4e0cb675028ef55ca2dfd740c829e3.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SPORTYNET 06 HD¹ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1774581.ts"
+    "description": "[24H] Dragon Ball GT — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135483.ts"
   }
 }

@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5031",
     "type": "tv",
-    "name": "UFC Fight Pass (RTMP)",
+    "name": "UFC (M3U)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "UFC Fight Pass (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://61.221.215.25:8800/hls/9/index.m3u8"
+    "description": "UFC (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://31.220.41.111/LiveEdgeTesting/UnivisionTDNLA/chunklist_w1325476343.m3u8"
   }
 }

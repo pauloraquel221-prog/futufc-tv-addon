@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37664",
     "type": "tv",
-    "name": "SOS Kanal Plus (720p)",
-    "poster": "https://i.imgur.com/9SD40uH.png",
-    "background": "https://i.imgur.com/9SD40uH.png",
-    "logo": "https://i.imgur.com/9SD40uH.png",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SOS Kanal Plus (720p) — FUTUFCTV (sports.m3u)",
-    "url": "https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://51.15.8.16:8081/ind1live/starbharat/playlist.m3u8"
   }
 }

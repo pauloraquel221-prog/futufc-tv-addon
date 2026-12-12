@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_9435",
     "type": "tv",
-    "name": "[DE] Allgäu TV",
-    "poster": "http://lgfp.one/WPM1",
-    "background": "http://lgfp.one/WPM1",
-    "logo": "http://lgfp.one/WPM1",
+    "name": "[USA] CBS 2 KDKA PITTSBURGH VIP",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[DE] Allgäu TV — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433791.ts"
+    "description": "[USA] CBS 2 KDKA PITTSBURGH VIP — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431248.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1415",
     "type": "tv",
-    "name": "[USA] NFL Minnesota Vikings",
-    "poster": "http://lgfp.one/WFC3",
-    "background": "http://lgfp.one/WFC3",
-    "logo": "http://lgfp.one/WFC3",
+    "name": "[USA] FOX NEW ORLEANS",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[USA] NFL Minnesota Vikings — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431093.ts"
+    "description": "[USA] FOX NEW ORLEANS — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431504.ts"
   }
 }

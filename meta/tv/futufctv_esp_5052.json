@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5052",
     "type": "tv",
-    "name": "UFC Fight Pass (HLS)",
+    "name": "UFC Fight Pass (M3U8)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "UFC Fight Pass (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://hls-gateway.vpstv.net/streams/709644.m3u8"
+    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/21fde73ebd54a9f7e67664f1fd49e1c5.m3u8"
   }
 }

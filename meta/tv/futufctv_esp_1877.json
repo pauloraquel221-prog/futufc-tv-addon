@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1877",
     "type": "tv",
-    "name": "[CA] SportsNet East UHD",
-    "poster": "http://lgfp.one/WNE6",
-    "background": "http://lgfp.one/WNE6",
-    "logo": "http://lgfp.one/WNE6",
+    "name": "[UK] Sky Store 007 FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[CA] SportsNet East UHD — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433196.ts"
+    "description": "[UK] Sky Store 007 FHD — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/435595.ts"
   }
 }

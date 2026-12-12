@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37471",
     "type": "tv",
-    "name": "ERT Sports 1 (1080p)",
-    "poster": "https://i.imgur.com/EsczO2H.png",
-    "background": "https://i.imgur.com/EsczO2H.png",
-    "logo": "https://i.imgur.com/EsczO2H.png",
+    "name": "Telenord 8 (1080p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ERT Sports 1 (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://hbbtvapp.ert.gr/stream.php/v/vid_ertsports_mpeg.2ts"
+    "description": "Telenord 8 (1080p) [Not 24/7] — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://fox.hostlagarto.com:8081/telenord8/playlist.m3u8"
   }
 }

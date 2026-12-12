@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12634",
     "type": "tv",
-    "name": "[CA] Food Network",
-    "poster": "http://lgfp.one/WMS8",
-    "background": "http://lgfp.one/WMS8",
-    "logo": "http://lgfp.one/WMS8",
+    "name": "PREMIERE 6 [FHD][H265]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] Food Network — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433078.ts"
+    "description": "PREMIERE 6 [FHD][H265] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/30289.ts"
   }
 }

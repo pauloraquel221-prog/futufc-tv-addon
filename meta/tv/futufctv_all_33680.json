@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33680",
     "type": "tv",
-    "name": "ESPN 4 (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[DE] HAMBURG 1",
+    "poster": "http://lgfp.one/WPN5",
+    "background": "http://lgfp.one/WPN5",
+    "logo": "http://lgfp.one/WPN5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 4 (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://181.78.49.113:9999/play/a07r/index.m3u8"
+    "description": "[DE] HAMBURG 1 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433805.ts"
   }
 }

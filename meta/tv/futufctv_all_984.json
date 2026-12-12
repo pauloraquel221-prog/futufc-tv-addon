@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_984",
     "type": "tv",
-    "name": "MODO VIAGEM SD",
-    "poster": "https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png",
+    "name": "[24h] 101 Dalmatas",
+    "poster": "http://24horas.cc:80/images/9c6a2f33abeeef86c653c2cfb53e30b3.jpg",
+    "background": "http://24horas.cc:80/images/9c6a2f33abeeef86c653c2cfb53e30b3.jpg",
+    "logo": "http://24horas.cc:80/images/9c6a2f33abeeef86c653c2cfb53e30b3.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MODO VIAGEM SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235766.ts"
+    "description": "[24h] 101 Dalmatas — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137614.ts"
   }
 }

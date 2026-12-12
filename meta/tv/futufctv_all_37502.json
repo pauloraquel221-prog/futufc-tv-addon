@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37502",
     "type": "tv",
-    "name": "Eurosport 2 Turkiye",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "name": "viju+ Sport",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Eurosport 2 Turkiye — FUTUFCTV (sports.m3u)",
-    "url": "https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8"
+    "description": "viju+ Sport — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8"
   }
 }

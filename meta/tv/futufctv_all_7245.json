@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_7245",
     "type": "tv",
-    "name": "[TR] Medya Haber",
-    "poster": "http://lgfp.one/WYI8",
-    "background": "http://lgfp.one/WYI8",
-    "logo": "http://lgfp.one/WYI8",
+    "name": "[FR] DAZN",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[TR] Medya Haber — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436105.ts"
+    "description": "[FR] DAZN — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435329.ts"
   }
 }

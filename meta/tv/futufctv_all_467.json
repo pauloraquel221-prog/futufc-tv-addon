@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_467",
     "type": "tv",
-    "name": "CANAL DO BOI HD",
-    "poster": "https://img.onetv.plus/icones_channels/Canal_do_Boi_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Canal_do_Boi_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Canal_do_Boi_HD.png",
+    "name": "Gloobinho FHD",
+    "poster": "http://acstatic.co/logos/canais/gloobinho.png",
+    "background": "http://acstatic.co/logos/canais/gloobinho.png",
+    "logo": "http://acstatic.co/logos/canais/gloobinho.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL DO BOI HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/674203.ts"
+    "description": "Gloobinho FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90631.ts"
   }
 }

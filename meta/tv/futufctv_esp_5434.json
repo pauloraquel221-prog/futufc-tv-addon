@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5434",
     "type": "tv",
-    "name": "TVA Sports (HLS)",
+    "name": "Sportsnet Ontario (M3U)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "TVA Sports (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://telecaribe-deportes.gcdn.anvato.net/hls/live/telecaribedeporteshd2/2196k/index.m3u8"
+    "description": "Sportsnet Ontario (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://varun-iptv.netlify.app/m3u/TLC.m3u8"
   }
 }

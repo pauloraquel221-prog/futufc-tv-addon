@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_36850",
     "type": "tv",
-    "name": "TV CRET (1080p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[CA] DejaView",
+    "poster": "http://lgfp.one/WMR3",
+    "background": "http://lgfp.one/WMR3",
+    "logo": "http://lgfp.one/WMR3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TV CRET (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "https://radiocret.net:8082/hls/tvcret.m3u8"
+    "description": "[CA] DejaView — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433063.ts"
   }
 }

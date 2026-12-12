@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33297",
     "type": "tv",
-    "name": "HBO Family HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/HBO_Family_Asia_logo.svg/960px-HBO_Family_Asia_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/HBO_Family_Asia_logo.svg/960px-HBO_Family_Asia_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/HBO_Family_Asia_logo.svg/960px-HBO_Family_Asia_logo.svg.png",
+    "name": "[ARG] Canal 4 Teleaire",
+    "poster": "http://lgfp.one/WRN1",
+    "background": "http://lgfp.one/WRN1",
+    "logo": "http://lgfp.one/WRN1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO Family HD — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "http://190.115.3.141:9000/play/a0wn/index.m3u8"
+    "description": "[ARG] Canal 4 Teleaire — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434321.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1621",
     "type": "tv",
-    "name": "Mundo Bita",
-    "poster": "https://image.tmdb.org/t/p/w500/i9u25mWoY8AlD6qWpxG05gJcYVi.png",
-    "background": "https://image.tmdb.org/t/p/w500/i9u25mWoY8AlD6qWpxG05gJcYVi.png",
-    "logo": "https://image.tmdb.org/t/p/w500/i9u25mWoY8AlD6qWpxG05gJcYVi.png",
+    "name": "[24H] South Park [S17]",
+    "poster": "http://24horas.cc:80/images/6199d612369be999c9730d63857d5541.jpg",
+    "background": "http://24horas.cc:80/images/6199d612369be999c9730d63857d5541.jpg",
+    "logo": "http://24horas.cc:80/images/6199d612369be999c9730d63857d5541.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Mundo Bita — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342672.ts"
+    "description": "[24H] South Park [S17] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137047.ts"
   }
 }

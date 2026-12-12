@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23644",
     "type": "tv",
-    "name": "TCM [FHD]",
-    "poster": "http://lgfp.one/ARF",
-    "background": "http://lgfp.one/ARF",
-    "logo": "http://lgfp.one/ARF",
+    "name": "Globo TV Liberal Belem SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TCM [FHD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/331447.ts"
+    "description": "Globo TV Liberal Belem SD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72072.ts"
   }
 }

@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5393",
     "type": "tv",
-    "name": "Sportsnet+ (RTMP)",
+    "name": "Sportsnet West (M3U)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet+ (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://nlds187.cdnak.neulion.com/nlds/sportsnetnow/sn_360/as/live/sn_360_hd_ipad.m3u8"
+    "description": "Sportsnet West (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://tvmedia2.com:8080/andrea/andrea/167804.m3u8"
   }
 }

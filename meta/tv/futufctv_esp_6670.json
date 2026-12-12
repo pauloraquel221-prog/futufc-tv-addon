@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6670",
     "type": "tv",
-    "name": "Polsat Sport 1 (M3U8)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "Sport TV5",
+    "poster": "https://i.imgur.com/4w4vuad.png",
+    "background": "https://i.imgur.com/4w4vuad.png",
+    "logo": "https://i.imgur.com/4w4vuad.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Polsat Sport 1 (M3U8) — FUTUFCTV (ufc_lista.m3u)",
-    "url": "http://4.team.ga:80/ch932/mono.m3u8?token=ajonas.dBuBTtgm2TiHPzOguiYYW4xhEF1CwgGKWMpZCblIwmhAM6h6-3ixJg5_3vSCBKyd"
+    "description": "Sport TV5 — FUTUFCTV (sports.m3u)",
+    "url": "http://znty.dyndns.org:5010/hls/stv5.m3u8"
   }
 }

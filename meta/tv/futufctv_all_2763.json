@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2763",
     "type": "tv",
-    "name": "HBO POP SD",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_POP_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_POP_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_POP_HD.png",
+    "name": "Globo Bahia Santa Cruz [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO POP SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438115.ts"
+    "description": "Globo Bahia Santa Cruz [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/364973.ts"
   }
 }

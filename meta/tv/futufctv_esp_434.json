@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_434",
     "type": "tv",
-    "name": "NBA SPORT HD 1",
-    "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-    "background": "https://img.onetv.plus/icones_channels/NBA.png",
-    "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+    "name": "US1: NBA League Pass 11 [HD]",
+    "poster": "http://lgfp.one/XHW2",
+    "background": "http://lgfp.one/XHW2",
+    "logo": "http://lgfp.one/XHW2",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "NBA SPORT HD 1 — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/1770181.ts"
+    "description": "US1: NBA League Pass 11 [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/440828.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33337",
     "type": "tv",
-    "name": "animakids",
-    "poster": "https://imgur.com/a/MNfwk9H",
-    "background": "https://imgur.com/a/MNfwk9H",
-    "logo": "https://imgur.com/a/MNfwk9H",
+    "name": "[ARG] ESPN Extra",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "animakids — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/animakids/chunks.m3u8"
+    "description": "[ARG] ESPN Extra — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434361.ts"
   }
 }

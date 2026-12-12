@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1931",
     "type": "tv",
-    "name": "GLOBO DF - GLOBO BRASÍLIA FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "[24H] Operacao Fronteira Brasil [S01]",
+    "poster": "http://24horas.cc:80/images/4b25870c4db9147ee1213922c97f43ac.jpg",
+    "background": "http://24horas.cc:80/images/4b25870c4db9147ee1213922c97f43ac.jpg",
+    "logo": "http://24horas.cc:80/images/4b25870c4db9147ee1213922c97f43ac.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO DF - GLOBO BRASÍLIA FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/234213.ts"
+    "description": "[24H] Operacao Fronteira Brasil [S01] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/254770.ts"
   }
 }

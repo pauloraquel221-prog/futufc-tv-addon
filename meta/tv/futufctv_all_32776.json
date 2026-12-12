@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32776",
     "type": "tv",
-    "name": "TSN (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[FR] Canal+ Live 3",
+    "poster": "http://lgfp.one/WVD0",
+    "background": "http://lgfp.one/WVD0",
+    "logo": "http://lgfp.one/WVD0",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TSN (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://tv4.live/api/stream/robert.goldsby50@gmail.com/629662/livetv.epg/eurosport.1.uk.m3u8"
+    "description": "[FR] Canal+ Live 3 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/435260.ts"
   }
 }

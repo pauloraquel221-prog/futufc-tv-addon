@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_947",
     "type": "tv",
-    "name": "WARNER CHANNEL SD",
-    "poster": "https://img.onetv.plus/icones_channels/Warner_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Warner_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Warner_HD.png",
+    "name": "TV Ra-Tim-Bum SD",
+    "poster": "http://clbtw.net/static/logos/canais/ratimbum.png",
+    "background": "http://clbtw.net/static/logos/canais/ratimbum.png",
+    "logo": "http://clbtw.net/static/logos/canais/ratimbum.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "WARNER CHANNEL SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438243.ts"
+    "description": "TV Ra-Tim-Bum SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72415.ts"
   }
 }

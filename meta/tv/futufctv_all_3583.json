@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3583",
     "type": "tv",
-    "name": "O Negociador",
-    "poster": "https://img.onetv.plus/icones_channels/NEGOCIADOR.png",
-    "background": "https://img.onetv.plus/icones_channels/NEGOCIADOR.png",
-    "logo": "https://img.onetv.plus/icones_channels/NEGOCIADOR.png",
+    "name": "TELECINE ACTION [SD]",
+    "poster": "http://lgfp.one/AZB",
+    "background": "http://lgfp.one/AZB",
+    "logo": "http://lgfp.one/AZB",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "O Negociador — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2342993.ts"
+    "description": "TELECINE ACTION [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/574.ts"
   }
 }

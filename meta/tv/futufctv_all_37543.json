@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37543",
     "type": "tv",
-    "name": "Golf Channel Latin America (1080p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png",
+    "name": "UFC (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Golf Channel Latin America (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://15.204.246.24:8080/GolfChannelHD/index.m3u8"
+    "description": "UFC (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://66.90.93.26:1935/live/canal086.stream/chunklist_w600485621.m3u8"
   }
 }

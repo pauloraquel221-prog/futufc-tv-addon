@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12660",
     "type": "tv",
-    "name": "[CA] Global TV Toronto",
-    "poster": "http://lgfp.one/WMV4",
-    "background": "http://lgfp.one/WMV4",
-    "logo": "http://lgfp.one/WMV4",
+    "name": "Prime Video 5 [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] Global TV Toronto — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433104.ts"
+    "description": "Prime Video 5 [FHD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/210171.ts"
   }
 }

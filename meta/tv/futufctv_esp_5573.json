@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5573",
     "type": "tv",
-    "name": "Fox Sports 3 (HLS)",
+    "name": "Fox Sports (RTMP)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports 3 (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://edge3.adnstream.com:81/hls/intereconomia.m3u8"
+    "description": "Fox Sports (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://pili-live-hdl.qhmywl.com:80/dsdtv/1a4ff6880b679dd340e42a9b61fe2d9f.m3u8"
   }
 }

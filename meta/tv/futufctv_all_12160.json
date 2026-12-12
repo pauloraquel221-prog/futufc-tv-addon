@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12160",
     "type": "tv",
-    "name": "[USA] Dead Man",
-    "poster": "http://lgfp.one/WKX4",
-    "background": "http://lgfp.one/WKX4",
-    "logo": "http://lgfp.one/WKX4",
+    "name": "Globo NSC TV Centro Oeste [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[USA] Dead Man — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/432604.ts"
+    "description": "Globo NSC TV Centro Oeste [FHD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/355697.ts"
   }
 }

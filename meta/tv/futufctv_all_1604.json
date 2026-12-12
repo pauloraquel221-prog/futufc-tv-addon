@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1604",
     "type": "tv",
-    "name": "Irmao do Jorel",
-    "poster": "https://image.tmdb.org/t/p/w500/hjuAHrxKVaCKgDiDJLey2IArZhl.png",
-    "background": "https://image.tmdb.org/t/p/w500/hjuAHrxKVaCKgDiDJLey2IArZhl.png",
-    "logo": "https://image.tmdb.org/t/p/w500/hjuAHrxKVaCKgDiDJLey2IArZhl.png",
+    "name": "[24H] SOS Cachorrinhos [S01]",
+    "poster": "http://24horas.cc:80/images/698faa84f217110049476f03153fa730.jpg",
+    "background": "http://24horas.cc:80/images/698faa84f217110049476f03153fa730.jpg",
+    "logo": "http://24horas.cc:80/images/698faa84f217110049476f03153fa730.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Irmao do Jorel — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342655.ts"
+    "description": "[24H] SOS Cachorrinhos [S01] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137030.ts"
   }
 }

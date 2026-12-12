@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1314",
     "type": "tv",
-    "name": "SBT LONDRINA FHD",
-    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "name": "[24H] Hora de Aventura [S06]",
+    "poster": "http://24horas.cc:80/images/2d0041eac4bd28e01a90ecf5ec0dcad6.jpg",
+    "background": "http://24horas.cc:80/images/2d0041eac4bd28e01a90ecf5ec0dcad6.jpg",
+    "logo": "http://24horas.cc:80/images/2d0041eac4bd28e01a90ecf5ec0dcad6.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SBT LONDRINA FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2335177.ts"
+    "description": "[24H] Hora de Aventura [S06] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135522.ts"
   }
 }

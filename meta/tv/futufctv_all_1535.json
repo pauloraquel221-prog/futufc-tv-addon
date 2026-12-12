@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1535",
     "type": "tv",
-    "name": "Um Maluco no Pedaco",
-    "poster": "https://image.tmdb.org/t/p/w500/nIyxfGAeuUOuDwARWSuuDoKHrny.png",
-    "background": "https://image.tmdb.org/t/p/w500/nIyxfGAeuUOuDwARWSuuDoKHrny.png",
-    "logo": "https://image.tmdb.org/t/p/w500/nIyxfGAeuUOuDwARWSuuDoKHrny.png",
+    "name": "[24H] Pokemon [S02]",
+    "poster": "http://24horas.cc:80/images/f71cde6285b43fb9846df83a3a9f06a4.jpg",
+    "background": "http://24horas.cc:80/images/f71cde6285b43fb9846df83a3a9f06a4.jpg",
+    "logo": "http://24horas.cc:80/images/f71cde6285b43fb9846df83a3a9f06a4.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Um Maluco no Pedaco — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342524.ts"
+    "description": "[24H] Pokemon [S02] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138792.ts"
   }
 }

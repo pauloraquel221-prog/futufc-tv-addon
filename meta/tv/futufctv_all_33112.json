@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33112",
     "type": "tv",
-    "name": "Fox Sports Premium (RTMP)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "[ES] 101 TV",
+    "poster": "http://lgfp.one/WSX5",
+    "background": "http://lgfp.one/WSX5",
+    "logo": "http://lgfp.one/WSX5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports Premium (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://liveplus.rctiplus.id/RTMP-IN-avc1_3500000=8-mp4a_128000=2.m3u8"
+    "description": "[ES] 101 TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434685.ts"
   }
 }

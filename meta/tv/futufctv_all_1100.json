@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1100",
     "type": "tv",
-    "name": "MAX 8 HD¹",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+    "name": "[24H] Beyblade [S02] V Force",
+    "poster": "http://24horas.cc:80/images/9728f7becc817edde0c4878636bbfa80.png",
+    "background": "http://24horas.cc:80/images/9728f7becc817edde0c4878636bbfa80.png",
+    "logo": "http://24horas.cc:80/images/9728f7becc817edde0c4878636bbfa80.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MAX 8 HD¹ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1740928.ts"
+    "description": "[24H] Beyblade [S02] V Force — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140544.ts"
   }
 }

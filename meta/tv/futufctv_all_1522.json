@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1522",
     "type": "tv",
-    "name": "Agente K C",
-    "poster": "https://image.tmdb.org/t/p/w500/38qP4JZGvfjnOQVWLOTV1y8TMHb.png",
-    "background": "https://image.tmdb.org/t/p/w500/38qP4JZGvfjnOQVWLOTV1y8TMHb.png",
-    "logo": "https://image.tmdb.org/t/p/w500/38qP4JZGvfjnOQVWLOTV1y8TMHb.png",
+    "name": "[24H] Patrulha Canina",
+    "poster": "http://24horas.cc:80/images/51a9a083b2e5c7f4babdd23e639dddab.jpg",
+    "background": "http://24horas.cc:80/images/51a9a083b2e5c7f4babdd23e639dddab.jpg",
+    "logo": "http://24horas.cc:80/images/51a9a083b2e5c7f4babdd23e639dddab.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Agente K C — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342511.ts"
+    "description": "[24H] Patrulha Canina — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135547.ts"
   }
 }

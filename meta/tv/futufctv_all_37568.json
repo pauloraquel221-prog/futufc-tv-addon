@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37568",
     "type": "tv",
-    "name": "Max Sport 1 (1080p)",
-    "poster": "https://i.imgur.com/0ohnpql.png",
-    "background": "https://i.imgur.com/0ohnpql.png",
-    "logo": "https://i.imgur.com/0ohnpql.png",
+    "name": "UFC Fight Pass (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Max Sport 1 (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://hls127.freeott.top:8080/BG_MAX_Sport_1_HD/video.m3u8"
+    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/4eb24d3fd031fdc0799f104bd5891e5b.m3u8"
   }
 }

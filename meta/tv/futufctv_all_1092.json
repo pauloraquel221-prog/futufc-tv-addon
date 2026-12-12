@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1092",
     "type": "tv",
-    "name": "MAX 5 HD³",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+    "name": "[24H] Batalha Makers Brasil",
+    "poster": "http://24horas.cc:80/images/128e93ccc4defb97d4acd8704b12fa56.jpg",
+    "background": "http://24horas.cc:80/images/128e93ccc4defb97d4acd8704b12fa56.jpg",
+    "logo": "http://24horas.cc:80/images/128e93ccc4defb97d4acd8704b12fa56.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MAX 5 HD³ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1773403.ts"
+    "description": "[24H] Batalha Makers Brasil — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138751.ts"
   }
 }

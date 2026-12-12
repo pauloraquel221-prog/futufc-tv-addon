@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33107",
     "type": "tv",
-    "name": "Fox Sports Premium (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "[ES] DW Español",
+    "poster": "http://lgfp.one/WSX0",
+    "background": "http://lgfp.one/WSX0",
+    "logo": "http://lgfp.one/WSX0",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports Premium (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://delivery.cdn.rcs.net.ar/anevia/live/localdisk/ESPN3/SA_HLS/ESPN3.m3u8"
+    "description": "[ES] DW Español — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434680.ts"
   }
 }

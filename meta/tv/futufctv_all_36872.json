@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_36872",
     "type": "tv",
-    "name": "TVBS Asia (1080p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[CA] FX",
+    "poster": "http://lgfp.one/WMT5",
+    "background": "http://lgfp.one/WMT5",
+    "logo": "http://lgfp.one/WMT5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TVBS Asia (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8"
+    "description": "[CA] FX — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433085.ts"
   }
 }

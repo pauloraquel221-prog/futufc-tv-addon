@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_516",
     "type": "tv",
-    "name": "NBA LEAGUE PASS 05 HD²",
-    "poster": "https://img.onetv.plus/icones_channels/NBA.png",
-    "background": "https://img.onetv.plus/icones_channels/NBA.png",
-    "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+    "name": "[UK] Sky Select Premiere 14 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "NBA LEAGUE PASS 05 HD² — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/1774599.ts"
+    "description": "[UK] Sky Select Premiere 14 4K — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435592.ts"
   }
 }

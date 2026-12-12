@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33669",
     "type": "tv",
-    "name": "ESPN 3 (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[DE] BBC Top Gear FHD",
+    "poster": "http://lgfp.one/WPM4",
+    "background": "http://lgfp.one/WPM4",
+    "logo": "http://lgfp.one/WPM4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 3 (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://190.61.101.11:7050/play/a08p/index.m3u8?hls"
+    "description": "[DE] BBC Top Gear FHD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433794.ts"
   }
 }

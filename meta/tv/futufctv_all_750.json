@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_750",
     "type": "tv",
-    "name": "ELEVEN SPORTS 4 HD",
-    "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png",
-    "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png",
-    "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png",
+    "name": "RecordTV Itapoan SD",
+    "poster": "http://clbtw.net/static/logos/canais/record.png",
+    "background": "http://clbtw.net/static/logos/canais/record.png",
+    "logo": "http://clbtw.net/static/logos/canais/record.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ELEVEN SPORTS 4 HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/233160.ts"
+    "description": "RecordTV Itapoan SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72285.ts"
   }
 }

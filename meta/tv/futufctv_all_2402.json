@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2402",
     "type": "tv",
-    "name": "RECORD NEWS FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Record_News_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Record_News_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Record_News_HD.png",
+    "name": "AMC [FHD][H265]",
+    "poster": "http://lgfp.one/WHJ",
+    "background": "http://lgfp.one/WHJ",
+    "logo": "http://lgfp.one/WHJ",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RECORD NEWS FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/234191.ts"
+    "description": "AMC [FHD][H265] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30228.ts"
   }
 }

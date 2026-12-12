@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6563",
     "type": "tv",
-    "name": "Oman Sports TV (1080p) [Not 24/7]",
-    "poster": "https://i.imgur.com/1omi7p8.png",
-    "background": "https://i.imgur.com/1omi7p8.png",
-    "logo": "https://i.imgur.com/1omi7p8.png",
+    "name": "Eleven Sports 2 (1080p)",
+    "poster": "https://i.imgur.com/bTIRgqG.png",
+    "background": "https://i.imgur.com/bTIRgqG.png",
+    "logo": "https://i.imgur.com/bTIRgqG.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Oman Sports TV (1080p) [Not 24/7] — FUTUFCTV (sports.m3u)",
-    "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8"
+    "description": "Eleven Sports 2 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://92.114.85.87:8002/play/a00f/index.m3u8"
   }
 }

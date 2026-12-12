@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33664",
     "type": "tv",
-    "name": "ESPN 2 (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[DE] ZDF neo",
+    "poster": "http://lgfp.one/WPL9",
+    "background": "http://lgfp.one/WPL9",
+    "logo": "http://lgfp.one/WPL9",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 2 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/TVSN-MSL4/master.m3u8"
+    "description": "[DE] ZDF neo — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433789.ts"
   }
 }

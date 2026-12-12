@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5351",
     "type": "tv",
-    "name": "Sportsnet Ontario (M3U8)",
+    "name": "Sportsnet East (RTMP)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet Ontario (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://ch.iptvmate.net/84d8ec80e472e9cfe6275f244c1a8c29.m3u8"
+    "description": "Sportsnet East (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://epg.pw/stream/10f2842733a31c8fb3d461c8035995cc1d6c89d0df81c8b004fa10a815db4f3b.m3u8"
   }
 }

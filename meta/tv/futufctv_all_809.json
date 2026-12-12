@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_809",
     "type": "tv",
-    "name": "ZOOMOO HD",
-    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3pZcpm9P-I5j3nJMnCY2Ngsod3EBx-KGmQ&s",
-    "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3pZcpm9P-I5j3nJMnCY2Ngsod3EBx-KGmQ&s",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3pZcpm9P-I5j3nJMnCY2Ngsod3EBx-KGmQ&s",
+    "name": "SporTV SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ZOOMOO HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438367.ts"
+    "description": "SporTV SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131132.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37317",
     "type": "tv",
-    "name": "AXN Movies (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[RS] Rádio Pampa - 97.5 FM",
+    "poster": "http://lgfp.one/GNT2",
+    "background": "http://lgfp.one/GNT2",
+    "logo": "http://lgfp.one/GNT2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "AXN Movies (720p) — FUTUFCTV (ativo_pt.m3u)",
-    "url": "http://50.7.120.34:8080/AXN_BLACK/index.m3u8"
+    "description": "[RS] Rádio Pampa - 97.5 FM — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/32233.ts"
   }
 }

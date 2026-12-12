@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32378",
     "type": "tv",
-    "name": "UFC.tv (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "[FR] A La Carte 6",
+    "poster": "http://lgfp.one/WTP2",
+    "background": "http://lgfp.one/WTP2",
+    "logo": "http://lgfp.one/WTP2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "UFC.tv (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://cdn-usa1-streaming.ani-box.com:1935/live/cs08.stream/playlist.m3u8"
+    "description": "[FR] A La Carte 6 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434862.ts"
   }
 }

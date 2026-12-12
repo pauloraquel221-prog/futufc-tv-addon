@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8107",
     "type": "tv",
-    "name": "[IT] EuroSport 1 HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "name": "[DE] Cartoon Network",
+    "poster": "http://lgfp.one/WPQ2",
+    "background": "http://lgfp.one/WPQ2",
+    "logo": "http://lgfp.one/WPQ2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[IT] EuroSport 1 HD — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435889.ts"
+    "description": "[DE] Cartoon Network — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433832.ts"
   }
 }

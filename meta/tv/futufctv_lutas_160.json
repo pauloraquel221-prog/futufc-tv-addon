@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_lutas_160",
     "type": "tv",
-    "name": "UFC (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "WBTV HBO Boxing (1080p) [Geo-blocked]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "UFC (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229588/index.m3u8"
+    "description": "WBTV HBO Boxing (1080p) [Geo-blocked] — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://live-manifest.production-public.tubi.io/live/9fe78734-1db2-49b4-af7b-3c89f5f256ad/playlist.m3u8"
   }
 }

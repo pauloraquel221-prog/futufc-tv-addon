@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1195",
     "type": "tv",
-    "name": "CANAL GOAT 01 HD³",
-    "poster": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
-    "background": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
-    "logo": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
+    "name": "[24H] Corrida Maluca",
+    "poster": "http://24horas.cc:80/images/0db043eab05443c04f574f99cd2417a2.jpg",
+    "background": "http://24horas.cc:80/images/0db043eab05443c04f574f99cd2417a2.jpg",
+    "logo": "http://24horas.cc:80/images/0db043eab05443c04f574f99cd2417a2.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL GOAT 01 HD³ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1774551.ts"
+    "description": "[24H] Corrida Maluca — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/145378.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6495",
     "type": "tv",
-    "name": "CT Sport (720p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png",
+    "name": "ESPN HD (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "CT Sport (720p) — FUTUFCTV (sports.m3u)",
-    "url": "http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8"
+    "description": "ESPN HD (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
   }
 }

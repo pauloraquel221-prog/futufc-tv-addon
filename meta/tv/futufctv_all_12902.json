@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12902",
     "type": "tv",
-    "name": "[PT] Record TV",
-    "poster": "http://lgfp.one/WNT6",
-    "background": "http://lgfp.one/WNT6",
-    "logo": "http://lgfp.one/WNT6",
+    "name": "SporTV 4 [SD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[PT] Record TV — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433346.ts"
+    "description": "SporTV 4 [SD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/376354.ts"
   }
 }

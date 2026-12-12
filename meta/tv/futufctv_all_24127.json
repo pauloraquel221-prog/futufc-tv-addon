@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_24127",
     "type": "tv",
-    "name": "[24H] Digimon Adventure",
-    "poster": "http://lgfp.one/CUK9",
-    "background": "http://lgfp.one/CUK9",
-    "logo": "http://lgfp.one/CUK9",
+    "name": "TNT SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[24H] Digimon Adventure — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/227590.ts"
+    "description": "TNT SD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72379.ts"
   }
 }

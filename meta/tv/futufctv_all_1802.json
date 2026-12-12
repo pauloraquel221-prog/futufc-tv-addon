@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1802",
     "type": "tv",
-    "name": "TMC FM 100.1 - SP",
-    "poster": "https://cdn.instant.audio/images/logos/radiosaovivo-net/transamerica.png",
-    "background": "https://cdn.instant.audio/images/logos/radiosaovivo-net/transamerica.png",
-    "logo": "https://cdn.instant.audio/images/logos/radiosaovivo-net/transamerica.png",
+    "name": "[24H] Vampirina",
+    "poster": "http://24horas.cc:80/images/453d50124d2ae565e4fdd22461194da8.jpg",
+    "background": "http://24horas.cc:80/images/453d50124d2ae565e4fdd22461194da8.jpg",
+    "logo": "http://24horas.cc:80/images/453d50124d2ae565e4fdd22461194da8.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TMC FM 100.1 - SP — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2386500.ts"
+    "description": "[24H] Vampirina — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138941.ts"
   }
 }

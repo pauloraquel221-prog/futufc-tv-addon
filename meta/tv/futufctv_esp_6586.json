@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6586",
     "type": "tv",
-    "name": "Sharjah Sports (1080p) [Geo-blocked]",
-    "poster": "https://i.imgur.com/CsEElsJ.png",
-    "background": "https://i.imgur.com/CsEElsJ.png",
-    "logo": "https://i.imgur.com/CsEElsJ.png",
+    "name": "ESPN Latin America (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sharjah Sports (1080p) [Geo-blocked] — FUTUFCTV (sports.m3u)",
-    "url": "https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8"
+    "description": "ESPN Latin America (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8"
   }
 }

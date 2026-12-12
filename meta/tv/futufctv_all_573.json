@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_573",
     "type": "tv",
-    "name": "SPACE HD LEGENDADO",
-    "poster": "https://img.onetv.plus/icones_channels/SPACE_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/SPACE_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/SPACE_HD.png",
+    "name": "Jovem Pan News FHD",
+    "poster": "http://gstaticontent.com/images/1cd8c9455f7b030e1f95b27253dd070b.png",
+    "background": "http://gstaticontent.com/images/1cd8c9455f7b030e1f95b27253dd070b.png",
+    "logo": "http://gstaticontent.com/images/1cd8c9455f7b030e1f95b27253dd070b.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SPACE HD LEGENDADO — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235816.ts"
+    "description": "Jovem Pan News FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/134023.ts"
   }
 }

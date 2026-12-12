@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32488",
     "type": "tv",
-    "name": "CBS (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "name": "[FR] Cap Terre",
+    "poster": "http://lgfp.one/WUA2",
+    "background": "http://lgfp.one/WUA2",
+    "logo": "http://lgfp.one/WUA2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://193.169.124.19:8000/play/a00c/index.m3u8"
+    "description": "[FR] Cap Terre — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434972.ts"
   }
 }

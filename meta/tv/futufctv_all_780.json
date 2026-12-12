@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_780",
     "type": "tv",
-    "name": "REDE VIDA FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Rede_Vida_hd.png",
-    "background": "https://img.onetv.plus/icones_channels/Rede_Vida_hd.png",
-    "logo": "https://img.onetv.plus/icones_channels/Rede_Vida_hd.png",
+    "name": "SBT RJ HD",
+    "poster": "http://clbtw.net/static/logos/canais/sbt.png",
+    "background": "http://clbtw.net/static/logos/canais/sbt.png",
+    "logo": "http://clbtw.net/static/logos/canais/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "REDE VIDA FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/236042.ts"
+    "description": "SBT RJ HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/108682.ts"
   }
 }

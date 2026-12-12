@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6307",
     "type": "tv",
-    "name": "Win Sports (M3U8)",
+    "name": "S Sport (M3U)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Win Sports (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://181.78.12.119:16123/play/ch58a/index.m3u8"
+    "description": "S Sport (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://raw.githubusercontent.com/efendikral54-max/M3u-Listem/refs/heads/main/IPTVSevenler.m3u"
   }
 }

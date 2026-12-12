@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_664",
     "type": "tv",
-    "name": "NFL [HD]",
-    "poster": "http://lgfp.one/WKP",
-    "background": "http://lgfp.one/WKP",
-    "logo": "http://lgfp.one/WKP",
+    "name": "[AU] Fox Sports 502",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "NFL [HD] — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/126459.ts"
+    "description": "[AU] Fox Sports 502 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434824.ts"
   }
 }

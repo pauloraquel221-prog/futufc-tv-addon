@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12742",
     "type": "tv",
-    "name": "[CA] Slice",
-    "poster": "http://lgfp.one/WND6",
-    "background": "http://lgfp.one/WND6",
-    "logo": "http://lgfp.one/WND6",
+    "name": "RECORDTV RS [HD]",
+    "poster": "http://lgfp.one/AHD",
+    "background": "http://lgfp.one/AHD",
+    "logo": "http://lgfp.one/AHD",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] Slice — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433186.ts"
+    "description": "RECORDTV RS [HD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/59.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3027",
     "type": "tv",
-    "name": "WOOHOO HD",
-    "poster": "https://img.onetv.plus/icones_channels/Woohoo.png",
-    "background": "https://img.onetv.plus/icones_channels/Woohoo.png",
-    "logo": "https://img.onetv.plus/icones_channels/Woohoo.png",
+    "name": "GLOBO TV RPC MARINGA [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "WOOHOO HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/1773708.ts"
+    "description": "GLOBO TV RPC MARINGA [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/351.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_3258",
     "type": "tv",
-    "name": "[PT] W-Sport",
-    "poster": "http://lgfp.one/WNZ7",
-    "background": "http://lgfp.one/WNZ7",
-    "logo": "http://lgfp.one/WNZ7",
+    "name": "SporTV HD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[PT] W-Sport — FUTUFCTV (16-oneplayfastpro)",
-    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/433407.ts"
+    "description": "SporTV HD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72332.ts"
   }
 }

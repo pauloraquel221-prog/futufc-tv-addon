@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8658",
     "type": "tv",
-    "name": "[AU] Gusto TV",
-    "poster": "http://lgfp.one/WTJ6",
-    "background": "http://lgfp.one/WTJ6",
-    "logo": "http://lgfp.one/WTJ6",
+    "name": "[ZA] SuperSport PSL",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SuperSport_logo.svg/600px-SuperSport_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SuperSport_logo.svg/600px-SuperSport_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SuperSport_logo.svg/600px-SuperSport_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[AU] Gusto TV — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434806.ts"
+    "description": "[ZA] SuperSport PSL — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433516.ts"
   }
 }

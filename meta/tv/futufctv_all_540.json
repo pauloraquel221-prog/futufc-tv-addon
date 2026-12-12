@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_540",
     "type": "tv",
-    "name": "CINEMAX HD LEGENDADO",
-    "poster": "https://img.onetv.plus/icones_channels/CineMax_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/CineMax_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/CineMax_HD.png",
+    "name": "HBO SD [LEG]",
+    "poster": "http://clbtw.net/static/logos/canais/hbo.png",
+    "background": "http://clbtw.net/static/logos/canais/hbo.png",
+    "logo": "http://clbtw.net/static/logos/canais/hbo.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CINEMAX HD LEGENDADO — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235846.ts"
+    "description": "HBO SD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90696.ts"
   }
 }

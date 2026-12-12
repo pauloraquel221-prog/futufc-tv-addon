@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23488",
     "type": "tv",
-    "name": "Rede Brasil [HD]",
-    "poster": "http://lgfp.one/NRM3",
-    "background": "http://lgfp.one/NRM3",
-    "logo": "http://lgfp.one/NRM3",
+    "name": "Globo EPTV Ribeirao Preto SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Rede Brasil [HD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/300986.ts"
+    "description": "Globo EPTV Ribeirao Preto SD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/131202.ts"
   }
 }

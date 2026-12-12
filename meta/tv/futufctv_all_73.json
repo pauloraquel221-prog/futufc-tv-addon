@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_73",
     "type": "tv",
-    "name": "GLOBO PB - CABO BRANCO HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Canal do Boi SD",
+    "poster": "http://clbtw.net/static/logos/canais/canaldoboi.png",
+    "background": "http://clbtw.net/static/logos/canais/canaldoboi.png",
+    "logo": "http://clbtw.net/static/logos/canais/canaldoboi.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO PB - CABO BRANCO HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234235.ts"
+    "description": "Canal do Boi SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71822.ts"
   }
 }

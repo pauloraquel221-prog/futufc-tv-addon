@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_4983",
     "type": "tv",
-    "name": "UFC (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "Strongman Champions League (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "UFC (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8$LR•IPV4•28『线路3』"
+    "description": "Strongman Champions League (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://rightsboosterltd-scl-1-dk.samsung.wurl.tv/playlist.m3u8"
   }
 }

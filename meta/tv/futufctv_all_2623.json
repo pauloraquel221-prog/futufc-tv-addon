@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2623",
     "type": "tv",
-    "name": "ELEVEN SPORTS 4 HD",
-    "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png",
-    "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png",
-    "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png",
+    "name": "DISCOVERY SCIENCE [SD]",
+    "poster": "http://lgfp.one/AME",
+    "background": "http://lgfp.one/AME",
+    "logo": "http://lgfp.one/AME",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ELEVEN SPORTS 4 HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/233160.ts"
+    "description": "DISCOVERY SCIENCE [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/199.ts"
   }
 }

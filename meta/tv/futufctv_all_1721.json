@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1721",
     "type": "tv",
-    "name": "Sherlock",
-    "poster": "https://image.tmdb.org/t/p/w500/5cTbld1BphDXeT2uyN6bMQ4wwGh.png",
-    "background": "https://image.tmdb.org/t/p/w500/5cTbld1BphDXeT2uyN6bMQ4wwGh.png",
-    "logo": "https://image.tmdb.org/t/p/w500/5cTbld1BphDXeT2uyN6bMQ4wwGh.png",
+    "name": "[24H] The Big Bang Theory [S09]",
+    "poster": "http://24horas.cc:80/images/c0171aeb6aef301892834b590d8a5025.jpg",
+    "background": "http://24horas.cc:80/images/c0171aeb6aef301892834b590d8a5025.jpg",
+    "logo": "http://24horas.cc:80/images/c0171aeb6aef301892834b590d8a5025.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sherlock — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2343004.ts"
+    "description": "[24H] The Big Bang Theory [S09] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135464.ts"
   }
 }

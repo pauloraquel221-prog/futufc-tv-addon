@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_356",
     "type": "tv",
-    "name": "RECORD BA - ITAPOAN FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Record_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Record_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "name": "Globo RPC TV Curitiba SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RECORD BA - ITAPOAN FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235877.ts"
+    "description": "Globo RPC TV Curitiba SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131127.ts"
   }
 }

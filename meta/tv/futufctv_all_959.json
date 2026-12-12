@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_959",
     "type": "tv",
-    "name": "CINE 07",
-    "poster": "http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png",
-    "background": "http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png",
-    "logo": "http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png",
+    "name": "Universal TV HD",
+    "poster": "http://clbtw.net/static/logos/canais/universalchannel.png",
+    "background": "http://clbtw.net/static/logos/canais/universalchannel.png",
+    "logo": "http://clbtw.net/static/logos/canais/universalchannel.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CINE 07 — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235866.ts"
+    "description": "Universal TV HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72421.ts"
   }
 }

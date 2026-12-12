@@ -1,28 +1,16 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
+      "name": "FUTUFCTV • Ao Vivo",
       "title": "CBS (M3U8)",
-      "url": "https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8",
-      "bufferConfig": {
-        "initialBufferSec": 2,
-        "oscillationBufferSec": 5,
-        "maxBufferSec": 8,
-        "minBufferToPlaySec": 2,
-        "stallBufferSec": 5,
-        "adaptiveOnStall": true,
-        "reconnectOnError": true,
-        "keepAlive": true
-      },
+      "url": "http://185.180.12.90:8080/DORCEL/index.m3u8?token=test",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "User-Agent": "IPTVSmartersPro",
             "Accept": "*/*",
-            "Connection": "keep-alive",
-            "Referer": "https://live-ch1.cjonstyle.net/",
-            "Origin": "https://live-ch1.cjonstyle.net"
+            "Connection": "keep-alive"
           }
         }
       }

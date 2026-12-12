@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1902",
     "type": "tv",
-    "name": "VIVA 4K",
-    "poster": "http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",
-    "background": "http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",
-    "logo": "http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",
+    "name": "Adult Swim 4K",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "VIVA 4K — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/231478.ts"
+    "description": "Adult Swim 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/251960.ts"
   }
 }

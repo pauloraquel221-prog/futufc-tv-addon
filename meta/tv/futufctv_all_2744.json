@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2744",
     "type": "tv",
-    "name": "TELECINE PREMIUM FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",
+    "name": "FOOD NETWORK [FHD]",
+    "poster": "http://lgfp.one/AIS",
+    "background": "http://lgfp.one/AIS",
+    "logo": "http://lgfp.one/AIS",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TELECINE PREMIUM FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438069.ts"
+    "description": "FOOD NETWORK [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/101.ts"
   }
 }

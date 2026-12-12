@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_913",
     "type": "tv",
-    "name": "CANAL SONY FHD",
-    "poster": "https://img.onetv.plus/icones_channels/SONY_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/SONY_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/SONY_HD.png",
+    "name": "Travel Box Brazil FHD",
+    "poster": "http://clbtw.net/static/logos/canais/travelboxbrazil.png",
+    "background": "http://clbtw.net/static/logos/canais/travelboxbrazil.png",
+    "logo": "http://clbtw.net/static/logos/canais/travelboxbrazil.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL SONY FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438153.ts"
+    "description": "Travel Box Brazil FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72390.ts"
   }
 }

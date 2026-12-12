@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_51",
     "type": "tv",
-    "name": "ESPN 6 SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "Formula 1 TV FHD",
+    "poster": "https://imgur.com/a/jyyyawL",
+    "background": "https://imgur.com/a/jyyyawL",
+    "logo": "https://imgur.com/a/jyyyawL",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ESPN 6 SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/437952.ts"
+    "description": "Formula 1 TV FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71947.ts"
   }
 }

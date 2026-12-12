@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_404",
     "type": "tv",
-    "name": "ELEVEN SPORTS 5 SD",
-    "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png",
-    "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png",
-    "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png",
+    "name": "[24H] DESENHOS DISNEY",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ELEVEN SPORTS 5 SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/233161.ts"
+    "description": "[24H] DESENHOS DISNEY — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331652.ts"
   }
 }

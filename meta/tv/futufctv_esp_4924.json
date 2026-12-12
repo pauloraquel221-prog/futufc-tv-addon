@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_4924",
     "type": "tv",
-    "name": "Premiere Clubes 4K",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "name": "Fox News Channel (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Premiere Clubes 4K — FUTUFCTV (meu_futebol_clbtw.m3u)",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72264.ts"
+    "description": "Fox News Channel (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "http://138.121.15.230:9002/FOX-NEWS/index.m3u8"
   }
 }

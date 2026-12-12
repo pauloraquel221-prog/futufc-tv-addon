@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23458",
     "type": "tv",
-    "name": "RECORDTV RS [FHD]",
-    "poster": "http://lgfp.one/VBH",
-    "background": "http://lgfp.one/VBH",
-    "logo": "http://lgfp.one/VBH",
+    "name": "Food Network SD",
+    "poster": "http://vaiagora.vip/static/logos/canais/foodnetwork.png",
+    "background": "http://vaiagora.vip/static/logos/canais/foodnetwork.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/foodnetwork.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RECORDTV RS [FHD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/120714.ts"
+    "description": "Food Network SD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71935.ts"
   }
 }

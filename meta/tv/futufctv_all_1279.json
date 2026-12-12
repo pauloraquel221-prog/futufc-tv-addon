@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1279",
     "type": "tv",
-    "name": "FUEL TV HD",
-    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlLHCIJXYPSPASCfSb8PQmROqQDpsuumt61Q&s",
-    "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlLHCIJXYPSPASCfSb8PQmROqQDpsuumt61Q&s",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlLHCIJXYPSPASCfSb8PQmROqQDpsuumt61Q&s",
+    "name": "[24H] Friends [S05]",
+    "poster": "http://24horas.cc:80/images/ee6448baccfff38113118133820e13eb.jpg",
+    "background": "http://24horas.cc:80/images/ee6448baccfff38113118133820e13eb.jpg",
+    "logo": "http://24horas.cc:80/images/ee6448baccfff38113118133820e13eb.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "FUEL TV HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2053439.ts"
+    "description": "[24H] Friends [S05] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138818.ts"
   }
 }

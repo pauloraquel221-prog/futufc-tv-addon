@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34318",
     "type": "tv",
-    "name": "Nova Sport 5 (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[USA] AL JAZEERA",
+    "poster": "http://lgfp.one/WCY1",
+    "background": "http://lgfp.one/WCY1",
+    "logo": "http://lgfp.one/WCY1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Nova Sport 5 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://stitcher.pluto.tv/stitch/hls/channel/63a0e33a45264d000850ed7e/master.m3u8?deviceType=web&servertSideAds=false&deviceMake=safari&deviceVersion=1&deviceId=spencer&appVersion=1&deviceDNT=0&deviceModel=web&sid=cb5874fc-6948-11ef-b8e3-ea3db3d97a96"
+    "description": "[USA] AL JAZEERA — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/430531.ts"
   }
 }

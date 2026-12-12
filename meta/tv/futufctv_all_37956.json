@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_all_37956",
     "type": "tv",
-    "name": "mio Sports 1",
+    "name": "Sportsnet Ontario (HLS)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "mio Sports 1 — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Sportsnet Ontario (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://linear-556.frequency.stream/dist/vix/556/hls/master/playlist.m3u8"
   }
 }

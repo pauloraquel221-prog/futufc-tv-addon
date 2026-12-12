@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_all_37888",
     "type": "tv",
-    "name": "SportsMax 2",
+    "name": "Sportsnet West (M3U8)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SportsMax 2 — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Sportsnet West (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://tmaxapp.site/sportsnet360.m3u8"
   }
 }

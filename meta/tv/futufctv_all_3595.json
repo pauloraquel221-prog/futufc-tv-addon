@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3595",
     "type": "tv",
-    "name": "Sintonia",
-    "poster": "https://image.tmdb.org/t/p/w500/hqUducgSznXGicUM2L3CP4S965t.png",
-    "background": "https://image.tmdb.org/t/p/w500/hqUducgSznXGicUM2L3CP4S965t.png",
-    "logo": "https://image.tmdb.org/t/p/w500/hqUducgSznXGicUM2L3CP4S965t.png",
+    "name": "TELECINE PIPOCA [SD]",
+    "poster": "http://lgfp.one/AZF",
+    "background": "http://lgfp.one/AZF",
+    "logo": "http://lgfp.one/AZF",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sintonia — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2343005.ts"
+    "description": "TELECINE PIPOCA [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/578.ts"
   }
 }

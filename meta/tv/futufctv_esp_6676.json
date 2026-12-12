@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6676",
     "type": "tv",
-    "name": "Nova Sport 1 (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "SporTV 2 (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Nova Sport 1 (HLS) — FUTUFCTV (ufc_lista.m3u)",
-    "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8?wowzasessionid=@iprtlk"
+    "description": "SporTV 2 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://195.178.110.110/sportv2/index.m3u8"
   }
 }

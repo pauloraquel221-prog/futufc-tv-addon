@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_16",
     "type": "tv",
-    "name": "JOVEM PAN NEWS 4K",
-    "poster": "https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg",
-    "background": "https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg",
-    "logo": "https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg",
+    "name": "Animal Planet 4K",
+    "poster": "http://gstaticontent.com/images/42c58ab1d6e79befc171ea4f555ca500.png",
+    "background": "http://gstaticontent.com/images/42c58ab1d6e79befc171ea4f555ca500.png",
+    "logo": "http://gstaticontent.com/images/42c58ab1d6e79befc171ea4f555ca500.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "JOVEM PAN NEWS 4K — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/231463.ts"
+    "description": "Animal Planet 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71774.ts"
   }
 }

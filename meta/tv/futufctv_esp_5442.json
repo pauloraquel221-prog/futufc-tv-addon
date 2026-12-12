@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5442",
     "type": "tv",
-    "name": "TVA Sports 1 (M3U8)",
+    "name": "Sportsnet Ontario (RTMP)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "TVA Sports 1 (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://ch.iptvmate.net/e7871d619d06e2fe7d68895e2b7700d9.m3u8"
+    "description": "Sportsnet Ontario (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709610.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_472",
     "type": "tv",
-    "name": "CANAL TV A CRÍTICA HD",
-    "poster": "https://1.bp.blogspot.com/-gBtPX2dQgI8/XPUp4Ve3-VI/AAAAAAAACkM/z5MRB4216tQNecer404Bm9DjajL4cUZMwCLcBGAs/s1600/download%2B%25288%2529.jpg",
-    "background": "https://1.bp.blogspot.com/-gBtPX2dQgI8/XPUp4Ve3-VI/AAAAAAAACkM/z5MRB4216tQNecer404Bm9DjajL4cUZMwCLcBGAs/s1600/download%2B%25288%2529.jpg",
-    "logo": "https://1.bp.blogspot.com/-gBtPX2dQgI8/XPUp4Ve3-VI/AAAAAAAACkM/z5MRB4216tQNecer404Bm9DjajL4cUZMwCLcBGAs/s1600/download%2B%25288%2529.jpg",
+    "name": "GNT FHD",
+    "poster": "http://clbtw.net/static/logos/canais/gnt.png",
+    "background": "http://clbtw.net/static/logos/canais/gnt.png",
+    "logo": "http://clbtw.net/static/logos/canais/gnt.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL TV A CRÍTICA HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235939.ts"
+    "description": "GNT FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72102.ts"
   }
 }

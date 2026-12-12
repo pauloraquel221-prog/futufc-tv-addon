@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_546",
     "type": "tv",
-    "name": "Sport TV + FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "name": "[UK] Premier Sports 2",
+    "poster": "http://lgfp.one/WWV4",
+    "background": "http://lgfp.one/WWV4",
+    "logo": "http://lgfp.one/WWV4",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sport TV + FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2341260.ts"
+    "description": "[UK] Premier Sports 2 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435704.ts"
   }
 }

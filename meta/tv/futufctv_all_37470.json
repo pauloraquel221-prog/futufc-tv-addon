@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37470",
     "type": "tv",
-    "name": "Equidia (1080p)",
-    "poster": "https://i.imgur.com/QPpbRcZ.png",
-    "background": "https://i.imgur.com/QPpbRcZ.png",
-    "logo": "https://i.imgur.com/QPpbRcZ.png",
+    "name": "Telenord 12 (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Equidia (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8"
+    "description": "Telenord 12 (720p) [Not 24/7] — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://fox.hostlagarto.com:8081/telenord12/playlist.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1502",
     "type": "tv",
-    "name": "Shaman King",
-    "poster": "https://image.tmdb.org/t/p/w500/bDncrupuu8pihq1Bg7kLqUDqFFi.png",
-    "background": "https://image.tmdb.org/t/p/w500/bDncrupuu8pihq1Bg7kLqUDqFFi.png",
-    "logo": "https://image.tmdb.org/t/p/w500/bDncrupuu8pihq1Bg7kLqUDqFFi.png",
+    "name": "[24H] Os Simpsons [S19]",
+    "poster": "http://24horas.cc:80/images/a7ade7c2466aa4339c87b9a858b4ace0.jpg",
+    "background": "http://24horas.cc:80/images/a7ade7c2466aa4339c87b9a858b4ace0.jpg",
+    "logo": "http://24horas.cc:80/images/a7ade7c2466aa4339c87b9a858b4ace0.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Shaman King — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342491.ts"
+    "description": "[24H] Os Simpsons [S19] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135583.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8128",
     "type": "tv",
-    "name": "[FR] Africa 24",
-    "poster": "http://lgfp.one/WTN3",
-    "background": "http://lgfp.one/WTN3",
-    "logo": "http://lgfp.one/WTN3",
+    "name": "[DE] Sky Sport News FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] Africa 24 — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434843.ts"
+    "description": "[DE] Sky Sport News FHD — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433853.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_36905",
     "type": "tv",
-    "name": "PBS America (576p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[CA] HLN",
+    "poster": "http://lgfp.one/WMW8",
+    "background": "http://lgfp.one/WMW8",
+    "logo": "http://lgfp.one/WMW8",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "PBS America (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "http://185.19.191.2:8090/PBS/index.m3u8"
+    "description": "[CA] HLN — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433118.ts"
   }
 }

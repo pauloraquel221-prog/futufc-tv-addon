@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_823",
     "type": "tv",
-    "name": "E! FHD",
-    "poster": "https://img.onetv.plus/icones_channels/E!.png",
-    "background": "https://img.onetv.plus/icones_channels/E!.png",
-    "logo": "https://img.onetv.plus/icones_channels/E!.png",
+    "name": "Studio Universal 4K",
+    "poster": "http://clbtw.net/static/logos/canais/studiouniversal.png",
+    "background": "http://clbtw.net/static/logos/canais/studiouniversal.png",
+    "logo": "http://clbtw.net/static/logos/canais/studiouniversal.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "E! FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/437970.ts"
+    "description": "Studio Universal 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103467.ts"
   }
 }

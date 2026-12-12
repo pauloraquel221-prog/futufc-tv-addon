@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1716",
     "type": "tv",
-    "name": "Preacher",
-    "poster": "https://image.tmdb.org/t/p/w500/eEDtOFK38K1Fxw1yBXCVx5CaacL.png",
-    "background": "https://image.tmdb.org/t/p/w500/eEDtOFK38K1Fxw1yBXCVx5CaacL.png",
-    "logo": "https://image.tmdb.org/t/p/w500/eEDtOFK38K1Fxw1yBXCVx5CaacL.png",
+    "name": "[24H] The Big Bang Theory [S04]",
+    "poster": "http://24horas.cc:80/images/c0171aeb6aef301892834b590d8a5025.jpg",
+    "background": "http://24horas.cc:80/images/c0171aeb6aef301892834b590d8a5025.jpg",
+    "logo": "http://24horas.cc:80/images/c0171aeb6aef301892834b590d8a5025.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Preacher — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342999.ts"
+    "description": "[24H] The Big Bang Theory [S04] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135459.ts"
   }
 }

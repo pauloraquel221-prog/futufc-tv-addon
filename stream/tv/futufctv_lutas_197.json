@@ -1,28 +1,16 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
+      "name": "FUTUFCTV • Ao Vivo",
       "title": "UFC Fight Pass (M3U8)",
-      "url": "https://ch.iptvmate.net/86c9cd3b1b033f51eaf213afa125d35d.m3u8",
-      "bufferConfig": {
-        "initialBufferSec": 2,
-        "oscillationBufferSec": 5,
-        "maxBufferSec": 8,
-        "minBufferToPlaySec": 2,
-        "stallBufferSec": 5,
-        "adaptiveOnStall": true,
-        "reconnectOnError": true,
-        "keepAlive": true
-      },
+      "url": "https://ch.iptvmate.net/cba98263c52d070dd5478e36b3adeb8a.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "User-Agent": "IPTVSmartersPro",
             "Accept": "*/*",
-            "Connection": "keep-alive",
-            "Referer": "https://ch.iptvmate.net/",
-            "Origin": "https://ch.iptvmate.net"
+            "Connection": "keep-alive"
           }
         }
       }

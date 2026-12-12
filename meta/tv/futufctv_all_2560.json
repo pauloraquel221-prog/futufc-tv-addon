@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2560",
     "type": "tv",
-    "name": "PREMIERE 6 UHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "name": "CINEMAX [FHD]",
+    "poster": "http://lgfp.one/AOY",
+    "background": "http://lgfp.one/AOY",
+    "logo": "http://lgfp.one/AOY",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "PREMIERE 6 UHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/809239.ts"
+    "description": "CINEMAX [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/275.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_3195",
     "type": "tv",
-    "name": "[USA] Fubo Sports Network",
-    "poster": "http://lgfp.one/WHM4",
-    "background": "http://lgfp.one/WHM4",
-    "logo": "http://lgfp.one/WHM4",
+    "name": "Paramount + 4 SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[USA] Fubo Sports Network — FUTUFCTV (16-oneplayfastpro)",
-    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/431714.ts"
+    "description": "Paramount + 4 SD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72992.ts"
   }
 }

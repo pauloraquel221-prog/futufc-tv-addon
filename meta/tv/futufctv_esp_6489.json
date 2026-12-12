@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6489",
     "type": "tv",
-    "name": "Canal+ Sport SK",
-    "poster": "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304",
-    "background": "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304",
+    "name": "Arena Sport 1",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Canal+ Sport SK — FUTUFCTV (sports.m3u)",
-    "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0"
+    "description": "Arena Sport 1 — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8"
   }
 }

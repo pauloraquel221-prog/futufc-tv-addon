@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_35559",
     "type": "tv",
-    "name": "Astraltv",
-    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/astraltv.png",
-    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/astraltv.png",
-    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/astraltv.png",
+    "name": "[USA] TYT-Go",
+    "poster": "http://lgfp.one/WHS2",
+    "background": "http://lgfp.one/WHS2",
+    "logo": "http://lgfp.one/WHS2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Astraltv — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "https://isaocorp.cloudecast.com/astraltv/tracks-v1a1/mono.m3u8"
+    "description": "[USA] TYT-Go — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/431772.ts"
   }
 }

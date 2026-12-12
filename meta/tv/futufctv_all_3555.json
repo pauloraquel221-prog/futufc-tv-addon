@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3555",
     "type": "tv",
-    "name": "Arcanjo Renegado",
-    "poster": "https://image.tmdb.org/t/p/w500/lDijTALz5lmDhDuUYykbnbjH6Ir.png",
-    "background": "https://image.tmdb.org/t/p/w500/lDijTALz5lmDhDuUYykbnbjH6Ir.png",
-    "logo": "https://image.tmdb.org/t/p/w500/lDijTALz5lmDhDuUYykbnbjH6Ir.png",
+    "name": "SPORTV [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Arcanjo Renegado — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2342965.ts"
+    "description": "SPORTV [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/555.ts"
   }
 }

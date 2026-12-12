@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37509",
     "type": "tv",
-    "name": "FCK Lovinderne",
-    "poster": "https://images.pluto.tv/channels/68ac5403de4a734954b5ab75/colorLogoPNG_1756124331035.png",
-    "background": "https://images.pluto.tv/channels/68ac5403de4a734954b5ab75/colorLogoPNG_1756124331035.png",
-    "logo": "https://images.pluto.tv/channels/68ac5403de4a734954b5ab75/colorLogoPNG_1756124331035.png",
+    "name": "WNYW-DT1 (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "FCK Lovinderne — FUTUFCTV (sports.m3u)",
-    "url": "https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8"
+    "description": "WNYW-DT1 (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8"
   }
 }

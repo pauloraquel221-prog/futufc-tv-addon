@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_975",
     "type": "tv",
-    "name": "[FR] BeIn Sports 1",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "name": "[USA] SportsNet One",
+    "poster": "http://lgfp.one/WCW6",
+    "background": "http://lgfp.one/WCW6",
+    "logo": "http://lgfp.one/WCW6",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[FR] BeIn Sports 1 — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435302.ts"
+    "description": "[USA] SportsNet One — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430516.ts"
   }
 }

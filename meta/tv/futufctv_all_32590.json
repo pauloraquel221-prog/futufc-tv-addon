@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32590",
     "type": "tv",
-    "name": "Sportsnet (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[FR] Littoral FM",
+    "poster": "http://lgfp.one/WUK4",
+    "background": "http://lgfp.one/WUK4",
+    "logo": "http://lgfp.one/WUK4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://cf-hls-media.sportsnet.ca/hls/live/2042975/SNET_ESPN/master.m3u8"
+    "description": "[FR] Littoral FM — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/435074.ts"
   }
 }

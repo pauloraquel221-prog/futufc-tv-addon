@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33612",
     "type": "tv",
-    "name": "Sportsnet 360 (RTMP)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] SWR BW FHD",
+    "poster": "http://lgfp.one/WPG7",
+    "background": "http://lgfp.one/WPG7",
+    "logo": "http://lgfp.one/WPG7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet 360 (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709605.m3u8"
+    "description": "[DE] SWR BW FHD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433737.ts"
   }
 }

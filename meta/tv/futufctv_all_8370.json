@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8370",
     "type": "tv",
-    "name": "[FR] MCM Pop",
-    "poster": "http://lgfp.one/WUL5",
-    "background": "http://lgfp.one/WUL5",
-    "logo": "http://lgfp.one/WUL5",
+    "name": "[DE] Eagle Cinema Premiere",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] MCM Pop — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435085.ts"
+    "description": "[DE] Eagle Cinema Premiere — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434095.ts"
   }
 }

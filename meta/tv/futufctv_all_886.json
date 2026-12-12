@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_886",
     "type": "tv",
-    "name": "HBO MUNDI FHD",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MUNDI_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MUNDI_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MUNDI_HD.png",
+    "name": "TLC 4K",
+    "poster": "http://clbtw.net/static/logos/canais/tlc.png",
+    "background": "http://clbtw.net/static/logos/canais/tlc.png",
+    "logo": "http://clbtw.net/static/logos/canais/tlc.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO MUNDI FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438105.ts"
+    "description": "TLC 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103465.ts"
   }
 }

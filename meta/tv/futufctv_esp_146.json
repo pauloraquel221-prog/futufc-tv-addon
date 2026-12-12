@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_146",
     "type": "tv",
-    "name": "TNT NOVELAS FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "name": "Prime Box Brazil SD",
+    "poster": "http://clbtw.net/static/logos/canais/primeboxbrazil.png",
+    "background": "http://clbtw.net/static/logos/canais/primeboxbrazil.png",
+    "logo": "http://clbtw.net/static/logos/canais/primeboxbrazil.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "TNT NOVELAS FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/236049.ts"
+    "description": "Prime Box Brazil SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72270.ts"
   }
 }

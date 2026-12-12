@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33888",
     "type": "tv",
-    "name": "SportsMax (M3U8)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Magenta Sport 20",
+    "poster": "http://lgfp.one/WQI3",
+    "background": "http://lgfp.one/WQI3",
+    "logo": "http://lgfp.one/WQI3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SportsMax (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://200.59.191.177:8000/play/a0la/index.m3u8"
+    "description": "[DE] Magenta Sport 20 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434013.ts"
   }
 }

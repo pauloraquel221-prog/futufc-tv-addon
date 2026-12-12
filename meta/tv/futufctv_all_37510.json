@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37510",
     "type": "tv",
-    "name": "FIFA+ (720p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "name": "WTTG-DT1 (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "FIFA+ (720p) — FUTUFCTV (sports.m3u)",
-    "url": "https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8"
+    "description": "WTTG-DT1 (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8"
   }
 }

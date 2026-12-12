@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_570",
     "type": "tv",
-    "name": "MEGAPIX HD LEGENDADO",
-    "poster": "https://img.onetv.plus/icones_channels/MEGAPIX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/MEGAPIX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/MEGAPIX_HD.png",
+    "name": "ID HD",
+    "poster": "http://gstaticontent.com/images/ae050ba13a405e34c4192a0da5376574.png",
+    "background": "http://gstaticontent.com/images/ae050ba13a405e34c4192a0da5376574.png",
+    "logo": "http://gstaticontent.com/images/ae050ba13a405e34c4192a0da5376574.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MEGAPIX HD LEGENDADO — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235819.ts"
+    "description": "ID HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72152.ts"
   }
 }

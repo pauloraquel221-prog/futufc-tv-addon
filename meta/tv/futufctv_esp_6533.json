@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6533",
     "type": "tv",
-    "name": "Eurosport 3 Polska",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "name": "beIN Sports 3 Turk",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Eurosport 3 Polska — FUTUFCTV (sports.m3u)",
-    "url": "http://91.228.35.249:8001/1:0:1:3D:1964:13E:820000:0:0:0"
+    "description": "beIN Sports 3 Turk — FUTUFCTV (sports.m3u)",
+    "url": "https://andro.mangeinde4.lat/checklist/androstreamlivebs3.m3u8"
   }
 }

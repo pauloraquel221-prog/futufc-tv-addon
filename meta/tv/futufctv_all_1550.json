@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1550",
     "type": "tv",
-    "name": "The Voice Brasil",
-    "poster": "https://image.tmdb.org/t/p/w500/s2mJbAUtK02gA4QF1fgyEUGpiqZ.png",
-    "background": "https://image.tmdb.org/t/p/w500/s2mJbAUtK02gA4QF1fgyEUGpiqZ.png",
-    "logo": "https://image.tmdb.org/t/p/w500/s2mJbAUtK02gA4QF1fgyEUGpiqZ.png",
+    "name": "[24H] Pokemon [S17]",
+    "poster": "http://24horas.cc:80/images/f71cde6285b43fb9846df83a3a9f06a4.jpg",
+    "background": "http://24horas.cc:80/images/f71cde6285b43fb9846df83a3a9f06a4.jpg",
+    "logo": "http://24horas.cc:80/images/f71cde6285b43fb9846df83a3a9f06a4.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "The Voice Brasil — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342539.ts"
+    "description": "[24H] Pokemon [S17] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138807.ts"
   }
 }

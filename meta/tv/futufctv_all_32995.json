@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32995",
     "type": "tv",
-    "name": "Fox Sports (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "[ES] TCM",
+    "poster": "http://lgfp.one/WSL8",
+    "background": "http://lgfp.one/WSL8",
+    "logo": "http://lgfp.one/WSL8",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://tvsw5-hls.secdn.net/tvsw5-chorigin/play/prod-8ce1fcb47fa7474d84640eb766f0ef38/playlist.m3u8"
+    "description": "[ES] TCM — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434568.ts"
   }
 }

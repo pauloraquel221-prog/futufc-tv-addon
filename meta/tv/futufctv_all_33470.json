@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33470",
     "type": "tv",
-    "name": "Catamarca TV (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Erz TV Stollberg",
+    "poster": "http://lgfp.one/WOS5",
+    "background": "http://lgfp.one/WOS5",
+    "logo": "http://lgfp.one/WOS5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Catamarca TV (720p) — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR="
+    "description": "[DE] Erz TV Stollberg — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433595.ts"
   }
 }

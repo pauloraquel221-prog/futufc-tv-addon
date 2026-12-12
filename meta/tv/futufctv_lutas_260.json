@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_lutas_260",
     "type": "tv",
-    "name": "UFC.tv (M3U)",
+    "name": "UFC Fight Pass (HLS)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
@@ -11,7 +11,7 @@
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "UFC.tv (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://190.92.0.43:1935/securelive/tdtv85jd5EKL3xWq3/chunklist_w1241310319.m3u8"
+    "description": "UFC Fight Pass (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://hls-gateway.vpstv.net/streams/709289.m3u8"
   }
 }

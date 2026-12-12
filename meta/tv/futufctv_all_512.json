@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_512",
     "type": "tv",
-    "name": "CNN BRASIL SD",
-    "poster": "https://img.onetv.plus/icones_channels/CNN_brasil_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/CNN_brasil_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/CNN_brasil_HD.png",
+    "name": "Max 6 FHD",
+    "poster": "http://gstaticontent.com/images/48978cd3e3eb7f9b057b64decd5df5b8.jpg",
+    "background": "http://gstaticontent.com/images/48978cd3e3eb7f9b057b64decd5df5b8.jpg",
+    "logo": "http://gstaticontent.com/images/48978cd3e3eb7f9b057b64decd5df5b8.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CNN BRASIL SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234156.ts"
+    "description": "Max 6 FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140509.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12632",
     "type": "tv",
-    "name": "[CA] Family Chrgd",
-    "poster": "http://lgfp.one/WMS6",
-    "background": "http://lgfp.one/WMS6",
-    "logo": "http://lgfp.one/WMS6",
+    "name": "PREMIERE 5 [SD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] Family Chrgd — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433076.ts"
+    "description": "PREMIERE 5 [SD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/541.ts"
   }
 }

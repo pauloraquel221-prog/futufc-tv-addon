@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_535",
     "type": "tv",
-    "name": "CANAL SONY SD LEGENDADO",
-    "poster": "https://img.onetv.plus/icones_channels/SONY_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/SONY_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/SONY_HD.png",
+    "name": "HBO Pop HD",
+    "poster": "https://i.imgur.com/LFACM3J.png",
+    "background": "https://i.imgur.com/LFACM3J.png",
+    "logo": "https://i.imgur.com/LFACM3J.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL SONY SD LEGENDADO — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235851.ts"
+    "description": "HBO Pop HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72131.ts"
   }
 }

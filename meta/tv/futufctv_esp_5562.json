@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5562",
     "type": "tv",
-    "name": "Fox Sports 1 (RTMP)",
+    "name": "Fox Sports (M3U)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports 1 (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/218/stream.m3u8"
+    "description": "Fox Sports (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://reg-instrumentation-jordan-literally.trycloudflare.com/app/live.php?id=144&e=.m3u"
   }
 }

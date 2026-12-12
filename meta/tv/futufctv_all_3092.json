@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3092",
     "type": "tv",
-    "name": "SPORTYNET 03 HD³",
-    "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "name": "HBO 2 [SD]",
+    "poster": "http://lgfp.one/VSE",
+    "background": "http://lgfp.one/VSE",
+    "logo": "http://lgfp.one/VSE",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SPORTYNET 03 HD³ — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/1774575.ts"
+    "description": "HBO 2 [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/481.ts"
   }
 }

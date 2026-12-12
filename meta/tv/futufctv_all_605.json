@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_605",
     "type": "tv",
-    "name": "UNIVERSAL FHD LEGENDADO",
-    "poster": "https://img.onetv.plus/icones_channels/Universal_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Universal_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Universal_HD.png",
+    "name": "Megapix HD [LEG]",
+    "poster": "http://clbtw.net/static/logos/canais/megapix.png",
+    "background": "http://clbtw.net/static/logos/canais/megapix.png",
+    "logo": "http://clbtw.net/static/logos/canais/megapix.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "UNIVERSAL FHD LEGENDADO — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235784.ts"
+    "description": "Megapix HD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131118.ts"
   }
 }

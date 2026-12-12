@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37120",
     "type": "tv",
-    "name": "Monroe County Television MCTV (Monroe County FL) (1080p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[PT] NAT GEO",
+    "poster": "http://lgfp.one/WNS3",
+    "background": "http://lgfp.one/WNS3",
+    "logo": "http://lgfp.one/WNS3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Monroe County Television MCTV (Monroe County FL) (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "https://castus-vod-dev.s3.amazonaws.com/vod_clients/monroe/live/ch1/video.m3u8"
+    "description": "[PT] NAT GEO — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433333.ts"
   }
 }

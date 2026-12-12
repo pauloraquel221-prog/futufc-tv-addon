@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8050",
     "type": "tv",
-    "name": "[IT] RTC Telecalabria",
-    "poster": "http://lgfp.one/WXI2",
-    "background": "http://lgfp.one/WXI2",
-    "logo": "http://lgfp.one/WXI2",
+    "name": "[DE] SAT.1 FHD",
+    "poster": "http://lgfp.one/WPK5",
+    "background": "http://lgfp.one/WPK5",
+    "logo": "http://lgfp.one/WPK5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[IT] RTC Telecalabria — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435832.ts"
+    "description": "[DE] SAT.1 FHD — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433775.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1878",
     "type": "tv",
-    "name": "[CA] SportsNet New York",
-    "poster": "http://lgfp.one/WNE7",
-    "background": "http://lgfp.one/WNE7",
-    "logo": "http://lgfp.one/WNE7",
+    "name": "[UK] Sky Store Action FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[CA] SportsNet New York — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433197.ts"
+    "description": "[UK] Sky Store Action FHD — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/435596.ts"
   }
 }

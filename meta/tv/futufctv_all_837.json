@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_837",
     "type": "tv",
-    "name": "DISCOVERY H&H HD",
-    "poster": "https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png",
-    "background": "https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png",
-    "logo": "https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png",
+    "name": "TNT Novelas SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DISCOVERY H&H HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438003.ts"
+    "description": "TNT Novelas SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72345.ts"
   }
 }

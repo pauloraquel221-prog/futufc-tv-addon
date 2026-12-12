@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34374",
     "type": "tv",
-    "name": "Voyo (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[USA] Court TV",
+    "poster": "http://lgfp.one/WDD7",
+    "background": "http://lgfp.one/WDD7",
+    "logo": "http://lgfp.one/WDD7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Voyo (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "http://streamfi-alphadgtl1.zettawiseroutes.com:8080/hls/stream_src.m3u8"
+    "description": "[USA] Court TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/430587.ts"
   }
 }

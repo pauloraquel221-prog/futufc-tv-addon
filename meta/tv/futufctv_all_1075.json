@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1075",
     "type": "tv",
-    "name": "MAX 1 HD¹",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+    "name": "[24H] As Novas Aventuras de Christine",
+    "poster": "http://24horas.cc:80/images/3812ddd83b422145bb26668170df25da.jpg",
+    "background": "http://24horas.cc:80/images/3812ddd83b422145bb26668170df25da.jpg",
+    "logo": "http://24horas.cc:80/images/3812ddd83b422145bb26668170df25da.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MAX 1 HD¹ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1740921.ts"
+    "description": "[24H] As Novas Aventuras de Christine — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138749.ts"
   }
 }

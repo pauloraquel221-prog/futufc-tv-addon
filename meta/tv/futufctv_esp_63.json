@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_63",
     "type": "tv",
-    "name": "PREMIERE 3 SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "name": "NBA League Pass 2 HD",
+    "poster": "https://i.imgur.com/ynW8fZF.png",
+    "background": "https://i.imgur.com/ynW8fZF.png",
+    "logo": "https://i.imgur.com/ynW8fZF.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "PREMIERE 3 SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/236258.ts"
+    "description": "NBA League Pass 2 HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140520.ts"
   }
 }

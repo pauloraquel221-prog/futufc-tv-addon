@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3032",
     "type": "tv",
-    "name": "NFL TV HD",
-    "poster": "https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png",
-    "background": "https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png",
-    "logo": "https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png",
+    "name": "GLOBO TV RPC PARANAVAI [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "NFL TV HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/829095.ts"
+    "description": "GLOBO TV RPC PARANAVAI [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/43830.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34495",
     "type": "tv",
-    "name": "ZDF (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[USA] NBC 10 WILX ONONDAGA VIP",
+    "poster": "http://lgfp.one/WDP8",
+    "background": "http://lgfp.one/WDP8",
+    "logo": "http://lgfp.one/WDP8",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ZDF (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://zdf-hls-06.akamaized.net/hls/live/2016301/none/high/master.m3u8"
+    "description": "[USA] NBC 10 WILX ONONDAGA VIP — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/430708.ts"
   }
 }

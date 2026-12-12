@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_741",
     "type": "tv",
-    "name": "DAZN 04 HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "name": "Prime Box Brazil HD",
+    "poster": "http://clbtw.net/static/logos/canais/primeboxbrazil.png",
+    "background": "http://clbtw.net/static/logos/canais/primeboxbrazil.png",
+    "logo": "http://clbtw.net/static/logos/canais/primeboxbrazil.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DAZN 04 HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234503.ts"
+    "description": "Prime Box Brazil HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72269.ts"
   }
 }

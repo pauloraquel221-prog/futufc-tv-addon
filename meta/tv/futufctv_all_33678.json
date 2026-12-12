@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33678",
     "type": "tv",
-    "name": "ESPN 4 (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[DE] Film Gold HD",
+    "poster": "http://lgfp.one/WPN3",
+    "background": "http://lgfp.one/WPN3",
+    "logo": "http://lgfp.one/WPN3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 4 (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://45.186.106.207:8000/play/a06r/index.m3u8"
+    "description": "[DE] Film Gold HD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433803.ts"
   }
 }

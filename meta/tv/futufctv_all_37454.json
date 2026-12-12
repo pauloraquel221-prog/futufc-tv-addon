@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37454",
     "type": "tv",
-    "name": "DD Sports (1080p)",
-    "poster": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
-    "background": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
-    "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+    "name": "Speed Sport 1 (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DD Sports (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+    "description": "Speed Sport 1 (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8"
   }
 }

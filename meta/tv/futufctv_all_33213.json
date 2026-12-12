@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33213",
     "type": "tv",
-    "name": "BBC News",
-    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/bbc-news-earth-style.svg",
-    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/bbc-news-earth-style.svg",
-    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/bbc-news-earth-style.svg",
+    "name": "[BO] Bolivision Santa Cruz",
+    "poster": "http://lgfp.one/WRY4",
+    "background": "http://lgfp.one/WRY4",
+    "logo": "http://lgfp.one/WRY4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "BBC News — FUTUFCTV (lista1.m3u)",
-    "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8"
+    "description": "[BO] Bolivision Santa Cruz — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434434.ts"
   }
 }

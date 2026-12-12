@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_781",
     "type": "tv",
-    "name": "RIT TV HD",
-    "poster": "https://img.onetv.plus/icones_channels/RITTV.png",
-    "background": "https://img.onetv.plus/icones_channels/RITTV.png",
-    "logo": "https://img.onetv.plus/icones_channels/RITTV.png",
+    "name": "SBT RJ SD",
+    "poster": "http://clbtw.net/static/logos/canais/sbt.png",
+    "background": "http://clbtw.net/static/logos/canais/sbt.png",
+    "logo": "http://clbtw.net/static/logos/canais/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RIT TV HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/236039.ts"
+    "description": "SBT RJ SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/108683.ts"
   }
 }

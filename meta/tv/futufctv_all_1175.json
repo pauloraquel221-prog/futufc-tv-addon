@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1175",
     "type": "tv",
-    "name": "PARAMOUNT+ 01 HD¹",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "name": "[24H] Cobra Kai [S02]",
+    "poster": "http://24horas.cc:80/images/36ff57355c09404d5262181d2f3c6349.jpg",
+    "background": "http://24horas.cc:80/images/36ff57355c09404d5262181d2f3c6349.jpg",
+    "logo": "http://24horas.cc:80/images/36ff57355c09404d5262181d2f3c6349.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "PARAMOUNT+ 01 HD¹ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1774531.ts"
+    "description": "[24H] Cobra Kai [S02] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138713.ts"
   }
 }

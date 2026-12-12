@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33004",
     "type": "tv",
-    "name": "Fox Sports (RTMP)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "[ES] Alquiler 12",
+    "poster": "http://lgfp.one/WSM7",
+    "background": "http://lgfp.one/WSM7",
+    "logo": "http://lgfp.one/WSM7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://ilg.club/streamlink.m3u8?channel_id=71f197de056e499a85265c03b44bdab1&bitrate=800"
+    "description": "[ES] Alquiler 12 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434577.ts"
   }
 }

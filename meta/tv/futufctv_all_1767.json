@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1767",
     "type": "tv",
-    "name": "Trace Brasil HD",
-    "poster": "https://www.woo.pt/content/dam/woo/assets/images/tv/m%C3%BAsica_canal%20base_tracebrasil.jpg",
-    "background": "https://www.woo.pt/content/dam/woo/assets/images/tv/m%C3%BAsica_canal%20base_tracebrasil.jpg",
-    "logo": "https://www.woo.pt/content/dam/woo/assets/images/tv/m%C3%BAsica_canal%20base_tracebrasil.jpg",
+    "name": "[24H] Um Maluco no Pedaco [S02]",
+    "poster": "http://24horas.cc:80/images/3e3d6036a0a8a0f316aff080eca66868.jpg",
+    "background": "http://24horas.cc:80/images/3e3d6036a0a8a0f316aff080eca66868.jpg",
+    "logo": "http://24horas.cc:80/images/3e3d6036a0a8a0f316aff080eca66868.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Trace Brasil HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2386399.ts"
+    "description": "[24H] Um Maluco no Pedaco [S02] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135446.ts"
   }
 }

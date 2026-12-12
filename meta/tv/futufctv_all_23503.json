@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23503",
     "type": "tv",
-    "name": "RedeTV! Pantanal MT [SD]",
-    "poster": "http://lgfp.one/SPV9",
-    "background": "http://lgfp.one/SPV9",
-    "logo": "http://lgfp.one/SPV9",
+    "name": "Globo Inter TV dos Vales SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RedeTV! Pantanal MT [SD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/381435.ts"
+    "description": "Globo Inter TV dos Vales SD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71990.ts"
   }
 }

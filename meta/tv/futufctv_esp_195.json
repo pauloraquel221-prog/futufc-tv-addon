@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_195",
     "type": "tv",
-    "name": "NFL TV HD",
-    "poster": "https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png",
-    "background": "https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png",
-    "logo": "https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png",
+    "name": "UFC Fight Pass HD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "NFL TV HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/829095.ts"
+    "description": "UFC Fight Pass HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184047.ts"
   }
 }

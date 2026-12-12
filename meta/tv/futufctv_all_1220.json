@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1220",
     "type": "tv",
-    "name": "SPORTYNET 03 HD⁴",
-    "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "name": "[24H] Dois Homens e Meio [S12]",
+    "poster": "http://24horas.cc:80/images/66a6edec30215e33b34d9a1a1fd25393.jpg",
+    "background": "http://24horas.cc:80/images/66a6edec30215e33b34d9a1a1fd25393.jpg",
+    "logo": "http://24horas.cc:80/images/66a6edec30215e33b34d9a1a1fd25393.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SPORTYNET 03 HD⁴ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1774576.ts"
+    "description": "[24H] Dois Homens e Meio [S12] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137634.ts"
   }
 }

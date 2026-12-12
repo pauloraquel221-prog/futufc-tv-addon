@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8200",
     "type": "tv",
-    "name": "[FR] CANAL+",
-    "poster": "http://lgfp.one/WTU5",
-    "background": "http://lgfp.one/WTU5",
-    "logo": "http://lgfp.one/WTU5",
+    "name": "[DE] RTL+ 18 [EVENT ONLY]",
+    "poster": "http://lgfp.one/WPZ5",
+    "background": "http://lgfp.one/WPZ5",
+    "logo": "http://lgfp.one/WPZ5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] CANAL+ — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434915.ts"
+    "description": "[DE] RTL+ 18 [EVENT ONLY] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433925.ts"
   }
 }

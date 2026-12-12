@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33746",
     "type": "tv",
-    "name": "Claro Sports (RTMP)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Sport 1",
+    "poster": "http://lgfp.one/WPU1",
+    "background": "http://lgfp.one/WPU1",
+    "logo": "http://lgfp.one/WPU1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Claro Sports (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U"
+    "description": "[DE] Sport 1 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433871.ts"
   }
 }

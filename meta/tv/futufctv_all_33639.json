@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33639",
     "type": "tv",
-    "name": "TSN 2 (M3U8)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] SR Fernsehen",
+    "poster": "http://lgfp.one/WPJ4",
+    "background": "http://lgfp.one/WPJ4",
+    "logo": "http://lgfp.one/WPJ4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TSN 2 (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8"
+    "description": "[DE] SR Fernsehen — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433764.ts"
   }
 }

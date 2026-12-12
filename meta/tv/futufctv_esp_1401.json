@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1401",
     "type": "tv",
-    "name": "[USA] NFL Cincinnati Bengals",
-    "poster": "http://lgfp.one/WFA9",
-    "background": "http://lgfp.one/WFA9",
-    "logo": "http://lgfp.one/WFA9",
+    "name": "[USA] FOX KKFX SAN LUIS OBISPO",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[USA] NFL Cincinnati Bengals — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431079.ts"
+    "description": "[USA] FOX KKFX SAN LUIS OBISPO — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431490.ts"
   }
 }

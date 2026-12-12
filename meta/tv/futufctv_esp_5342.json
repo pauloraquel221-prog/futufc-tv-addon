@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5342",
     "type": "tv",
-    "name": "Sportsnet West (RTMP)",
+    "name": "Sportsnet (M3U)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet West (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8"
+    "description": "Sportsnet (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://tv4.live/api/stream/robert.goldsby50@gmail.com/629662/livetv.epg/spectrum.sportsnet.la.us.m3u8"
   }
 }

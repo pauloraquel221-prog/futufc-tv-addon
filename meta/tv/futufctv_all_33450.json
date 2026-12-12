@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33450",
     "type": "tv",
-    "name": "Canal 21 TV (1080p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Canal+ Golf",
+    "poster": "http://lgfp.one/WOQ5",
+    "background": "http://lgfp.one/WOQ5",
+    "logo": "http://lgfp.one/WOQ5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Canal 21 TV (1080p) — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8"
+    "description": "[DE] Canal+ Golf — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433575.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37061",
     "type": "tv",
-    "name": "ESPN HD (720p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[PT] Blaze",
+    "poster": "http://lgfp.one/WNM4",
+    "background": "http://lgfp.one/WNM4",
+    "logo": "http://lgfp.one/WNM4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN HD (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+    "description": "[PT] Blaze — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433274.ts"
   }
 }

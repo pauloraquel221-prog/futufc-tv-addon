@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_lutas_233",
     "type": "tv",
-    "name": "UFC Fight Pass (RTMP)",
+    "name": "UFC Fight Pass (M3U)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
@@ -11,7 +11,7 @@
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "UFC Fight Pass (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://tv1.intv.mk:1935/live/intv/index.m3u8"
+    "description": "UFC Fight Pass (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://a16e00c6.ucomist.net/iptv/UPKY3Y8BF6KNX8/6554/index.m3u8"
   }
 }

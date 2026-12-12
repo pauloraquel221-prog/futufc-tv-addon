@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6550",
     "type": "tv",
-    "name": "Max Sport 2 (1080p)",
-    "poster": "https://i.imgur.com/33m1wPN.png",
-    "background": "https://i.imgur.com/33m1wPN.png",
-    "logo": "https://i.imgur.com/33m1wPN.png",
+    "name": "Canal+ Sport 8 SK",
+    "poster": "https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257",
+    "background": "https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Max Sport 2 (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://hls127.freeott.top:8080/BG_MAX_Sport_2_HD/video.m3u8"
+    "description": "Canal+ Sport 8 SK — FUTUFCTV (sports.m3u)",
+    "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0"
   }
 }

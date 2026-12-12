@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1106",
     "type": "tv",
-    "name": "MAX 10 HD¹",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+    "name": "[24H] Blaze e os Monster Machines",
+    "poster": "http://24horas.cc:80/images/68770f604bc11dad11c5c0e59d4741c7.jpg",
+    "background": "http://24horas.cc:80/images/68770f604bc11dad11c5c0e59d4741c7.jpg",
+    "logo": "http://24horas.cc:80/images/68770f604bc11dad11c5c0e59d4741c7.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MAX 10 HD¹ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1740930.ts"
+    "description": "[24H] Blaze e os Monster Machines — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138752.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_775",
     "type": "tv",
-    "name": "REDE SECULO 21 HD",
-    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToB0g3fRdiCki1yzoeEvSzUgk1wNy0i9SGqA&s",
-    "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToB0g3fRdiCki1yzoeEvSzUgk1wNy0i9SGqA&s",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToB0g3fRdiCki1yzoeEvSzUgk1wNy0i9SGqA&s",
+    "name": "Sabor & Arte FHD [H265]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "REDE SECULO 21 HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/236036.ts"
+    "description": "Sabor & Arte FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/112014.ts"
   }
 }

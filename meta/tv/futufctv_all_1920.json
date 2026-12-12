@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1920",
     "type": "tv",
-    "name": "GLOBO AP - AMAPÁ SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "[24H] Street Fighter II Victory",
+    "poster": "http://24horas.cc:80/images/611af159afd78bdca20d965c8ca9400b.jpg",
+    "background": "http://24horas.cc:80/images/611af159afd78bdca20d965c8ca9400b.jpg",
+    "logo": "http://24horas.cc:80/images/611af159afd78bdca20d965c8ca9400b.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO AP - AMAPÁ SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/234206.ts"
+    "description": "[24H] Street Fighter II Victory — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/254759.ts"
   }
 }

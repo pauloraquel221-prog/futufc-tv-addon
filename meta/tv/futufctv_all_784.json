@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_784",
     "type": "tv",
-    "name": "TV APARECIDA FHD",
-    "poster": "https://img.onetv.plus/icones_channels/TV_Aparecida_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/TV_Aparecida_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/TV_Aparecida_HD.png",
+    "name": "SBT SP FHD [H265]",
+    "poster": "http://clbtw.net/static/logos/canais/sbt.png",
+    "background": "http://clbtw.net/static/logos/canais/sbt.png",
+    "logo": "http://clbtw.net/static/logos/canais/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TV APARECIDA FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/236044.ts"
+    "description": "SBT SP FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/104939.ts"
   }
 }

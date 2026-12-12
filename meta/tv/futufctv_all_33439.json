@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33439",
     "type": "tv",
-    "name": "Canal 7 Salta (1080p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Ballermann TV",
+    "poster": "http://lgfp.one/WOP4",
+    "background": "http://lgfp.one/WOP4",
+    "logo": "http://lgfp.one/WOP4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Canal 7 Salta (1080p) — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8"
+    "description": "[DE] Ballermann TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433564.ts"
   }
 }

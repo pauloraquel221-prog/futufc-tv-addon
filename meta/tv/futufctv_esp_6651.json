@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6651",
     "type": "tv",
-    "name": "Fox Sports 2 (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "Sky Sports F1 (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports 2 (M3U) — FUTUFCTV (ufc_lista.m3u)",
-    "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8"
+    "description": "Sky Sports F1 (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8"
   }
 }

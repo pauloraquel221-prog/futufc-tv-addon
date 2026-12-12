@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6278",
     "type": "tv",
-    "name": "Nova Sport 4 (M3U8)",
+    "name": "Arena Sport 7 (RTMP)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Nova Sport 4 (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19432/index.m3u8"
+    "description": "Arena Sport 7 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://oitnhls.wns.live/hls/stream.m3u8"
   }
 }

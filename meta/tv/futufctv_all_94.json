@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_94",
     "type": "tv",
-    "name": "GLOBO RS - RBS TV PORTO ALEGRE FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Cartoonito FHD",
+    "poster": "http://clbtw.net/static/logos/canais/boomerang.png",
+    "background": "http://clbtw.net/static/logos/canais/boomerang.png",
+    "logo": "http://clbtw.net/static/logos/canais/boomerang.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO RS - RBS TV PORTO ALEGRE FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234252.ts"
+    "description": "Cartoonito FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71812.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_36841",
     "type": "tv",
-    "name": "WDR Fernsehen",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[CA] CTV News",
+    "poster": "http://lgfp.one/WMQ4",
+    "background": "http://lgfp.one/WMQ4",
+    "logo": "http://lgfp.one/WMQ4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "WDR Fernsehen — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "https://dash3.antik.sk/live/test_wdr_tizen/playlist.m3u8"
+    "description": "[CA] CTV News — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433054.ts"
   }
 }

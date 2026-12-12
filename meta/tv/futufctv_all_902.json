@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_902",
     "type": "tv",
-    "name": "AMC SD",
-    "poster": "https://img.onetv.plus/icones_channels/AMC_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/AMC_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/AMC_HD.png",
+    "name": "TNT Series FHD [LEG]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "AMC SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438139.ts"
+    "description": "TNT Series FHD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90671.ts"
   }
 }

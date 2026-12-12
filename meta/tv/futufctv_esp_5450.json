@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5450",
     "type": "tv",
-    "name": "TVA Sports 1 (M3U8)",
+    "name": "Sportsnet+ (M3U)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "TVA Sports 1 (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/58427.m3u8"
+    "description": "Sportsnet+ (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://localhost:8898/dtiptv.m3u?&pkid=0&tmp=0&portal=1&channel=26301"
   }
 }

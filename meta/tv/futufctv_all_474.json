@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_474",
     "type": "tv",
-    "name": "CANAL TV BRASIL HD",
-    "poster": "https://img.onetv.plus/icones_channels/TV_brasil_2.png",
-    "background": "https://img.onetv.plus/icones_channels/TV_brasil_2.png",
-    "logo": "https://img.onetv.plus/icones_channels/TV_brasil_2.png",
+    "name": "GNT HD",
+    "poster": "http://clbtw.net/static/logos/canais/gnt.png",
+    "background": "http://clbtw.net/static/logos/canais/gnt.png",
+    "logo": "http://clbtw.net/static/logos/canais/gnt.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL TV BRASIL HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235941.ts"
+    "description": "GNT HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72104.ts"
   }
 }

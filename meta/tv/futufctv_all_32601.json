@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32601",
     "type": "tv",
-    "name": "Sportsnet East (RTMP)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[FR] MCM Pop",
+    "poster": "http://lgfp.one/WUL5",
+    "background": "http://lgfp.one/WUL5",
+    "logo": "http://lgfp.one/WUL5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet East (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://epg.pw/stream/06542a0ac87ec27b16f5e096012b684d8b14df05357d6189bdef61ffa47d1486.m3u8"
+    "description": "[FR] MCM Pop — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/435085.ts"
   }
 }

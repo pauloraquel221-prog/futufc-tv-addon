@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12216",
     "type": "tv",
-    "name": "[USA] Erupcja",
-    "poster": "http://lgfp.one/WLD0",
-    "background": "http://lgfp.one/WLD0",
-    "logo": "http://lgfp.one/WLD0",
+    "name": "Globo RPC TV Ponta Grossa [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[USA] Erupcja — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/432660.ts"
+    "description": "Globo RPC TV Ponta Grossa [HD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/319128.ts"
   }
 }

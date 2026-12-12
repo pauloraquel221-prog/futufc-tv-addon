@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_935",
     "type": "tv",
-    "name": "TNT SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "name": "TV Gazeta SP HD",
+    "poster": "http://gstaticontent.com/images/2baf5152b328307749ffbafedb684497.png",
+    "background": "http://gstaticontent.com/images/2baf5152b328307749ffbafedb684497.png",
+    "logo": "http://gstaticontent.com/images/2baf5152b328307749ffbafedb684497.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TNT SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438216.ts"
+    "description": "TV Gazeta SP HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72406.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2730",
     "type": "tv",
-    "name": "TELECINE ACTION SD",
-    "poster": "https://img.onetv.plus/icones_channels/Telecine_Action_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Telecine_Action_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Telecine_Action_HD.png",
+    "name": "FIFA TV + [HD]",
+    "poster": "http://lgfp.one/SEQ4",
+    "background": "http://lgfp.one/SEQ4",
+    "logo": "http://lgfp.one/SEQ4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TELECINE ACTION SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438049.ts"
+    "description": "FIFA TV + [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/375011.ts"
   }
 }

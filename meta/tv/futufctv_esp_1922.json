@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1922",
     "type": "tv",
-    "name": "22:00 - NBA Warriors x Cavaliers",
-    "poster": "http://lgfp.one/OWJ1",
-    "background": "http://lgfp.one/OWJ1",
-    "logo": "http://lgfp.one/OWJ1",
+    "name": "[UK] TNT Sports 1",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "22:00 - NBA Warriors x Cavaliers — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/312853.ts"
+    "description": "[UK] TNT Sports 1 — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/435724.ts"
   }
 }

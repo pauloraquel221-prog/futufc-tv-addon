@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2701",
     "type": "tv",
-    "name": "HGTV HD",
-    "poster": "https://img.onetv.plus/icones_channels/HGTV.png",
-    "background": "https://img.onetv.plus/icones_channels/HGTV.png",
-    "logo": "https://img.onetv.plus/icones_channels/HGTV.png",
+    "name": "ESPN 3 [SD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HGTV HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/674839.ts"
+    "description": "ESPN 3 [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/268.ts"
   }
 }

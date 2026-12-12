@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_lutas_46",
     "type": "tv",
-    "name": "[USA] Watch AEW",
-    "poster": "http://lgfp.one/WHI8",
-    "background": "http://lgfp.one/WHI8",
-    "logo": "http://lgfp.one/WHI8",
+    "name": "COMBATE [SD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "[USA] Watch AEW — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431678.ts"
+    "description": "COMBATE [SD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/266.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_491",
     "type": "tv",
-    "name": "REDE TV PAMPA HD",
-    "poster": "https://img.onetv.plus/icones_channels/Rede_TV!_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Rede_TV!_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Rede_TV!_HD.png",
+    "name": "HBO Family SD",
+    "poster": "http://clbtw.net/static/logos/canais/hbofamily.png",
+    "background": "http://clbtw.net/static/logos/canais/hbofamily.png",
+    "logo": "http://clbtw.net/static/logos/canais/hbofamily.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "REDE TV PAMPA HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/671616.ts"
+    "description": "HBO Family SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72117.ts"
   }
 }

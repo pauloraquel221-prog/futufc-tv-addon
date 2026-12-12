@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33662",
     "type": "tv",
-    "name": "ESPN 2 (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[DE] RTL UP FHD",
+    "poster": "http://lgfp.one/WPL7",
+    "background": "http://lgfp.one/WPL7",
+    "logo": "http://lgfp.one/WPL7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 2 (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "http://45.134.141.161:80/ARG/A24/index.m3u8"
+    "description": "[DE] RTL UP FHD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433787.ts"
   }
 }

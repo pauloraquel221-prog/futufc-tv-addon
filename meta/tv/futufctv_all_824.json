@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_824",
     "type": "tv",
-    "name": "H2 SD",
-    "poster": "https://img.onetv.plus/icones_channels/H2_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/H2_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/H2_HD.png",
+    "name": "Studio Universal FHD",
+    "poster": "http://clbtw.net/static/logos/canais/studiouniversal.png",
+    "background": "http://clbtw.net/static/logos/canais/studiouniversal.png",
+    "logo": "http://clbtw.net/static/logos/canais/studiouniversal.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "H2 SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/437980.ts"
+    "description": "Studio Universal FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72334.ts"
   }
 }

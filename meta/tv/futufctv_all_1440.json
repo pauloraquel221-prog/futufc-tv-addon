@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1440",
     "type": "tv",
-    "name": "Raio Negro",
-    "poster": "https://image.tmdb.org/t/p/w500/52lAve2HbtYJbgNb5NBeAlbz0wr.png",
-    "background": "https://image.tmdb.org/t/p/w500/52lAve2HbtYJbgNb5NBeAlbz0wr.png",
-    "logo": "https://image.tmdb.org/t/p/w500/52lAve2HbtYJbgNb5NBeAlbz0wr.png",
+    "name": "[24H] O Mundo Maravilhoso de Mickey Mouse",
+    "poster": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/luOC3wRRJBUvP8x8mpnNXkLTXCp.jpg",
+    "background": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/luOC3wRRJBUvP8x8mpnNXkLTXCp.jpg",
+    "logo": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/luOC3wRRJBUvP8x8mpnNXkLTXCp.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Raio Negro — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342429.ts"
+    "description": "[24H] O Mundo Maravilhoso de Mickey Mouse — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/151621.ts"
   }
 }

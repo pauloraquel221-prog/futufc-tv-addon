@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1869",
     "type": "tv",
-    "name": "[CA] NBA TV",
-    "poster": "http://lgfp.one/WNA4",
-    "background": "http://lgfp.one/WNA4",
-    "logo": "http://lgfp.one/WNA4",
+    "name": "[UK] Sky Select Premiere 09 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[CA] NBA TV — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433154.ts"
+    "description": "[UK] Sky Select Premiere 09 4K — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/435587.ts"
   }
 }

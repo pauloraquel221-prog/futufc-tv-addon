@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_7935",
     "type": "tv",
-    "name": "[UK] Sky Sports Mix",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "name": "[DE] ORF Sport+",
+    "poster": "http://lgfp.one/WOZ0",
+    "background": "http://lgfp.one/WOZ0",
+    "logo": "http://lgfp.one/WOZ0",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[UK] Sky Sports Mix — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435717.ts"
+    "description": "[DE] ORF Sport+ — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433660.ts"
   }
 }

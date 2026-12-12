@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_9150",
     "type": "tv",
-    "name": "[ARG] Tele Posadas HD",
-    "poster": "http://lgfp.one/WRV5",
-    "background": "http://lgfp.one/WRV5",
-    "logo": "http://lgfp.one/WRV5",
+    "name": "[USA] TNT East",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[ARG] Tele Posadas HD — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434405.ts"
+    "description": "[USA] TNT East — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430963.ts"
   }
 }

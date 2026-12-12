@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8438",
     "type": "tv",
-    "name": "[FR] RTBF La Une",
-    "poster": "http://lgfp.one/WUS3",
-    "background": "http://lgfp.one/WUS3",
-    "logo": "http://lgfp.one/WUS3",
+    "name": "[DE] Sky Select 2",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] RTBF La Une — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435153.ts"
+    "description": "[DE] Sky Select 2 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434163.ts"
   }
 }

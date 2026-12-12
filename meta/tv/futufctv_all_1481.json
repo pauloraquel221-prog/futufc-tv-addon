@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1481",
     "type": "tv",
-    "name": "Lord of Mysteries L",
-    "poster": "https://image.tmdb.org/t/p/w500/bP3K7sD2SJS911Tea9M1Yg6an8C.png",
-    "background": "https://image.tmdb.org/t/p/w500/bP3K7sD2SJS911Tea9M1Yg6an8C.png",
-    "logo": "https://image.tmdb.org/t/p/w500/bP3K7sD2SJS911Tea9M1Yg6an8C.png",
+    "name": "[24H] Os Normais",
+    "poster": "http://24horas.cc:80/images/f1cf4a6f9102f64075948c82c8d57e6f.jpg",
+    "background": "http://24horas.cc:80/images/f1cf4a6f9102f64075948c82c8d57e6f.jpg",
+    "logo": "http://24horas.cc:80/images/f1cf4a6f9102f64075948c82c8d57e6f.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Lord of Mysteries L — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342470.ts"
+    "description": "[24H] Os Normais — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137168.ts"
   }
 }

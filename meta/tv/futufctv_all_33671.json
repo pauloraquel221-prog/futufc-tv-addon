@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33671",
     "type": "tv",
-    "name": "ESPN 3 (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[DE] Bild TV HD",
+    "poster": "http://lgfp.one/WPM6",
+    "background": "http://lgfp.one/WPM6",
+    "logo": "http://lgfp.one/WPM6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 3 (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "http://181.114.57.246:4000/play/3jZRN66nDhuZwLbW/index.m3u8"
+    "description": "[DE] Bild TV HD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433796.ts"
   }
 }

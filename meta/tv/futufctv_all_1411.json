@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1411",
     "type": "tv",
-    "name": "Sport TV 06 HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "name": "[24H] Milo",
+    "poster": "http://gstaticontent.com/images/e104a64a0318a549cb8421e14dd18c9c.jpg",
+    "background": "http://gstaticontent.com/images/e104a64a0318a549cb8421e14dd18c9c.jpg",
+    "logo": "http://gstaticontent.com/images/e104a64a0318a549cb8421e14dd18c9c.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sport TV 06 HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2341272.ts"
+    "description": "[24H] Milo — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/162375.ts"
   }
 }

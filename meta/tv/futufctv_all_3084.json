@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3084",
     "type": "tv",
-    "name": "SPORTYNET 01 HD³",
-    "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
-    "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "name": "GNT [HD]",
+    "poster": "http://lgfp.one/AJA",
+    "background": "http://lgfp.one/AJA",
+    "logo": "http://lgfp.one/AJA",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SPORTYNET 01 HD³ — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/1774567.ts"
+    "description": "GNT [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/111.ts"
   }
 }

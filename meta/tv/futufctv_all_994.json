@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_994",
     "type": "tv",
-    "name": "TRAVEL BOX BRAZIL HD",
-    "poster": "https://img.onetv.plus/icones_channels/Travel_Box_Brazil_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Travel_Box_Brazil_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Travel_Box_Brazil_HD.png",
+    "name": "[24H] A Culpa e da Carlota",
+    "poster": "http://24horas.cc:80/images/e53d84935b563ab1110469e8f04df7e9.jpg",
+    "background": "http://24horas.cc:80/images/e53d84935b563ab1110469e8f04df7e9.jpg",
+    "logo": "http://24horas.cc:80/images/e53d84935b563ab1110469e8f04df7e9.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TRAVEL BOX BRAZIL HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/676766.ts"
+    "description": "[24H] A Culpa e da Carlota — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140763.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_139",
     "type": "tv",
-    "name": "GLOBO RS - RBS PASSO FUNDO FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Discovery Channel SD",
+    "poster": "http://clbtw.net/static/logos/canais/discoverychannel.png",
+    "background": "http://clbtw.net/static/logos/canais/discoverychannel.png",
+    "logo": "http://clbtw.net/static/logos/canais/discoverychannel.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO RS - RBS PASSO FUNDO FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235339.ts"
+    "description": "Discovery Channel SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71866.ts"
   }
 }

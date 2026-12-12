@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37400",
     "type": "tv",
-    "name": "Arena Sport 1 Premium (Serbia) (360p)",
-    "poster": "https://i.imgur.com/csv6YsL.png",
-    "background": "https://i.imgur.com/csv6YsL.png",
-    "logo": "https://i.imgur.com/csv6YsL.png",
+    "name": "FOX Weather (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Arena Sport 1 Premium (Serbia) (360p) — FUTUFCTV (sports.m3u)",
-    "url": "http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vmRdlEHaaMaQAQw3LRAakpnghBMtR57sXXgLEXZF8gVD"
+    "description": "FOX Weather (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jmp2.uk/plu-640a68880e884c0009979cc2.m3u8"
   }
 }

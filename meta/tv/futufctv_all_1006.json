@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1006",
     "type": "tv",
-    "name": "MULTISHOW HD",
-    "poster": "https://img.onetv.plus/icones_channels/MULTISHOW_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/MULTISHOW_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/MULTISHOW_HD.png",
+    "name": "[24H] A Diarista",
+    "poster": "http://24horas.cc:80/images/8ec3496f0decd062d4399a2540806006.jpg",
+    "background": "http://24horas.cc:80/images/8ec3496f0decd062d4399a2540806006.jpg",
+    "logo": "http://24horas.cc:80/images/8ec3496f0decd062d4399a2540806006.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MULTISHOW HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235699.ts"
+    "description": "[24H] A Diarista — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/139273.ts"
   }
 }

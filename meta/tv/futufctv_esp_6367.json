@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6367",
     "type": "tv",
-    "name": "Prima Sport Czechia",
+    "name": "Cosmote Sport (RTMP)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Prima Sport Czechia — FUTUFCTV (listag.m3u)",
-    "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0"
+    "description": "Cosmote Sport (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8"
   }
 }

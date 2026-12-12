@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_13064",
     "type": "tv",
-    "name": "[MG] Rede 98 - 98.3 FM",
-    "poster": "http://lgfp.one/PNE1",
-    "background": "http://lgfp.one/PNE1",
-    "logo": "http://lgfp.one/PNE1",
+    "name": "Universal Premiere [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[MG] Rede 98 - 98.3 FM — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/320379.ts"
+    "description": "Universal Premiere [HD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/302968.ts"
   }
 }

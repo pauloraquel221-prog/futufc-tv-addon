@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6626",
     "type": "tv",
-    "name": "Tigo Sports (Costa Rica) (720p) [Geo-blocked]",
-    "poster": "https://i.imgur.com/UrsLSRs.png",
-    "background": "https://i.imgur.com/UrsLSRs.png",
-    "logo": "https://i.imgur.com/UrsLSRs.png",
+    "name": "Oman Sports TV (1080p) [Not 24/7]",
+    "poster": "https://i.imgur.com/1omi7p8.png",
+    "background": "https://i.imgur.com/1omi7p8.png",
+    "logo": "https://i.imgur.com/1omi7p8.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Tigo Sports (Costa Rica) (720p) [Geo-blocked] — FUTUFCTV (sports.m3u)",
-    "url": "https://live20.bozztv.com/akamaissh101/ssh101/livetigocr/playlist.m3u8"
+    "description": "Oman Sports TV (1080p) [Not 24/7] — FUTUFCTV (sports.m3u)",
+    "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8"
   }
 }

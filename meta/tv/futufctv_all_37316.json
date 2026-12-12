@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37316",
     "type": "tv",
-    "name": "La7 Cinema (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[RS] Rádio Caiçara - 96.7 FM",
+    "poster": "http://lgfp.one/GNS7",
+    "background": "http://lgfp.one/GNS7",
+    "logo": "http://lgfp.one/GNS7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "La7 Cinema (720p) — FUTUFCTV (ativo_it.m3u)",
-    "url": "http://102.129.186.182:81/la7d/index.m3u8"
+    "description": "[RS] Rádio Caiçara - 96.7 FM — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/32228.ts"
   }
 }

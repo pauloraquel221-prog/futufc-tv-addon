@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6503",
     "type": "tv",
-    "name": "ERT Sports 1 (1080p)",
-    "poster": "https://i.imgur.com/EsczO2H.png",
-    "background": "https://i.imgur.com/EsczO2H.png",
-    "logo": "https://i.imgur.com/EsczO2H.png",
+    "name": "NBA FAST Channel (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ERT Sports 1 (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://hbbtvapp.ert.gr/stream.php/v/vid_ertsports_mpeg.2ts"
+    "description": "NBA FAST Channel (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://live-manifest.production-public.tubi.io/live/553b8d5e-fd2a-4a61-bdfa-73b34c299d75/playlist.m3u8"
   }
 }

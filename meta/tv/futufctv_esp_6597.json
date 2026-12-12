@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6597",
     "type": "tv",
-    "name": "Sport 1 (Ukraine) (576p)",
-    "poster": "https://i.imgur.com/Zjb8awW.png",
-    "background": "https://i.imgur.com/Zjb8awW.png",
-    "logo": "https://i.imgur.com/Zjb8awW.png",
+    "name": "Eurosport 4K Czechia",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sport 1 (Ukraine) (576p) — FUTUFCTV (sports.m3u)",
-    "url": "http://stream.mcquack.net/391/index.m3u8"
+    "description": "Eurosport 4K Czechia — FUTUFCTV (sports.m3u)",
+    "url": "http://88.212.15.50/live/esp_4k_atk/playlist.m3u8"
   }
 }

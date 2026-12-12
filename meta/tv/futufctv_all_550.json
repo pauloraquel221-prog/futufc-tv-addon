@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_550",
     "type": "tv",
-    "name": "HBO + SD LEGENDADO",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png",
+    "name": "HBO Xtreme FHD",
+    "poster": "https://i.imgur.com/K9TvnMc.png",
+    "background": "https://i.imgur.com/K9TvnMc.png",
+    "logo": "https://i.imgur.com/K9TvnMc.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO + SD LEGENDADO — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235839.ts"
+    "description": "HBO Xtreme FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72138.ts"
   }
 }

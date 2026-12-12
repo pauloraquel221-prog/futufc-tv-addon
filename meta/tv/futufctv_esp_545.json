@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_545",
     "type": "tv",
-    "name": "Sky News HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "name": "[UK] Premier Sports 1",
+    "poster": "http://lgfp.one/WWV3",
+    "background": "http://lgfp.one/WWV3",
+    "logo": "http://lgfp.one/WWV3",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sky News HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2341204.ts"
+    "description": "[UK] Premier Sports 1 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435703.ts"
   }
 }

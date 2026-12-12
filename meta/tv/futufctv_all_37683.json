@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37683",
     "type": "tv",
-    "name": "Sport+ Qazaqstan (1080p)",
-    "poster": "https://i.imgur.com/vIV7x6n.png",
-    "background": "https://i.imgur.com/vIV7x6n.png",
-    "logo": "https://i.imgur.com/vIV7x6n.png",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sport+ Qazaqstan (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://fs.uplink.kz/sport+/mono.m3u8?token=onlinetv"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://103.68.116.50/live/feed1014/index.m3u8"
   }
 }

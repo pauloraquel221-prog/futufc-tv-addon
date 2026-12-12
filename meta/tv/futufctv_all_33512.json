@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33512",
     "type": "tv",
-    "name": "Radio Yguazú TV (480p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Niederbayern TV Deggendorf & Straubing",
+    "poster": "http://lgfp.one/WOW7",
+    "background": "http://lgfp.one/WOW7",
+    "logo": "http://lgfp.one/WOW7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Radio Yguazú TV (480p) — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://live.enhdtv.com:8081/radioiguazutv/index.m3u8"
+    "description": "[DE] Niederbayern TV Deggendorf & Straubing — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433637.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23365",
     "type": "tv",
-    "name": "PREMIERE CLUBES [HD]",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "name": "Discovery Channel FHD",
+    "poster": "http://vaiagora.vip/static/logos/canais/discoverychannel.png",
+    "background": "http://vaiagora.vip/static/logos/canais/discoverychannel.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/discoverychannel.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "PREMIERE CLUBES [HD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/537.ts"
+    "description": "Discovery Channel FHD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71862.ts"
   }
 }

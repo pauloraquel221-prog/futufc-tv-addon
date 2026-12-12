@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_all_37364",
     "type": "tv",
-    "name": "M4 Sport (1080p)",
+    "name": "Bellavision (1080p) [Not 24/7]",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "M4 Sport (1080p) — FUTUFCTV (ativo_TODOS_CANAIS_GLOBAIS_PREMIUM.m3u)",
-    "url": "http://88.212.7.14/live/uatlmvixrr/index.m3u8"
+    "description": "Bellavision (1080p) [Not 24/7] — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://fox.hostlagarto.com:8081/bellavision8hd/tracks-v1a1/mono.m3u8"
   }
 }

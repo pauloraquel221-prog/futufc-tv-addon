@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_lutas_287",
     "type": "tv",
-    "name": "MMA-TV.com (1080p)",
-    "poster": "https://i.imgur.com/QhdxNsB.png",
-    "background": "https://i.imgur.com/QhdxNsB.png",
-    "logo": "https://i.imgur.com/QhdxNsB.png",
+    "name": "UFC (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "MMA-TV.com (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8"
+    "description": "UFC (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://rt-news.secure.footprint.net:80/1103_2500Kb.m3u8"
   }
 }

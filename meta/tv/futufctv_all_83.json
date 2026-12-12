@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_83",
     "type": "tv",
-    "name": "GLOBO PR - RPC CURITIBA FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Canal Sony FHD [LEG]",
+    "poster": "http://clbtw.net/static/logos/canais/sony.png",
+    "background": "http://clbtw.net/static/logos/canais/sony.png",
+    "logo": "http://clbtw.net/static/logos/canais/sony.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO PR - RPC CURITIBA FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/732573.ts"
+    "description": "Canal Sony FHD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90713.ts"
   }
 }

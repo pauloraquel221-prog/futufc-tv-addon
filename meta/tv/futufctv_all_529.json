@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_529",
     "type": "tv",
-    "name": "RECORD NEWS FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Record_News_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Record_News_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Record_News_HD.png",
+    "name": "HBO Plus SD",
+    "poster": "http://clbtw.net/static/logos/canais/hboplus.png",
+    "background": "http://clbtw.net/static/logos/canais/hboplus.png",
+    "logo": "http://clbtw.net/static/logos/canais/hboplus.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RECORD NEWS FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234191.ts"
+    "description": "HBO Plus SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72128.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_791",
     "type": "tv",
-    "name": "CARTOON NETWORK HD",
-    "poster": "https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png",
+    "name": "Space FHD [LEG]",
+    "poster": "http://clbtw.net/static/logos/canais/space.png",
+    "background": "http://clbtw.net/static/logos/canais/space.png",
+    "logo": "http://clbtw.net/static/logos/canais/space.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CARTOON NETWORK HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438313.ts"
+    "description": "Space FHD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90677.ts"
   }
 }

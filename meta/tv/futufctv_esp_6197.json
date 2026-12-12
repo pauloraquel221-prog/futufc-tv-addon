@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6197",
     "type": "tv",
-    "name": "Arena Sport (M3U)",
+    "name": "Viasat Sport (M3U)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Arena Sport (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8"
+    "description": "Viasat Sport (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_VIASATSPORT/variant.m3u8"
   }
 }

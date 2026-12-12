@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1021",
     "type": "tv",
-    "name": "REDE BRASIL HD",
-    "poster": "https://rbsm.com.br/wp-content/uploads/2022/08/logo-rede-brasil-png.png",
-    "background": "https://rbsm.com.br/wp-content/uploads/2022/08/logo-rede-brasil-png.png",
-    "logo": "https://rbsm.com.br/wp-content/uploads/2022/08/logo-rede-brasil-png.png",
+    "name": "[24H] A Grande Familia [S11]",
+    "poster": "http://24horas.cc:80/images/2d7237ce9e23a187279646c86674b536.jpg",
+    "background": "http://24horas.cc:80/images/2d7237ce9e23a187279646c86674b536.jpg",
+    "logo": "http://24horas.cc:80/images/2d7237ce9e23a187279646c86674b536.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "REDE BRASIL HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1338665.ts"
+    "description": "[24H] A Grande Familia [S11] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137423.ts"
   }
 }

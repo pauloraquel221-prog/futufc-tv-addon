@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3734",
     "type": "tv",
-    "name": "16:30 HAMBURGER SV x SCHALKE 04 4",
-    "poster": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+    "name": "VOLLEY 03 [HD]",
+    "poster": "http://lgfp.one/PHD2",
+    "background": "http://lgfp.one/PHD2",
+    "logo": "http://lgfp.one/PHD2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "16:30 HAMBURGER SV x SCHALKE 04 4 — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2409818.ts"
+    "description": "VOLLEY 03 [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/317734.ts"
   }
 }

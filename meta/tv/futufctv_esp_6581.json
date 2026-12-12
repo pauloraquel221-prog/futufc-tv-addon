@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6581",
     "type": "tv",
-    "name": "Setanta Sports 2",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "name": "ESPN (Netherlands) (360p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Setanta Sports 2 — FUTUFCTV (sports.m3u)",
-    "url": "http://158.101.222.193:88/georgia_play.php?id=setanta_sports_plus_georgia"
+    "description": "ESPN (Netherlands) (360p) — FUTUFCTV (sports.m3u)",
+    "url": "https://lb.iptvnetwork.net/ls28/10041/playlist.m3u8"
   }
 }

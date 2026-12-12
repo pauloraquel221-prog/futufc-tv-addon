@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33042",
     "type": "tv",
-    "name": "Fox Sports 1 (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "[ES] Movistar Estrenos",
+    "poster": "http://lgfp.one/WSQ5",
+    "background": "http://lgfp.one/WSQ5",
+    "logo": "http://lgfp.one/WSQ5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports 1 (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://raw.githubusercontent.com/srhady/bingstream/refs/heads/main/playlist.m3u"
+    "description": "[ES] Movistar Estrenos — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434615.ts"
   }
 }

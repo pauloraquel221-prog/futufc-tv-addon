@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2720",
     "type": "tv",
-    "name": "DISCOVERY THEATER FHD",
-    "poster": "https://img.onetv.plus/icones_channels/DISCOVERY_THEATER_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/DISCOVERY_THEATER_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/DISCOVERY_THEATER_HD.png",
+    "name": "FCF TV 1 [HD]",
+    "poster": "http://lgfp.one/AOM8",
+    "background": "http://lgfp.one/AOM8",
+    "logo": "http://lgfp.one/AOM8",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DISCOVERY THEATER FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438013.ts"
+    "description": "FCF TV 1 [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/197713.ts"
   }
 }

@@ -1,12 +1,185 @@
 {
-  "atualizadoEm": "2026-12-12T16:39:12.052Z",
+  "atualizadoEm": "2026-12-12T22:29:24.917Z",
   "servidores": [
     {
       "nome": "CLBTW",
       "base": "http://clbtw.net",
-      "totalCategorias": 0,
-      "totalCanais": 0,
-      "categorias": []
+      "totalCategorias": 43,
+      "totalCanais": 2377,
+      "categorias": [
+        {
+          "id": "4024",
+          "nome": "Canais | Jogos do Dia"
+        },
+        {
+          "id": "10",
+          "nome": "Canais | Variedades"
+        },
+        {
+          "id": "7",
+          "nome": "Canais | Filmes e Séries"
+        },
+        {
+          "id": "491",
+          "nome": "Canais | HBO"
+        },
+        {
+          "id": "492",
+          "nome": "Canais | Telecine"
+        },
+        {
+          "id": "4016",
+          "nome": "Canais | Globos Sudeste"
+        },
+        {
+          "id": "3",
+          "nome": "Canais | Abertos"
+        },
+        {
+          "id": "4031",
+          "nome": "Canais | RecordTV"
+        },
+        {
+          "id": "3977",
+          "nome": "Canais | Apple TV +"
+        },
+        {
+          "id": "2480",
+          "nome": "Canais | Campeonatos Estaduais"
+        },
+        {
+          "id": "4017",
+          "nome": "Canais | Globos Sul"
+        },
+        {
+          "id": "4018",
+          "nome": "Canais | Globos Nordeste"
+        },
+        {
+          "id": "4019",
+          "nome": "Canais | Globos Centro Oeste"
+        },
+        {
+          "id": "4020",
+          "nome": "Canais | Globos Norte"
+        },
+        {
+          "id": "4",
+          "nome": "Canais | Esportes"
+        },
+        {
+          "id": "3966",
+          "nome": "Canais | Paramount +"
+        },
+        {
+          "id": "488",
+          "nome": "Canais | Premiere"
+        },
+        {
+          "id": "3968",
+          "nome": "Canais | Prime Video"
+        },
+        {
+          "id": "3964",
+          "nome": "Canais | Disney +"
+        },
+        {
+          "id": "3967",
+          "nome": "Canais | DAZN"
+        },
+        {
+          "id": "489",
+          "nome": "Canais | SporTV"
+        },
+        {
+          "id": "490",
+          "nome": "Canais | ESPN"
+        },
+        {
+          "id": "1110",
+          "nome": "Canais | PPV"
+        },
+        {
+          "id": "2113",
+          "nome": "Canais | Max"
+        },
+        {
+          "id": "6",
+          "nome": "Canais | Documentários"
+        },
+        {
+          "id": "5",
+          "nome": "Canais | Infantis"
+        },
+        {
+          "id": "3965",
+          "nome": "Canais | Liga Futsal"
+        },
+        {
+          "id": "3963",
+          "nome": "Canais | NBA"
+        },
+        {
+          "id": "9",
+          "nome": "Canais | Notícias"
+        },
+        {
+          "id": "819",
+          "nome": "Canais | Religiosos"
+        },
+        {
+          "id": "294",
+          "nome": "Canais | Legendados"
+        },
+        {
+          "id": "295",
+          "nome": "Canais | 4K [FHDR]"
+        },
+        {
+          "id": "42",
+          "nome": "Canais | 24 Horas"
+        },
+        {
+          "id": "12",
+          "nome": "Canais | Adultos"
+        },
+        {
+          "id": "4003",
+          "nome": "Canais | [24H] YouTube"
+        },
+        {
+          "id": "4002",
+          "nome": "Canais | [24H] Series"
+        },
+        {
+          "id": "4001",
+          "nome": "Canais | [24H] Pegadinhas"
+        },
+        {
+          "id": "4000",
+          "nome": "Canais | [24H] Outros"
+        },
+        {
+          "id": "3998",
+          "nome": "Canais | [24H] Filmes"
+        },
+        {
+          "id": "3999",
+          "nome": "Canais | [24H] Músicas"
+        },
+        {
+          "id": "3997",
+          "nome": "Canais | [24H] Desenhos"
+        },
+        {
+          "id": "3996",
+          "nome": "Canais | [24H] Animes"
+        },
+        {
+          "id": "3984",
+          "nome": "Canais | Reality Shows"
+        }
+      ]
     },
     {
       "nome": "CDN4K",
@@ -46,450 +219,16 @@
     {
       "nome": "Novo Mundo",
       "base": "http://novomundo.live:80",
-      "totalCategorias": 54,
-      "totalCanais": 1873,
-      "categorias": [
-        {
-          "id": "140",
-          "nome": "EVENTOS DO DIA"
-        },
-        {
-          "id": "144",
-          "nome": "A FAZENDA 18"
-        },
-        {
-          "id": "110",
-          "nome": "CANAIS LEGENDADOS"
-        },
-        {
-          "id": "10",
-          "nome": "CANAIS 4K"
-        },
-        {
-          "id": "109",
-          "nome": "GLOBO | CAPITAIS"
-        },
-        {
-          "id": "5",
-          "nome": "GLOBO | SUL"
-        },
-        {
-          "id": "6",
-          "nome": "GLOBO | SUDESTE"
-        },
-        {
-          "id": "7",
-          "nome": "GLOBO | NORDESTE"
-        },
-        {
-          "id": "8",
-          "nome": "GLOBO | NORTE"
-        },
-        {
-          "id": "9",
-          "nome": "GLOBO | CENTRO-OESTE"
-        },
-        {
-          "id": "11",
-          "nome": "RECORD"
-        },
-        {
-          "id": "12",
-          "nome": "BAND"
-        },
-        {
-          "id": "13",
-          "nome": "SBT"
-        },
-        {
-          "id": "15",
-          "nome": "CANAIS ABERTOS"
-        },
-        {
-          "id": "29",
-          "nome": "NOTÍCIAS"
-        },
-        {
-          "id": "20",
-          "nome": "ESPORTES"
-        },
-        {
-          "id": "103",
-          "nome": "PREMIERE"
-        },
-        {
-          "id": "21",
-          "nome": "SPORTV"
-        },
-        {
-          "id": "22",
-          "nome": "ESPN"
-        },
-        {
-          "id": "23",
-          "nome": "MAX | TNT SPORTS"
-        },
-        {
-          "id": "104",
-          "nome": "DISNEY+"
-        },
-        {
-          "id": "105",
-          "nome": "PRIME VIDEO"
-        },
-        {
-          "id": "26",
-          "nome": "CAZÉTV"
-        },
-        {
-          "id": "108",
-          "nome": "PARAMOUNT+"
-        },
-        {
-          "id": "24",
-          "nome": "CANAL GOAT"
-        },
-        {
-          "id": "106",
-          "nome": "SPORTYNET"
-        },
-        {
-          "id": "41",
-          "nome": "COMBATE | UFC"
-        },
-        {
-          "id": "30",
-          "nome": "RELIGIOSOS"
-        },
-        {
-          "id": "31",
-          "nome": "INFANTIL"
-        },
-        {
-          "id": "32",
-          "nome": "DOCUMENTÁRIOS"
-        },
-        {
-          "id": "33",
-          "nome": "DISCOVERY"
-        },
-        {
-          "id": "34",
-          "nome": "TELECINE"
-        },
-        {
-          "id": "35",
-          "nome": "HBO"
-        },
-        {
-          "id": "36",
-          "nome": "FILMES E SÉRIES"
-        },
-        {
-          "id": "39",
-          "nome": "VARIEDADES"
-        },
-        {
-          "id": "40",
-          "nome": "MÚSICA"
-        },
-        {
-          "id": "551",
-          "nome": "RADIOS"
-        },
-        {
-          "id": "43",
-          "nome": "NBA LEAGUE PASS"
-        },
-        {
-          "id": "506",
-          "nome": "PORTUGAL | CANAIS ABERTOS"
-        },
-        {
-          "id": "501",
-          "nome": "PORTUGAL | REALITY SHOWS"
-        },
-        {
-          "id": "502",
-          "nome": "PORTUGAL | NOTÍCIAS"
-        },
-        {
-          "id": "503",
-          "nome": "PORTUGAL | VARIEDADES"
-        },
-        {
-          "id": "504",
-          "nome": "PORTUGAL | SPORT TV"
-        },
-        {
-          "id": "505",
-          "nome": "PORTUGAL | ESPORTES"
-        },
-        {
-          "id": "38",
-          "nome": "24H | CINEMA"
-        },
-        {
-          "id": "387",
-          "nome": "24H | DC COMICS"
-        },
-        {
-          "id": "388",
-          "nome": "24H | MARVEL"
-        },
-        {
-          "id": "134",
-          "nome": "24H | DISCOVERY"
-        },
-        {
-          "id": "45",
-          "nome": "24H | DESENHOS"
-        },
-        {
-          "id": "46",
-          "nome": "24H | ANIMES"
-        },
-        {
-          "id": "47",
-          "nome": "24H | SÉRIES"
-        },
-        {
-          "id": "552",
-          "nome": "24H | SHOWS"
-        },
-        {
-          "id": "297",
-          "nome": "24H | COMÉDIA"
-        },
-        {
-          "id": "389",
-          "nome": "24H | PROGRAMAS DE TV"
-        }
-      ]
+      "totalCategorias": 0,
+      "totalCanais": 0,
+      "categorias": []
     },
     {
       "nome": "105-env-novomundo",
       "base": "http://novomundo.live",
-      "totalCategorias": 54,
-      "totalCanais": 1873,
-      "categorias": [
-        {
-          "id": "140",
-          "nome": "EVENTOS DO DIA"
-        },
-        {
-          "id": "144",
-          "nome": "A FAZENDA 18"
-        },
-        {
-          "id": "110",
-          "nome": "CANAIS LEGENDADOS"
-        },
-        {
-          "id": "10",
-          "nome": "CANAIS 4K"
-        },
-        {
-          "id": "109",
-          "nome": "GLOBO | CAPITAIS"
-        },
-        {
-          "id": "5",
-          "nome": "GLOBO | SUL"
-        },
-        {
-          "id": "6",
-          "nome": "GLOBO | SUDESTE"
-        },
-        {
-          "id": "7",
-          "nome": "GLOBO | NORDESTE"
-        },
-        {
-          "id": "8",
-          "nome": "GLOBO | NORTE"
-        },
-        {
-          "id": "9",
-          "nome": "GLOBO | CENTRO-OESTE"
-        },
-        {
-          "id": "11",
-          "nome": "RECORD"
-        },
-        {
-          "id": "12",
-          "nome": "BAND"
-        },
-        {
-          "id": "13",
-          "nome": "SBT"
-        },
-        {
-          "id": "15",
-          "nome": "CANAIS ABERTOS"
-        },
-        {
-          "id": "29",
-          "nome": "NOTÍCIAS"
-        },
-        {
-          "id": "20",
-          "nome": "ESPORTES"
-        },
-        {
-          "id": "103",
-          "nome": "PREMIERE"
-        },
-        {
-          "id": "21",
-          "nome": "SPORTV"
-        },
-        {
-          "id": "22",
-          "nome": "ESPN"
-        },
-        {
-          "id": "23",
-          "nome": "MAX | TNT SPORTS"
-        },
-        {
-          "id": "104",
-          "nome": "DISNEY+"
-        },
-        {
-          "id": "105",
-          "nome": "PRIME VIDEO"
-        },
-        {
-          "id": "26",
-          "nome": "CAZÉTV"
-        },
-        {
-          "id": "108",
-          "nome": "PARAMOUNT+"
-        },
-        {
-          "id": "24",
-          "nome": "CANAL GOAT"
-        },
-        {
-          "id": "106",
-          "nome": "SPORTYNET"
-        },
-        {
-          "id": "41",
-          "nome": "COMBATE | UFC"
-        },
-        {
-          "id": "30",
-          "nome": "RELIGIOSOS"
-        },
-        {
-          "id": "31",
-          "nome": "INFANTIL"
-        },
-        {
-          "id": "32",
-          "nome": "DOCUMENTÁRIOS"
-        },
-        {
-          "id": "33",
-          "nome": "DISCOVERY"
-        },
-        {
-          "id": "34",
-          "nome": "TELECINE"
-        },
-        {
-          "id": "35",
-          "nome": "HBO"
-        },
-        {
-          "id": "36",
-          "nome": "FILMES E SÉRIES"
-        },
-        {
-          "id": "39",
-          "nome": "VARIEDADES"
-        },
-        {
-          "id": "40",
-          "nome": "MÚSICA"
-        },
-        {
-          "id": "551",
-          "nome": "RADIOS"
-        },
-        {
-          "id": "43",
-          "nome": "NBA LEAGUE PASS"
-        },
-        {
-          "id": "506",
-          "nome": "PORTUGAL | CANAIS ABERTOS"
-        },
-        {
-          "id": "501",
-          "nome": "PORTUGAL | REALITY SHOWS"
-        },
-        {
-          "id": "502",
-          "nome": "PORTUGAL | NOTÍCIAS"
-        },
-        {
-          "id": "503",
-          "nome": "PORTUGAL | VARIEDADES"
-        },
-        {
-          "id": "504",
-          "nome": "PORTUGAL | SPORT TV"
-        },
-        {
-          "id": "505",
-          "nome": "PORTUGAL | ESPORTES"
-        },
-        {
-          "id": "38",
-          "nome": "24H | CINEMA"
-        },
-        {
-          "id": "387",
-          "nome": "24H | DC COMICS"
-        },
-        {
-          "id": "388",
-          "nome": "24H | MARVEL"
-        },
-        {
-          "id": "134",
-          "nome": "24H | DISCOVERY"
-        },
-        {
-          "id": "45",
-          "nome": "24H | DESENHOS"
-        },
-        {
-          "id": "46",
-          "nome": "24H | ANIMES"
-        },
-        {
-          "id": "47",
-          "nome": "24H | SÉRIES"
-        },
-        {
-          "id": "552",
-          "nome": "24H | SHOWS"
-        },
-        {
-          "id": "297",
-          "nome": "24H | COMÉDIA"
-        },
-        {
-          "id": "389",
-          "nome": "24H | PROGRAMAS DE TV"
-        }
-      ]
+      "totalCategorias": 0,
+      "totalCanais": 0,
+      "categorias": []
     },
     {
       "nome": "One TV",
@@ -544,7 +283,7 @@
       "nome": "OnePlayFastPro",
       "base": "http://oneplayfastpro.xyz:80",
       "totalCategorias": 63,
-      "totalCanais": 9348,
+      "totalCanais": 9350,
       "categorias": [
         {
           "id": "3099",
@@ -1126,9 +865,162 @@
     {
       "nome": "AFG154",
       "base": "http://afg154.life",
-      "totalCategorias": 0,
-      "totalCanais": 0,
-      "categorias": []
+      "totalCategorias": 38,
+      "totalCanais": 2152,
+      "categorias": [
+        {
+          "id": "839",
+          "nome": "JOGOS DE HOJE"
+        },
+        {
+          "id": "775",
+          "nome": "PAY-PER-VIEW"
+        },
+        {
+          "id": "797",
+          "nome": "ESPECIAL NATAL"
+        },
+        {
+          "id": "792",
+          "nome": "A FAZENDA"
+        },
+        {
+          "id": "807",
+          "nome": "COPA/CAMPEONATO"
+        },
+        {
+          "id": "1",
+          "nome": "ABERTOS"
+        },
+        {
+          "id": "24",
+          "nome": "GLOBO"
+        },
+        {
+          "id": "801",
+          "nome": "SBT"
+        },
+        {
+          "id": "799",
+          "nome": "RECORD"
+        },
+        {
+          "id": "800",
+          "nome": "BAND"
+        },
+        {
+          "id": "781",
+          "nome": "CANAIS LEGENDADOS"
+        },
+        {
+          "id": "25",
+          "nome": "VARIEDADE"
+        },
+        {
+          "id": "795",
+          "nome": "ENTRETENIMENTO"
+        },
+        {
+          "id": "13",
+          "nome": "TELECINE"
+        },
+        {
+          "id": "14",
+          "nome": "HBO"
+        },
+        {
+          "id": "18",
+          "nome": "DOCUMENTARIOS"
+        },
+        {
+          "id": "16",
+          "nome": "FILMES E SERIES"
+        },
+        {
+          "id": "845",
+          "nome": "CATÁSTROFE 24H"
+        },
+        {
+          "id": "796",
+          "nome": "NETFLIX 24HRS"
+        },
+        {
+          "id": "22",
+          "nome": "CINE SKY / SKY PLAY"
+        },
+        {
+          "id": "66",
+          "nome": "CINE PIPOCA / COMEDIA"
+        },
+        {
+          "id": "836",
+          "nome": "INTERCINE"
+        },
+        {
+          "id": "828",
+          "nome": "CINEFLIX"
+        },
+        {
+          "id": "826",
+          "nome": "NOVELAS 24H"
+        },
+        {
+          "id": "675",
+          "nome": "COMEDIA 24H"
+        },
+        {
+          "id": "312",
+          "nome": "24H-SHOWS"
+        },
+        {
+          "id": "674",
+          "nome": "FILMES 24H"
+        },
+        {
+          "id": "660",
+          "nome": "SERIES 24H"
+        },
+        {
+          "id": "23",
+          "nome": "INFANTIL 24H"
+        },
+        {
+          "id": "19",
+          "nome": "INFANTIL"
+        },
+        {
+          "id": "591",
+          "nome": "PREMIERES"
+        },
+        {
+          "id": "17",
+          "nome": "SPORTS"
+        },
+        {
+          "id": "593",
+          "nome": "PARAMOUNT/CONMEBOL TV"
+        },
+        {
+          "id": "48",
+          "nome": "NOTICIAS"
+        },
+        {
+          "id": "43",
+          "nome": "RELIGIOSOS"
+        },
+        {
+          "id": "832",
+          "nome": "Câmeras Ao Vivo"
+        },
+        {
+          "id": "504",
+          "nome": "RADIOS AO VIVO"
+        },
+        {
+          "id": "33",
+          "nome": "18+ ADULTOS"
+        }
+      ]
     },
     {
       "nome": "CDN4K.live 89625",
@@ -1161,22 +1053,368 @@
     {
       "nome": "Vai Agora",
       "base": "http://vaiagora.vip:80",
-      "totalCategorias": 0,
-      "totalCanais": 0,
-      "categorias": []
+      "totalCategorias": 43,
+      "totalCanais": 2374,
+      "categorias": [
+        {
+          "id": "4024",
+          "nome": "Canais | Jogos do Dia"
+        },
+        {
+          "id": "10",
+          "nome": "Canais | Variedades"
+        },
+        {
+          "id": "7",
+          "nome": "Canais | Filmes e Séries"
+        },
+        {
+          "id": "491",
+          "nome": "Canais | HBO"
+        },
+        {
+          "id": "492",
+          "nome": "Canais | Telecine"
+        },
+        {
+          "id": "4016",
+          "nome": "Canais | Globos Sudeste"
+        },
+        {
+          "id": "3",
+          "nome": "Canais | Abertos"
+        },
+        {
+          "id": "4031",
+          "nome": "Canais | RecordTV"
+        },
+        {
+          "id": "3977",
+          "nome": "Canais | Apple TV +"
+        },
+        {
+          "id": "2480",
+          "nome": "Canais | Campeonatos Estaduais"
+        },
+        {
+          "id": "4017",
+          "nome": "Canais | Globos Sul"
+        },
+        {
+          "id": "4018",
+          "nome": "Canais | Globos Nordeste"
+        },
+        {
+          "id": "4019",
+          "nome": "Canais | Globos Centro Oeste"
+        },
+        {
+          "id": "4020",
+          "nome": "Canais | Globos Norte"
+        },
+        {
+          "id": "4",
+          "nome": "Canais | Esportes"
+        },
+        {
+          "id": "3966",
+          "nome": "Canais | Paramount +"
+        },
+        {
+          "id": "488",
+          "nome": "Canais | Premiere"
+        },
+        {
+          "id": "3968",
+          "nome": "Canais | Prime Video"
+        },
+        {
+          "id": "3964",
+          "nome": "Canais | Disney +"
+        },
+        {
+          "id": "3967",
+          "nome": "Canais | DAZN"
+        },
+        {
+          "id": "489",
+          "nome": "Canais | SporTV"
+        },
+        {
+          "id": "490",
+          "nome": "Canais | ESPN"
+        },
+        {
+          "id": "1110",
+          "nome": "Canais | PPV"
+        },
+        {
+          "id": "2113",
+          "nome": "Canais | Max"
+        },
+        {
+          "id": "6",
+          "nome": "Canais | Documentários"
+        },
+        {
+          "id": "5",
+          "nome": "Canais | Infantis"
+        },
+        {
+          "id": "3965",
+          "nome": "Canais | Liga Futsal"
+        },
+        {
+          "id": "3963",
+          "nome": "Canais | NBA"
+        },
+        {
+          "id": "9",
+          "nome": "Canais | Notícias"
+        },
+        {
+          "id": "819",
+          "nome": "Canais | Religiosos"
+        },
+        {
+          "id": "294",
+          "nome": "Canais | Legendados"
+        },
+        {
+          "id": "295",
+          "nome": "Canais | 4K [FHDR]"
+        },
+        {
+          "id": "42",
+          "nome": "Canais | 24 Horas"
+        },
+        {
+          "id": "12",
+          "nome": "Canais | Adultos"
+        },
+        {
+          "id": "4003",
+          "nome": "Canais | [24H] YouTube"
+        },
+        {
+          "id": "4002",
+          "nome": "Canais | [24H] Series"
+        },
+        {
+          "id": "4001",
+          "nome": "Canais | [24H] Pegadinhas"
+        },
+        {
+          "id": "4000",
+          "nome": "Canais | [24H] Outros"
+        },
+        {
+          "id": "3998",
+          "nome": "Canais | [24H] Filmes"
+        },
+        {
+          "id": "3999",
+          "nome": "Canais | [24H] Músicas"
+        },
+        {
+          "id": "3997",
+          "nome": "Canais | [24H] Desenhos"
+        },
+        {
+          "id": "3996",
+          "nome": "Canais | [24H] Animes"
+        },
+        {
+          "id": "3984",
+          "nome": "Canais | Reality Shows"
+        }
+      ]
     },
     {
       "nome": "28-vaiagora",
       "base": "http://vaiagora.vip",
-      "totalCategorias": 0,
-      "totalCanais": 0,
-      "categorias": []
+      "totalCategorias": 43,
+      "totalCanais": 2374,
+      "categorias": [
+        {
+          "id": "4024",
+          "nome": "Canais | Jogos do Dia"
+        },
+        {
+          "id": "10",
+          "nome": "Canais | Variedades"
+        },
+        {
+          "id": "7",
+          "nome": "Canais | Filmes e Séries"
+        },
+        {
+          "id": "491",
+          "nome": "Canais | HBO"
+        },
+        {
+          "id": "492",
+          "nome": "Canais | Telecine"
+        },
+        {
+          "id": "4016",
+          "nome": "Canais | Globos Sudeste"
+        },
+        {
+          "id": "3",
+          "nome": "Canais | Abertos"
+        },
+        {
+          "id": "4031",
+          "nome": "Canais | RecordTV"
+        },
+        {
+          "id": "3977",
+          "nome": "Canais | Apple TV +"
+        },
+        {
+          "id": "2480",
+          "nome": "Canais | Campeonatos Estaduais"
+        },
+        {
+          "id": "4017",
+          "nome": "Canais | Globos Sul"
+        },
+        {
+          "id": "4018",
+          "nome": "Canais | Globos Nordeste"
+        },
+        {
+          "id": "4019",
+          "nome": "Canais | Globos Centro Oeste"
+        },
+        {
+          "id": "4020",
+          "nome": "Canais | Globos Norte"
+        },
+        {
+          "id": "4",
+          "nome": "Canais | Esportes"
+        },
+        {
+          "id": "3966",
+          "nome": "Canais | Paramount +"
+        },
+        {
+          "id": "488",
+          "nome": "Canais | Premiere"
+        },
+        {
+          "id": "3968",
+          "nome": "Canais | Prime Video"
+        },
+        {
+          "id": "3964",
+          "nome": "Canais | Disney +"
+        },
+        {
+          "id": "3967",
+          "nome": "Canais | DAZN"
+        },
+        {
+          "id": "489",
+          "nome": "Canais | SporTV"
+        },
+        {
+          "id": "490",
+          "nome": "Canais | ESPN"
+        },
+        {
+          "id": "1110",
+          "nome": "Canais | PPV"
+        },
+        {
+          "id": "2113",
+          "nome": "Canais | Max"
+        },
+        {
+          "id": "6",
+          "nome": "Canais | Documentários"
+        },
+        {
+          "id": "5",
+          "nome": "Canais | Infantis"
+        },
+        {
+          "id": "3965",
+          "nome": "Canais | Liga Futsal"
+        },
+        {
+          "id": "3963",
+          "nome": "Canais | NBA"
+        },
+        {
+          "id": "9",
+          "nome": "Canais | Notícias"
+        },
+        {
+          "id": "819",
+          "nome": "Canais | Religiosos"
+        },
+        {
+          "id": "294",
+          "nome": "Canais | Legendados"
+        },
+        {
+          "id": "295",
+          "nome": "Canais | 4K [FHDR]"
+        },
+        {
+          "id": "42",
+          "nome": "Canais | 24 Horas"
+        },
+        {
+          "id": "12",
+          "nome": "Canais | Adultos"
+        },
+        {
+          "id": "4003",
+          "nome": "Canais | [24H] YouTube"
+        },
+        {
+          "id": "4002",
+          "nome": "Canais | [24H] Series"
+        },
+        {
+          "id": "4001",
+          "nome": "Canais | [24H] Pegadinhas"
+        },
+        {
+          "id": "4000",
+          "nome": "Canais | [24H] Outros"
+        },
+        {
+          "id": "3998",
+          "nome": "Canais | [24H] Filmes"
+        },
+        {
+          "id": "3999",
+          "nome": "Canais | [24H] Músicas"
+        },
+        {
+          "id": "3997",
+          "nome": "Canais | [24H] Desenhos"
+        },
+        {
+          "id": "3996",
+          "nome": "Canais | [24H] Animes"
+        },
+        {
+          "id": "3984",
+          "nome": "Canais | Reality Shows"
+        }
+      ]
     },
     {
       "nome": "4KPlay",
       "base": "http://4kplay33.icu",
       "totalCategorias": 63,
-      "totalCanais": 9348,
+      "totalCanais": 9350,
       "categorias": [
         {
           "id": "3099",

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33280",
     "type": "tv",
-    "name": "AMC Latin America (1080p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "name": "[ARG] Canal 13 La Rioja",
+    "poster": "http://lgfp.one/WRL4",
+    "background": "http://lgfp.one/WRL4",
+    "logo": "http://lgfp.one/WRL4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "AMC Latin America (1080p) — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "http://45.162.193.35/AMC/index.m3u8"
+    "description": "[ARG] Canal 13 La Rioja — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434304.ts"
   }
 }

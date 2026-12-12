@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37490",
     "type": "tv",
-    "name": "ESPN Deportes HD (720p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "UFC",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN Deportes HD (720p) — FUTUFCTV (sports.m3u)",
-    "url": "http://168.228.44.241:9998/play/a0dz/index.m3u8"
+    "description": "UFC — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jmp2.uk/plu-6792044b680721c77c5b9ba2.m3u8"
   }
 }

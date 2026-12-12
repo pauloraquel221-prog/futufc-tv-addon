@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_36940",
     "type": "tv",
-    "name": "Canal de la Fe (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[CA] Nat Geo Wild",
+    "poster": "http://lgfp.one/WNA3",
+    "background": "http://lgfp.one/WNA3",
+    "logo": "http://lgfp.one/WNA3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Canal de la Fe (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/dad6a736-9efb-40ce-89b6-81d1d54f92bd/master.m3u8"
+    "description": "[CA] Nat Geo Wild — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433153.ts"
   }
 }

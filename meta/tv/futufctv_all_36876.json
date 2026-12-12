@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_36876",
     "type": "tv",
-    "name": "Channel 5 (1080p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[CA] Game TV",
+    "poster": "http://lgfp.one/WMT9",
+    "background": "http://lgfp.one/WMT9",
+    "logo": "http://lgfp.one/WMT9",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Channel 5 (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "http://stream.mcquack.net/291/index.m3u8"
+    "description": "[CA] Game TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433089.ts"
   }
 }

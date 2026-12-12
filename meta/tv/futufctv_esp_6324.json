@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6324",
     "type": "tv",
-    "name": "TNT Sports Argentina (RTMP)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "name": "Nova Sport (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "TNT Sports Argentina (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "http://200.115.120.1:8000/play/ca040/index.m3u8"
+    "description": "Nova Sport (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://nigeriainfofmph923-atunwadigital.streamguys1.com/nigeriainfofmph923/playlist.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3731",
     "type": "tv",
-    "name": "16:30 HAMBURGER SV x SCHALKE 04 1",
-    "poster": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+    "name": "VIVA [SD]",
+    "poster": "http://lgfp.one/AJM",
+    "background": "http://lgfp.one/AJM",
+    "logo": "http://lgfp.one/AJM",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "16:30 HAMBURGER SV x SCHALKE 04 1 — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2409815.ts"
+    "description": "VIVA [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/123.ts"
   }
 }

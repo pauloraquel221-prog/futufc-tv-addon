@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33507",
     "type": "tv",
-    "name": "Radio Maria TV (1080p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] MTV",
+    "poster": "http://lgfp.one/WOW2",
+    "background": "http://lgfp.one/WOW2",
+    "logo": "http://lgfp.one/WOW2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Radio Maria TV (1080p) — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://radiomaria.inovanex.stream/stream.m3u8"
+    "description": "[DE] MTV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433632.ts"
   }
 }

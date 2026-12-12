@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TSN (HLS)",
+      "url": "https://xxx.sdhdbd1.com/52av/20191212/%e4%b8%ad%e6%96%87%e5%ad%97%e5%b9%95/%e5%8f%8b%e4%ba%ba%e3%81%ae%e5%a6%bb%e3%81%af%e3%83%89%e3%82%b9%e3%82%b1/SD/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

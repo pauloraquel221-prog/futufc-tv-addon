@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5992",
     "type": "tv",
-    "name": "DirecTV Sports (M3U)",
+    "name": "Claro Sports 1 (HLS)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "DirecTV Sports (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://unlimited4-us.dps.live/agricultura/gotardis/audio/now/livestream1.m3u8"
+    "description": "Claro Sports 1 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8"
   }
 }

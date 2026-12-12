@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8632",
     "type": "tv",
-    "name": "[AU] 7 Two",
-    "poster": "http://lgfp.one/WTH0",
-    "background": "http://lgfp.one/WTH0",
-    "logo": "http://lgfp.one/WTH0",
+    "name": "[ZA] sky News",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[AU] 7 Two — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434780.ts"
+    "description": "[ZA] sky News — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433490.ts"
   }
 }

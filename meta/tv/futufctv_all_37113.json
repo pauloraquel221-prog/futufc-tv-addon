@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37113",
     "type": "tv",
-    "name": "FNX [Geo-blocked]",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[PT] Mezzo",
+    "poster": "http://lgfp.one/WNR6",
+    "background": "http://lgfp.one/WNR6",
+    "logo": "http://lgfp.one/WNR6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "FNX [Geo-blocked] — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "https://castus-vod-dev.s3.amazonaws.com/vod_clients/kvcr/live/ch1/video.m3u8"
+    "description": "[PT] Mezzo — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433326.ts"
   }
 }

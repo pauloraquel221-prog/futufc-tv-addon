@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_872",
     "type": "tv",
-    "name": "TELECINE TOUCH SD",
-    "poster": "https://img.onetv.plus/icones_channels/Telecine_Touch_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Telecine_Touch_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Telecine_Touch_HD.png",
+    "name": "Telecine Premium FHD [H265]",
+    "poster": "http://clbtw.net/static/logos/canais/telecinepremium.png",
+    "background": "http://clbtw.net/static/logos/canais/telecinepremium.png",
+    "logo": "http://clbtw.net/static/logos/canais/telecinepremium.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TELECINE TOUCH SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438079.ts"
+    "description": "Telecine Premium FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72363.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34435",
     "type": "tv",
-    "name": "BBC One (RTMP)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[USA] GAC Family HD",
+    "poster": "http://lgfp.one/WDJ8",
+    "background": "http://lgfp.one/WDJ8",
+    "logo": "http://lgfp.one/WDJ8",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "BBC One (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "https://rtmp-vl.fidion.de/live/tvrt.m3u8"
+    "description": "[USA] GAC Family HD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/430648.ts"
   }
 }

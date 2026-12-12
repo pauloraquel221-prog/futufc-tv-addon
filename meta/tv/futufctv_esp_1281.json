@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1281",
     "type": "tv",
-    "name": "[DE] PRIME EVENT 7",
-    "poster": "http://lgfp.one/WRC0",
-    "background": "http://lgfp.one/WRC0",
-    "logo": "http://lgfp.one/WRC0",
+    "name": "[USA] CBS NEWS MINNESOTA",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[DE] PRIME EVENT 7 — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434210.ts"
+    "description": "[USA] CBS NEWS MINNESOTA — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431368.ts"
   }
 }

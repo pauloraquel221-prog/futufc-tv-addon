@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_all_37922",
     "type": "tv",
-    "name": "Arena Sport 1",
+    "name": "Sportsnet West (HLS)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Arena Sport 1 — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Sportsnet West (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8"
   }
 }

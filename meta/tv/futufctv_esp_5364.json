@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5364",
     "type": "tv",
-    "name": "Sportsnet Ontario (M3U)",
+    "name": "Sportsnet West (M3U8)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet Ontario (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://localhost:8898/tsf4mst.m3u?&pkid=0&tmp=1&portal=1&channel=http://ksportiptv.com:1557/live/mix17/7NKUutyFUc/4034.ts"
+    "description": "Sportsnet West (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/0e0b3c1bc080847844e80103a6f25d3b.m3u8"
   }
 }

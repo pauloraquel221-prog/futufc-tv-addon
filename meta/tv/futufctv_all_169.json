@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_169",
     "type": "tv",
-    "name": "GLOBO SC - NSC JOINVILLE FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Discovery World SD",
+    "poster": "http://clbtw.net/static/logos/canais/discoveryworld.png",
+    "background": "http://clbtw.net/static/logos/canais/discoveryworld.png",
+    "logo": "http://clbtw.net/static/logos/canais/discoveryworld.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO SC - NSC JOINVILLE FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235383.ts"
+    "description": "Discovery World SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71890.ts"
   }
 }

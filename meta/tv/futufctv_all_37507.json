@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37507",
     "type": "tv",
-    "name": "Extreme Sports Channel (576p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png",
+    "name": "WITI-DT1 (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Extreme Sports Channel (576p) — FUTUFCTV (sports.m3u)",
-    "url": "http://46.32.176.50/extremesport/index.m3u8"
+    "description": "WITI-DT1 (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8"
   }
 }

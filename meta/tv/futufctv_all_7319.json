@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_7319",
     "type": "tv",
-    "name": "[TR] S Sport 2",
-    "poster": "http://lgfp.one/WYQ0",
-    "background": "http://lgfp.one/WYQ0",
-    "logo": "http://lgfp.one/WYQ0",
+    "name": "[ES] DAZN F1",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[TR] S Sport 2 — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436179.ts"
+    "description": "[ES] DAZN F1 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434492.ts"
   }
 }

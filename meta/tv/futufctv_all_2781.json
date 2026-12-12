@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2781",
     "type": "tv",
-    "name": "CANAL BRASIL SD",
-    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s",
-    "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s",
+    "name": "GLOBO INTER TV DOS VALES [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL BRASIL SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438151.ts"
+    "description": "GLOBO INTER TV DOS VALES [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/408.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37463",
     "type": "tv",
-    "name": "Dynamo Kyiv TV (1080p)",
-    "poster": "https://i.imgur.com/ymxmyyG.png",
-    "background": "https://i.imgur.com/ymxmyyG.png",
-    "logo": "https://i.imgur.com/ymxmyyG.png",
+    "name": "Strongman Champions League (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Dynamo Kyiv TV (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://stream.mcquack.net/396/index.m3u8"
+    "description": "Strongman Champions League (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8"
   }
 }

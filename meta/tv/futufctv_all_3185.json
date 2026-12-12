@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3185",
     "type": "tv",
-    "name": "SBT CUIABÁ HD",
-    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "name": "IMPD TV [HD]",
+    "poster": "http://lgfp.one/RNB9",
+    "background": "http://lgfp.one/RNB9",
+    "logo": "http://lgfp.one/RNB9",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SBT CUIABÁ HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2335175.ts"
+    "description": "IMPD TV [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356714.ts"
   }
 }

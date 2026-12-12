@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_401",
     "type": "tv",
-    "name": "ELEVEN SPORTS 3 HD",
-    "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png",
-    "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png",
-    "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png",
+    "name": "UFC FIGHT PASS 3",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ELEVEN SPORTS 3 HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/233157.ts"
+    "description": "UFC FIGHT PASS 3 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132343.ts"
   }
 }

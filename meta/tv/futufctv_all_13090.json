@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_13090",
     "type": "tv",
-    "name": "[SP] METROPOLITANA FM - 101.9 FM",
-    "poster": "http://lgfp.one/PND1",
-    "background": "http://lgfp.one/PND1",
-    "logo": "http://lgfp.one/PND1",
+    "name": "WARNER CHANNEL [SD]",
+    "poster": "http://lgfp.one/ARL",
+    "background": "http://lgfp.one/ARL",
+    "logo": "http://lgfp.one/ARL",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[SP] METROPOLITANA FM - 101.9 FM — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/320369.ts"
+    "description": "WARNER CHANNEL [SD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/345.ts"
   }
 }

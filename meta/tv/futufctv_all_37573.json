@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37573",
     "type": "tv",
-    "name": "MLB Strike Zone (720p)",
-    "poster": "https://i.imgur.com/uMI1ySO.png",
-    "background": "https://i.imgur.com/uMI1ySO.png",
-    "logo": "https://i.imgur.com/uMI1ySO.png",
+    "name": "UFC Fight Pass (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MLB Strike Zone (720p) — FUTUFCTV (sports.m3u)",
-    "url": "http://23.237.104.106:8080/USA_MLB_STRIKE_ZONE/index.m3u8"
+    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://mfjysqn.smart-tv.xyz//live/6649701422/3968425942/212529.m3u8"
   }
 }

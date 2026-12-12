@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5255",
     "type": "tv",
-    "name": "CBS (HLS)",
+    "name": "CBS (M3U8)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "CBS (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://103.199.161.254/Content/bbcworld/Live/Channel(BBCworld)/index.m3u8"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://itpolly.iptv.digijadoo.net/live/nat_geo_wild/chunks.m3u8"
   }
 }

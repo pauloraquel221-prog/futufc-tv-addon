@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_91",
     "type": "tv",
-    "name": "GLOBO RO - AMAZONICA PORTO VELHO FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Cartoon Network HD",
+    "poster": "http://clbtw.net/static/logos/canais/cartoon.png",
+    "background": "http://clbtw.net/static/logos/canais/cartoon.png",
+    "logo": "http://clbtw.net/static/logos/canais/cartoon.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO RO - AMAZONICA PORTO VELHO FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234247.ts"
+    "description": "Cartoon Network HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71831.ts"
   }
 }

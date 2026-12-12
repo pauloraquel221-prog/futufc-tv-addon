@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3192",
     "type": "tv",
-    "name": "SBT RIBEIRÃO PRETO HD",
-    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "name": "ISTV [HD]",
+    "poster": "http://lgfp.one/QCX8",
+    "background": "http://lgfp.one/QCX8",
+    "logo": "http://lgfp.one/QCX8",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SBT RIBEIRÃO PRETO HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2335182.ts"
+    "description": "ISTV [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/333096.ts"
   }
 }

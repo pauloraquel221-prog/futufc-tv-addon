@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1895",
     "type": "tv",
-    "name": "[PT] NBA TV",
-    "poster": "http://lgfp.one/WNS5",
-    "background": "http://lgfp.one/WNS5",
-    "logo": "http://lgfp.one/WNS5",
+    "name": "[UK] Sky Store Sci-Fi FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[PT] NBA TV — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433335.ts"
+    "description": "[UK] Sky Store Sci-Fi FHD — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/435613.ts"
   }
 }

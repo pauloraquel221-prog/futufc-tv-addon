@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_3239",
     "type": "tv",
-    "name": "[CA] SportsNet Ontario",
-    "poster": "http://lgfp.one/WNF0",
-    "background": "http://lgfp.one/WNF0",
-    "logo": "http://lgfp.one/WNF0",
+    "name": "Premiere Clubes HD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[CA] SportsNet Ontario — FUTUFCTV (16-oneplayfastpro)",
-    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/433200.ts"
+    "description": "Premiere Clubes HD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72265.ts"
   }
 }

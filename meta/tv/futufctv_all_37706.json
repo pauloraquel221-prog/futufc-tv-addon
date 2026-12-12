@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37706",
     "type": "tv",
-    "name": "Swerve Combat (1080p)",
-    "poster": "https://i.imgur.com/eFZh7aG.png",
-    "background": "https://i.imgur.com/eFZh7aG.png",
-    "logo": "https://i.imgur.com/eFZh7aG.png",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Swerve Combat (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://210.210.155.66/h/h29/02.m3u8"
   }
 }

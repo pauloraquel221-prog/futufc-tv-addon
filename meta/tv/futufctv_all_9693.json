@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_9693",
     "type": "tv",
-    "name": "[DE] DYN SPORT MIX",
-    "poster": "http://lgfp.one/WQL9",
-    "background": "http://lgfp.one/WQL9",
-    "logo": "http://lgfp.one/WQL9",
+    "name": "[USA] Fox News",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[DE] DYN SPORT MIX — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434049.ts"
+    "description": "[USA] Fox News — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431506.ts"
   }
 }

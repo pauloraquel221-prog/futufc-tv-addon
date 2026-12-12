@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2737",
     "type": "tv",
-    "name": "TELECINE FUN HD",
-    "poster": "https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png",
+    "name": "FISH TV [FHD]",
+    "poster": "http://lgfp.one/AIR",
+    "background": "http://lgfp.one/AIR",
+    "logo": "http://lgfp.one/AIR",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TELECINE FUN HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438059.ts"
+    "description": "FISH TV [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/100.ts"
   }
 }

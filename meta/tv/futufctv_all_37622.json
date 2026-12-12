@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37622",
     "type": "tv",
-    "name": "PX Sports (1080p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/PX_Sports_-_Logo.png/960px-PX_Sports_-_Logo.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/PX_Sports_-_Logo.png/960px-PX_Sports_-_Logo.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/PX_Sports_-_Logo.png/960px-PX_Sports_-_Logo.png",
+    "name": "UFC Fight Pass (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "PX Sports (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://38.252.238.18:8000/play/a02f/index.m3u8"
+    "description": "UFC Fight Pass (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://hls-gateway.vpstv.net/streams/709375.m3u8"
   }
 }

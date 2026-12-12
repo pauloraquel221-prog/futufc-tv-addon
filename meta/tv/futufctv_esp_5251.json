@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5251",
     "type": "tv",
-    "name": "CBS (RTMP)",
+    "name": "CBS (M3U8)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "CBS (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/bc949011-1dd8-4d10-596c-f6910d4a9cf7.m3u8"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://streamidvo.multitvsolution.in/DiscoverScienceEng-a/playlist.m3u8"
   }
 }

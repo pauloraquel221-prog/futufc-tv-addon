@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_851",
     "type": "tv",
-    "name": "DISCOVERY TURBO SD",
-    "poster": "https://img.onetv.plus/icones_channels/DISCOVERY_TURBO_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/DISCOVERY_TURBO_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/DISCOVERY_TURBO_HD.png",
+    "name": "Telecine Cult HD [LEG]",
+    "poster": "http://clbtw.net/static/logos/canais/telecinecult.png",
+    "background": "http://clbtw.net/static/logos/canais/telecinecult.png",
+    "logo": "http://clbtw.net/static/logos/canais/telecinecult.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DISCOVERY TURBO SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438023.ts"
+    "description": "Telecine Cult HD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90664.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1024",
     "type": "tv",
-    "name": "GLOBO ES - TV GAZETA NOROESTE SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "[24H] A Grande Familia [S14]",
+    "poster": "http://24horas.cc:80/images/2d7237ce9e23a187279646c86674b536.jpg",
+    "background": "http://24horas.cc:80/images/2d7237ce9e23a187279646c86674b536.jpg",
+    "logo": "http://24horas.cc:80/images/2d7237ce9e23a187279646c86674b536.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO ES - TV GAZETA NOROESTE SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1601656.ts"
+    "description": "[24H] A Grande Familia [S14] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137426.ts"
   }
 }

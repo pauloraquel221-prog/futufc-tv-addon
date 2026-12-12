@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33235",
     "type": "tv",
-    "name": "AMC",
-    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/amc-blanco.png",
-    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/amc-blanco.png",
-    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/amc-blanco.png",
+    "name": "[BO] PTV",
+    "poster": "http://lgfp.one/WSA6",
+    "background": "http://lgfp.one/WSA6",
+    "logo": "http://lgfp.one/WSA6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "AMC — FUTUFCTV (lista1.m3u)",
-    "url": "http://181.78.197.59:8000/play/a06w/index.m3u8"
+    "description": "[BO] PTV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434456.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32895",
     "type": "tv",
-    "name": "TSN 5 (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[AU] SBS Food Network",
+    "poster": "http://lgfp.one/WTK2",
+    "background": "http://lgfp.one/WTK2",
+    "logo": "http://lgfp.one/WTK2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TSN 5 (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://stream.ssh101.com/hls/103654.m3u8"
+    "description": "[AU] SBS Food Network — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434812.ts"
   }
 }

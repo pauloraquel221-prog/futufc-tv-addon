@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6744",
     "type": "tv",
-    "name": "DAZN 2",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "name": "Win Sports (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "DAZN 2 — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Win Sports (M3U8) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33407",
     "type": "tv",
-    "name": "America TV (1080p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] MDR Fernsehen Sachsen",
+    "poster": "http://lgfp.one/WOM2",
+    "background": "http://lgfp.one/WOM2",
+    "logo": "http://lgfp.one/WOM2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "America TV (1080p) — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "http://playcom.trapemn.tv:1935/transcoderip/america.stream/playlist.m3u8"
+    "description": "[DE] MDR Fernsehen Sachsen — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433532.ts"
   }
 }

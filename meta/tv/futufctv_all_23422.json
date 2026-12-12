@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23422",
     "type": "tv",
-    "name": "RecordTV Leste [SD]",
-    "poster": "http://lgfp.one/VMR9",
-    "background": "http://lgfp.one/VMR9",
-    "logo": "http://lgfp.one/VMR9",
+    "name": "ESPN 4 HD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RecordTV Leste [SD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/421430.ts"
+    "description": "ESPN 4 HD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71960.ts"
   }
 }

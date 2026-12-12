@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6312",
     "type": "tv",
-    "name": "Win Sports (RTMP)",
+    "name": "S Sport Plus (M3U8)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Win Sports (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "https://liveingesta118.cdnmedia.tv/tvtelemedellinlive/smil:rtmp01.smil/playlist.m3u8"
+    "description": "S Sport Plus (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://anthology-live.duckdns.org/live/ssportplus2.m3u8?username=anthology&password=falsisdevwashere&source=mahsunsports"
   }
 }

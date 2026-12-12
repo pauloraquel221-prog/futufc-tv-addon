@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_4990",
     "type": "tv",
-    "name": "UFC Fight Pass (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "TR Sport (480p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://ch.iptvmate.net/cba98263c52d070dd5478e36b3adeb8a.m3u8"
+    "description": "TR Sport (480p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://livetr.teleromagna.it/mia/live/playlist.m3u8"
   }
 }

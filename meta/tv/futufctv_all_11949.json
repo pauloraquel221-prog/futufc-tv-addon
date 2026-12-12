@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_11949",
     "type": "tv",
-    "name": "[USA] Wormtown",
-    "poster": "http://lgfp.one/WKC3",
-    "background": "http://lgfp.one/WKC3",
-    "logo": "http://lgfp.one/WKC3",
+    "name": "DAZN 2 [HD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[USA] Wormtown — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/432393.ts"
+    "description": "DAZN 2 [HD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/132329.ts"
   }
 }

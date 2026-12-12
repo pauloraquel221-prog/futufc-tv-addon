@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_567",
     "type": "tv",
-    "name": "HBO XTREME HD LEGENDADO",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_XTREME_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_XTREME_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_XTREME_HD.png",
+    "name": "ID 4K",
+    "poster": "http://clbtw.net/static/logos/canais/id.png",
+    "background": "http://clbtw.net/static/logos/canais/id.png",
+    "logo": "http://clbtw.net/static/logos/canais/id.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO XTREME HD LEGENDADO — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235822.ts"
+    "description": "ID 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90243.ts"
   }
 }

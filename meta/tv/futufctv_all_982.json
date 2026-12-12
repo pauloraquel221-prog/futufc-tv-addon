@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_982",
     "type": "tv",
-    "name": "LIFETIME HD",
-    "poster": "https://img.onetv.plus/icones_channels/LIFE_TIME.png",
-    "background": "https://img.onetv.plus/icones_channels/LIFE_TIME.png",
-    "logo": "https://img.onetv.plus/icones_channels/LIFE_TIME.png",
+    "name": "Zoomoo HD",
+    "poster": "http://gstaticontent.com/images/5dab2df694584172699383cdb1100c18.jpg",
+    "background": "http://gstaticontent.com/images/5dab2df694584172699383cdb1100c18.jpg",
+    "logo": "http://gstaticontent.com/images/5dab2df694584172699383cdb1100c18.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "LIFETIME HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235764.ts"
+    "description": "Zoomoo HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/104935.ts"
   }
 }

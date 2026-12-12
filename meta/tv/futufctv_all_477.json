@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_477",
     "type": "tv",
-    "name": "CANAL TV CULTURA FHD",
-    "poster": "https://img.onetv.plus/icones_channels/TV_Cultura.png",
-    "background": "https://img.onetv.plus/icones_channels/TV_Cultura.png",
-    "logo": "https://img.onetv.plus/icones_channels/TV_Cultura.png",
+    "name": "H2 FHD",
+    "poster": "http://clbtw.net/static/logos/canais/h2.png",
+    "background": "http://clbtw.net/static/logos/canais/h2.png",
+    "logo": "http://clbtw.net/static/logos/canais/h2.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL TV CULTURA FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235942.ts"
+    "description": "H2 FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72106.ts"
   }
 }

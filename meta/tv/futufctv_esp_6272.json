@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6272",
     "type": "tv",
-    "name": "Nova Sport 1 (M3U)",
+    "name": "Arena Sport 2 (HLS)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Nova Sport 1 (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8"
+    "description": "Arena Sport 2 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8"
   }
 }

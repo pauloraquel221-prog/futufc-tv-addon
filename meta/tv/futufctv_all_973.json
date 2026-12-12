@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_973",
     "type": "tv",
-    "name": "FASHION TV HD",
-    "poster": "https://img.onetv.plus/icones_channels/Fashion_TV.png",
-    "background": "https://img.onetv.plus/icones_channels/Fashion_TV.png",
-    "logo": "https://img.onetv.plus/icones_channels/Fashion_TV.png",
+    "name": "Warner Channel SD [LEG]",
+    "poster": "http://clbtw.net/static/logos/canais/warner.png",
+    "background": "http://clbtw.net/static/logos/canais/warner.png",
+    "logo": "http://clbtw.net/static/logos/canais/warner.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "FASHION TV HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235755.ts"
+    "description": "Warner Channel SD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90648.ts"
   }
 }

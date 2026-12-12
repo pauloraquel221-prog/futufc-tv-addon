@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_65",
     "type": "tv",
-    "name": "GLOBO MS - MORENA CAMPO GRANDE FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Canal Brasil 4K",
+    "poster": "http://clbtw.net/static/logos/canais/canalbrasil.png",
+    "background": "http://clbtw.net/static/logos/canais/canalbrasil.png",
+    "logo": "http://clbtw.net/static/logos/canais/canalbrasil.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO MS - MORENA CAMPO GRANDE FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234225.ts"
+    "description": "Canal Brasil 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103518.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23298",
     "type": "tv",
-    "name": "NOVO TEMPO [FHD]",
-    "poster": "http://lgfp.one/VQD",
-    "background": "http://lgfp.one/VQD",
-    "logo": "http://lgfp.one/VQD",
+    "name": "Canal Brasil SD",
+    "poster": "http://vaiagora.vip/static/logos/canais/canalbrasil.png",
+    "background": "http://vaiagora.vip/static/logos/canais/canalbrasil.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/canalbrasil.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "NOVO TEMPO [FHD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/329734.ts"
+    "description": "Canal Brasil SD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71819.ts"
   }
 }

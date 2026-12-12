@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_933",
     "type": "tv",
-    "name": "TCM HD",
-    "poster": "https://img.onetv.plus/icones_channels/TCM.png",
-    "background": "https://img.onetv.plus/icones_channels/TCM.png",
-    "logo": "https://img.onetv.plus/icones_channels/TCM.png",
+    "name": "TV Gazeta SP 4K",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TCM HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438208.ts"
+    "description": "TV Gazeta SP 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/178520.ts"
   }
 }

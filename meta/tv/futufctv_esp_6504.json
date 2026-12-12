@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6504",
     "type": "tv",
-    "name": "ERT Sports 2 (1080p)",
-    "poster": "https://i.imgur.com/b2SNQPi.png",
-    "background": "https://i.imgur.com/b2SNQPi.png",
-    "logo": "https://i.imgur.com/b2SNQPi.png",
+    "name": "Band Sports (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ERT Sports 2 (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://hbbtvapp.ert.gr/stream.php/v/vid_ertplay2_mpeg.2ts"
+    "description": "Band Sports (720p) — FUTUFCTV (ativo_ESPORTES_LUTAS_DAZN.m3u)",
+    "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8"
   }
 }

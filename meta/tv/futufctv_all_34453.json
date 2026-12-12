@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34453",
     "type": "tv",
-    "name": "ITV (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[USA] HLN",
+    "poster": "http://lgfp.one/WDL6",
+    "background": "http://lgfp.one/WDL6",
+    "logo": "http://lgfp.one/WDL6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ITV (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "http://zh.sqitv.com:888/hls/62/index.m3u8"
+    "description": "[USA] HLN — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/430666.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_36832",
     "type": "tv",
-    "name": "Televízia OSEM (360p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[CA] CTV 2 Ottawa",
+    "poster": "http://lgfp.one/WMP5",
+    "background": "http://lgfp.one/WMP5",
+    "logo": "http://lgfp.one/WMP5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Televízia OSEM (360p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/playlist.m3u8"
+    "description": "[CA] CTV 2 Ottawa — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433045.ts"
   }
 }

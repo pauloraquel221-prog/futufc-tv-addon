@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_all_38002",
     "type": "tv",
-    "name": "MLB",
+    "name": "TVA Sports (RTMP)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MLB — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "TVA Sports (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://rtmp.infomaniak.ch/livecast/beats_1/playlist.m3u8"
   }
 }

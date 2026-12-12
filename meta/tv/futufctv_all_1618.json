@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1618",
     "type": "tv",
-    "name": "Molang",
-    "poster": "https://image.tmdb.org/t/p/w500/vHOKin5FECNxC6Nuv0Z7TDjPR9g.png",
-    "background": "https://image.tmdb.org/t/p/w500/vHOKin5FECNxC6Nuv0Z7TDjPR9g.png",
-    "logo": "https://image.tmdb.org/t/p/w500/vHOKin5FECNxC6Nuv0Z7TDjPR9g.png",
+    "name": "[24H] South Park [S14]",
+    "poster": "http://24horas.cc:80/images/6199d612369be999c9730d63857d5541.jpg",
+    "background": "http://24horas.cc:80/images/6199d612369be999c9730d63857d5541.jpg",
+    "logo": "http://24horas.cc:80/images/6199d612369be999c9730d63857d5541.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Molang — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342669.ts"
+    "description": "[24H] South Park [S14] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137044.ts"
   }
 }

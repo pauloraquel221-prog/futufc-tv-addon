@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_74",
     "type": "tv",
-    "name": "GLOBO PB - CABO BRANCO FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Canal Rural 4K",
+    "poster": "http://gstaticontent.com/images/fd9212142eedf1910dcba86a14dfdd81.png",
+    "background": "http://gstaticontent.com/images/fd9212142eedf1910dcba86a14dfdd81.png",
+    "logo": "http://gstaticontent.com/images/fd9212142eedf1910dcba86a14dfdd81.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO PB - CABO BRANCO FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234234.ts"
+    "description": "Canal Rural 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/178516.ts"
   }
 }

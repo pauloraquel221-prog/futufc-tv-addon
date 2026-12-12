@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33962",
     "type": "tv",
-    "name": "TNT Sports 1 (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "name": "[DE] Eagle Cinema Abenteuer",
+    "poster": "http://lgfp.one/WQP7",
+    "background": "http://lgfp.one/WQP7",
+    "logo": "http://lgfp.one/WQP7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TNT Sports 1 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8"
+    "description": "[DE] Eagle Cinema Abenteuer — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434087.ts"
   }
 }

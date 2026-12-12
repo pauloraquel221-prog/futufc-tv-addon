@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_36793",
     "type": "tv",
-    "name": "KHL (576p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[CA] CBC Winnipeg",
+    "poster": "http://lgfp.one/WML6",
+    "background": "http://lgfp.one/WML6",
+    "logo": "http://lgfp.one/WML6",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "KHL (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "http://176.118.197.101/KHL/index.m3u8"
+    "description": "[CA] CBC Winnipeg — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433006.ts"
   }
 }

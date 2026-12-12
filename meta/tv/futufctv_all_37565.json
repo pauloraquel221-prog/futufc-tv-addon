@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37565",
     "type": "tv",
-    "name": "Match! Planeta (576p)",
-    "poster": "https://i.imgur.com/vhyMb9D.png",
-    "background": "https://i.imgur.com/vhyMb9D.png",
-    "logo": "https://i.imgur.com/vhyMb9D.png",
+    "name": "UFC Fight Pass (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Match! Planeta (576p) — FUTUFCTV (sports.m3u)",
-    "url": "https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv"
+    "description": "UFC Fight Pass (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/4bcdde239ae68dc5aefd7137d83dc40b.m3u8"
   }
 }

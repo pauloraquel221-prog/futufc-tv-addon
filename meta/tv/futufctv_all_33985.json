@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33985",
     "type": "tv",
-    "name": "Eurosport (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "name": "[DE] EB Collection Zurück in die Zukunft",
+    "poster": "http://lgfp.one/WQS0",
+    "background": "http://lgfp.one/WQS0",
+    "logo": "http://lgfp.one/WQS0",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Eurosport (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "https://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/219/stream.m3u8"
+    "description": "[DE] EB Collection Zurück in die Zukunft — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434110.ts"
   }
 }

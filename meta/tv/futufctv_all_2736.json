@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2736",
     "type": "tv",
-    "name": "TELECINE FUN SD",
-    "poster": "https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png",
+    "name": "FILM&ARTS [SD]",
+    "poster": "http://lgfp.one/ARO",
+    "background": "http://lgfp.one/ARO",
+    "logo": "http://lgfp.one/ARO",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TELECINE FUN SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438061.ts"
+    "description": "FILM&ARTS [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/348.ts"
   }
 }

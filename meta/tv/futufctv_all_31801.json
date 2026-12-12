@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_31801",
     "type": "tv",
-    "name": "ESPN 2",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[UK] Aljazeera Channel",
+    "poster": "http://lgfp.one/WVM2",
+    "background": "http://lgfp.one/WVM2",
+    "logo": "http://lgfp.one/WVM2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 2 — FUTUFCTV (deportes_chile.m3u)",
-    "url": "http://45.173.231.22:8000/play/a08a/index.m3u8"
+    "description": "[UK] Aljazeera Channel — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/435352.ts"
   }
 }

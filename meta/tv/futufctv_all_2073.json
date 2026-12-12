@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2073",
     "type": "tv",
-    "name": "GLOBO RJ - INTERTV SERRA MAR FHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "[24H] O Aquario",
+    "poster": "http://24horas.cc:80/images/2631c86660fcf9b8f696555289d2ee0f.jpg",
+    "background": "http://24horas.cc:80/images/2631c86660fcf9b8f696555289d2ee0f.jpg",
+    "logo": "http://24horas.cc:80/images/2631c86660fcf9b8f696555289d2ee0f.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO RJ - INTERTV SERRA MAR FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/235411.ts"
+    "description": "[24H] O Aquario — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306856.ts"
   }
 }

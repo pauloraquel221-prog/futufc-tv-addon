@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6663",
     "type": "tv",
-    "name": "Eurosport 1 (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "name": "Sport 3 (1080p)",
+    "poster": "https://i.imgur.com/qkvavfH.png",
+    "background": "https://i.imgur.com/qkvavfH.png",
+    "logo": "https://i.imgur.com/qkvavfH.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Eurosport 1 (M3U8) — FUTUFCTV (ufc_lista.m3u)",
-    "url": "http://cdnx1.plusx.tv:8880/263/mono.m3u8?token=35961652592f488c012222"
+    "description": "Sport 3 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://stream.mcquack.net/393/index.m3u8"
   }
 }

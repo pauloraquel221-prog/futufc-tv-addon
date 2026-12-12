@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_24010",
     "type": "tv",
-    "name": "[24H] Bob Esponja Calca Quadrada [S10]",
-    "poster": "http://lgfp.one/CUE2",
-    "background": "http://lgfp.one/CUE2",
-    "logo": "http://lgfp.one/CUE2",
+    "name": "SBT RJ HD",
+    "poster": "http://vaiagora.vip/static/logos/canais/sbt.png",
+    "background": "http://vaiagora.vip/static/logos/canais/sbt.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/sbt.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[24H] Bob Esponja Calca Quadrada [S10] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/227520.ts"
+    "description": "SBT RJ HD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/108682.ts"
   }
 }

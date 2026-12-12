@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1321",
     "type": "tv",
-    "name": "SBT RN HD",
-    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
-    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "name": "[24H] iCarly (2021)",
+    "poster": "http://24horas.cc:80/images/2004099e73fdea89e53b2b897e75c29d.jpg",
+    "background": "http://24horas.cc:80/images/2004099e73fdea89e53b2b897e75c29d.jpg",
+    "logo": "http://24horas.cc:80/images/2004099e73fdea89e53b2b897e75c29d.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SBT RN HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2335184.ts"
+    "description": "[24H] iCarly (2021) — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135455.ts"
   }
 }

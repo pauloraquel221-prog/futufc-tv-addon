@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5645",
     "type": "tv",
-    "name": "Fox Deportes (M3U)",
+    "name": "Fox Sports 3 (HLS)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Deportes (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://stream.flynetwifi.com:1935/live/mobile-132/playlist.m3u8"
+    "description": "Fox Sports 3 (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://31.220.41.111:80/LiveEdgeTesting/FoxSports2SD/playlist.m3u8?token="
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1170",
     "type": "tv",
-    "name": "LMC + FHD",
-    "poster": "https://img.onetv.plus/icones_channels/LMC%2B.png",
-    "background": "https://img.onetv.plus/icones_channels/LMC%2B.png",
-    "logo": "https://img.onetv.plus/icones_channels/LMC%2B.png",
+    "name": "[24H] Chuck Norris O Homem da Lei [S06]",
+    "poster": "http://24horas.cc:80/images/66cb290ecfb0cc203127020260eea84b.jpg",
+    "background": "http://24horas.cc:80/images/66cb290ecfb0cc203127020260eea84b.jpg",
+    "logo": "http://24horas.cc:80/images/66cb290ecfb0cc203127020260eea84b.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "LMC + FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2053460.ts"
+    "description": "[24H] Chuck Norris O Homem da Lei [S06] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138785.ts"
   }
 }

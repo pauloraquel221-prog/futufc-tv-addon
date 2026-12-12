@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32508",
     "type": "tv",
-    "name": "CBS (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "name": "[FR] C News",
+    "poster": "http://lgfp.one/WUC2",
+    "background": "http://lgfp.one/WUC2",
+    "logo": "http://lgfp.one/WUC2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://51.15.8.16:8081/lolind2/pogo/playlist.m3u8"
+    "description": "[FR] C News — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434992.ts"
   }
 }

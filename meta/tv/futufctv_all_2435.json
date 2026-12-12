@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2435",
     "type": "tv",
-    "name": "HBO SD LEGENDADO",
-    "poster": "http://www.tmsimg.com/assets/s76101_ll_h3_aa.png",
-    "background": "http://www.tmsimg.com/assets/s76101_ll_h3_aa.png",
-    "logo": "http://www.tmsimg.com/assets/s76101_ll_h3_aa.png",
+    "name": "BAND NEWS [SD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO SD LEGENDADO — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/235827.ts"
+    "description": "BAND NEWS [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/520.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8465",
     "type": "tv",
-    "name": "[FR] Tebesud",
-    "poster": "http://lgfp.one/WUV0",
-    "background": "http://lgfp.one/WUV0",
-    "logo": "http://lgfp.one/WUV0",
+    "name": "[DE] Sky Cinema Special",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] Tebesud — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435180.ts"
+    "description": "[DE] Sky Cinema Special — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434190.ts"
   }
 }

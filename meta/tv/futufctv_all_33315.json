@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33315",
     "type": "tv",
-    "name": "Discovery Science",
-    "poster": "https://commons.wikimedia.org/wiki/File:Discovery_Science_-_Logo_2012.svg",
-    "background": "https://commons.wikimedia.org/wiki/File:Discovery_Science_-_Logo_2012.svg",
-    "logo": "https://commons.wikimedia.org/wiki/File:Discovery_Science_-_Logo_2012.svg",
+    "name": "[ARG] Canal E HD",
+    "poster": "http://lgfp.one/WRO9",
+    "background": "http://lgfp.one/WRO9",
+    "logo": "http://lgfp.one/WRO9",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Discovery Science — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "http://181.78.0.107:8006/play/a04g/index.m3u8"
+    "description": "[ARG] Canal E HD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434339.ts"
   }
 }

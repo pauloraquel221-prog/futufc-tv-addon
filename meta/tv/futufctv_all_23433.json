@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23433",
     "type": "tv",
-    "name": "RECORDTV MG [HD]",
-    "poster": "http://lgfp.one/AHC",
-    "background": "http://lgfp.one/AHC",
-    "logo": "http://lgfp.one/AHC",
+    "name": "ESPN SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RECORDTV MG [HD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/58.ts"
+    "description": "ESPN SD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71914.ts"
   }
 }

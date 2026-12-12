@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_31832",
     "type": "tv",
-    "name": "CCTV-Storm Football (1080p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "name": "[UK] CGTN English",
+    "poster": "http://lgfp.one/WVP3",
+    "background": "http://lgfp.one/WVP3",
+    "logo": "http://lgfp.one/WVP3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CCTV-Storm Football (1080p) — FUTUFCTV (esportes_unificado.m3u)",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub"
+    "description": "[UK] CGTN English — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/435383.ts"
   }
 }

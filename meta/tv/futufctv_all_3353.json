@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3353",
     "type": "tv",
-    "name": "Level E",
-    "poster": "https://image.tmdb.org/t/p/w500/12goWaECVDgO6NrGxQ0TK1YUPiJ.png",
-    "background": "https://image.tmdb.org/t/p/w500/12goWaECVDgO6NrGxQ0TK1YUPiJ.png",
-    "logo": "https://image.tmdb.org/t/p/w500/12goWaECVDgO6NrGxQ0TK1YUPiJ.png",
+    "name": "RecordTV Leste [FHD]",
+    "poster": "http://lgfp.one/VMR7",
+    "background": "http://lgfp.one/VMR7",
+    "logo": "http://lgfp.one/VMR7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Level E — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2342469.ts"
+    "description": "RecordTV Leste [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/421428.ts"
   }
 }

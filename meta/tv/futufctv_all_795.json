@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_795",
     "type": "tv",
-    "name": "CARTOONITO FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Cartoonito.png",
-    "background": "https://img.onetv.plus/icones_channels/Cartoonito.png",
-    "logo": "https://img.onetv.plus/icones_channels/Cartoonito.png",
+    "name": "Space SD [LEG]",
+    "poster": "http://clbtw.net/static/logos/canais/space.png",
+    "background": "http://clbtw.net/static/logos/canais/space.png",
+    "logo": "http://clbtw.net/static/logos/canais/space.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CARTOONITO FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438317.ts"
+    "description": "Space SD [LEG] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90675.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23770",
     "type": "tv",
-    "name": "TVE ES (JOGO 1)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "HBO SD [LEG]",
+    "poster": "http://vaiagora.vip/static/logos/canais/hbo.png",
+    "background": "http://vaiagora.vip/static/logos/canais/hbo.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/hbo.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TVE ES (JOGO 1) — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/356549.ts"
+    "description": "HBO SD [LEG] — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/90696.ts"
   }
 }

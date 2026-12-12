@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37404",
     "type": "tv",
-    "name": "ATG Live (720p)",
-    "poster": "https://i.imgur.com/bPWFXkL.png",
-    "background": "https://i.imgur.com/bPWFXkL.png",
-    "logo": "https://i.imgur.com/bPWFXkL.png",
+    "name": "Jordan Sport (1080p) [Geo-blocked]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ATG Live (720p) — FUTUFCTV (sports.m3u)",
-    "url": "https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8"
+    "description": "Jordan Sport (1080p) [Geo-blocked] — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8"
   }
 }

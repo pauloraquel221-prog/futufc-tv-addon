@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_986",
     "type": "tv",
-    "name": "MODO VIAGEM FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png",
+    "name": "[24H] 44 Gatos",
+    "poster": "http://24horas.cc:80/images/b8bd681531128f4045756649267bb0fd.jpg",
+    "background": "http://24horas.cc:80/images/b8bd681531128f4045756649267bb0fd.jpg",
+    "logo": "http://24horas.cc:80/images/b8bd681531128f4045756649267bb0fd.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MODO VIAGEM FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235768.ts"
+    "description": "[24H] 44 Gatos — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137410.ts"
   }
 }

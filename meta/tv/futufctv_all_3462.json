@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3462",
     "type": "tv",
-    "name": "Esquadrilha Parafuso",
-    "poster": "https://image.tmdb.org/t/p/w500/3RXHLNvkzQsJRA2z5ViJMYRGewE.png",
-    "background": "https://image.tmdb.org/t/p/w500/3RXHLNvkzQsJRA2z5ViJMYRGewE.png",
-    "logo": "https://image.tmdb.org/t/p/w500/3RXHLNvkzQsJRA2z5ViJMYRGewE.png",
+    "name": "SBT Alagoas [HD]",
+    "poster": "http://lgfp.one/RMZ2",
+    "background": "http://lgfp.one/RMZ2",
+    "logo": "http://lgfp.one/RMZ2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Esquadrilha Parafuso — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2342640.ts"
+    "description": "SBT Alagoas [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/347185.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23381",
     "type": "tv",
-    "name": "Prime Video 9 [FHD]",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
+    "name": "Discovery Science FHD [H265]",
+    "poster": "http://vaiagora.vip/static/logos/canais/discoveryscience.png",
+    "background": "http://vaiagora.vip/static/logos/canais/discoveryscience.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/discoveryscience.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Prime Video 9 [FHD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/400056.ts"
+    "description": "Discovery Science FHD [H265] — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71876.ts"
   }
 }

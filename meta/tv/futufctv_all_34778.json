@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_34778",
     "type": "tv",
-    "name": "Play TV",
-    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/playtv.png",
-    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/playtv.png",
-    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/playtv.png",
+    "name": "[USA] WGN America",
+    "poster": "http://lgfp.one/WES1",
+    "background": "http://lgfp.one/WES1",
+    "logo": "http://lgfp.one/WES1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Play TV — FUTUFCTV (listag.m3u)",
-    "url": "https://isaocorp.cloudecast.com/playtv/tracks-v1a1/mono.m3u8"
+    "description": "[USA] WGN America — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/430991.ts"
   }
 }

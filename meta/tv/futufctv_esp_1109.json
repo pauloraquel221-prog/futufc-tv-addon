@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1109",
     "type": "tv",
-    "name": "[DE] Sport 1",
-    "poster": "http://lgfp.one/WPU1",
-    "background": "http://lgfp.one/WPU1",
-    "logo": "http://lgfp.one/WPU1",
+    "name": "[USA] CBS 11 KHOU HOUSTON VIP",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[DE] Sport 1 — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433871.ts"
+    "description": "[USA] CBS 11 KHOU HOUSTON VIP — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431195.ts"
   }
 }

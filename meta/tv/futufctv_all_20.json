@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_20",
     "type": "tv",
-    "name": "REDE TV 4K",
-    "poster": "https://img.onetv.plus/icones_channels/Rede_TV!_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Rede_TV!_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Rede_TV!_HD.png",
+    "name": "Animal Planet SD",
+    "poster": "http://gstaticontent.com/images/42c58ab1d6e79befc171ea4f555ca500.png",
+    "background": "http://gstaticontent.com/images/42c58ab1d6e79befc171ea4f555ca500.png",
+    "logo": "http://gstaticontent.com/images/42c58ab1d6e79befc171ea4f555ca500.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "REDE TV 4K — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/671620.ts"
+    "description": "Animal Planet SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71776.ts"
   }
 }

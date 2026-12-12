@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33707",
     "type": "tv",
-    "name": "ESPN 6 (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[DE] Cartoon Network",
+    "poster": "http://lgfp.one/WPQ2",
+    "background": "http://lgfp.one/WPQ2",
+    "logo": "http://lgfp.one/WPQ2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN 6 (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://45.186.106.207:8000/play/a08w/index.m3u8"
+    "description": "[DE] Cartoon Network — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433832.ts"
   }
 }

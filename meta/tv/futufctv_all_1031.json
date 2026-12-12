@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1031",
     "type": "tv",
-    "name": "CNT SD",
-    "poster": "http://www.tmsimg.com/assets/s36928_ll_h3_aa.png",
-    "background": "http://www.tmsimg.com/assets/s36928_ll_h3_aa.png",
-    "logo": "http://www.tmsimg.com/assets/s36928_ll_h3_aa.png",
+    "name": "[24H] A Vaca e o Frango",
+    "poster": "http://24horas.cc:80/images/2b9373d665b9bd5e57558e234587f581.jpg",
+    "background": "http://24horas.cc:80/images/2b9373d665b9bd5e57558e234587f581.jpg",
+    "logo": "http://24horas.cc:80/images/2b9373d665b9bd5e57558e234587f581.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CNT SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1601664.ts"
+    "description": "[24H] A Vaca e o Frango — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135553.ts"
   }
 }

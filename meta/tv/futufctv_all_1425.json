@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1425",
     "type": "tv",
-    "name": "Eurosport 02 HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "name": "[24H] Nicky Ricky Dicky e Dawn [S01]",
+    "poster": "http://24horas.cc:80/images/fa42fec0efcb2f9a242913cad45ccba8.jpg",
+    "background": "http://24horas.cc:80/images/fa42fec0efcb2f9a242913cad45ccba8.jpg",
+    "logo": "http://24horas.cc:80/images/fa42fec0efcb2f9a242913cad45ccba8.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Eurosport 02 HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2341286.ts"
+    "description": "[24H] Nicky Ricky Dicky e Dawn [S01] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/145939.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23660",
     "type": "tv",
-    "name": "TELECINE PIPOCA [FHD][H265]",
-    "poster": "http://lgfp.one/VST",
-    "background": "http://lgfp.one/VST",
-    "logo": "http://lgfp.one/VST",
+    "name": "Globo TV Subae HD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TELECINE PIPOCA [FHD][H265] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/30245.ts"
+    "description": "Globo TV Subae HD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/133068.ts"
   }
 }

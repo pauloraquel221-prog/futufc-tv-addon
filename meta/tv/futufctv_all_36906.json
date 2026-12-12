@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_36906",
     "type": "tv",
-    "name": "BBC News Pashto (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[CA] HPI TV",
+    "poster": "http://lgfp.one/WMW9",
+    "background": "http://lgfp.one/WMW9",
+    "logo": "http://lgfp.one/WMW9",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "BBC News Pashto (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
-    "url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/t=3840/v=pv14/b=5070016/main.m3u8"
+    "description": "[CA] HPI TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433119.ts"
   }
 }

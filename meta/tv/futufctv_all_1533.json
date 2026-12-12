@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1533",
     "type": "tv",
-    "name": "Ted Lasso",
-    "poster": "https://image.tmdb.org/t/p/w500/iNudegFbTBAGBB529k7wGVivqE4.png",
-    "background": "https://image.tmdb.org/t/p/w500/iNudegFbTBAGBB529k7wGVivqE4.png",
-    "logo": "https://image.tmdb.org/t/p/w500/iNudegFbTBAGBB529k7wGVivqE4.png",
+    "name": "[24H] Pocoyo",
+    "poster": "http://24horas.cc:80/images/2018fad929e538912e73b6f75448a1ea.jpg",
+    "background": "http://24horas.cc:80/images/2018fad929e538912e73b6f75448a1ea.jpg",
+    "logo": "http://24horas.cc:80/images/2018fad929e538912e73b6f75448a1ea.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Ted Lasso — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342522.ts"
+    "description": "[24H] Pocoyo — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137435.ts"
   }
 }

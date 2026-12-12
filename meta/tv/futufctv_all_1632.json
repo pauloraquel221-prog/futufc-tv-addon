@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1632",
     "type": "tv",
-    "name": "Os Cadetes Mech",
-    "poster": "https://image.tmdb.org/t/p/w500/v7Z6D2RqnQ7Aswh6DtRjoPw5mqN.png",
-    "background": "https://image.tmdb.org/t/p/w500/v7Z6D2RqnQ7Aswh6DtRjoPw5mqN.png",
-    "logo": "https://image.tmdb.org/t/p/w500/v7Z6D2RqnQ7Aswh6DtRjoPw5mqN.png",
+    "name": "[24H] Star Trek Discovery [S03]",
+    "poster": "http://24horas.cc:80/images/ae67feb834c60b5404cfc2ef40534706.jpg",
+    "background": "http://24horas.cc:80/images/ae67feb834c60b5404cfc2ef40534706.jpg",
+    "logo": "http://24horas.cc:80/images/ae67feb834c60b5404cfc2ef40534706.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Os Cadetes Mech — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342683.ts"
+    "description": "[24H] Star Trek Discovery [S03] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137057.ts"
   }
 }

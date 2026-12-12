@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37320",
     "type": "tv",
-    "name": "RTP África (504p) [Not 24/7]",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[SP] CBN 90.5",
+    "poster": "http://lgfp.one/QAX2",
+    "background": "http://lgfp.one/QAX2",
+    "logo": "http://lgfp.one/QAX2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RTP África (504p) [Not 24/7] — FUTUFCTV (ativo_pt.m3u)",
-    "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8"
+    "description": "[SP] CBN 90.5 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/330663.ts"
   }
 }

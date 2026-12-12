@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6629",
     "type": "tv",
-    "name": "Tigo Sports (Honduras) (1080p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "name": "Pluto TV Sport (Germany)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Tigo Sports (Honduras) (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "http://168.196.127.137:6001/play/a0ay/index.m3u8"
+    "description": "Pluto TV Sport (Germany) — FUTUFCTV (sports.m3u)",
+    "url": "https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8"
   }
 }

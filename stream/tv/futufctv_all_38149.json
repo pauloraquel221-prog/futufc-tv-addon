@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TSN 5 (HLS)",
+      "url": "https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed42/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDQyOjE3OTU2NzQ2MDkwMjI6Y2RubGl2ZXR2LnR2OmY2YjYwMmRiNTVmNjBkM2EuNTczZjc1ZjczNmMxN2ZiMmJhZTZhZDViZGVmMzQwZWM0NjliN2Y0YWU4ZDE3Mzc4N2FmNThjMWExMTY1ZjM5ZQ",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

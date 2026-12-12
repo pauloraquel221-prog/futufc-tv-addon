@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_5820",
     "type": "tv",
-    "name": "Fox Sports 3 (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "SuperSport (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SuperSport_logo.svg/600px-SuperSport_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SuperSport_logo.svg/600px-SuperSport_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SuperSport_logo.svg/600px-SuperSport_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports 3 (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8"
+    "description": "SuperSport (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV68.m3u8"
   }
 }

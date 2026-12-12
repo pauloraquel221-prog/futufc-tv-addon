@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2618",
     "type": "tv",
-    "name": "ELEVEN SPORTS 2 SD",
-    "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_2_PT.png",
-    "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_2_PT.png",
-    "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_2_PT.png",
+    "name": "DISCOVERY KIDS [HD]",
+    "poster": "http://lgfp.one/AKD",
+    "background": "http://lgfp.one/AKD",
+    "logo": "http://lgfp.one/AKD",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ELEVEN SPORTS 2 SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/233156.ts"
+    "description": "DISCOVERY KIDS [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/140.ts"
   }
 }

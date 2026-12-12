@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_884",
     "type": "tv",
-    "name": "HBO MUNDI SD",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MUNDI_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MUNDI_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MUNDI_HD.png",
+    "name": "Telecine Touch SD",
+    "poster": "http://clbtw.net/static/logos/canais/telecinetouch.png",
+    "background": "http://clbtw.net/static/logos/canais/telecinetouch.png",
+    "logo": "http://clbtw.net/static/logos/canais/telecinetouch.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO MUNDI SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438109.ts"
+    "description": "Telecine Touch SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72369.ts"
   }
 }

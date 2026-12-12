@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1589",
     "type": "tv",
-    "name": "Esquadrilha Parafuso",
-    "poster": "https://image.tmdb.org/t/p/w500/3RXHLNvkzQsJRA2z5ViJMYRGewE.png",
-    "background": "https://image.tmdb.org/t/p/w500/3RXHLNvkzQsJRA2z5ViJMYRGewE.png",
-    "logo": "https://image.tmdb.org/t/p/w500/3RXHLNvkzQsJRA2z5ViJMYRGewE.png",
+    "name": "[24H] Sessao de Terapia [S04]",
+    "poster": "http://24horas.cc:80/images/3e940660b2c8021a04113ee8322b9b31.jpg",
+    "background": "http://24horas.cc:80/images/3e940660b2c8021a04113ee8322b9b31.jpg",
+    "logo": "http://24horas.cc:80/images/3e940660b2c8021a04113ee8322b9b31.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Esquadrilha Parafuso — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342640.ts"
+    "description": "[24H] Sessao de Terapia [S04] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137109.ts"
   }
 }

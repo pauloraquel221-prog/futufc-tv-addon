@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5549",
     "type": "tv",
-    "name": "Fox Sports 1 (M3U)",
+    "name": "Fox Sports (M3U8)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports 1 (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://d2qttxtnwilm4s.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-njmc8koqnhqq2-prod/dist/samsungtv/291/hls/master/playlist.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D"
+    "description": "Fox Sports (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://wohuogai.com:58000/60662/index.m3u8?token=cedac11e706f2f9a491db4f85da67d1b"
   }
 }

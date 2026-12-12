@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6455",
     "type": "tv",
-    "name": "M4 Sport (1080p)",
+    "name": "Sport 2 (1080p)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "M4 Sport (1080p) — FUTUFCTV (ativo_TODOS_CANAIS_GLOBAIS_PREMIUM.m3u)",
-    "url": "http://88.212.7.14/live/uatlmvixrr/index.m3u8"
+    "description": "Sport 2 (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "http://stream.mcquack.net/392/index.m3u8"
   }
 }

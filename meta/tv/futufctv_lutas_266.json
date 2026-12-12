@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_lutas_266",
     "type": "tv",
-    "name": "UFC (M3U8)",
+    "name": "UFC.tv (M3U)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
@@ -11,7 +11,7 @@
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "UFC (M3U8) — FUTUFCTV (gerada_preview.m3u)",
-    "url": "https://top-movies-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5987/8b530802-f923-43a1-8496-e871276a745f/4.m3u8"
+    "description": "UFC.tv (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://unlimited5-cl.dps.live/sportinghd/sportinghd.smil/sportinghd/livestream1/chunks.m3u8?iptvgratis?chile.m3u8"
   }
 }

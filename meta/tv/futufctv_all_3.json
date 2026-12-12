@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3",
     "type": "tv",
-    "name": "AXN 4K",
-    "poster": "https://img.onetv.plus/icones_channels/AXN_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/AXN_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/AXN_HD.png",
+    "name": "A&E FHD [H265]",
+    "poster": "http://clbtw.net/static/logos/canais/a%26e.png",
+    "background": "http://clbtw.net/static/logos/canais/a%26e.png",
+    "logo": "http://clbtw.net/static/logos/canais/a%26e.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "AXN 4K — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/231449.ts"
+    "description": "A&E FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71761.ts"
   }
 }

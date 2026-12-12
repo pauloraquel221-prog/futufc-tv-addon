@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1077",
     "type": "tv",
-    "name": "MAX 1 HD³",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+    "name": "[24H] As Novas Aventuras do Ursinho Puff",
+    "poster": "http://24horas.cc:80/images/43f9ad0569968e2cd047f1ff936547d2.jpg",
+    "background": "http://24horas.cc:80/images/43f9ad0569968e2cd047f1ff936547d2.jpg",
+    "logo": "http://24horas.cc:80/images/43f9ad0569968e2cd047f1ff936547d2.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MAX 1 HD³ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1773399.ts"
+    "description": "[24H] As Novas Aventuras do Ursinho Puff — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135557.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8202",
     "type": "tv",
-    "name": "[FR] Canal+ 4K Ultra",
-    "poster": "http://lgfp.one/WTU7",
-    "background": "http://lgfp.one/WTU7",
-    "logo": "http://lgfp.one/WTU7",
+    "name": "[DE] RTL+ 1 [EVENT ONLY]",
+    "poster": "http://lgfp.one/WPZ7",
+    "background": "http://lgfp.one/WPZ7",
+    "logo": "http://lgfp.one/WPZ7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] Canal+ 4K Ultra — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434917.ts"
+    "description": "[DE] RTL+ 1 [EVENT ONLY] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433927.ts"
   }
 }

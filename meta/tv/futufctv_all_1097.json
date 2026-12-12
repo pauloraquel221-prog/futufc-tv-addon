@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1097",
     "type": "tv",
-    "name": "MAX 7 HD¹",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+    "name": "[24H] Betty a Feia",
+    "poster": "http://24horas.cc:80/images/0f3e2badcb98728f9b2570c0f07d8474.jpg",
+    "background": "http://24horas.cc:80/images/0f3e2badcb98728f9b2570c0f07d8474.jpg",
+    "logo": "http://24horas.cc:80/images/0f3e2badcb98728f9b2570c0f07d8474.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MAX 7 HD¹ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1740927.ts"
+    "description": "[24H] Betty a Feia — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138018.ts"
   }
 }

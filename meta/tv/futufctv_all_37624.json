@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37624",
     "type": "tv",
-    "name": "Racer Network (1080p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg",
-    "background": "https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg",
+    "name": "UFC Fight Pass (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Racer Network (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8"
+    "description": "UFC Fight Pass (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://hls-gateway.vpstv.net/streams/709377.m3u8"
   }
 }

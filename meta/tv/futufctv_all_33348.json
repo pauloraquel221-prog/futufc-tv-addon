@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33348",
     "type": "tv",
-    "name": "ESPN",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[ARG] MTV Latin America FHD",
+    "poster": "http://lgfp.one/WRS2",
+    "background": "http://lgfp.one/WRS2",
+    "logo": "http://lgfp.one/WRS2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ESPN — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "http://181.78.0.107:8006/play/a08p/index.m3u8"
+    "description": "[ARG] MTV Latin America FHD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434372.ts"
   }
 }

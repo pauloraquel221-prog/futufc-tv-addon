@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5971",
     "type": "tv",
-    "name": "Tigo Sports (HLS)",
+    "name": "Claro Sports (HLS)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Tigo Sports (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://streaming.imagenfm105-1.com/hls/stream.m3u8"
+    "description": "Claro Sports (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://streamtv.onliv3.online:1936/exito-tv/exito-tv/playlist.m3u8"
   }
 }

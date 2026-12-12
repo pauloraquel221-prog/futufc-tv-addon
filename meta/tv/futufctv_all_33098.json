@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33098",
     "type": "tv",
-    "name": "Fox Sports Premium (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "[ES] Nature Time",
+    "poster": "http://lgfp.one/WSW1",
+    "background": "http://lgfp.one/WSW1",
+    "logo": "http://lgfp.one/WSW1",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports Premium (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://190.61.101.11:7050/play/a08t/index.m3u8?hls"
+    "description": "[ES] Nature Time — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434671.ts"
   }
 }

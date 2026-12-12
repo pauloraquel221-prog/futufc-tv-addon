@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37598",
     "type": "tv",
-    "name": "PGA Tour (1080p)",
-    "poster": "https://i.imgur.com/J0TY9dG.png",
-    "background": "https://i.imgur.com/J0TY9dG.png",
-    "logo": "https://i.imgur.com/J0TY9dG.png",
+    "name": "UFC Fight Pass (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "PGA Tour (1080p) — FUTUFCTV (sports.m3u)",
-    "url": "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8"
+    "description": "UFC Fight Pass (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://a16e00c6.ucomist.net/iptv/UPKY3Y8BF6KNX8/6119/index.m3u8"
   }
 }

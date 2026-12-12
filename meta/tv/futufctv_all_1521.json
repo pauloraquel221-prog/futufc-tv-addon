@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1521",
     "type": "tv",
-    "name": "A Grande Familia",
-    "poster": "https://image.tmdb.org/t/p/w500/j926s3OuZLRNEMoeBobDP9vsNxP.png",
-    "background": "https://image.tmdb.org/t/p/w500/j926s3OuZLRNEMoeBobDP9vsNxP.png",
-    "logo": "https://image.tmdb.org/t/p/w500/j926s3OuZLRNEMoeBobDP9vsNxP.png",
+    "name": "[24H] Os Ursinhos Gummi",
+    "poster": "http://24horas.cc:80/images/f48fb74314aded186637579c2047254f.jpg",
+    "background": "http://24horas.cc:80/images/f48fb74314aded186637579c2047254f.jpg",
+    "logo": "http://24horas.cc:80/images/f48fb74314aded186637579c2047254f.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "A Grande Familia — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342510.ts"
+    "description": "[24H] Os Ursinhos Gummi — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140745.ts"
   }
 }

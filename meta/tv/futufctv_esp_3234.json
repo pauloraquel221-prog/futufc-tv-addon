@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_3234",
     "type": "tv",
-    "name": "[CA] SportsNet East",
-    "poster": "http://lgfp.one/WNE5",
-    "background": "http://lgfp.one/WNE5",
-    "logo": "http://lgfp.one/WNE5",
+    "name": "Premiere 8 HD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[CA] SportsNet East — FUTUFCTV (16-oneplayfastpro)",
-    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/433195.ts"
+    "description": "Premiere 8 HD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/180159.ts"
   }
 }

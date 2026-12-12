@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37747",
     "type": "tv",
-    "name": "UPL.TV",
-    "poster": "https://s4.vcdn.biz/static/f/9219528031/image.jpg",
-    "background": "https://s4.vcdn.biz/static/f/9219528031/image.jpg",
-    "logo": "https://s4.vcdn.biz/static/f/9219528031/image.jpg",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "UPL.TV — FUTUFCTV (sports.m3u)",
-    "url": "http://dtv.vol.net.ua/UPL-TV/index.m3u8"
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://itpolly.iptv.digijadoo.net/live/nat_geo_people/chunks.m3u8"
   }
 }

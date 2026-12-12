@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6605",
     "type": "tv",
-    "name": "Sport TV1",
-    "poster": "https://i.imgur.com/YWic36u.png",
-    "background": "https://i.imgur.com/YWic36u.png",
-    "logo": "https://i.imgur.com/YWic36u.png",
+    "name": "Fox Sports News (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sport TV1 — FUTUFCTV (sports.m3u)",
-    "url": "http://znty.dyndns.org:5010/hls/stv1.m3u8"
+    "description": "Fox Sports News (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8"
   }
 }

@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5887",
     "type": "tv",
-    "name": "ESPN Deportes (M3U)",
+    "name": "ESPN 2 (M3U8)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ESPN Deportes (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://ais-sa1.streamon.fm/7004_24k.aac/playlist.m3u8"
+    "description": "ESPN 2 (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "http://190.108.93.180:8000/play/a03e/index.m3u8"
   }
 }

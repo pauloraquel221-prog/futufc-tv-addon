@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23694",
     "type": "tv",
-    "name": "TOONCAST [SD]",
-    "poster": "http://lgfp.one/AKV",
-    "background": "http://lgfp.one/AKV",
-    "logo": "http://lgfp.one/AKV",
+    "name": "Gloob HD",
+    "poster": "http://vaiagora.vip/static/logos/canais/gloob.png",
+    "background": "http://vaiagora.vip/static/logos/canais/gloob.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/gloob.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TOONCAST [SD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/160.ts"
+    "description": "Gloob HD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72100.ts"
   }
 }

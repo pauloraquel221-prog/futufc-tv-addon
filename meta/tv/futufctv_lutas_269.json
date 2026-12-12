@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_lutas_269",
     "type": "tv",
-    "name": "UFC Network (M3U8)",
+    "name": "UFC.tv (M3U)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
@@ -11,7 +11,7 @@
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "UFC Network (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/playlist.m3u8"
+    "description": "UFC.tv (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://stream.sportstv.com.tr:1935/sportstv/SportsTV3/playlist.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2512",
     "type": "tv",
-    "name": "SPORTV 3 UHD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "name": "CANAL BRASIL [HD]",
+    "poster": "http://lgfp.one/AQP",
+    "background": "http://lgfp.one/AQP",
+    "logo": "http://lgfp.one/AQP",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SPORTV 3 UHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/809249.ts"
+    "description": "CANAL BRASIL [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/322.ts"
   }
 }

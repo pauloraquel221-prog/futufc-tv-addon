@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2627",
     "type": "tv",
-    "name": "ELEVEN SPORTS 6 HD",
-    "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
-    "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
-    "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png",
+    "name": "DISCOVERY THEATER [SD]",
+    "poster": "http://lgfp.one/AMF",
+    "background": "http://lgfp.one/AMF",
+    "logo": "http://lgfp.one/AMF",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ELEVEN SPORTS 6 HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/233164.ts"
+    "description": "DISCOVERY THEATER [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/200.ts"
   }
 }

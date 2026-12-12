@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33997",
     "type": "tv",
-    "name": "Eurosport 1 (RTMP)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "name": "[DE] Max Select 1",
+    "poster": "http://lgfp.one/WQT2",
+    "background": "http://lgfp.one/WQT2",
+    "logo": "http://lgfp.one/WQT2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Eurosport 1 (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "http://185.57.68.33:8091/232/tracks-v1a1/index.m3u8?cur=tva.org.ua&key=3i277"
+    "description": "[DE] Max Select 1 — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434122.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_543",
     "type": "tv",
-    "name": "FILM & ARTS HD LEGENDADO",
-    "poster": "https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png",
-    "background": "https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png",
-    "logo": "https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png",
+    "name": "HBO Signature FHD [H265]",
+    "poster": "http://clbtw.net/static/logos/canais/hbosignature.png",
+    "background": "http://clbtw.net/static/logos/canais/hbosignature.png",
+    "logo": "http://clbtw.net/static/logos/canais/hbosignature.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "FILM & ARTS HD LEGENDADO — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235858.ts"
+    "description": "HBO Signature FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72135.ts"
   }
 }

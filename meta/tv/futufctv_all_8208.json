@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8208",
     "type": "tv",
-    "name": "[FR] CANAL+ Decale",
-    "poster": "http://lgfp.one/WTV3",
-    "background": "http://lgfp.one/WTV3",
-    "logo": "http://lgfp.one/WTV3",
+    "name": "[DE] RTL+ 6 [EVENT ONLY]",
+    "poster": "http://lgfp.one/WQA3",
+    "background": "http://lgfp.one/WQA3",
+    "logo": "http://lgfp.one/WQA3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] CANAL+ Decale — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434923.ts"
+    "description": "[DE] RTL+ 6 [EVENT ONLY] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433933.ts"
   }
 }

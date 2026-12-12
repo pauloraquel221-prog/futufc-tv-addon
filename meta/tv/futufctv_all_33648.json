@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33648",
     "type": "tv",
-    "name": "Fox Sports 2 (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "name": "[DE] Salve TV HD",
+    "poster": "http://lgfp.one/WPK3",
+    "background": "http://lgfp.one/WPK3",
+    "logo": "http://lgfp.one/WPK3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports 2 (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://190.61.101.11:7050/play/a0a9/index.m3u8?hls"
+    "description": "[DE] Salve TV HD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433773.ts"
   }
 }

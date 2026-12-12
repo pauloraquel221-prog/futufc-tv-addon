@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12738",
     "type": "tv",
-    "name": "[CA] Series Plus",
-    "poster": "http://lgfp.one/WND2",
-    "background": "http://lgfp.one/WND2",
-    "logo": "http://lgfp.one/WND2",
+    "name": "RECORDTV RJ [SD]",
+    "poster": "http://lgfp.one/AHT",
+    "background": "http://lgfp.one/AHT",
+    "logo": "http://lgfp.one/AHT",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] Series Plus — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433182.ts"
+    "description": "RECORDTV RJ [SD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/76.ts"
   }
 }

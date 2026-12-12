@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5373",
     "type": "tv",
-    "name": "Sportsnet Ontario (M3U)",
+    "name": "Sportsnet West (M3U8)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet Ontario (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://nitro.ltd:25461/live/junior03/junior03/22342.m3u8"
+    "description": "Sportsnet West (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/Single%20Ch%20Streams/aseast.us.m3u8"
   }
 }

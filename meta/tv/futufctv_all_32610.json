@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32610",
     "type": "tv",
-    "name": "Sportsnet East (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[FR] MTV France",
+    "poster": "http://lgfp.one/WUM4",
+    "background": "http://lgfp.one/WUM4",
+    "logo": "http://lgfp.one/WUM4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Sportsnet East (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5251197255879398624_hlshd15.m3u8"
+    "description": "[FR] MTV France — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/435094.ts"
   }
 }

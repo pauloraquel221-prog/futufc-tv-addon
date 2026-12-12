@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1529",
     "type": "tv",
-    "name": "Friends",
-    "poster": "https://image.tmdb.org/t/p/w500/vPvvQcjgzpLsTowXKBxVt3A8iLM.png",
-    "background": "https://image.tmdb.org/t/p/w500/vPvvQcjgzpLsTowXKBxVt3A8iLM.png",
-    "logo": "https://image.tmdb.org/t/p/w500/vPvvQcjgzpLsTowXKBxVt3A8iLM.png",
+    "name": "[24H] Pesadelo Na Cozinha",
+    "poster": "http://24horas.cc:80/images/f89eeb8e366ab00cef9786081728e619.jpg",
+    "background": "http://24horas.cc:80/images/f89eeb8e366ab00cef9786081728e619.jpg",
+    "logo": "http://24horas.cc:80/images/f89eeb8e366ab00cef9786081728e619.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Friends — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342518.ts"
+    "description": "[24H] Pesadelo Na Cozinha — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138722.ts"
   }
 }

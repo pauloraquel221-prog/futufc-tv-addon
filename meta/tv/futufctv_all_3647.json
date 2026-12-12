@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3647",
     "type": "tv",
-    "name": "105 FM - SP",
-    "poster": "https://cdn.instant.audio/images/logos/radiosaovivo-net/105-fm.png",
-    "background": "https://cdn.instant.audio/images/logos/radiosaovivo-net/105-fm.png",
-    "logo": "https://cdn.instant.audio/images/logos/radiosaovivo-net/105-fm.png",
+    "name": "TV BRASIL [SD]",
+    "poster": "http://lgfp.one/AIG",
+    "background": "http://lgfp.one/AIG",
+    "logo": "http://lgfp.one/AIG",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "105 FM - SP — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2386472.ts"
+    "description": "TV BRASIL [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/89.ts"
   }
 }

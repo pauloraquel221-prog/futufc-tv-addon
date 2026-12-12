@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_807",
     "type": "tv",
-    "name": "TV RATIMBUM FHD",
-    "poster": "https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png",
-    "background": "https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png",
-    "logo": "https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png",
+    "name": "SporTV FHD [H265]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TV RATIMBUM FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438359.ts"
+    "description": "SporTV FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72330.ts"
   }
 }

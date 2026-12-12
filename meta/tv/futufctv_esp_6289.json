@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_6289",
     "type": "tv",
-    "name": "Premier Sport (M3U8)",
+    "name": "Polsat Sport (M3U)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Premier Sport (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_f5ac22b0566511f0805217b960326aaa/rewind-1800.m3u8"
+    "description": "Polsat Sport (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://92.114.85.87:8016/play/a004/index.m3u8"
   }
 }

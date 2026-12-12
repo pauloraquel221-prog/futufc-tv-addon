@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33555",
     "type": "tv",
-    "name": "TNT Sports (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "name": "[DE] RT HD",
+    "poster": "http://lgfp.one/WPB0",
+    "background": "http://lgfp.one/WPB0",
+    "logo": "http://lgfp.one/WPB0",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TNT Sports (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://190.60.37.115:8001/play/a0wu/index.m3u8"
+    "description": "[DE] RT HD — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433680.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23410",
     "type": "tv",
-    "name": "RECORDTV GO [FHD]",
-    "poster": "http://lgfp.one/VBK",
-    "background": "http://lgfp.one/VBK",
-    "logo": "http://lgfp.one/VBK",
+    "name": "ESPN 2 FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RECORDTV GO [FHD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/120717.ts"
+    "description": "ESPN 2 FHD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/71919.ts"
   }
 }

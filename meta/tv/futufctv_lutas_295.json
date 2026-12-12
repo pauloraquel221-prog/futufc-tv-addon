@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_lutas_295",
     "type": "tv",
-    "name": "UFC PPV",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "Polsat Sport Fight (1080p)",
+    "poster": "https://i.imgur.com/8x1FV3o.png",
+    "background": "https://i.imgur.com/8x1FV3o.png",
+    "logo": "https://i.imgur.com/8x1FV3o.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "UFC PPV — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Polsat Sport Fight (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://57.128.210.196:8080/194/index.m3u8"
   }
 }

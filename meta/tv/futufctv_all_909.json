@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_909",
     "type": "tv",
-    "name": "CANAL BRASIL HD",
-    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s",
-    "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUI0gTyd02vn-5raMUgIRlbTEDbsc52YNWdA&s",
+    "name": "Trace Brazuca FHD [H265]",
+    "poster": "https://i.imgur.com/ZXe9A7X.png",
+    "background": "https://i.imgur.com/ZXe9A7X.png",
+    "logo": "https://i.imgur.com/ZXe9A7X.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL BRASIL HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438149.ts"
+    "description": "Trace Brazuca FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72387.ts"
   }
 }

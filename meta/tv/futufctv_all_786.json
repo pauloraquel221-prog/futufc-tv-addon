@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_786",
     "type": "tv",
-    "name": "TV HORIZONTE FHD",
-    "poster": "https://i.ibb.co/Nnn9fmkt/Design-sem-nome-30.png",
-    "background": "https://i.ibb.co/Nnn9fmkt/Design-sem-nome-30.png",
-    "logo": "https://i.ibb.co/Nnn9fmkt/Design-sem-nome-30.png",
+    "name": "SBT SP SD",
+    "poster": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+    "background": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+    "logo": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TV HORIZONTE FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/236037.ts"
+    "description": "SBT SP SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/77964.ts"
   }
 }

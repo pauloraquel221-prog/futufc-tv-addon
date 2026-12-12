@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_339",
     "type": "tv",
-    "name": "RECORD SP - RIBEIRÃO PRETO HD",
-    "poster": "https://img.onetv.plus/icones_channels/Record_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Record_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "name": "Globo Rede Bahia FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RECORD SP - RIBEIRÃO PRETO HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235901.ts"
+    "description": "Globo Rede Bahia FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131213.ts"
   }
 }

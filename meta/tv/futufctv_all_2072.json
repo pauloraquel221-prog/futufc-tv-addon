@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2072",
     "type": "tv",
-    "name": "GLOBO RJ - INTERTV SERRA MAR HD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "[24H] Monstros no Trabalho",
+    "poster": "http://24horas.cc:80/images/4400dab5097f8d6a186968d8d19aff54.jpg",
+    "background": "http://24horas.cc:80/images/4400dab5097f8d6a186968d8d19aff54.jpg",
+    "logo": "http://24horas.cc:80/images/4400dab5097f8d6a186968d8d19aff54.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "GLOBO RJ - INTERTV SERRA MAR HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/235410.ts"
+    "description": "[24H] Monstros no Trabalho — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306855.ts"
   }
 }

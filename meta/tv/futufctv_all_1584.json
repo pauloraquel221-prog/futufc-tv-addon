@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1584",
     "type": "tv",
-    "name": "Desencanto",
-    "poster": "https://image.tmdb.org/t/p/w500/sWZ9u9oCkJRJWaZ826MLcrUvF6d.png",
-    "background": "https://image.tmdb.org/t/p/w500/sWZ9u9oCkJRJWaZ826MLcrUvF6d.png",
-    "logo": "https://image.tmdb.org/t/p/w500/sWZ9u9oCkJRJWaZ826MLcrUvF6d.png",
+    "name": "[24H] Sailor Moon",
+    "poster": "http://24horas.cc:80/images/cdd465b40567396b9067061edcf9ca65.jpg",
+    "background": "http://24horas.cc:80/images/cdd465b40567396b9067061edcf9ca65.jpg",
+    "logo": "http://24horas.cc:80/images/cdd465b40567396b9067061edcf9ca65.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Desencanto — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342635.ts"
+    "description": "[24H] Sailor Moon — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140755.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1005",
     "type": "tv",
-    "name": "MULTISHOW SD",
-    "poster": "https://img.onetv.plus/icones_channels/MULTISHOW_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/MULTISHOW_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/MULTISHOW_HD.png",
+    "name": "[24H] A Culpa e do Cabral [S10]",
+    "poster": "http://24horas.cc:80/images/28831c437a02dd12e848d89e2908ceef.jpg",
+    "background": "http://24horas.cc:80/images/28831c437a02dd12e848d89e2908ceef.jpg",
+    "logo": "http://24horas.cc:80/images/28831c437a02dd12e848d89e2908ceef.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MULTISHOW SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235698.ts"
+    "description": "[24H] A Culpa e do Cabral [S10] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140774.ts"
   }
 }

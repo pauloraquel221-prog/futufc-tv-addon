@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6043",
     "type": "tv",
-    "name": "Eurosport 1 (M3U)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "name": "Flow Sports 1 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Eurosport 1 (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "http://myott.top/stream/DT6QU63K5VX/176.m3u8"
+    "description": "Flow Sports 1 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8"
   }
 }

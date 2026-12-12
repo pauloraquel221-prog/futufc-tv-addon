@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33930",
     "type": "tv",
-    "name": "DirecTV Sports 2 (M3U)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Cinedome DC Movies",
+    "poster": "http://lgfp.one/WQM5",
+    "background": "http://lgfp.one/WQM5",
+    "logo": "http://lgfp.one/WQM5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "DirecTV Sports 2 (M3U) — FUTUFCTV (listag.m3u)",
-    "url": "https://redirector.dps.live/hls/13viajes/playlist.m3u8?PlaylistM3UCL"
+    "description": "[DE] Cinedome DC Movies — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434055.ts"
   }
 }

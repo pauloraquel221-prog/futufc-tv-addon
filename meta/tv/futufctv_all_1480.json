@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1480",
     "type": "tv",
-    "name": "Level E",
-    "poster": "https://image.tmdb.org/t/p/w500/12goWaECVDgO6NrGxQ0TK1YUPiJ.png",
-    "background": "https://image.tmdb.org/t/p/w500/12goWaECVDgO6NrGxQ0TK1YUPiJ.png",
-    "logo": "https://image.tmdb.org/t/p/w500/12goWaECVDgO6NrGxQ0TK1YUPiJ.png",
+    "name": "[24H] Os Misterios de Frajola e Piu Piu",
+    "poster": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/b8AkMeacC71nABALm5GgT1x5nMo.jpg",
+    "background": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/b8AkMeacC71nABALm5GgT1x5nMo.jpg",
+    "logo": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/b8AkMeacC71nABALm5GgT1x5nMo.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Level E — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342469.ts"
+    "description": "[24H] Os Misterios de Frajola e Piu Piu — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/166349.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33203",
     "type": "tv",
-    "name": "CHV",
-    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/chv.png",
-    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/chv.png",
-    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/chv.png",
+    "name": "[BO] Abya Yala TV",
+    "poster": "http://lgfp.one/WRX4",
+    "background": "http://lgfp.one/WRX4",
+    "logo": "http://lgfp.one/WRX4",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CHV — FUTUFCTV (lista1.m3u)",
-    "url": "https://redirector.dps.live/hls/chv/playlist.m3u8"
+    "description": "[BO] Abya Yala TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434424.ts"
   }
 }

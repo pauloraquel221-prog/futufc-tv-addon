@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3181",
     "type": "tv",
-    "name": "RECORD TO FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Record_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Record_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "name": "HISTORY CHANNEL [HD]",
+    "poster": "http://lgfp.one/ALV",
+    "background": "http://lgfp.one/ALV",
+    "logo": "http://lgfp.one/ALV",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RECORD TO FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2335171.ts"
+    "description": "HISTORY CHANNEL [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/189.ts"
   }
 }

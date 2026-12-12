@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8120",
     "type": "tv",
-    "name": "[FR] A12 TV",
-    "poster": "http://lgfp.one/WTM5",
-    "background": "http://lgfp.one/WTM5",
-    "logo": "http://lgfp.one/WTM5",
+    "name": "[DE] Sky Krimi",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[FR] A12 TV — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434835.ts"
+    "description": "[DE] Sky Krimi — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433845.ts"
   }
 }

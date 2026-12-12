@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2777",
     "type": "tv",
-    "name": "AMC FHD",
-    "poster": "https://img.onetv.plus/icones_channels/AMC_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/AMC_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/AMC_HD.png",
+    "name": "Globo Inter TV Costa Branca [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "AMC FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438135.ts"
+    "description": "Globo Inter TV Costa Branca [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/355700.ts"
   }
 }

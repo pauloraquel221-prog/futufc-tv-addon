@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1201",
     "type": "tv",
-    "name": "CANAL GOAT 03 HD¹",
-    "poster": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
-    "background": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
-    "logo": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
+    "name": "[24H] Digimon Adventure",
+    "poster": "http://24horas.cc:80/images/ec0b5f96c56fb754a152366a2c7459da.jpg",
+    "background": "http://24horas.cc:80/images/ec0b5f96c56fb754a152366a2c7459da.jpg",
+    "logo": "http://24horas.cc:80/images/ec0b5f96c56fb754a152366a2c7459da.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CANAL GOAT 03 HD¹ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1774557.ts"
+    "description": "[24H] Digimon Adventure — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137620.ts"
   }
 }

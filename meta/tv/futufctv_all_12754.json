@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_12754",
     "type": "tv",
-    "name": "[CA] SportsNet One",
-    "poster": "http://lgfp.one/WNE8",
-    "background": "http://lgfp.one/WNE8",
-    "logo": "http://lgfp.one/WNE8",
+    "name": "RECORDTV SP [FHD]",
+    "poster": "http://lgfp.one/AGQ",
+    "background": "http://lgfp.one/AGQ",
+    "logo": "http://lgfp.one/AGQ",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[CA] SportsNet One — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433198.ts"
+    "description": "RECORDTV SP [FHD] — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/45.ts"
   }
 }

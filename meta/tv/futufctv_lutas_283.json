@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_lutas_283",
     "type": "tv",
-    "name": "Combate (720p)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "name": "Fight Channel (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "Combate (720p) — FUTUFCTV (sports.m3u)",
-    "url": "http://143.14.134.107/167/index.m3u8"
+    "description": "Fight Channel (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://epg.pw/stream/84d1300cf1ee21ee11fab2ea616001c446772122834ff44bf5c7e4b6fd07f397.m3u8"
   }
 }

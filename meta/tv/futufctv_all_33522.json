@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33522",
     "type": "tv",
-    "name": "TELE 6 (720p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] OK Dessau",
+    "poster": "http://lgfp.one/WOX7",
+    "background": "http://lgfp.one/WOX7",
+    "logo": "http://lgfp.one/WOX7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TELE 6 (720p) — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://lbgo.bozztv.com/ssh101/ssh101/tele6/playlist.m3u8"
+    "description": "[DE] OK Dessau — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433647.ts"
   }
 }

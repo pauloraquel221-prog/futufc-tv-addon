@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1600",
     "type": "tv",
-    "name": "Homem Formiga Curtas",
-    "poster": "https://image.tmdb.org/t/p/w500/7O99NPKgPo0dAxJ4aMX4Qh4mnl0.png",
-    "background": "https://image.tmdb.org/t/p/w500/7O99NPKgPo0dAxJ4aMX4Qh4mnl0.png",
-    "logo": "https://image.tmdb.org/t/p/w500/7O99NPKgPo0dAxJ4aMX4Qh4mnl0.png",
+    "name": "[24H] Snoopy e Sua Turma",
+    "poster": "http://24horas.cc:80/images/8b62babe33fdcd8041ac9424262c834f.jpg",
+    "background": "http://24horas.cc:80/images/8b62babe33fdcd8041ac9424262c834f.jpg",
+    "logo": "http://24horas.cc:80/images/8b62babe33fdcd8041ac9424262c834f.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Homem Formiga Curtas — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342651.ts"
+    "description": "[24H] Snoopy e Sua Turma — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/137027.ts"
   }
 }

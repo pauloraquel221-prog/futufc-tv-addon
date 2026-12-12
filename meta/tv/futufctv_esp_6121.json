@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6121",
     "type": "tv",
-    "name": "Eleven Sports 3 (RTMP)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "DAZN 3 (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Eleven Sports 3 (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "https://stream.elseis.do/canal6/live_1080.m3u8"
+    "description": "DAZN 3 (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-ID/metro_globe_network_f4005397.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32391",
     "type": "tv",
-    "name": "CBS (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "name": "[FR] Baby TV",
+    "poster": "http://lgfp.one/WTQ5",
+    "background": "http://lgfp.one/WTQ5",
+    "logo": "http://lgfp.one/WTQ5",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://23.237.100.82:8000/ABC_WEST/manifest.m3u8"
+    "description": "[FR] Baby TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434875.ts"
   }
 }

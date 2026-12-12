@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_lutas_282",
     "type": "tv",
-    "name": "UFC (RTMP)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "Fight Channel (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
       "FUTUFCTV"
     ],
-    "description": "UFC (RTMP) — FUTUFCTV (listag.m3u)",
-    "url": "https://www.navchina.cf/IPTV/sbs.php?id=S01"
+    "description": "Fight Channel (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://epg.pw/stream/d72db43480be3de20743e55242f31efa1baff7dd904f17b53c17a194f415d287.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6638",
     "type": "tv",
-    "name": "TVS Sports (720p) [Not 24/7]",
-    "poster": "https://i.imgur.com/Lwwq62E.png",
-    "background": "https://i.imgur.com/Lwwq62E.png",
-    "logo": "https://i.imgur.com/Lwwq62E.png",
+    "name": "PX Sports (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/PX_Sports_-_Logo.png/960px-PX_Sports_-_Logo.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/PX_Sports_-_Logo.png/960px-PX_Sports_-_Logo.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/PX_Sports_-_Logo.png/960px-PX_Sports_-_Logo.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "TVS Sports (720p) [Not 24/7] — FUTUFCTV (sports.m3u)",
-    "url": "https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8"
+    "description": "PX Sports (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://38.252.238.18:8000/play/a02f/index.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37430",
     "type": "tv",
-    "name": "Billiard TV (1080p) [Geo-blocked]",
-    "poster": "https://i.imgur.com/BZijfKh.png",
-    "background": "https://i.imgur.com/BZijfKh.png",
-    "logo": "https://i.imgur.com/BZijfKh.png",
+    "name": "Pluto TV Sport",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Billiard TV (1080p) [Geo-blocked] — FUTUFCTV (sports.m3u)",
-    "url": "https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8"
+    "description": "Pluto TV Sport — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8"
   }
 }

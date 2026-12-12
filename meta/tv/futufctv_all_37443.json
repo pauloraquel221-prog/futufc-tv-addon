@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37443",
     "type": "tv",
-    "name": "CBC Sport [Geo-blocked]",
-    "poster": "https://i.imgur.com/3mEdjuq.png",
-    "background": "https://i.imgur.com/3mEdjuq.png",
-    "logo": "https://i.imgur.com/3mEdjuq.png",
+    "name": "Sky News Arabia (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CBC Sport [Geo-blocked] — FUTUFCTV (sports.m3u)",
-    "url": "https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8"
+    "description": "Sky News Arabia (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8"
   }
 }

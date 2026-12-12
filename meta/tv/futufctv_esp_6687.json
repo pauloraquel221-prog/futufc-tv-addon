@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6687",
     "type": "tv",
-    "name": "Oktagon MMA",
-    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "name": "Ten Sports Pakistan",
+    "poster": "https://i.imgur.com/7qS6TcE.png",
+    "background": "https://i.imgur.com/7qS6TcE.png",
+    "logo": "https://i.imgur.com/7qS6TcE.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Oktagon MMA — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Ten Sports Pakistan — FUTUFCTV (sports.m3u)",
+    "url": "http://121.91.61.106:8000/play/a04h/index.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_964",
     "type": "tv",
-    "name": "RUNTIME COMÉDIA",
-    "poster": "http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png",
-    "background": "http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png",
-    "logo": "http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png",
+    "name": "Globoplay Novelas HD",
+    "poster": "http://clbtw.net/static/logos/canais/viva.png",
+    "background": "http://clbtw.net/static/logos/canais/viva.png",
+    "logo": "http://clbtw.net/static/logos/canais/viva.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RUNTIME COMÉDIA — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/231441.ts"
+    "description": "Globoplay Novelas HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72429.ts"
   }
 }

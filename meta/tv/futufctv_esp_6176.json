@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6176",
     "type": "tv",
-    "name": "Setanta Sports Eurasia (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "name": "Eleven Sports (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Setanta Sports Eurasia (M3U8) — FUTUFCTV (listag.m3u)",
-    "url": "http://cdn2.ujjina.com:1935/iptvbhtv/livebhtvtv/playlist.m3u"
+    "description": "Eleven Sports (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://cdn3.wowza.com/1/ZHdrMWt1NjlDSzFu/bzdDVG10/hls/live/playlist.m3u8"
   }
 }

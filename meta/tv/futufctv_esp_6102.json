@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6102",
     "type": "tv",
-    "name": "RMC Sport Live 5 (HLS)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "Eurosport 1 (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "RMC Sport Live 5 (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8"
+    "description": "Eurosport 1 (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "http://178.134.1.158:8081/eurosport/index.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_23587",
     "type": "tv",
-    "name": "SBT TV Jornal PE [HD]",
-    "poster": "http://lgfp.one/RMZ4",
-    "background": "http://lgfp.one/RMZ4",
-    "logo": "http://lgfp.one/RMZ4",
+    "name": "Globo RPC TV Foz do Iguacu FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SBT TV Jornal PE [HD] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/356688.ts"
+    "description": "Globo RPC TV Foz do Iguacu FHD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/131149.ts"
   }
 }

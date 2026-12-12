@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37346",
     "type": "tv",
-    "name": "TLC Latin America (1080p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "NHK World Japan",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/nhk-world.svg",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/nhk-world.svg",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/nhk-world.svg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "TLC Latin America (1080p) — FUTUFCTV (ativo_us.m3u)",
-    "url": "http://38.134.250.110:8000/play/a00n/index.m3u8"
+    "description": "NHK World Japan — FUTUFCTV (esportes_online.m3u)",
+    "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3306",
     "type": "tv",
-    "name": "Red Bull TV HD",
-    "poster": "http://top-logos.xyz/pt/redbulltv.png",
-    "background": "http://top-logos.xyz/pt/redbulltv.png",
-    "logo": "http://top-logos.xyz/pt/redbulltv.png",
+    "name": "Prime Video 10 [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Red Bull TV HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2341294.ts"
+    "description": "Prime Video 10 [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/400055.ts"
   }
 }

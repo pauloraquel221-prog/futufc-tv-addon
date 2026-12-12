@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_425",
     "type": "tv",
-    "name": "PARAMOUNT CHANNEL SD",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "name": "US1: NBA League Pass 02 [HD]",
+    "poster": "http://lgfp.one/XHV1",
+    "background": "http://lgfp.one/XHV1",
+    "logo": "http://lgfp.one/XHV1",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "PARAMOUNT CHANNEL SD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438186.ts"
+    "description": "US1: NBA League Pass 02 [HD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/440819.ts"
   }
 }

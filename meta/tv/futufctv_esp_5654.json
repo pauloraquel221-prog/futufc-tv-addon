@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5654",
     "type": "tv",
-    "name": "Fox Deportes (RTMP)",
+    "name": "Fox Sports Premium (M3U8)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Deportes (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://ip2stream.iranpress.com/hls/ip2.m3u8"
+    "description": "Fox Sports Premium (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/85ae1fa9e3be0616dccc8cee316ecd85.m3u8"
   }
 }

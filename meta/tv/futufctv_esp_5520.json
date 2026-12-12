@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_esp_5520",
     "type": "tv",
-    "name": "Fox Sports (HLS)",
+    "name": "Fox Sports (M3U8)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
@@ -11,7 +11,7 @@
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Fox Sports (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "http://ftve7300-i.akamaihd.net/hls/live/216995/fs1/4028k/prog.m3u8"
+    "description": "Fox Sports (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://pili-live-hdl.qhmywl.com/dsdtv/b3d2208824d1ca27dad3068e376ab557.m3u8"
   }
 }

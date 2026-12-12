@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_767",
     "type": "tv",
-    "name": "EVANGELIZAR HD",
-    "poster": "https://img.onetv.plus/icones_channels/TV_EVANGELIZAR.png",
-    "background": "https://img.onetv.plus/icones_channels/TV_EVANGELIZAR.png",
-    "logo": "https://img.onetv.plus/icones_channels/TV_EVANGELIZAR.png",
+    "name": "Rede Vida SD",
+    "poster": "http://clbtw.net/static/logos/canais/redevida.png",
+    "background": "http://clbtw.net/static/logos/canais/redevida.png",
+    "logo": "http://clbtw.net/static/logos/canais/redevida.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "EVANGELIZAR HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/236026.ts"
+    "description": "Rede Vida SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72296.ts"
   }
 }

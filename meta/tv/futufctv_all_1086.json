@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1086",
     "type": "tv",
-    "name": "MAX 3 HD⁴",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+    "name": "[24H] Austin e Ally",
+    "poster": "http://24horas.cc:80/images/c1e4ede455d78f44ed7721f19fa20e42.jpg",
+    "background": "http://24horas.cc:80/images/c1e4ede455d78f44ed7721f19fa20e42.jpg",
+    "logo": "http://24horas.cc:80/images/c1e4ede455d78f44ed7721f19fa20e42.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MAX 3 HD⁴ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1773419.ts"
+    "description": "[24H] Austin e Ally — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138750.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2756",
     "type": "tv",
-    "name": "HBO FAMILY FHD",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_FAMILY_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_FAMILY_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_FAMILY_HD.png",
+    "name": "FUTURA [FHD][H265]",
+    "poster": "http://lgfp.one/VCE",
+    "background": "http://lgfp.one/VCE",
+    "logo": "http://lgfp.one/VCE",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "HBO FAMILY FHD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/438093.ts"
+    "description": "FUTURA [FHD][H265] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30182.ts"
   }
 }

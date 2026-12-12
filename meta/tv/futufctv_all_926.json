@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_926",
     "type": "tv",
-    "name": "STUDIO UNIVERSAL SD",
-    "poster": "https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png",
+    "name": "TV Cancao Nova SD",
+    "poster": "http://gstaticontent.com/images/5559747da880013a0b1d0380839e9f90.png",
+    "background": "http://gstaticontent.com/images/5559747da880013a0b1d0380839e9f90.png",
+    "logo": "http://gstaticontent.com/images/5559747da880013a0b1d0380839e9f90.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "STUDIO UNIVERSAL SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/438198.ts"
+    "description": "TV Cancao Nova SD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72404.ts"
   }
 }

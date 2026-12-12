@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1772",
     "type": "tv",
-    "name": "Zapping Music Samba e Pagode HD",
-    "poster": "https://tv-online.cl/zapping-music-en-vivo.jpg?231219065051",
-    "background": "https://tv-online.cl/zapping-music-en-vivo.jpg?231219065051",
-    "logo": "https://tv-online.cl/zapping-music-en-vivo.jpg?231219065051",
+    "name": "[24H] Um Planeta Perfeito",
+    "poster": "http://24horas.cc:80/images/f646272b000cc74c9d414cf851da5b6a.jpg",
+    "background": "http://24horas.cc:80/images/f646272b000cc74c9d414cf851da5b6a.jpg",
+    "logo": "http://24horas.cc:80/images/f646272b000cc74c9d414cf851da5b6a.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Zapping Music Samba e Pagode HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2386404.ts"
+    "description": "[24H] Um Planeta Perfeito — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138010.ts"
   }
 }

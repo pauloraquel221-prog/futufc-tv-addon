@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6498",
     "type": "tv",
-    "name": "Digi Sport 2 HD (1080i)",
-    "poster": "https://i.imgur.com/KWDUi3v.png",
-    "background": "https://i.imgur.com/KWDUi3v.png",
-    "logo": "https://i.imgur.com/KWDUi3v.png",
+    "name": "Disney XD (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Digi Sport 2 HD (1080i) — FUTUFCTV (sports.m3u)",
-    "url": "https://lbgo.bozztv.com/ssh101/ssh101/digisport222/playlist.m3u8"
+    "description": "Disney XD (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://89.187.179.148:826/1368/gXwiagaXda/1672"
   }
 }

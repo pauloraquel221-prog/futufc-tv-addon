@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1582",
     "type": "tv",
-    "name": "Daniel Tigre",
-    "poster": "https://image.tmdb.org/t/p/w500/lq1qZaIqfzcHh96ljxSJAllic6y.png",
-    "background": "https://image.tmdb.org/t/p/w500/lq1qZaIqfzcHh96ljxSJAllic6y.png",
-    "logo": "https://image.tmdb.org/t/p/w500/lq1qZaIqfzcHh96ljxSJAllic6y.png",
+    "name": "[24H] Sai de Baixo [S07]",
+    "poster": "http://24horas.cc:80/images/661093c4e1199a83f668a1c88e18ac42.jpg",
+    "background": "http://24horas.cc:80/images/661093c4e1199a83f668a1c88e18ac42.jpg",
+    "logo": "http://24horas.cc:80/images/661093c4e1199a83f668a1c88e18ac42.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Daniel Tigre — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2342633.ts"
+    "description": "[24H] Sai de Baixo [S07] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140753.ts"
   }
 }

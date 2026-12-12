@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_24040",
     "type": "tv",
-    "name": "[24H] Carga Pesada [S04]",
-    "poster": "http://lgfp.one/TWQ3",
-    "background": "http://lgfp.one/TWQ3",
-    "logo": "http://lgfp.one/TWQ3",
+    "name": "SporTV3 4K",
+    "poster": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+    "background": "http://vaiagora.vip/static/logos/canais/sportv3.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/sportv3.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[24H] Carga Pesada [S04] — FUTUFCTV (4KPlay)",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/399207.ts"
+    "description": "SporTV3 4K — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/103471.ts"
   }
 }

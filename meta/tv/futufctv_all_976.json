@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_976",
     "type": "tv",
-    "name": "FOOD NETWORK HD",
-    "poster": "https://img.onetv.plus/icones_channels/Food_network_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Food_network_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Food_network_HD.png",
+    "name": "WooHoo FHD [H265]",
+    "poster": "http://clbtw.net/static/logos/canais/woohoo.png",
+    "background": "http://clbtw.net/static/logos/canais/woohoo.png",
+    "logo": "http://clbtw.net/static/logos/canais/woohoo.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "FOOD NETWORK HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235758.ts"
+    "description": "WooHoo FHD [H265] — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72436.ts"
   }
 }

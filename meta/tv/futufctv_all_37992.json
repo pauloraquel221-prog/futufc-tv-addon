@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37992",
     "type": "tv",
-    "name": "Premier League",
-    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "name": "TVA Sports (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Premier League — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "TVA Sports (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://localhost:8898/iptvsubstv.m3u?&pkid=0&tmp=0&portal=1&channel=36"
   }
 }

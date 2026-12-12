@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_621",
     "type": "tv",
-    "name": "NSPORTS HD",
-    "poster": "https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png",
-    "background": "https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png",
-    "logo": "https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png",
+    "name": "Music Box Brazil HD",
+    "poster": "http://clbtw.net/static/logos/canais/musicboxbrazil.png",
+    "background": "http://clbtw.net/static/logos/canais/musicboxbrazil.png",
+    "logo": "http://clbtw.net/static/logos/canais/musicboxbrazil.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "NSPORTS HD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/233152.ts"
+    "description": "Music Box Brazil HD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72186.ts"
   }
 }

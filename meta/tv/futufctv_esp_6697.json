@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6697",
     "type": "tv",
-    "name": "ESPN 5",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "Turkmenistan Sport (406p) [Not 24/7]",
+    "poster": "https://i.imgur.com/n6vITLu.png",
+    "background": "https://i.imgur.com/n6vITLu.png",
+    "logo": "https://i.imgur.com/n6vITLu.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "ESPN 5 — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Turkmenistan Sport (406p) [Not 24/7] — FUTUFCTV (sports.m3u)",
+    "url": "https://alpha.tv.online.tm/hls/ch004.m3u8"
   }
 }

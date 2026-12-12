@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_22",
     "type": "tv",
-    "name": "SPORTV 4K",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "name": "Arte 1 FHD",
+    "poster": "http://clbtw.net/static/logos/canais/arte1.png",
+    "background": "http://clbtw.net/static/logos/canais/arte1.png",
+    "logo": "http://clbtw.net/static/logos/canais/arte1.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "SPORTV 4K — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/231470.ts"
+    "description": "Arte 1 FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71777.ts"
   }
 }

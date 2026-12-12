@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_32429",
     "type": "tv",
-    "name": "CBS (M3U8)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "name": "[FR] Brionnais TV",
+    "poster": "http://lgfp.one/WTU3",
+    "background": "http://lgfp.one/WTU3",
+    "logo": "http://lgfp.one/WTU3",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
-    "url": "https://delivery.macan.live/stream/boomerang/index.m3u8?token=BnCg4oKx&v=20200202"
+    "description": "[FR] Brionnais TV — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/434913.ts"
   }
 }

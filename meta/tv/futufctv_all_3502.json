@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3502",
     "type": "tv",
-    "name": "O Show de Tom e Jerry",
-    "poster": "https://image.tmdb.org/t/p/w500/kFIJGz58U8hRgAQ1KxA5iMWnpnR.png",
-    "background": "https://image.tmdb.org/t/p/w500/kFIJGz58U8hRgAQ1KxA5iMWnpnR.png",
-    "logo": "https://image.tmdb.org/t/p/w500/kFIJGz58U8hRgAQ1KxA5iMWnpnR.png",
+    "name": "SBT RJ [SD]",
+    "poster": "http://lgfp.one/RMZ2",
+    "background": "http://lgfp.one/RMZ2",
+    "logo": "http://lgfp.one/RMZ2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "O Show de Tom e Jerry — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2342680.ts"
+    "description": "SBT RJ [SD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/329727.ts"
   }
 }

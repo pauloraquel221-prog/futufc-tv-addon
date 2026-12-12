@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33547",
     "type": "tv",
-    "name": "RADIOS ARGENTINA",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] RFH",
+    "poster": "http://lgfp.one/WPA2",
+    "background": "http://lgfp.one/WPA2",
+    "logo": "http://lgfp.one/WPA2",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "RADIOS ARGENTINA — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://radiosargentina.com.ar/TVAR.m3u"
+    "description": "[DE] RFH — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433672.ts"
   }
 }

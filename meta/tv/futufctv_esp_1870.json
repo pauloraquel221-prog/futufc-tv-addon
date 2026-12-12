@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1870",
     "type": "tv",
-    "name": "[CA] NFL NETWORK",
-    "poster": "http://lgfp.one/WNA7",
-    "background": "http://lgfp.one/WNA7",
-    "logo": "http://lgfp.one/WNA7",
+    "name": "[UK] Sky Select Premiere 10 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[CA] NFL NETWORK — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433157.ts"
+    "description": "[UK] Sky Select Premiere 10 4K — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/435588.ts"
   }
 }

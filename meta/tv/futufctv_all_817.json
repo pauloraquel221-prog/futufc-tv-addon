@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_817",
     "type": "tv",
-    "name": "ANIMAL PLANET FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Animal_Planet_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Animal_Planet_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Animal_Planet_HD.png",
+    "name": "Disney + 3 FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ANIMAL PLANET FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/437954.ts"
+    "description": "Disney + 3 FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/142036.ts"
   }
 }

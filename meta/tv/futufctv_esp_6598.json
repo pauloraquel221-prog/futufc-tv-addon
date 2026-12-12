@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_6598",
     "type": "tv",
-    "name": "Sport 2 (Hungary)",
-    "poster": "https://i.imgur.com/UxflVoU.png",
-    "background": "https://i.imgur.com/UxflVoU.png",
-    "logo": "https://i.imgur.com/UxflVoU.png",
+    "name": "Eurosport (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sport 2 (Hungary) — FUTUFCTV (sports.m3u)",
-    "url": "http://88.212.7.14/live/sport2_hun/index.m3u8"
+    "description": "Eurosport (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://drk6xq0vhn.gpcdn.net/live/euro_sports_hd_abr/index.m3u8"
   }
 }

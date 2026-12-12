@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_9407",
     "type": "tv",
-    "name": "[DE] DW Deutsch",
-    "poster": "http://lgfp.one/WPJ3",
-    "background": "http://lgfp.one/WPJ3",
-    "logo": "http://lgfp.one/WPJ3",
+    "name": "[USA] CBS 13 WGME PORTLAND/AUBURN VIP",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[DE] DW Deutsch — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433763.ts"
+    "description": "[USA] CBS 13 WGME PORTLAND/AUBURN VIP — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431220.ts"
   }
 }

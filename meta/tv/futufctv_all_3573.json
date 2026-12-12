@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_3573",
     "type": "tv",
-    "name": "La Casa de Papel",
-    "poster": "https://image.tmdb.org/t/p/w500/zIvngRPJ69v3gAMI9Cs3WV7NoZr.png",
-    "background": "https://image.tmdb.org/t/p/w500/zIvngRPJ69v3gAMI9Cs3WV7NoZr.png",
-    "logo": "https://image.tmdb.org/t/p/w500/zIvngRPJ69v3gAMI9Cs3WV7NoZr.png",
+    "name": "TBS [FHD]",
+    "poster": "http://lgfp.one/API",
+    "background": "http://lgfp.one/API",
+    "logo": "http://lgfp.one/API",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "La Casa de Papel — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/2342983.ts"
+    "description": "TBS [FHD] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/285.ts"
   }
 }

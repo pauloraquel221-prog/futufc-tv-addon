@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1854",
     "type": "tv",
-    "name": "14:00 CORUM x AMEDSPOR 3",
-    "poster": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "name": "RecordTV RJ Interior FHD",
+    "poster": "http://gstaticontent.com/images/772255b867c746a532039ecd6dbc6a72.png",
+    "background": "http://gstaticontent.com/images/772255b867c746a532039ecd6dbc6a72.png",
+    "logo": "http://gstaticontent.com/images/772255b867c746a532039ecd6dbc6a72.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "14:00 CORUM x AMEDSPOR 3 — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/2409811.ts"
+    "description": "RecordTV RJ Interior FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218792.ts"
   }
 }

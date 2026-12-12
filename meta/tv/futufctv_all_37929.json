@@ -2,7 +2,7 @@
   "meta": {
     "id": "futufctv_all_37929",
     "type": "tv",
-    "name": "Prima Sport 1",
+    "name": "Sportsnet Ontario (M3U8)",
     "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
@@ -11,7 +11,7 @@
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Prima Sport 1 — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Sportsnet Ontario (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://ch.iptvmate.net/b08afd921d1847572185faff5ef3c0a8.m3u8"
   }
 }

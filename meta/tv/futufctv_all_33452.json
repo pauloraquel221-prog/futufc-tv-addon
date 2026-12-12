@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_33452",
     "type": "tv",
-    "name": "Canal 26 (1080p)",
-    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "name": "[DE] Chemnitz Fernsehen",
+    "poster": "http://lgfp.one/WOQ7",
+    "background": "http://lgfp.one/WOQ7",
+    "logo": "http://lgfp.one/WOQ7",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Canal 26 (1080p) — FUTUFCTV (lista_argentina.m3u8)",
-    "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
+    "description": "[DE] Chemnitz Fernsehen — FUTUFCTV (4KPlay)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433577.ts"
   }
 }

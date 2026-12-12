@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_1098",
     "type": "tv",
-    "name": "MAX 7 HD³",
-    "poster": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "background": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
-    "logo": "https://img.onetv.plus/icones_channels/HBO_MAX_HD.png",
+    "name": "[24H] Betty Em Nova York",
+    "poster": "http://24horas.cc:80/images/41cd8f00075a918b541c84610dcfe2b1.jpg",
+    "background": "http://24horas.cc:80/images/41cd8f00075a918b541c84610dcfe2b1.jpg",
+    "logo": "http://24horas.cc:80/images/41cd8f00075a918b541c84610dcfe2b1.jpg",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "MAX 7 HD³ — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/1773405.ts"
+    "description": "[24H] Betty Em Nova York — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/138019.ts"
   }
 }

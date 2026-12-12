@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_974",
     "type": "tv",
-    "name": "FASHION TV FHD",
-    "poster": "https://img.onetv.plus/icones_channels/Fashion_TV.png",
-    "background": "https://img.onetv.plus/icones_channels/Fashion_TV.png",
-    "logo": "https://img.onetv.plus/icones_channels/Fashion_TV.png",
+    "name": "Woohoo 4K",
+    "poster": "http://clbtw.net/static/logos/canais/woohoo.png",
+    "background": "http://clbtw.net/static/logos/canais/woohoo.png",
+    "logo": "http://clbtw.net/static/logos/canais/woohoo.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "FASHION TV FHD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/235756.ts"
+    "description": "Woohoo 4K — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103449.ts"
   }
 }

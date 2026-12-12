@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_1875",
     "type": "tv",
-    "name": "[CA] SportsNet 360",
-    "poster": "http://lgfp.one/WNE4",
-    "background": "http://lgfp.one/WNE4",
-    "logo": "http://lgfp.one/WNE4",
+    "name": "[UK] Sky Select Premiere 15 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[CA] SportsNet 360 — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433194.ts"
+    "description": "[UK] Sky Select Premiere 15 4K — FUTUFCTV (16-oneplayfastpro)",
+    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/435593.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_2617",
     "type": "tv",
-    "name": "ELEVEN SPORTS 1 HD",
-    "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_1_PT.png",
-    "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_1_PT.png",
-    "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_1_PT.png",
+    "name": "Discovery Kids [FHD][H265]",
+    "poster": "http://lgfp.one/WHU",
+    "background": "http://lgfp.one/WHU",
+    "logo": "http://lgfp.one/WHU",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "ELEVEN SPORTS 1 HD — FUTUFCTV (105-env-novomundo)",
-    "url": "http://novomundo.live/live/41625496/52949419/233153.ts"
+    "description": "Discovery Kids [FHD][H265] — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30269.ts"
   }
 }

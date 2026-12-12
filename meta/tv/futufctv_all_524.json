@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_524",
     "type": "tv",
-    "name": "JOVEM PAN NEWS SD",
-    "poster": "https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg",
-    "background": "https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg",
-    "logo": "https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg",
+    "name": "HBO Plus FHD",
+    "poster": "http://clbtw.net/static/logos/canais/hboplus.png",
+    "background": "http://clbtw.net/static/logos/canais/hboplus.png",
+    "logo": "http://clbtw.net/static/logos/canais/hboplus.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "JOVEM PAN NEWS SD — FUTUFCTV (Novo Mundo)",
-    "url": "http://novomundo.live:80/live/41625496/52949419/234187.ts"
+    "description": "HBO Plus FHD — FUTUFCTV (CLBTW)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72125.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_5754",
     "type": "tv",
-    "name": "Sport TV (HLS)",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "name": "Sportsnet (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "Sport TV (HLS) — FUTUFCTV (listag.m3u)",
-    "url": "http://86.57.147.236/HLS/ctvby/playlist.m3u8"
+    "description": "Sportsnet (M3U8) — FUTUFCTV (gerada_preview.m3u)",
+    "url": "http://fl2.moveonjoy.com/CARTOON_NETWORK/index.m3u8"
   }
 }

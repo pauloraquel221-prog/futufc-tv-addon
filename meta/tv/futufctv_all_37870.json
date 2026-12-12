@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_37870",
     "type": "tv",
-    "name": "Nosso Futebol",
-    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "name": "Sportsnet East (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "Nosso Futebol — FUTUFCTV (Guia Global FUTUFCTV)",
-    "url": ""
+    "description": "Sportsnet East (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5217420261875933947_hlshd15.m3u8"
   }
 }

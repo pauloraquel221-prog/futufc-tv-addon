@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_esp_3244",
     "type": "tv",
-    "name": "[CA] SportsNet World",
-    "poster": "http://lgfp.one/WNF5",
-    "background": "http://lgfp.one/WNF5",
-    "logo": "http://lgfp.one/WNF5",
+    "name": "Prime Box Brazil HD",
+    "poster": "http://vaiagora.vip/static/logos/canais/primeboxbrazil.png",
+    "background": "http://vaiagora.vip/static/logos/canais/primeboxbrazil.png",
+    "logo": "http://vaiagora.vip/static/logos/canais/primeboxbrazil.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes & Futebol",
       "FUTUFCTV"
     ],
-    "description": "[CA] SportsNet World — FUTUFCTV (16-oneplayfastpro)",
-    "url": "http://oneplayfastpro.xyz/live/11234bth/mrx38574/433205.ts"
+    "description": "Prime Box Brazil HD — FUTUFCTV (Vai Agora)",
+    "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/72269.ts"
   }
 }

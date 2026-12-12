@@ -2,16 +2,16 @@
   "meta": {
     "id": "futufctv_all_8023",
     "type": "tv",
-    "name": "[IT] Radio Number One",
-    "poster": "http://lgfp.one/WXF5",
-    "background": "http://lgfp.one/WXF5",
-    "logo": "http://lgfp.one/WXF5",
+    "name": "[DE] Hessischer Rundfunk",
+    "poster": "http://lgfp.one/WPH8",
+    "background": "http://lgfp.one/WPH8",
+    "logo": "http://lgfp.one/WPH8",
     "posterShape": "landscape",
     "genres": [
       "Ao Vivo Global",
       "FUTUFCTV"
     ],
-    "description": "[IT] Radio Number One — FUTUFCTV (OnePlayFastPro)",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435805.ts"
+    "description": "[DE] Hessischer Rundfunk — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433748.ts"
   }
 }
