@@ -1,6 +1,62 @@
 {
   "metas": [
     {
+      "id": "futufctv_netflix_4",
+      "type": "tv",
+      "name": "1444 • Eventos Netflix [HD] [oneplay]",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/600px-Netflix_2015_logo.svg.png",
+      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/600px-Netflix_2015_logo.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/600px-Netflix_2015_logo.svg.png",
+      "posterShape": "landscape",
+      "genres": [
+        "FUTUFCTV",
+        "Ao Vivo"
+      ],
+      "description": "1444 • Eventos Netflix [HD] [oneplay] — FUTUFCTV (meu_futebol_clbtw.json)"
+    },
+    {
+      "id": "futufctv_netflix_3",
+      "type": "tv",
+      "name": "1444 • Eventos Netflix [FHD] [oneplay]",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/600px-Netflix_2015_logo.svg.png",
+      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/600px-Netflix_2015_logo.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/600px-Netflix_2015_logo.svg.png",
+      "posterShape": "landscape",
+      "genres": [
+        "FUTUFCTV",
+        "Ao Vivo"
+      ],
+      "description": "1444 • Eventos Netflix [FHD] [oneplay] — FUTUFCTV (meu_futebol_clbtw.json)"
+    },
+    {
+      "id": "futufctv_netflix_2",
+      "type": "tv",
+      "name": "1558 • Eventos Netflix [HD] [oneplay]",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/600px-Netflix_2015_logo.svg.png",
+      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/600px-Netflix_2015_logo.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/600px-Netflix_2015_logo.svg.png",
+      "posterShape": "landscape",
+      "genres": [
+        "FUTUFCTV",
+        "Ao Vivo"
+      ],
+      "description": "1558 • Eventos Netflix [HD] [oneplay] — FUTUFCTV (iracema_esportes_3557_eventos_netflix.json)"
+    },
+    {
+      "id": "futufctv_netflix_1",
+      "type": "tv",
+      "name": "1558 • Eventos Netflix [FHD] [oneplay]",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/600px-Netflix_2015_logo.svg.png",
+      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/600px-Netflix_2015_logo.svg.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/600px-Netflix_2015_logo.svg.png",
+      "posterShape": "landscape",
+      "genres": [
+        "FUTUFCTV",
+        "Ao Vivo"
+      ],
+      "description": "1558 • Eventos Netflix [FHD] [oneplay] — FUTUFCTV (iracema_esportes_3557_eventos_netflix.json)"
+    },
+    {
       "id": "iracema_esportes_mundo_1",
       "type": "tv",
       "name": "[ARG] TyC Sports",
