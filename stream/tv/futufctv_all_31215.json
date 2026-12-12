@@ -1,16 +1,28 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
       "title": "[USA] Mufasa: The Lion King",
       "url": "http://4kplay33.icu/live/76626mhc/grw21928/432961.ts",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "IPTVSmartersPro",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
             "Accept": "*/*",
-            "Connection": "keep-alive"
+            "Connection": "keep-alive",
+            "Referer": "http://4kplay33.icu/",
+            "Origin": "http://4kplay33.icu"
           }
         }
       }

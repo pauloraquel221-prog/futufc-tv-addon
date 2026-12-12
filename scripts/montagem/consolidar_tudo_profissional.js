@@ -1,3 +1,4 @@
+const { formatarNomeCanal } = require("./formatar_nome_canal");
 const fs = require("node:fs");
 const path = require("node:path");
 const { resolveOfficialColorLogo } = require("./iracema_addon_core");
@@ -246,7 +247,7 @@ async function testarTodos(tarefas) {
     const meta = {
       id,
       type: "tv",
-      name: `${codigo} • ${g.titulo}`,
+      name: formatarNomeCanal(String(g.titulo)),
       poster: logo,
       background: logo,
       logo,
@@ -258,7 +259,7 @@ async function testarTodos(tarefas) {
     const streams = [...g.streams]
       .sort((a, b) => qWeight(a.nome_original) - qWeight(b.nome_original))
       .map(({ _alive, ...v }) => ({
-        name: `${codigo} • ${v.nome_original} [${v.fonte}]`,
+        name: formatarNomeCanal(String(v.nome_original)) + " [${v.fonte}]",
         url: v.url,
         behaviorHints: v.behaviorHints || {
           notWebReady: true,

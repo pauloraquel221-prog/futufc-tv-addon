@@ -1,12 +1,26 @@
 {
   "streams": [
     {
-      "name": "0023 • LISTAG [LISTA] • SD/AUTO [github]",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
+      "title": "0023 • HBO Max (M3U)",
       "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
+        "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "https://raw.github.com/",
             "Origin": "https://raw.github.com"
           }
@@ -20,10 +34,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "https://raw.github.com/",
             "Origin": "https://raw.github.com"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -33,10 +58,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "https://raw.github.com/",
             "Origin": "https://raw.github.com"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -46,10 +82,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "https://raw.github.com/",
             "Origin": "https://raw.github.com"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     }
   ]

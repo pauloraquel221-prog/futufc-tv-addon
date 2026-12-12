@@ -1,0 +1,120 @@
+server.js:18: const { fetch: undiciFetch, Agent } = require('undici');
+server.js:24: const PLAYERFLIX_ORIGIN = 'https://playerflix.ink';
+server.js:25: const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36';
+server.js:27: function requestHeaders(referer) {
+server.js:32: referer,
+server.js:38: 'sec-fetch-site': 'same-origin',
+server.js:39: 'user-agent': USER_AGENT,
+server.js:55: function extractM3u8(html) {
+server.js:57: const matches = text.match(/https?:\\?\/\\?\/[^"'\s<>\\]+\.m3u8(?:\?[^"'\s<>\\]*)?/gi) || [];
+server.js:69: async function readPlayerPage(url, referer, signal) {
+server.js:73: ...requestHeaders(referer),
+server.js:89: const endpoint = new URL('/player/index.php', playerUrl.origin);
+server.js:97: origin: playerUrl.origin,
+server.js:98: referer: option.embed,
+server.js:114: referer: option.embed,
+server.js:126: function premiumHeaders(referer, extra = {}) {
+server.js:130: 'user-agent': USER_AGENT,
+server.js:131: referer,
+server.js:149: await page.setUserAgent(USER_AGENT);
+server.js:159: await new Promise((resolve) => setTimeout(resolve, 1500));
+server.js:161: await new Promise((resolve) => setTimeout(resolve, 500));
+server.js:196: // O extractor original usa navegador para obter cookies quando a página exige Cloudflare.
+server.js:199: const base = new URL(pageUrl).origin;
+server.js:216: origin: base,
+server.js:256: origin: playerBase,
+server.js:267: return [{ url, type: 'hls', label: option.label || 'Premium', quality: option.label || '', referer: playerBase }];
+server.js:270: async function getStreams(tmdbId, mediaType = 'movie', season = null, episode = null, signal = null) {
+server.js:279: const pageReferer = `${PLAYERFLIX_ORIGIN}${pagePath}`;
+server.js:286: const payload = await readJson(`${PLAYERFLIX_AJAX}?${params}`, requestHeaders(pageReferer), signal);
+server.js:295: const page = await readPlayerPage(option.embed, pageReferer, signal);
+server.js:296: return extractM3u8(page.html).slice(0, 3).map((url) => ({
+server.js:301: referer: page.finalUrl || option.embed,
+server.js:314: module.exports = { getStreams };
+server.js:318: const resolverHosts = new Set((CONFIG.EMBED_RESOLVER_ALLOWED_HOSTS || '')
+server.js:320: CONFIG.EMBED_RESOLVER_ALLOWED_HOSTS = [...resolverHosts].join(',');
+server.js:322: const ProviderResolver = (() => {
+server.js:334: const TIMEOUT_MS = boundedInt(CONFIG.PROVIDER_RESOLVER_TIMEOUT_MS, 5000, 1000, 6000);
+server.js:335: const MAX_HTML_BYTES = boundedInt(CONFIG.PROVIDER_RESOLVER_MAX_HTML_BYTES, 1_000_000, 16_384, 4_000_000);
+server.js:336: const MAX_IFRAME_DEPTH = boundedInt(CONFIG.PROVIDER_RESOLVER_MAX_IFRAME_DEPTH, 1, 0, 4);
+server.js:337: const MAX_PAGES = boundedInt(CONFIG.PROVIDER_RESOLVER_MAX_PAGES, 4, 1, 20);
+server.js:338: const EXTRA_HOSTS = new Set((CONFIG.EMBED_RESOLVER_ALLOWED_HOSTS || '')
+server.js:340: const USER_AGENT = 'Mozilla/5.0 (compatible; IracemaflixLinkResolver/1.0)';
+server.js:382: throw new Error('O host resolve para endereço de rede privada ou reservada');
+server.js:406: return /\.(?:m3u8?|mp4)(?:$|[?#])/i.test(value) ||
+server.js:456: headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.1' }
+server.js:488: async function resolveProvider(providerId, pageUrl) {
+server.js:505: const extension = /\.m3u8?(?:$|[?#])/i.test(mediaUrl) ? 'hls' : 'mp4';
+server.js:506: media.set(mediaUrl, { url: mediaUrl, type: extension, referer: finalUrl, origin: new URL(finalUrl).origin });
+server.js:527: note: media.size ? undefined : 'Nenhum link .m3u8/.mp4 estava presente no HTML estático. Páginas que dependem de JavaScript, proteção, login ou player dinâmico não são executadas.'
+server.js:530: return { PROVIDERS, resolveProvider, _test: { isIpPublic, allowedHost, collectCandidates, collectIframes, looksLikeMediaUrl } };
+server.js:532: const { PROVIDERS, resolveProvider } = ProviderResolver;
+server.js:547: const EMBEDTV_SOURCE_REFERER = CONFIG.EMBEDTV_SOURCE_REFERER || 'https://embedtv.cc/';
+server.js:554: const DEFAULT_UA = 'Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36';
+server.js:556: const RESOLVE_CACHE_MS = boundedInt(CONFIG.LIVE_TV_RESOLVE_CACHE_MS, 600_000, 30_000, 3_600_000);
+server.js:576: resolved: new Map(),
+server.js:585: url: 'https://d1-ywppjexvlyulasvmgzjdftfjikth0710oq80soveui6lkbi2iza2zf.cdn10embed.xyz/bandsp/index.m3u8',
+server.js:586: referer: 'https://1709.cdnembedcanais.xyz/bandsp/',
+server.js:587: userAgent: DEFAULT_UA
+server.js:619: function isDirectM3u8(value) {
+server.js:620: return typeof value === 'string' && /^https?:\/\//i.test(value) && /\.m3u8(?:$|[?#])/i.test(value);
+server.js:624: return typeof value === 'string' && /\/test\/master\.m3u8(?:$|[?#])/i.test(value);
+server.js:627: // O EmbedTV publica um master.m3u8 de demonstração que responde 200,
+server.js:641: const referer = pageUrl || EMBEDTV_SOURCE_REFERER;
+server.js:648: 'User-Agent': DEFAULT_UA,
+server.js:650: Referer: referer,
+server.js:651: Origin: originOf(referer)
+server.js:693: return typeof value === 'string' && /^https?:\/\//i.test(value) && !isLikelyInvalidPlaybackUrl(value) && !/[\s<>"']/u.test(value) && /\.(?:m3u8|mpd|mp4|m4v|ts)(?:$|[?#])/i.test(value);
+server.js:696: function originOf(value) {
+server.js:697: try { return value ? new URL(value).origin : ''; } catch { return ''; }
+server.js:767: if (url.origin !== new URL(API_BASE).origin) throw new Error('Endpoint da API fora do host configurado');
+server.js:769: headers: { accept: 'application/json', 'user-agent': 'IracemaTV/1.5.5' },
+server.js:779: headers: { accept: 'application/json', 'user-agent': DEFAULT_UA },
+server.js:891: headers: { accept: 'text/html,application/xhtml+xml', 'user-agent': DEFAULT_UA },
+server.js:911: } catch { /* Mantém o endereço original quando não for uma URL válida. */ }
+server.js:1116: 'm3u8_url', 'stream_url', 'hls_url', 'playback_url', 'youtube_live_url',
+server.js:1120: const rootReferer = item?.page_url || item?.embed_url || '';
+server.js:1127: if (typeof item?.[key] === 'string') add({ url: item[key], referer: rootReferer, label: item?.source_name || item?.name || '' });
+server.js:1130: if (typeof item?.[key] === 'string') add({ pageUrl: item[key], referer: rootReferer, label: item?.source_name || item?.name || '' });
+server.js:1136: add({ url: embed, referer: rootReferer, label: '' });
+server.js:1144: const referer = embed.embed_url || embed.page_url || rootReferer;
+server.js:1146: if (typeof embed[key] === 'string') add({ url: embed[key], referer, label, provider, quality });
+server.js:1149: if (typeof embed[key] === 'string') add({ pageUrl: embed[key], referer, label, provider, quality });
+server.js:1193: function extractM3u8Urls(text, baseUrl) {
+server.js:1198: // CHANNEL_SLUG e o caminho /index.m3u8; essa URL não aparece literal no HTML.
+server.js:1204: const candidate = `https://${host}/${channelSlug}/index.m3u8`;
+server.js:1209: const extensions = '(?:m3u8|mpd|mp4|m4v)';
+server.js:1227: function extractReiM3u8Urls(text) {
+server.js:1264: if (!/\.m3u8(?:$|[?#])/i.test(match[1])) add(match[1], 'player');
+server.js:1269: async function fetchPublicText(initialUrl, referer = '') {
+server.js:1278: headers: { 'user-agent': DEFAULT_UA, accept: 'text/html,application/javascript,application/json,*/*;q=0.8', ...(referer ? { referer } : {}) }
+server.js:1309: const referer = candidate.referer || '';
+server.js:1312: referer,
+server.js:1313: origin: candidate.origin || originOf(referer),
+server.js:1314: userAgent: DEFAULT_UA,
+server.js:1320: const queue = [{ url: firstPage, referer: candidate.referer || '', kind: 'page' }];
+server.js:1328: const { text, url: finalUrl } = await fetchPublicText(current.url, current.referer);
+server.js:1330: ...extractM3u8Urls(text, finalUrl),
+server.js:1331: ...extractReiM3u8Urls(text)
+server.js:1334: const referer = current.kind === 'script' ? current.referer : finalUrl;
+server.js:1338: referer,
+server.js:1339: origin: originOf(referer),
+server.js:1340: userAgent: DEFAULT_UA,
+server.js:1346: if (!visited.has(child.url) && queue.length < 8) queue.push({ url: child.url, referer: finalUrl, kind: child.kind });
+server.js:1358: const resolved = await Promise.all(candidates.map(async (candidate, index) => {
+server.js:1379: referer: candidate.referer || '',
+server.js:1380: origin: originOf(candidate.referer || pageUrl),
+server.js:1381: userAgent: DEFAULT_UA,
+server.js:1389: for (const stream of resolved.flat().filter(Boolean)) {
+server.js:1405: const resolved = await Promise.all([...unique.values()].map((candidate) => captureCandidatePlayback(candidate, itemKey)));
+server.js:1407: for (const stream of resolved.filter(Boolean)) {
+server.js:1413: async function captureM3u8(item, itemKey) {
+server.js:1415: const saved = cache.resolved.get(key);
+server.js:1416: if (saved && Date.now() - saved.at < RESOLVE_CACHE_MS) return saved.value;
+server.js:1423: const referer = candidate.referer || '';
+server.js:1424: const value = { url: candidate.url, referer, origin: candidate.origin || originOf(referer), userAgent: DEFAULT_UA };
+server.js:1425: cache.resolved.set(key, { at: Date.now(), value });
+server.js:1430: queue.push({ url: candidatePage, referer: candidate.referer || item.page_url || '', kind: 'page' });
+server.js:1442: const { text, url: finalUrl } = await fetchPublicText(current.url, current.referer);
+server.js:1443: const direct = extractM3u8Urls(text, finalUrl);
+server.js:1445: const referer = current.kind === 'script' ? current.referer : finalUrl;

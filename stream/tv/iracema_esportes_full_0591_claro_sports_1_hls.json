@@ -1,12 +1,26 @@
 {
   "streams": [
     {
-      "name": "0591 • LISTAG [LISTA] • SD/AUTO [215]",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
+      "title": "0591 • Claro Sports 1 (HLS)",
       "url": "http://181.119.215.61:8000/play/a07o/index.m3u8",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
+        "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://181.119.215.61:8000/",
             "Origin": "http://181.119.215.61:8000"
           }
@@ -20,10 +34,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://181.119.215.61:8000/",
             "Origin": "http://181.119.215.61:8000"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -33,10 +58,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://181.119.215.61:8000/",
             "Origin": "http://181.119.215.61:8000"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -46,10 +82,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://181.119.215.61:8000/",
             "Origin": "http://181.119.215.61:8000"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -59,10 +106,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://187.245.231.226:8000/",
             "Origin": "http://187.245.231.226:8000"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     }
   ]

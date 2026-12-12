@@ -1,13 +1,26 @@
 {
   "streams": [
     {
-      "name": "GERADA_CORRIGIDA [LISTA] • SD/AUTO",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
       "title": "TSN 5 (M3U)",
       "url": "http://localhost:8898/tsf4mst.m3u?&pkid=0&tmp=1&portal=1&channel=http://37.187.162.224:1557/live/drenbox16/kJdjsAImAT/2429.ts",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
+        "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://localhost:8898/",
             "Origin": "http://localhost:8898"
           }
@@ -22,10 +35,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://localhost:8898/",
             "Origin": "http://localhost:8898"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -36,10 +60,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://localhost:8898/",
             "Origin": "http://localhost:8898"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -50,10 +85,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://localhost:8898/",
             "Origin": "http://localhost:8898"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -64,10 +110,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://stalker.hakunamata.workers.dev/",
             "Origin": "http://stalker.hakunamata.workers.dev"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -78,10 +135,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://stalker.hakunamata.workers.dev/",
             "Origin": "http://stalker.hakunamata.workers.dev"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -92,10 +160,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://stalker.hakunamata.workers.dev/",
             "Origin": "http://stalker.hakunamata.workers.dev"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -106,10 +185,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://nitro.ltd:25461/",
             "Origin": "http://nitro.ltd:25461"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -120,10 +210,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://nitro.ltd:25461/",
             "Origin": "http://nitro.ltd:25461"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -134,10 +235,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://nitro.ltd:25461/",
             "Origin": "http://nitro.ltd:25461"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     }
   ]

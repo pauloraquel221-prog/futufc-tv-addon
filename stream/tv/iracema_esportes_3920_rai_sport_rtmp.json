@@ -1,13 +1,26 @@
 {
   "streams": [
     {
-      "name": "LISTAG [LISTA] • SD/AUTO",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
       "title": "RAI Sport (RTMP)",
       "url": "https://648026e87a75e.streamlock.net/rmktv/rmktv/playlist.m3u8",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
+        "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "https://648026e87a75e.streamlock.net/",
             "Origin": "https://648026e87a75e.streamlock.net"
           }
@@ -22,10 +35,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://rtmp.streams.ovh:1935/",
             "Origin": "http://rtmp.streams.ovh:1935"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -36,10 +60,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "https://router.xdevel.com/",
             "Origin": "https://router.xdevel.com"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     }
   ]

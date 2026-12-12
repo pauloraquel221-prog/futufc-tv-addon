@@ -1,13 +1,26 @@
 {
   "streams": [
     {
-      "name": "LISTAG [LISTA] • HD 720p",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
       "title": "TV Senado (720p)",
       "url": "http://45.162.64.114/TV_SENADO/index.m3u8",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
+        "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://45.162.64.114/",
             "Origin": "http://45.162.64.114"
           }
@@ -22,10 +35,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://170.83.16.50/",
             "Origin": "http://170.83.16.50"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -36,10 +60,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://170.83.49.66:8083/",
             "Origin": "http://170.83.49.66:8083"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     },
     {
@@ -50,10 +85,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://186.219.52.187/",
             "Origin": "http://186.219.52.187"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     }
   ]

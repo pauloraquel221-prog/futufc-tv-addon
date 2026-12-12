@@ -1,12 +1,26 @@
 {
   "streams": [
     {
-      "name": "1002 • LISTAG [LISTA] • SD/AUTO [24]",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
+      "title": "1002 • ESPN 7 (M3U)",
       "url": "http://162.251.24.112:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.m3u?src=2&rate=1",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
+        "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://162.251.24.112:88/",
             "Origin": "http://162.251.24.112:88"
           }
@@ -20,10 +34,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://181.78.211.244:8005/",
             "Origin": "http://181.78.211.244:8005"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     }
   ]

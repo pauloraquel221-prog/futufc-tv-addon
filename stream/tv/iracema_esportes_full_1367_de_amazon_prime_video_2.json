@@ -1,12 +1,26 @@
 {
   "streams": [
     {
-      "name": "1367 • ONEPLAYFASTPRO [XTREAM] • SD/AUTO [oneplay]",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
+      "title": "1367 • [DE] Amazon Prime Video 2",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433553.m3u8",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
+        "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://oneplayfastpro.xyz/",
             "Origin": "http://oneplayfastpro.xyz"
           }
@@ -20,10 +34,21 @@
         "proxyHeaders": {
           "request": {
             "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://4kplay33.icu/",
             "Origin": "http://4kplay33.icu"
           }
         }
+      },
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true
       }
     }
   ]

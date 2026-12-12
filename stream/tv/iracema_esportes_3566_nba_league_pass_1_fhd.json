@@ -1,13 +1,26 @@
 {
   "streams": [
     {
-      "name": "1567 • NBA League Pass 1 FHD [azqkdk]",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
+      "title": "iracema_esportes_3566_nba_league_pass_1_fhd",
       "url": "http://azqkdk.club/live/1705821282/centralsegura/140516.ts",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
-        "notWebReady": true,
+        "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://azqkdk.club/",
             "Origin": "http://azqkdk.club"
           }

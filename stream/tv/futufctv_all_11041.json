@@ -1,16 +1,28 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
       "title": "[USA] FOX KBSI PADUCAH",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431485.ts",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "IPTVSmartersPro",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
             "Accept": "*/*",
-            "Connection": "keep-alive"
+            "Connection": "keep-alive",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
           }
         }
       }

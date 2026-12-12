@@ -1,13 +1,26 @@
 {
   "streams": [
     {
-      "name": "024 • Caze TV 2 FHD [clbtw]",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
+      "title": "meu_futebol_clbtw_024",
       "url": "http://clbtw.net/live/jugatha2603/2251855Nux/384463.ts",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
-        "notWebReady": true,
+        "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
             "Referer": "http://clbtw.net/",
             "Origin": "http://clbtw.net"
           }

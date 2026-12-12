@@ -1,0 +1,200 @@
+manifest.json:85: "AMAZON PRIME VIDEO",
+manifest.json:100: "SHORTS",
+manifest.json:133: "ELEVEN SPORTS",
+manifest.json:161: "SPORTS WORLD",
+manifest.json:198: "id": "iracematv_events",
+manifest.json:250: "id": "iracematv_all_events",
+manifest.json:401: "behaviorHints": {
+package-lock.json:14: "undici": "^6.21.1"
+package-lock.json:20: "node_modules/accepts": {
+package-lock.json:22: "resolved": "https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz",
+package-lock.json:105: "integrity": "sha512-/Nf7TyzTx6S3yRJObOAV7956r8cr2+Oj8AC5dt8wSP3BQAoeX58NoHyCU8P8zGkNXStjTSi6fzO6F0pBdcYbEg==",
+package-lock.json:148: "supports-color": "^5.3.0"
+package-lock.json:196: "integrity": "sha512-FveZTNuGw04cxlAiWbzi6zTAL/lhehaWbTtgluJh4/E95DqMwTmha3KZN1aAWA8cFIhHzMZUvLevkw5Rqk+tSQ==",
+package-lock.json:328: "integrity": "sha512-HWcBoN6NileqtSydK2FqHbS/LoDd2pqrnQHLyJzBj4kOp/ky2MWMN694xOfkK8/SnUsW2DH7EfyVlydKCsm1Zw==",
+package-lock.json:367: "accepts": "~1.3.8",
+package-lock.json:387: "proxy-addr": "~2.0.7",
+package-lock.json:505: "integrity": "sha512-sTSfBjoXBp89JvIKIefqw7U2CCebsc74kiY6awiGogKtoSGbgjYE/G/+l9sF3MWFPNc9IcoOC4ODfKHfxFmp0g==",
+package-lock.json:567: "inherits": "~2.0.4",
+package-lock.json:592: "node_modules/inherits": {
+package-lock.json:594: "resolved": "https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz",
+package-lock.json:727: "integrity": "sha512-jf84uxzwiuiIVKiOLpfYk7N46TSy8ubTonmneY9vrpHNAnp0QBt2BxWV9dO3/j+BoVAb+a5G6YDPW3M5HOdMWQ==",
+package-lock.json:819: "integrity": "sha512-ATWUv387i+nLD49EiDoOft5scf32Vsdz3ktrQJG9bi7jRFmaXTssvyvj1EmeKVVgvesbqUtvQQvaS2TpTukAZQ==",
+package-lock.json:880: "node_modules/proxy-addr": {
+package-lock.json:882: "resolved": "https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.8.tgz",
+package-lock.json:953: "integrity": "sha512-461UFH44NtSfIlS83PUg2N7OZo86BC/kB3dY77gJdsODsBhhw7+2uE0tzTINxrY9CahCUVk1VhpWCA5i1yoIEg==",
+package-lock.json:995: "tslib": "^1.9.0"
+package-lock.json:1200: "addon-bootstrap": "cli/bootstrap.js"
+package-lock.json:1249: "node_modules/supports-color": {
+package-lock.json:1251: "resolved": "https://registry.npmjs.org/supports-color/-/supports-color-5.5.0.tgz",
+package-lock.json:1294: "node_modules/tslib": {
+package-lock.json:1296: "resolved": "https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz",
+package-lock.json:1313: "node_modules/undici": {
+package-lock.json:1315: "resolved": "https://registry.npmjs.org/undici/-/undici-6.29.1.tgz",
+package.json:6: "scripts": {
+package.json:16: "undici": "^6.21.1",
+provedor/index.js:19: module.exports = Object.freeze({ app, XTREAM_SOURCES, EPG_SOURCES });
+provedor/xtream/16-oneplayfastpro.json:7: "playlistUrl": "http://oneplayfastpro.xyz:80/get.php?username=11234bth&password=mrx38574&type=m3u_plus&output=ts"
+provedor/xtream/26-cdn4k-live-89625.json:7: "playlistUrl": "http://cdn4k.live:80/get.php?username=89625u16&password=z17844a8&type=m3u_plus&output=ts",
+provedor/xtream/27-cdn4k-live-aripai.json:7: "playlistUrl": "http://cdn4k.live:80/get.php?username=aripai&password=i2p4t6v10&type=m3u_plus&output=ts",
+provedor/xtream/28-vaiagora.json:7: "playlistUrl": "http://vaiagora.vip:80/get.php?username=NinoCaique&password=282TVWvdm&type=m3u_plus&output=ts",
+server.js:18: const { fetch: undiciFetch, Agent } = require('undici');
+server.js:22: // PlayerFlix adapter embutido: headers, WatchPlay, VIP Player e extração HLS.
+server.js:24: const PLAYERFLIX_ORIGIN = 'https://playerflix.ink';
+server.js:27: function requestHeaders(referer) {
+server.js:32: referer,
+server.js:38: 'sec-fetch-site': 'same-origin',
+server.js:39: 'user-agent': USER_AGENT,
+server.js:55: function extractM3u8(html) {
+server.js:57: const matches = text.match(/https?:\\?\/\\?\/[^"'\s<>\\]+\.m3u8(?:\?[^"'\s<>\\]*)?/gi) || [];
+server.js:61: async function readJson(url, headers, signal) {
+server.js:63: const response = await fetch(url, { headers, redirect: 'follow', signal });
+server.js:69: async function readPlayerPage(url, referer, signal) {
+server.js:72: headers: {
+server.js:73: ...requestHeaders(referer),
+server.js:85: const match = option.embed.match(/\/video\/([a-f0-9]+)/i);
+server.js:89: const endpoint = new URL('/player/index.php', playerUrl.origin);
+server.js:91: endpoint.searchParams.set('do', 'getVideo');
+server.js:95: headers: {
+server.js:96: ...requestHeaders(option.embed),
+server.js:97: origin: playerUrl.origin,
+server.js:98: referer: option.embed,
+server.js:107: const url = decodeEscaped(payload.securedLink || payload.videoSource || '');
+server.js:111: type: 'hls',
+server.js:114: referer: option.embed,
+server.js:120: const values = typeof response?.headers?.getSetCookie === 'function'
+server.js:121: ? response.headers.getSetCookie()
+server.js:126: function premiumHeaders(referer, extra = {}) {
+server.js:130: 'user-agent': USER_AGENT,
+server.js:131: referer,
+server.js:191: response = await premiumFetch(pageUrl, { headers: premiumHeaders(path) }, signal);
+server.js:196: // O extractor original usa navegador para obter cookies quando a página exige Cloudflare.
+server.js:199: const base = new URL(pageUrl).origin;
+server.js:204: headers: premiumHeaders(option.embed, cookie ? { cookie } : {})
+server.js:212: const formHeaders = {
+server.js:213: ...premiumHeaders(targetPage, {
+server.js:216: origin: base,
+server.js:222: const bootstrap = new URLSearchParams({
+server.js:231: response = await premiumFetch(`${base}/player/bootstrap`, { method: 'POST', headers: formHeaders, body: bootstrap }, signal);
+server.js:234: const videoId = String(boot?.data?.options?.[0]?.ID || '');
+server.js:235: if (!/^\d+$/.test(videoId)) return [];
+server.js:236: const sourceForm = new URLSearchParams({ video_id: videoId, page_token: pageToken, host: '', site: '', _token: '' });
+server.js:237: response = await premiumFetch(`${base}/player/source`, { method: 'POST', headers: formHeaders, body: sourceForm }, signal);
+server.js:240: const playerUrl = source?.data?.video_url;
+server.js:242: response = await premiumFetch(playerUrl, { headers: premiumHeaders(targetPage, cookie ? { cookie } : {}) }, signal);
+server.js:247: const scriptHeaders = premiumHeaders(response.url || playerUrl, cookie ? { cookie } : {});
+server.js:248: response = await premiumFetch(`${playerBase}/player/assets/scripts.php?v=7`, { headers: scriptHeaders }, signal);
+server.js:250: const videoHash = script.match(/sfServerReferrer\s*=\s*["'][^"']*\/video\/([a-f0-9]+)["']/i)?.[1];
+server.js:252: if (!videoHash || !layerHash) return [];
+server.js:253: const finalHeaders = premiumHeaders(`${playerBase}/video/${videoHash}`, {
+server.js:256: origin: playerBase,
+server.js:260: response = await premiumFetch(`${playerBase}/layer/${layerHash}/${videoHash}/`, {
+server.js:261: method: 'POST', headers: finalHeaders,
+server.js:262: body: new URLSearchParams({ hash: videoHash, r: 'https://superflixapi.fun/' })
+server.js:265: const url = decodeEscaped(final?.securedLink || final?.videoSource || '');
+server.js:267: return [{ url, type: 'hls', label: option.label || 'Premium', quality: option.label || '', referer: playerBase }];
+server.js:270: async function getStreams(tmdbId, mediaType = 'movie', season = null, episode = null, signal = null) {
+server.js:279: const pageReferer = `${PLAYERFLIX_ORIGIN}${pagePath}`;
+server.js:286: const payload = await readJson(`${PLAYERFLIX_AJAX}?${params}`, requestHeaders(pageReferer), signal);
+server.js:294: if (/\/video\/[a-f0-9]+/i.test(option.embed)) return extractVipPlayer(option, signal);
+server.js:295: const page = await readPlayerPage(option.embed, pageReferer, signal);
+server.js:296: return extractM3u8(page.html).slice(0, 3).map((url) => ({
+server.js:298: type: 'hls',
+server.js:301: referer: page.finalUrl || option.embed,
+server.js:314: module.exports = { getStreams };
+server.js:317: // Allowlist extra explícita do operador; MegaEmbed usa somente seus hosts conhecidos.
+server.js:318: const resolverHosts = new Set((CONFIG.EMBED_RESOLVER_ALLOWED_HOSTS || '')
+server.js:320: CONFIG.EMBED_RESOLVER_ALLOWED_HOSTS = [...resolverHosts].join(',');
+server.js:328: 'megaembedapi': { name: 'MegaEmbed API', hosts: ['megaembedapi.site'] },
+server.js:329: 'megaembed': { name: 'MegaEmbed', hosts: ['megaembed.com', 'mgeb.site'] },
+server.js:330: 'reidosembeds': { name: 'Rei dos Embeds', hosts: ['reidosembeds.online'] },
+server.js:331: 'embedcanais': { name: 'Embed Canais', hosts: ['embedcanais.online', '1709.cdnembedcanais.xyz'] }
+server.js:338: const EXTRA_HOSTS = new Set((CONFIG.EMBED_RESOLVER_ALLOWED_HOSTS || '')
+server.js:350: const octets = ip.split('.').map(Number);
+server.js:351: const [a, b] = octets;
+server.js:359: if (normalized.startsWith('::ffff:')) return isIpPublic(normalized.slice(7));
+server.js:361: !normalized.startsWith('fc') && !normalized.startsWith('fd') &&
+server.js:362: !normalized.startsWith('fe8') && !normalized.startsWith('fe9') &&
+server.js:363: !normalized.startsWith('fea') && !normalized.startsWith('feb');
+server.js:370: const roots = [...provider.hosts, ...EXTRA_HOSTS];
+server.js:371: return roots.some((root) => host === root || host.endsWith(`.${root}`));
+server.js:406: return /\.(?:m3u8?|mp4)(?:$|[?#])/i.test(value) ||
+server.js:407: /(?:format|type|mime)=([^&#]+)(?:&|$)/i.test(value) && /(?:mpegurl|x-mpegurl|video\/mp4)/i.test(decodeURIComponentSafe(value));
+server.js:410: function decodeURIComponentSafe(value) {
+server.js:418: ...extractAttributeTags(html, 'video', 'src'),
+server.js:423: // Ajuda a encontrar URLs em configurações inline comuns, sem executar scripts.
+server.js:456: headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.1' }
+server.js:459: const location = response.headers.get('location');
+server.js:465: const contentType = response.headers.get('content-type') || '';
+server.js:505: const extension = /\.m3u8?(?:$|[?#])/i.test(mediaUrl) ? 'hls' : 'mp4';
+server.js:506: media.set(mediaUrl, { url: mediaUrl, type: extension, referer: finalUrl, origin: new URL(finalUrl).origin });
+server.js:527: note: media.size ? undefined : 'Nenhum link .m3u8/.mp4 estava presente no HTML estático. Páginas que dependem de JavaScript, proteção, login ou player dinâmico não são executadas.'
+server.js:543: const LIVE_EVENTS_CATALOG_ID = 'iracematv_events';
+server.js:544: const UPCOMING_EVENTS_CATALOG_ID = 'iracematv_upcoming';
+server.js:545: const ALL_EVENTS_CATALOG_ID = 'iracematv_all_events';
+server.js:547: const EMBEDTV_SOURCE_REFERER = CONFIG.EMBEDTV_SOURCE_REFERER || 'https://embedtv.cc/';
+server.js:549: const EMBEDTV_EVENTS_CATALOG_ID = 'iracematv_agenda';
+server.js:563: // de fallback e também analisamos o HTML do player para descobrir o HLS dinâmico.
+server.js:575: events: { at: 0, data: null },
+server.js:578: errors: { channels: null, events: null, embedCanais: null },
+server.js:580: embedTv: { channels: { at: 0, data: null }, events: { at: 0, data: null }, epg: { at: 0, data: null } }
+server.js:585: url: 'https://d1-ywppjexvlyulasvmgzjdftfjikth0710oq80soveui6lkbi2iza2zf.cdn10embed.xyz/bandsp/index.m3u8',
+server.js:586: referer: 'https://1709.cdnembedcanais.xyz/bandsp/',
+server.js:619: function isDirectM3u8(value) {
+server.js:620: return typeof value === 'string' && /^https?:\/\//i.test(value) && /\.m3u8(?:$|[?#])/i.test(value);
+server.js:624: return typeof value === 'string' && /\/test\/master\.m3u8(?:$|[?#])/i.test(value);
+server.js:626: function isEmbedTvHlsSourceUrl(value) {
+server.js:627: // O EmbedTV publica um master.m3u8 de demonstração que responde 200,
+server.js:629: // /error.txt e contém a playlist HLS válida.
+server.js:636: .filter((value) => isEmbedTvHlsSourceUrl(value)))];
+server.js:639: const candidates = [...new Set((Array.isArray(sources) ? sources : []).filter(isEmbedTvHlsSourceUrl))];
+server.js:641: const referer = pageUrl || EMBEDTV_SOURCE_REFERER;
+server.js:646: signal: AbortSignal.timeout(4000),
+server.js:647: headers: {
+server.js:648: 'User-Agent': DEFAULT_UA,
+server.js:650: Referer: referer,
+server.js:651: Origin: originOf(referer)
+server.js:655: const contentType = response.headers.get('content-type') || '';
+server.js:676: if (id && isEmbedTvHlsSourceUrl(errorTxt)) EMBEDTV_ERROR_FALLBACKS.set(id, errorTxt);
+server.js:693: return typeof value === 'string' && /^https?:\/\//i.test(value) && !isLikelyInvalidPlaybackUrl(value) && !/[\s<>"']/u.test(value) && /\.(?:m3u8|mpd|mp4|m4v|ts)(?:$|[?#])/i.test(value);
+server.js:696: function originOf(value) {
+server.js:697: try { return value ? new URL(value).origin : ''; } catch { return ''; }
+server.js:723: function eventStatus(event) {
+server.js:737: const dateValue = event.start_time || event.starts_at || event.start_at || event.scheduled_at || event.kickoff || event.date_time || event.startDate || event.start || event.date || event.datetime || event.startsAt || event.event_date || event.match_date || event.startTime || event.start_timestamp || event.timestamp || event.time || event.datetime_start;
+server.js:754: for (const key of ['events', 'sports', 'results', 'items', 'channels']) {
+server.js:758: for (const key of ['events', 'sports', 'results', 'items', 'channels']) {
+server.js:767: if (url.origin !== new URL(API_BASE).origin) throw new Error('Endpoint da API fora do host configurado');
+server.js:769: headers: { accept: 'application/json', 'user-agent': 'IracemaTV/1.5.5' },
+server.js:770: signal: AbortSignal.timeout(15_000)
+server.js:779: headers: { accept: 'application/json', 'user-agent': DEFAULT_UA },
+server.js:780: signal: AbortSignal.timeout(15000)
+server.js:803: async function getEmbedTvEvents(force = false) {
+server.js:804: const cached = cache.embedTv.events;
+server.js:806: const payload = await fetchEmbedTvJson('/api/events');
+server.js:807: const events = (Array.isArray(payload) ? payload : payload?.events || payload?.data || []).map((item) => ({
+server.js:812: cache.embedTv.events = { at: Date.now(), data: events };
+server.js:813: return events;
+server.js:847: function embedTvEventMeta(event, status = eventStatus(event)) {
+server.js:891: headers: { accept: 'text/html,application/xhtml+xml', 'user-agent': DEFAULT_UA },
+server.js:892: signal: AbortSignal.timeout(EMBED_CANAIS_TIMEOUT_MS)
+server.js:911: } catch { /* Mantém o endereço original quando não for uma URL válida. */ }
+server.js:975: async function getEvents(force = false, status = null) {
+server.js:978: // quando /sports traz eventos; classifique a lista-base com os campos reais.
+server.js:979: return (await getEvents(force)).filter((event) => eventStatus(event) === status);
+server.js:981: if (!force && cache.events.data && Date.now() - cache.events.at < API_CACHE_MS) return cache.events.data;
+server.js:982: const data = toArrayPayload(await fetchJson('/sports'));
+server.js:983: if (!data) throw new Error('Resposta de /sports sem lista de eventos');
+server.js:984: cache.events = { at: Date.now(), data };
+server.js:985: cache.errors.events = null;
+server.js:994: async function safeEvents(status = null) {
+server.js:995: try { return await getEvents(false, status); }
+server.js:997: cache.errors.events = error.message;
+server.js:998: const data = cache.events.data || [];
+server.js:999: return status ? data.filter((event) => eventStatus(event) === status) : data;
+server.js:1019: function eventMeta(event, forcedStatus = eventStatus(event)) {
+server.js:1024: const date = event.start_time || event.starts_at || event.start_at || event.scheduled_at || event.kickoff || event.date_time || event.startDate || event.start || event.date || '';
+server.js:1035: return [CHANNEL_CATALOG_ID, LIVE_EVENTS_CATALOG_ID, UPCOMING_EVENTS_CATALOG_ID, ALL_EVENTS_CATALOG_ID, EMBEDTV_CHANNEL_CATALOG_ID, EMBEDTV_EVENTS_CATALOG_ID].includes(String(id));
+server.js:1051: if (id === EMBEDTV_EVENTS_CATALOG_ID) {
+server.js:1052: const events = await getEmbedTvEvents();
+server.js:1053: const metas = events.filter((event) => normalizeText(`${event.title} ${event.slug} ${event.league?.name || ''}`).includes(search)).map((event) => embedTvEventMeta(event));
+server.js:1056: const left = events.find((event) => embedTvEventId(event) === a.id);

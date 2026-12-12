@@ -1,16 +1,28 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
       "title": "Fox Sports 3 (HLS)",
       "url": "http://31.220.41.111:80/LiveEdgeTesting/FoxSports2SD/playlist.m3u8?token=",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "IPTVSmartersPro",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
             "Accept": "*/*",
-            "Connection": "keep-alive"
+            "Connection": "keep-alive",
+            "Referer": "http://31.220.41.111/",
+            "Origin": "http://31.220.41.111"
           }
         }
       }

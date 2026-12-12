@@ -1,3 +1,4 @@
+const { formatarNomeCanal } = require("./formatar_nome_canal");
 const fs = require("node:fs");
 const path = require("node:path");
 const { resolveOfficialColorLogo } = require("./iracema_addon_core");
@@ -179,7 +180,7 @@ async function testarTodosComLimite(tarefas) {
     const metaObj = {
       id,
       type: "tv",
-      name: `${codigo} • ${tituloLimpo}`,
+      name: formatarNomeCanal(String(tituloLimpo)),
       poster: logoOficial,
       background: logoOficial,
       logo: logoOficial,
@@ -195,7 +196,7 @@ async function testarTodosComLimite(tarefas) {
     const streamsOrdenados = [...ch.streams]
       .sort((a, b) => qWeight(a.nome_original) - qWeight(b.nome_original))
       .map(({ _alive, ...v }) => ({
-        name: `${codigo} • ${v.nome_original} [${v.fonte}]`,
+        name: formatarNomeCanal(String(v.nome_original)) + " [${v.fonte}]",
         url: v.url,
         behaviorHints: v.behaviorHints || {
           notWebReady: true,
@@ -220,7 +221,7 @@ async function testarTodosComLimite(tarefas) {
       numero: idx + 1,
       codigo,
       id,
-      nome_numerado: `${codigo} • ${tituloLimpo}`,
+      nome_numerado: formatarNomeCanal(String(tituloLimpo)),
       categoria: ch.categoria,
       logo: logoOficial,
       total_servidores: streamsOrdenados.length,

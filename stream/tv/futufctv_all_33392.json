@@ -1,16 +1,28 @@
 {
   "streams": [
     {
-      "name": "FUTUFCTV • Ao Vivo",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
       "title": "America",
       "url": "https://live2.eu-north-1b.cf.dmcdn.net/sec2(64Enz81NxhjRcn_HOG2sQJALmvnVYXVAl0Cz5XqJQcRmh2Xn8R9uDBgsLtIZV-q0ABF8q_xyPTqVuvCJqypom3664eBPw6eCyJXO2iBwlZ1Fj4DHUOvD6fN_WRCG8vLF)/cloud/3/x9lh4mu/d/live-480.m3u8",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "IPTVSmartersPro",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
             "Accept": "*/*",
-            "Connection": "keep-alive"
+            "Connection": "keep-alive",
+            "Referer": "https://live2.eu-north-1b.cf.dmcdn.net/",
+            "Origin": "https://live2.eu-north-1b.cf.dmcdn.net"
           }
         }
       }

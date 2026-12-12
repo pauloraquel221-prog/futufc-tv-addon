@@ -1,15 +1,28 @@
 {
   "streams": [
     {
-      "name": "1635 • [USA] I Was a Child Bride: The Courtney Stodden Story [oneplay]",
+      "name": "FUTUFCTV • Ao Vivo (2s→5s)",
+      "title": "iracema_esportes_3634_usa_i_was_a_child_bride_the_courtney_sto",
       "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/432821.ts",
+      "bufferConfig": {
+        "initialBufferSec": 2,
+        "oscillationBufferSec": 5,
+        "maxBufferSec": 8,
+        "minBufferToPlaySec": 2,
+        "stallBufferSec": 5,
+        "adaptiveOnStall": true,
+        "reconnectOnError": true,
+        "keepAlive": true
+      },
       "behaviorHints": {
-        "notWebReady": true,
+        "notWebReady": false,
         "proxyHeaders": {
           "request": {
-            "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-            "Referer": "http://oneplayfastpro.xyz:80/",
-            "Origin": "http://oneplayfastpro.xyz:80"
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+            "Accept": "*/*",
+            "Connection": "keep-alive",
+            "Referer": "http://oneplayfastpro.xyz/",
+            "Origin": "http://oneplayfastpro.xyz"
           }
         }
       }
