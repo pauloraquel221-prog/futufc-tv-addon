@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_9116",
+    "type": "tv",
+    "name": "NBA TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "NBA TV — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8"
+  }
+}

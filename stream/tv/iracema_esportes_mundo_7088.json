@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "https://amg00447-qwesttv-qwestjazz-cineverse-ve12d.amagi.tv/playlist/amg00447-qwesttv-qwestjazz-cineverse/playlist.m3u8",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

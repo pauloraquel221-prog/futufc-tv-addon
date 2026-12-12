@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3166",
     "type": "tv",
-    "name": "Globo TV CENTRO AMÉRICA TANGARÁ DA SERRA",
-    "poster": "http://lgfp.one/VEY",
-    "background": "http://lgfp.one/VEY",
-    "logo": "http://lgfp.one/VEY",
+    "name": "[FR] CANAL+ Premier League",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV CENTRO AMÉRICA TANGARÁ DA SERRA — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331709.m3u8"
+    "description": "[FR] CANAL+ Premier League — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434274.m3u8"
   }
 }

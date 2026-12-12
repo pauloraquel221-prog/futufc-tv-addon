@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3011",
     "type": "tv",
-    "name": "[IT] EuroSport 1 HD",
-    "poster": "http://lgfp.one/WXN9",
-    "background": "http://lgfp.one/WXN9",
-    "logo": "http://lgfp.one/WXN9",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[IT] EuroSport 1 HD — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435889.m3u8"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_cbs_td.json)",
+    "url": "https://estrella-news-oando.amagi.tv/playlist.m3u8"
   }
 }

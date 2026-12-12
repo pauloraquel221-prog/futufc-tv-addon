@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6604",
+    "type": "tv",
+    "name": "Sport Extra",
+    "poster": "https://static.wikia.nocookie.net/logopedia/images/f/fa/Sport_Extra_horizontal.svg/revision/latest/scale-to-width-down/1000?cb=20220425110755",
+    "background": "https://static.wikia.nocookie.net/logopedia/images/f/fa/Sport_Extra_horizontal.svg/revision/latest/scale-to-width-down/1000?cb=20220425110755",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/f/fa/Sport_Extra_horizontal.svg/revision/latest/scale-to-width-down/1000?cb=20220425110755",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sport Extra — FUTUFCTV (sports.m3u)",
+    "url": "https://tvextra-hls.b-cdn.net/sportextra/sportextra.m3u8"
+  }
+}

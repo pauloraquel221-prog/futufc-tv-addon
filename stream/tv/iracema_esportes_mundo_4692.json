@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [HD]",
+      "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "EP115-O_abominavel_coelho_das_neves",
+      "url": "https://raw.githubusercontent.com/mariosanthos/arquivo2/main/EP115-O_abominavel_coelho_das_neves.mkv",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

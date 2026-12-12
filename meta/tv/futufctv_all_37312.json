@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37312",
+    "type": "tv",
+    "name": "TeleSanDomenico (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TeleSanDomenico (1080p) — FUTUFCTV (ativo_it.m3u)",
+    "url": "https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8"
+  }
+}

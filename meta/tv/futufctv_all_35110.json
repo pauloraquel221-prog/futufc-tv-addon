@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35110",
+    "type": "tv",
+    "name": "Great Commission TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Great Commission TV — FUTUFCTV (listag.m3u)",
+    "url": "https://stream-server9-jupiter.muxlive.com/hls/gctvghana/index.m3u8"
+  }
+}

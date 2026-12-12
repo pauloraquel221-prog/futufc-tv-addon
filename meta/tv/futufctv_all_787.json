@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_787",
+    "type": "tv",
+    "name": "TV IGREJA CRISTÃ MARANATA HD",
+    "poster": "https://radiomaanaim.s3.sa-east-1.amazonaws.com/LOGO_TVM_SITE_OK.png",
+    "background": "https://radiomaanaim.s3.sa-east-1.amazonaws.com/LOGO_TVM_SITE_OK.png",
+    "logo": "https://radiomaanaim.s3.sa-east-1.amazonaws.com/LOGO_TVM_SITE_OK.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV IGREJA CRISTÃ MARANATA HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/676760.ts"
+  }
+}

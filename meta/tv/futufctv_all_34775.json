@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34775",
+    "type": "tv",
+    "name": "Record TV MT",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/recordtv.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/recordtv.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/recordtv.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Record TV MT — FUTUFCTV (listag.m3u)",
+    "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8"
+  }
+}

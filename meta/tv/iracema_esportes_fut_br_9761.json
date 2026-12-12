@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9761",
+    "type": "tv",
+    "name": "Win Sports (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Win Sports (M3U8) — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://181.78.12.119:16123/play/ch58a/index.m3u8"
+  }
+}

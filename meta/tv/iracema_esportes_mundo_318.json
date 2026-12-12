@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_318",
     "type": "tv",
-    "name": "[DE] EUROSPORT 360 14",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[DE] EUROSPORT 360 10 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] EUROSPORT 360 14 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434612.m3u8"
+    "description": "[DE] EUROSPORT 360 10 [oneplay] — FUTUFCTV (iracema_esportes_2436_de_eurosport_360_10.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434276.ts"
   }
 }

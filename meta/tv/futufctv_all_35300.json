@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35300",
+    "type": "tv",
+    "name": "Super TV (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Super TV (576p) — FUTUFCTV (listag.m3u)",
+    "url": "http://iptv.supertv.ro:8000/play/a001/index.m3u8"
+  }
+}

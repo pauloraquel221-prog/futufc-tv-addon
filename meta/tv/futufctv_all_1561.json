@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1561",
+    "type": "tv",
+    "name": "A Pedra dos Sonhos",
+    "poster": "https://image.tmdb.org/t/p/w500/vJWsSVP93tMth0mpW16wLc7A0d4.png",
+    "background": "https://image.tmdb.org/t/p/w500/vJWsSVP93tMth0mpW16wLc7A0d4.png",
+    "logo": "https://image.tmdb.org/t/p/w500/vJWsSVP93tMth0mpW16wLc7A0d4.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "A Pedra dos Sonhos — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342612.ts"
+  }
+}

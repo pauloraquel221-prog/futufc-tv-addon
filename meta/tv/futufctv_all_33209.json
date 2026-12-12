@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33209",
+    "type": "tv",
+    "name": "T13",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/t13.svg",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/t13.svg",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/t13.svg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "T13 — FUTUFCTV (lista1.m3u)",
+    "url": "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8"
+  }
+}

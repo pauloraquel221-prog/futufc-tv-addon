@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3235",
     "type": "tv",
-    "name": "[UK] Premier Sports 1",
-    "poster": "http://clbtw.net/static/logos/canais/sportv.png",
-    "background": "http://clbtw.net/static/logos/canais/sportv.png",
-    "logo": "http://clbtw.net/static/logos/canais/sportv.png",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[UK] Premier Sports 1 — iracema_esportes_tv.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131132.ts"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_cricket_gold_td.json)",
+    "url": "https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8"
   }
 }

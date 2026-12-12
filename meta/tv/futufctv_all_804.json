@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_804",
+    "type": "tv",
+    "name": "GLOOBINHO FHD",
+    "poster": "https://img.onetv.plus/icones_channels/GLOOBINHO.png",
+    "background": "https://img.onetv.plus/icones_channels/GLOOBINHO.png",
+    "logo": "https://img.onetv.plus/icones_channels/GLOOBINHO.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "GLOOBINHO FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438335.ts"
+  }
+}

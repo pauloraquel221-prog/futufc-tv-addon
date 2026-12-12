@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34794",
+    "type": "tv",
+    "name": "First Channel News",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "First Channel News — FUTUFCTV (listag.m3u)",
+    "url": "https://amtvusdvr.tulix.tv/am3abr/tracks-v1a1/mono.ts.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3600",
     "type": "tv",
-    "name": "[ZA] SuperSport Tennis",
-    "poster": "http://lgfp.one/WOK6",
-    "background": "http://lgfp.one/WOK6",
-    "logo": "http://lgfp.one/WOK6",
+    "name": "FUTUFC TV Top BR [HD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ZA] SuperSport Tennis — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TV Top BR [HD] — FUTUFCTV (iracema_esportes_world_of_freesports_topbr_435731_m3u8.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435731.m3u8"
   }
 }

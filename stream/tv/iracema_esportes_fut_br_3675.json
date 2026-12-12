@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Formula 1 TV SD",
-      "url": "http://190.61.101.11:7050/play/a08t/index.m3u8?hls",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "http://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/217/stream.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

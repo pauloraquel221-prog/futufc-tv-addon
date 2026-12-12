@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33002",
+    "type": "tv",
+    "name": "Fox Sports (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Fox Sports (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+  }
+}

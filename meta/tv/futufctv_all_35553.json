@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35553",
+    "type": "tv",
+    "name": "SBT (BA)",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/sbt.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/sbt.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/sbt.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SBT (BA) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8"
+  }
+}

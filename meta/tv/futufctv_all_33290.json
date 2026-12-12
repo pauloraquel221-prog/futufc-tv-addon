@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33290",
+    "type": "tv",
+    "name": "MCI Televisión (1080p)",
+    "poster": "https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg",
+    "background": "https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg",
+    "logo": "https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "MCI Televisión (1080p) — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://video.ejeserver.com/live/mcitelevision.m3u8"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "BAND SERGIPE",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/123577.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Setanta Sports (HLS)",
+      "url": "https://live.kinescopecdn.net/on-air/55e73540-201b-42a2-b91e-96802a0ddc31/b810889b-f82c-4496-bff5-62b39f82b025/master.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

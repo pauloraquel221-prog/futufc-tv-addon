@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5296",
+    "type": "tv",
+    "name": "Sportsnet East (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet East (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5256826755663896297_hlshd15.m3u8"
+  }
+}

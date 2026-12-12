@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37658",
+    "type": "tv",
+    "name": "Sony Sports Ten 1 (576p)",
+    "poster": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1/images/LOGO_HD/image.png",
+    "background": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1/images/LOGO_HD/image.png",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1/images/LOGO_HD/image.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sony Sports Ten 1 (576p) — FUTUFCTV (sports.m3u)",
+    "url": "http://103.151.60.162:2122/play/a01c/index.m3u8?hls"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_5086",
+    "type": "tv",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_cbs_td.json)",
+    "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/chunklist_b656000_sleng.m3u8"
+  }
+}

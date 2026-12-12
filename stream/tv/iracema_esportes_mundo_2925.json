@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Globo EPTV Sul de Minas FHD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71979.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TNT Sports 3 (M3U)",
+      "url": "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8?PlaylistM3UCL&PlaylistM3UCL",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35575",
+    "type": "tv",
+    "name": "Radio Guaribas 98.3 FM",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/guaribasfm.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/guaribasfm.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/guaribasfm.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Radio Guaribas 98.3 FM — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://player.srvaudio.com.br/player-ssl/11882"
+  }
+}

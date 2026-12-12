@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35443",
+    "type": "tv",
+    "name": "KOKI-DT1 (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "KOKI-DT1 (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-kokibreaking-ono/playlist.m3u8"
+  }
+}

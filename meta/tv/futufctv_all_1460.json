@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1460",
+    "type": "tv",
+    "name": "Dragon Ball DAIMA",
+    "poster": "https://image.tmdb.org/t/p/w500/HFAyXFb8VpdJCXZPylKo3jtNT8.png",
+    "background": "https://image.tmdb.org/t/p/w500/HFAyXFb8VpdJCXZPylKo3jtNT8.png",
+    "logo": "https://image.tmdb.org/t/p/w500/HFAyXFb8VpdJCXZPylKo3jtNT8.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Dragon Ball DAIMA — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342449.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35186",
+    "type": "tv",
+    "name": "Xplore (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Xplore (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00111-hearstmediaprod-xploreintlnl-samsungnl/playlist.m3u8"
+  }
+}

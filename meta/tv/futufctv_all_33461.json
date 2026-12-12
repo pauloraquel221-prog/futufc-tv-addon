@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33461",
+    "type": "tv",
+    "name": "Canal Luz",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal Luz — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://g4.vxral-hor.transport.edge-access.net/a11/ngrp:canal_luz01-100009_all/Playlist.m3u8"
+  }
+}

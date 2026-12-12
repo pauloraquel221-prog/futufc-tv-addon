@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33304",
+    "type": "tv",
+    "name": "Discovery Channel HD",
+    "poster": "https://commons.wikimedia.org/wiki/File:Discovery_Channel_-_Logo_2019.svg",
+    "background": "https://commons.wikimedia.org/wiki/File:Discovery_Channel_-_Logo_2019.svg",
+    "logo": "https://commons.wikimedia.org/wiki/File:Discovery_Channel_-_Logo_2019.svg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Discovery Channel HD — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://181.224.200.5:2277/play/a00t/index.m3u8"
+  }
+}

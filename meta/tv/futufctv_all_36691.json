@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36691",
+    "type": "tv",
+    "name": "National Geographic (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "National Geographic (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://stream.mcquack.net/116/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37124",
+    "type": "tv",
+    "name": "White Plains Community Media (360p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "White Plains Community Media (360p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36210",
+    "type": "tv",
+    "name": "TF1 Series Films",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TF1 Series Films — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://149.62.177.107:9999/TF1_Series_Films/index.m3u8"
+  }
+}

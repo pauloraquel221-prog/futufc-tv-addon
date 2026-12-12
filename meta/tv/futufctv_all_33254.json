@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33254",
+    "type": "tv",
+    "name": "Real Wild",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/real-wild.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/real-wild.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/real-wild.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Real Wild — FUTUFCTV (lista1.m3u)",
+    "url": "https://lds-realwild-vizio.amagi.tv/playlist.m3u8"
+  }
+}

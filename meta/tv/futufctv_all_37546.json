@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37546",
+    "type": "tv",
+    "name": "HTV Sports (1080i)",
+    "poster": "https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png",
+    "background": "https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HTV Sports (1080i) — FUTUFCTV (sports.m3u)",
+    "url": "https://vmttv.dpdns.org/tv360/?id=htv-the-thao"
+  }
+}

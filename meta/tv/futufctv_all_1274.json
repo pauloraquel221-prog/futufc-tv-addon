@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1274",
+    "type": "tv",
+    "name": "TOONCAST FHD",
+    "poster": "https://img.nnl.pw/draco/tooncast.png",
+    "background": "https://img.nnl.pw/draco/tooncast.png",
+    "logo": "https://img.nnl.pw/draco/tooncast.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TOONCAST FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1774630.ts"
+  }
+}

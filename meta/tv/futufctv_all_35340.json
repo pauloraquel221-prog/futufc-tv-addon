@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35340",
+    "type": "tv",
+    "name": "Al Quran Al Kareem TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Al Quran Al Kareem TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8"
+  }
+}

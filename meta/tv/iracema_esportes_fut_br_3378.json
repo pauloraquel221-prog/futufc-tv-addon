@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3378",
     "type": "tv",
-    "name": "[USA] FOX SPORTS DETROIT",
-    "poster": "http://lgfp.one/WGT7",
-    "background": "http://lgfp.one/WGT7",
-    "logo": "http://lgfp.one/WGT7",
+    "name": "FUTUFC TV Top BR [HD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] FOX SPORTS DETROIT — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431528.m3u8"
+    "description": "FUTUFC TV Top BR [HD] — FUTUFCTV (iracema_esportes_21_30_santos_x_botafogo_topbr_312845_m3u8.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/312844.m3u8"
   }
 }

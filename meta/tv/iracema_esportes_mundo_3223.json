@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3223",
     "type": "tv",
-    "name": "Globo TV Liberal Belem HD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[TR] NBA TV [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Liberal Belem HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72071.ts"
+    "description": "[TR] NBA TV [oneplay] — FUTUFCTV (iracema_esportes_2803_tr_nba_tv.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436117.ts"
   }
 }

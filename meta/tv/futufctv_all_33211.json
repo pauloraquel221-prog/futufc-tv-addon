@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33211",
+    "type": "tv",
+    "name": "France 24 Español",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/france24.svg",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/france24.svg",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/france24.svg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "France 24 Español — FUTUFCTV (lista1.m3u)",
+    "url": "https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8"
+  }
+}

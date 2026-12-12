@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2453",
     "type": "tv",
-    "name": "[USA] FOX SPORTS SAN DIEGO HD",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "FUTUFC Canais [SD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] FOX SPORTS SAN DIEGO HD — iracema_esportes_tv.json",
-    "url": "https://dlir9brl2ge8j.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9u2v4ro40jww6-ssai-prd/playlist.m3u8"
+    "description": "FUTUFC Canais [SD] — FUTUFCTV (iracema_esportes_eleven_sports_4_nm_233159_m3u8.json)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/233159.m3u8"
   }
 }

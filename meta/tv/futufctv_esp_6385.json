@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6385",
+    "type": "tv",
+    "name": "viju+ Sport (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "viju+ Sport (576p) — FUTUFCTV (listag.m3u)",
+    "url": "http://stream.mcquack.net/333/index.m3u8"
+  }
+}

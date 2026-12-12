@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36324",
+    "type": "tv",
+    "name": "Asianet HD (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Asianet HD (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6415",
+    "type": "tv",
+    "name": "Eurosport 1 Spain (576p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Eurosport 1 Spain (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://45.134.141.161:2200/ARG/Eurosport_1_HD/index.m3u8"
+  }
+}

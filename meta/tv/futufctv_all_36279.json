@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36279",
+    "type": "tv",
+    "name": "Pravasi Channel (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Pravasi Channel (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8"
+  }
+}

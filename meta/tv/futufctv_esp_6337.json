@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6337",
+    "type": "tv",
+    "name": "BT Sport (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "BT Sport (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://github.com/iptv-org/iptv/blob/master/streams/uk.m3u"
+  }
+}

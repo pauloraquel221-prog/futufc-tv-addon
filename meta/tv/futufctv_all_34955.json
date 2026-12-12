@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34955",
+    "type": "tv",
+    "name": "TV QUISQUEYA (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV QUISQUEYA (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://cloud5.livescast.com:19360/canaltvquisqueya/canaltvquisqueya.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35102",
+    "type": "tv",
+    "name": "Esperia TV (480p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Esperia TV (480p) — FUTUFCTV (listag.m3u)",
+    "url": "http://wms.shared.streamshow.it/esperiatv/esperiatv/playlist.m3u8"
+  }
+}

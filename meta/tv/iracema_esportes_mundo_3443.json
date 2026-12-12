@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3443",
     "type": "tv",
-    "name": "OneFootball 1 SD",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "BAND [FHD]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "OneFootball 1 SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/185802.ts"
+    "description": "BAND [FHD] — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/113588.m3u8"
   }
 }

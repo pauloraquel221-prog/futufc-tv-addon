@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33592",
+    "type": "tv",
+    "name": "Setanta Sports (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Setanta Sports (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-hls.m3u8"
+  }
+}

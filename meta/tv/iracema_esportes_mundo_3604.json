@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3604",
     "type": "tv",
-    "name": "SBT Nacional",
-    "poster": "http://lgfp.one/RMZ2",
-    "background": "http://lgfp.one/RMZ2",
-    "logo": "http://lgfp.one/RMZ2",
+    "name": "ESPORTES_UNIFICADO [LISTA] • SD/AUTO",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Nacional — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434279.m3u8"
+    "description": "ESPORTES_UNIFICADO [LISTA] • SD/AUTO — FUTUFCTV (iracema_esportes_312_espn_5.json)",
+    "url": "http://181.78.12.119:16123/play/ch19/index.m3u8"
   }
 }

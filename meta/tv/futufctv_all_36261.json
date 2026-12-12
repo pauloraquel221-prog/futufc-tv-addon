@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36261",
+    "type": "tv",
+    "name": "Aastha Bhajan (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Aastha Bhajan (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://103.175.73.12:8080/live/339/master.m3u8"
+  }
+}

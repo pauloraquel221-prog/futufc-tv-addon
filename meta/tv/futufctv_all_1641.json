@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1641",
+    "type": "tv",
+    "name": "Santiago dos Mares",
+    "poster": "https://image.tmdb.org/t/p/w500/hoVKwVL8iBuobrArcXqwFMzH0OG.png",
+    "background": "https://image.tmdb.org/t/p/w500/hoVKwVL8iBuobrArcXqwFMzH0OG.png",
+    "logo": "https://image.tmdb.org/t/p/w500/hoVKwVL8iBuobrArcXqwFMzH0OG.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Santiago dos Mares — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342692.ts"
+  }
+}

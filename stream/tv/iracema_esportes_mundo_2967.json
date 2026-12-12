@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Globo News FHD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71997.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Viasat Sport (M3U)",
+      "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

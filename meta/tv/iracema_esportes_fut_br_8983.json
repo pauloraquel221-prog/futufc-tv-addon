@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8983",
+    "type": "tv",
+    "name": "ESPORTES_UNIFICADO [LISTA] • SD/AUTO",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "ESPORTES_UNIFICADO [LISTA] • SD/AUTO — FUTUFCTV (iracema_esportes_338_espn_7.json)",
+    "url": "http://181.78.14.26:4000/play/a042/index.m3u8"
+  }
+}

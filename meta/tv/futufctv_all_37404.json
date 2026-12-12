@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37404",
+    "type": "tv",
+    "name": "ATG Live (720p)",
+    "poster": "https://i.imgur.com/bPWFXkL.png",
+    "background": "https://i.imgur.com/bPWFXkL.png",
+    "logo": "https://i.imgur.com/bPWFXkL.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ATG Live (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8"
+  }
+}

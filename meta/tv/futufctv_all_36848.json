@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36848",
+    "type": "tv",
+    "name": "SolTV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SolTV (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_31942",
+    "type": "tv",
+    "name": "Tour Spot TV (1280p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Tour Spot TV (1280p) [Not 24/7] — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8"
+  }
+}

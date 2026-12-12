@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37737",
+    "type": "tv",
+    "name": "TVP Sport (1080p)",
+    "poster": "https://i.imgur.com/JUZDOCO.png",
+    "background": "https://i.imgur.com/JUZDOCO.png",
+    "logo": "https://i.imgur.com/JUZDOCO.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVP Sport (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://57.128.210.196:8080/134/index.m3u8"
+  }
+}

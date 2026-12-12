@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1681",
+    "type": "tv",
+    "name": "Alef L",
+    "poster": "https://img.onetv.plus/icones_channels/ALEF.png",
+    "background": "https://img.onetv.plus/icones_channels/ALEF.png",
+    "logo": "https://img.onetv.plus/icones_channels/ALEF.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Alef L — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342964.ts"
+  }
+}

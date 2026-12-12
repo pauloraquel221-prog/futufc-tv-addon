@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1296",
     "type": "tv",
-    "name": "UFC FIGHT PASS 3",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "Sportsnet (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "UFC FIGHT PASS 3 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132343.m3u8"
+    "description": "Sportsnet (M3U) — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://45.225.95.154:8081/mcg/chileinforma/playlist.m3u8"
   }
 }

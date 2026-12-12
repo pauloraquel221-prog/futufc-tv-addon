@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Band Ribeirao Preto HD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/286483.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Setanta Sports (HLS)",
+      "url": "https://hls.simon.ua/live-HD/live/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

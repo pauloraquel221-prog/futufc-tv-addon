@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6574",
+    "type": "tv",
+    "name": "PTV Sports (1080p)",
+    "poster": "https://i.imgur.com/CPm6GHA.png",
+    "background": "https://i.imgur.com/CPm6GHA.png",
+    "logo": "https://i.imgur.com/CPm6GHA.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "PTV Sports (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://103.250.28.74:8000/play/a019/index.m3u8"
+  }
+}

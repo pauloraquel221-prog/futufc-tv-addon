@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34892",
+    "type": "tv",
+    "name": "PLEX TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "PLEX TV — FUTUFCTV (listag.m3u)",
+    "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8"
+  }
+}

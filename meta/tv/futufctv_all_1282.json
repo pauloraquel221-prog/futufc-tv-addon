@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1282",
+    "type": "tv",
+    "name": "BBC HD",
+    "poster": "https://www.hatchwise.com/wp-content/uploads/2023/03/BBC-Logo-768x432-1.jpeg",
+    "background": "https://www.hatchwise.com/wp-content/uploads/2023/03/BBC-Logo-768x432-1.jpeg",
+    "logo": "https://www.hatchwise.com/wp-content/uploads/2023/03/BBC-Logo-768x432-1.jpeg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "BBC HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2053444.ts"
+  }
+}

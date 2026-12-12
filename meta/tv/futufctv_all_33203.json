@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33203",
+    "type": "tv",
+    "name": "CHV",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/chv.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/chv.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/chv.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CHV — FUTUFCTV (lista1.m3u)",
+    "url": "https://redirector.dps.live/hls/chv/playlist.m3u8"
+  }
+}

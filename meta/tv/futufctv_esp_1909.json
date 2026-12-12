@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_1909",
+    "type": "tv",
+    "name": "[PT] SPORT TV 1 FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "[PT] SPORT TV 1 FHD — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433418.ts"
+  }
+}

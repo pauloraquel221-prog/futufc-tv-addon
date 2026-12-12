@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5981",
+    "type": "tv",
+    "name": "Flow Sports 1 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Flow Sports 1 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1168",
+    "type": "tv",
+    "name": "LMC + SD",
+    "poster": "https://img.onetv.plus/icones_channels/LMC%2B.png",
+    "background": "https://img.onetv.plus/icones_channels/LMC%2B.png",
+    "logo": "https://img.onetv.plus/icones_channels/LMC%2B.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "LMC + SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2053463.ts"
+  }
+}

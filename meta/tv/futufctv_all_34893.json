@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34893",
+    "type": "tv",
+    "name": "Balafon TV [Geo-blocked]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Balafon TV [Geo-blocked] — FUTUFCTV (listag.m3u)",
+    "url": "https://broadcasting-channels.com:9044/hls/test.m3u8"
+  }
+}

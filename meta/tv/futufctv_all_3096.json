@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_3096",
+    "type": "tv",
+    "name": "SPORTYNET 04 HD³",
+    "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SPORTYNET 04 HD³ — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/1774579.ts"
+  }
+}

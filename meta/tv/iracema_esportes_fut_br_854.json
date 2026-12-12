@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_854",
     "type": "tv",
-    "name": "[ES] DAZN LaLiga 2",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "name": "SBT PR [HD] [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ES] DAZN LaLiga 2 — meu_futebol.json",
-    "url": "https://dlir9brl2ge8j.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9u2v4ro40jww6-ssai-prd/playlist.m3u8"
+    "description": "SBT PR [HD] [oneplay] — FUTUFCTV (iracema_esportes_2259_sbt_pr.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/303873.ts"
   }
 }

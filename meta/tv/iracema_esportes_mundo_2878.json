@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2878",
     "type": "tv",
-    "name": "FIGHT BOX",
-    "poster": "http://lgfp.one/UAC",
-    "background": "http://lgfp.one/UAC",
-    "logo": "http://lgfp.one/UAC",
+    "name": "SPORTS [LISTA] • SD/AUTO [7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "FIGHT BOX — iracema_esportes_tv.json",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/375051.m3u8"
+    "description": "SPORTS [LISTA] • SD/AUTO [7] — FUTUFCTV (iracema_esportes_full_0020_eurosport_1_hungary.json)",
+    "url": "http://88.212.7.14/live/esp1_hun/index.m3u8"
   }
 }

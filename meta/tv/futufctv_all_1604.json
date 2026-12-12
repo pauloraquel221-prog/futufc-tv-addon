@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1604",
+    "type": "tv",
+    "name": "Irmao do Jorel",
+    "poster": "https://image.tmdb.org/t/p/w500/hjuAHrxKVaCKgDiDJLey2IArZhl.png",
+    "background": "https://image.tmdb.org/t/p/w500/hjuAHrxKVaCKgDiDJLey2IArZhl.png",
+    "logo": "https://image.tmdb.org/t/p/w500/hjuAHrxKVaCKgDiDJLey2IArZhl.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Irmao do Jorel — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342655.ts"
+  }
+}

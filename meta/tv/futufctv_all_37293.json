@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37293",
+    "type": "tv",
+    "name": "Rai 1 (Geo) (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Rai 1 (Geo) (576p) — FUTUFCTV (ativo_it.m3u)",
+    "url": "https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=2606803"
+  }
+}

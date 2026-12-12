@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34469",
+    "type": "tv",
+    "name": "ITV4 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ITV4 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_FUTBALL1SD/variant.m3u8"
+  }
+}

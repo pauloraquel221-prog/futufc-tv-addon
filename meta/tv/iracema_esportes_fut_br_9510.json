@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9510",
+    "type": "tv",
+    "name": "Sport TV 2 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Sport TV 2 (RTMP) — FUTUFCTV (listag.json)",
+    "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_FUTBALL1SD/variant.m3u8?version=2"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34543",
+    "type": "tv",
+    "name": "O Dia TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "O Dia TV — FUTUFCTV (listag.m3u)",
+    "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8"
+  }
+}

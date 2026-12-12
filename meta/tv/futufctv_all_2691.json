@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2691",
+    "type": "tv",
+    "name": "ARTE1 SD",
+    "poster": "https://img.onetv.plus/icones_channels/Arte_1_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Arte_1_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Arte_1_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ARTE1 SD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/437964.ts"
+  }
+}

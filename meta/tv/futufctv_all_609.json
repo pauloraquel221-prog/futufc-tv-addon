@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_609",
+    "type": "tv",
+    "name": "WARNER CHANNEL HD LEGENDADO",
+    "poster": "https://img.onetv.plus/icones_channels/Warner_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Warner_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Warner_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "WARNER CHANNEL HD LEGENDADO — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235777.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_513",
+    "type": "tv",
+    "name": "CNN BRASIL HD",
+    "poster": "https://img.onetv.plus/icones_channels/CNN_brasil_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/CNN_brasil_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/CNN_brasil_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CNN BRASIL HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/234155.ts"
+  }
+}

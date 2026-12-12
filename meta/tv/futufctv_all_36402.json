@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36402",
+    "type": "tv",
+    "name": "MBC Chungbuk (MBC 충북) (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "MBC Chungbuk (MBC 충북) (720p) [Not 24/7] — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8"
+  }
+}

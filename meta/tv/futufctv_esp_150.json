@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_150",
+    "type": "tv",
+    "name": "NBA SPORT HD 1",
+    "poster": "https://img.onetv.plus/icones_channels/NBA.png",
+    "background": "https://img.onetv.plus/icones_channels/NBA.png",
+    "logo": "https://img.onetv.plus/icones_channels/NBA.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "NBA SPORT HD 1 — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1770181.ts"
+  }
+}

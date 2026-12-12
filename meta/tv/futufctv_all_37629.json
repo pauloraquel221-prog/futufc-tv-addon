@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37629",
+    "type": "tv",
+    "name": "Real Madrid TV (726p)",
+    "poster": "https://i.imgur.com/5pMo7dL.png",
+    "background": "https://i.imgur.com/5pMo7dL.png",
+    "logo": "https://i.imgur.com/5pMo7dL.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Real Madrid TV (726p) — FUTUFCTV (sports.m3u)",
+    "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_698",
     "type": "tv",
-    "name": "[DE] DAZN EVENT 16",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "name": "Record TV MT",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] DAZN EVENT 16 — meu_futebol.json",
-    "url": "http://191.97.49.82:8001/play/a00m/index.m3u8"
+    "description": "Record TV MT — FUTUFCTV (listag.json)",
+    "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8"
   }
 }

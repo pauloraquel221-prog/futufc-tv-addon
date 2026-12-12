@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35574",
+    "type": "tv",
+    "name": "Loading",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/loading.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/loading.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/loading.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Loading — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8"
+  }
+}

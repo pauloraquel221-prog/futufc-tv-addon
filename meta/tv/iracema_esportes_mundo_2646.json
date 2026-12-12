@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2646",
     "type": "tv",
-    "name": "SBT NEWS",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "MNB Sport (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT NEWS — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356694.m3u8"
+    "description": "MNB Sport (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://live.mnb.mn/hls/mnb_sport.stream.m3u8"
   }
 }

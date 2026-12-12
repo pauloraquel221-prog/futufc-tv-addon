@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3278",
     "type": "tv",
-    "name": "GLOBO TV REDE AMAZONICA RIO BRANCO",
-    "poster": "http://lgfp.one/QAO1",
-    "background": "http://lgfp.one/QAO1",
-    "logo": "http://lgfp.one/QAO1",
+    "name": "[USA] NBA Houston Rockets [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "GLOBO TV REDE AMAZONICA RIO BRANCO — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/355693.m3u8"
+    "description": "[USA] NBA Houston Rockets [oneplay] — FUTUFCTV (iracema_esportes_3162_usa_nba_houston_rockets.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431169.ts"
   }
 }

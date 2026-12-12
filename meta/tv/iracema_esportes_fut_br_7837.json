@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_7837",
+    "type": "tv",
+    "name": "[FR] beIN Sport 3",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[FR] beIN Sport 3 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://190.108.91.206:9050/play/a0bb/index.m3u8"
+  }
+}

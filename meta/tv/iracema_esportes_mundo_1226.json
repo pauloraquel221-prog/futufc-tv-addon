@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1226",
     "type": "tv",
-    "name": "Premiere 2 4K",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "name": "Eurosport 4K Czechia",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Premiere 2 4K — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435956.m3u8"
+    "description": "Eurosport 4K Czechia — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://88.212.15.50/live/esp_4k_atk/playlist.m3u8"
   }
 }

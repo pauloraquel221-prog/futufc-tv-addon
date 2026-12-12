@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DAZN EVENT 27",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433981.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] DAZN EVENT 24",
+      "url": "http://61.221.215.25:8800/hls/1/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

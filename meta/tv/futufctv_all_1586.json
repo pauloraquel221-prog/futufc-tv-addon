@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1586",
+    "type": "tv",
+    "name": "Doug O Robo Curioso",
+    "poster": "https://image.tmdb.org/t/p/w500/kK6yqQbdH48zmna669iqdyyLgPO.png",
+    "background": "https://image.tmdb.org/t/p/w500/kK6yqQbdH48zmna669iqdyyLgPO.png",
+    "logo": "https://image.tmdb.org/t/p/w500/kK6yqQbdH48zmna669iqdyyLgPO.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Doug O Robo Curioso — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342637.ts"
+  }
+}

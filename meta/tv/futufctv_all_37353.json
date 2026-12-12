@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37353",
+    "type": "tv",
+    "name": "Disney Junior (480p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Disney Junior (480p) — FUTUFCTV (ativo_TODOS_ESPORTES_E_PREMIUM.m3u)",
+    "url": "https://directv-iptv-player.vercel.app/api/stream?url=http%3A%2F%2F212.5.144.156%3A8080%2Fdisneyjr%2Ftracks-v1a1%2Fmono.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6589",
+    "type": "tv",
+    "name": "Sky Sports NFL (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sky Sports NFL (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8"
+  }
+}

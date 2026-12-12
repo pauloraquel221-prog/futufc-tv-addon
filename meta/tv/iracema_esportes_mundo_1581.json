@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1581",
     "type": "tv",
-    "name": "[DE] RTL+ Sport Event 2",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "ESPN 6 (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] RTL+ Sport Event 2 — iracema_esportes_tv.json",
-    "url": "https://tvpi.travny.workers.dev/tvphistoria.m3u"
+    "description": "ESPN 6 (M3U) — FUTUFCTV (listag.json)",
+    "url": "https://stream.zeno.fm/0c2setohoirtv.m3u"
   }
 }

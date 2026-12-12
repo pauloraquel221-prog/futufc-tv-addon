@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36399",
+    "type": "tv",
+    "name": "GCN24 Korean (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "GCN24 Korean (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8"
+  }
+}

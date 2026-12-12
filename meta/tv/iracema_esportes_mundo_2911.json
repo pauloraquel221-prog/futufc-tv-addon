@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2911",
     "type": "tv",
-    "name": "GE TV",
-    "poster": "http://lgfp.one/PXD3",
-    "background": "http://lgfp.one/PXD3",
-    "logo": "http://lgfp.one/PXD3",
+    "name": "TNT Sports (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "GE TV — iracema_esportes_tv.json",
-    "url": ""
+    "description": "TNT Sports (M3U) — FUTUFCTV (listag.json)",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8"
   }
 }

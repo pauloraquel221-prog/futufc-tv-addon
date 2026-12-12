@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34959",
+    "type": "tv",
+    "name": "Tarima TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Tarima TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "http://190.122.104.210:5080/LiveApp/streams/tarima.m3u8"
+  }
+}

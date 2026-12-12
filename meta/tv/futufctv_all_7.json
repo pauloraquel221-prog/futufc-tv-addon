@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_7",
+    "type": "tv",
+    "name": "DISCOVERY CHANNEL 4K",
+    "poster": "https://img.onetv.plus/icones_channels/DISCOVERY_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/DISCOVERY_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/DISCOVERY_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DISCOVERY CHANNEL 4K — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/231455.ts"
+  }
+}

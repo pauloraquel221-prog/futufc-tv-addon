@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3047",
     "type": "tv",
-    "name": "[PT] SPORT TV 1 FHD",
-    "poster": "http://lgfp.one/WOA8",
-    "background": "http://lgfp.one/WOA8",
-    "logo": "http://lgfp.one/WOA8",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[PT] SPORT TV 1 FHD — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433418.m3u8"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_champion_tv_td.json)",
+    "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8"
   }
 }

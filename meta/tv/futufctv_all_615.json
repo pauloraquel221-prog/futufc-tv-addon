@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_615",
+    "type": "tv",
+    "name": "XSPORTS HD",
+    "poster": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
+    "background": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
+    "logo": "https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "XSPORTS HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/828934.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5867",
+    "type": "tv",
+    "name": "ESPN 5 (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN 5 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc6us/master.m3u8"
+  }
+}

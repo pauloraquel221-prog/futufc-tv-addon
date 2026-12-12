@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_5348",
+    "type": "tv",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_cricket_gold_td.json)",
+    "url": "https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8"
+  }
+}

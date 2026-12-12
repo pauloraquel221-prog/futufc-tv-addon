@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37359",
+    "type": "tv",
+    "name": "Disney Channel",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Disney Channel — FUTUFCTV (ativo_TODOS_CANAIS_GLOBAIS_PREMIUM.m3u)",
+    "url": "http://88.212.15.50/live/test_disney/playlist.m3u8"
+  }
+}

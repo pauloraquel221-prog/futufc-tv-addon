@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9724",
+    "type": "tv",
+    "name": "Viasat Sport (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Viasat Sport (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v3a1/index.m3u8"
+  }
+}

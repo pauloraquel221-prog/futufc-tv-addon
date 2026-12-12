@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "SBT RJ FHD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/108681.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Setanta Sports+ (M3U)",
+      "url": "https://stream.sstv.ge/live/sstv/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

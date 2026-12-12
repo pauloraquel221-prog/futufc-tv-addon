@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1222",
     "type": "tv",
-    "name": "[CA] Fox Sports Racing",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "DAZN 02",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[CA] Fox Sports Racing — meu_futebol.json",
-    "url": "http://45.5.117.57:8200/play/a058/index.m3u8"
+    "description": "DAZN 02 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132324.m3u8"
   }
 }

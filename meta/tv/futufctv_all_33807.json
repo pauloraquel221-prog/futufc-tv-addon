@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33807",
+    "type": "tv",
+    "name": "Tigo Sports (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Tigo Sports (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://45.171.64.30:6060/play/a04k/index.m3u8"
+  }
+}

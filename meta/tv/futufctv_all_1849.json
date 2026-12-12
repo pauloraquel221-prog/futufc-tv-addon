@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1849",
+    "type": "tv",
+    "name": "24H-Wesley Safadão",
+    "poster": "https://images.suamusica.com.br/HwiVDIFeorK7E7ic1IXZUgpRxN8=/500x500/filters:format(webp)/173956/4894087/cd_cover.jpeg",
+    "background": "https://images.suamusica.com.br/HwiVDIFeorK7E7ic1IXZUgpRxN8=/500x500/filters:format(webp)/173956/4894087/cd_cover.jpeg",
+    "logo": "https://images.suamusica.com.br/HwiVDIFeorK7E7ic1IXZUgpRxN8=/500x500/filters:format(webp)/173956/4894087/cd_cover.jpeg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "24H-Wesley Safadão — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2386581.ts"
+  }
+}

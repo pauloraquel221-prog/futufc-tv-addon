@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1544",
+    "type": "tv",
+    "name": "Chapolin Colorado",
+    "poster": "https://image.tmdb.org/t/p/w500/sqOcIJ11pQP5McD3SXcMuRwKtSf.png",
+    "background": "https://image.tmdb.org/t/p/w500/sqOcIJ11pQP5McD3SXcMuRwKtSf.png",
+    "logo": "https://image.tmdb.org/t/p/w500/sqOcIJ11pQP5McD3SXcMuRwKtSf.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Chapolin Colorado — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342533.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36234",
+    "type": "tv",
+    "name": "Vea Canal (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Vea Canal (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://181.78.106.127:5000/play/ca090/index.m3u8"
+  }
+}

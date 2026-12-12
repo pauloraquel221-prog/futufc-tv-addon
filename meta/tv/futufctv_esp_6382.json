@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6382",
+    "type": "tv",
+    "name": "Tigo Sports",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Tigo Sports — FUTUFCTV (listag.m3u)",
+    "url": "http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8"
+  }
+}

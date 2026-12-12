@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "SportyNet 3 4K",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433230.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "RMC Sport (M3U)",
+      "url": "http://playerservices.streamtheworld.com/m3u/CKGMAMAAC.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8860",
+    "type": "tv",
+    "name": "CRTV Sports and Entertainment SD (360p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "CRTV Sports and Entertainment SD (360p) — FUTUFCTV (sports.m3u)",
+    "url": "https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8"
+  }
+}

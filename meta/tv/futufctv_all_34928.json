@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34928",
+    "type": "tv",
+    "name": "El Nuevo Diario TV (480p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "El Nuevo Diario TV (480p) — FUTUFCTV (listag.m3u)",
+    "url": "https://nuevodiario01.streamprolive.com/hls/live.m3u8"
+  }
+}

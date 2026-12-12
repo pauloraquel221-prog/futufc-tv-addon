@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35234",
+    "type": "tv",
+    "name": "Nativa TV Satipo (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Nativa TV Satipo (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/nativachanchamayoSRT/playlist.m3u8"
+  }
+}

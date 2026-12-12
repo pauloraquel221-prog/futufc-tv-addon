@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37523",
+    "type": "tv",
+    "name": "FloHockey (1080p)",
+    "poster": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png",
+    "background": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png",
+    "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FloHockey (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8"
+  }
+}

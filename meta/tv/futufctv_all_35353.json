@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35353",
+    "type": "tv",
+    "name": "Zee TV Asia Pacific (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Zee TV Asia Pacific (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8"
+  }
+}

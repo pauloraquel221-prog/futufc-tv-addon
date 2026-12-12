@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3480",
     "type": "tv",
-    "name": "[USA] NBC SPORTS NETWORK VIP",
-    "poster": "http://lgfp.one/WQL3",
-    "background": "http://lgfp.one/WQL3",
-    "logo": "http://lgfp.one/WQL3",
+    "name": "FUTUFC TV Top BR [HD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] NBC SPORTS NETWORK VIP — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TV Top BR [HD] — FUTUFCTV (iracema_esportes_globo_tv_oeste_topbr_350656_m3u8.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/350656.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37120",
+    "type": "tv",
+    "name": "Monroe County Television MCTV (Monroe County FL) (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Monroe County Television MCTV (Monroe County FL) (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://castus-vod-dev.s3.amazonaws.com/vod_clients/monroe/live/ch1/video.m3u8"
+  }
+}

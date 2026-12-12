@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37443",
+    "type": "tv",
+    "name": "CBC Sport [Geo-blocked]",
+    "poster": "https://i.imgur.com/3mEdjuq.png",
+    "background": "https://i.imgur.com/3mEdjuq.png",
+    "logo": "https://i.imgur.com/3mEdjuq.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CBC Sport [Geo-blocked] — FUTUFCTV (sports.m3u)",
+    "url": "https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8"
+  }
+}

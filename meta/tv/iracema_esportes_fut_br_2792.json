@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2792",
     "type": "tv",
-    "name": "[FR] beIN Sport MAX 5",
-    "poster": "http://lgfp.one/WVG9",
-    "background": "http://lgfp.one/WVG9",
-    "logo": "http://lgfp.one/WVG9",
+    "name": "FUTUFC • Ao Vivo",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] beIN Sport MAX 5 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435299.m3u8"
+    "description": "FUTUFC • Ao Vivo — FUTUFCTV (iracema_esportes_fut_br_288.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357890.m3u8"
   }
 }

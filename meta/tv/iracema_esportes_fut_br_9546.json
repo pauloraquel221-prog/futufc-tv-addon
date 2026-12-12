@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9546",
+    "type": "tv",
+    "name": "SPORTS [LISTA] • SD/AUTO [7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "SPORTS [LISTA] • SD/AUTO [7] — FUTUFCTV (iracema_esportes_full_0020_eurosport_1_hungary.json)",
+    "url": "http://88.212.7.14/live/esp1_hun/index.m3u8"
+  }
+}

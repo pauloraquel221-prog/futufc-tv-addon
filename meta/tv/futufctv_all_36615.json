@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36615",
+    "type": "tv",
+    "name": "Radio Lola (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Radio Lola (720p) [Not 24/7] — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://peer2.tdiradio.com/static/streaming-playlists/hls/7c3ea8d3-49dc-4e1b-8b1e-dc6fab71f5cf/0.m3u8"
+  }
+}

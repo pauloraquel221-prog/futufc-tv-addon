@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37326",
+    "type": "tv",
+    "name": "Golf Channel Latin America (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Golf Channel Latin America (720p) — FUTUFCTV (ativo_us.m3u)",
+    "url": "http://143.14.178.35/TCM-HD/index.m3u8"
+  }
+}

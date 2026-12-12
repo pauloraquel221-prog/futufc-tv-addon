@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32470",
+    "type": "tv",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://209.126.102.141/FQVbwkwBzMaUy9v3/lamvtv/get.php?get=live&url=aHR0cDovLzIzLjIzNy4zNi45ODoyNTQ2MS9saXZlL0FEVUxUT1MtTEFNVFYvbG5tTXd4akJ2cy8xODUubTN1OA==&type=playlist.m3u8"
+  }
+}

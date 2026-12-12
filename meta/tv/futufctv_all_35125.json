@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35125",
+    "type": "tv",
+    "name": "Hmong Star TV (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Hmong Star TV (720p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8"
+  }
+}

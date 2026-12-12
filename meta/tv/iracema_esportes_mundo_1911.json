@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1911",
     "type": "tv",
-    "name": "Polsat Sport Premium 2 (M3U)",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[DE] DYN SPORT 5 [ONLY DURING MATCH] [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Polsat Sport Premium 2 (M3U) — iracema_esportes_tv.json",
-    "url": "https://tvpi.travny.workers.dev/tvpdokument.m3u"
+    "description": "[DE] DYN SPORT 5 [ONLY DURING MATCH] [oneplay] — FUTUFCTV (iracema_esportes_2604_de_dyn_sport_5.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434044.ts"
   }
 }

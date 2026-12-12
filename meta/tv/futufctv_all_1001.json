@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1001",
+    "type": "tv",
+    "name": "BIS FHD",
+    "poster": "https://img.onetv.plus/icones_channels/BIS_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/BIS_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/BIS_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "BIS FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235683.ts"
+  }
+}

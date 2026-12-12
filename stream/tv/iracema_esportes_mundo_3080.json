@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Globo RPC Cascavel HD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/133059.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] HBO MAX EVENT 22",
+      "url": "http://168.228.44.241:9997/play/a00c/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

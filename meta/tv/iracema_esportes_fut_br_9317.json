@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9317",
+    "type": "tv",
+    "name": "RecordTV Interior SP",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "RecordTV Interior SP — FUTUFCTV (ativo_br.m3u)",
+    "url": "http://200.77.176.130:8000/udp/224.0.0.4:49152"
+  }
+}

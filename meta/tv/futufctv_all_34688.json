@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34688",
+    "type": "tv",
+    "name": "CSat TV (1080p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CSat TV (1080p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "http://media.smc-host.com:1935/csat.tv/smil:csat.smil/playlist.m3u8"
+  }
+}

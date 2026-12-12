@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2785",
     "type": "tv",
-    "name": "Band News FHD [H265]",
-    "poster": "http://clbtw.net/static/logos/canais/bandnews.png",
-    "background": "http://clbtw.net/static/logos/canais/bandnews.png",
-    "logo": "http://clbtw.net/static/logos/canais/bandnews.png",
+    "name": "San Marino RTV Sport (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Band News FHD [H265] — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71790.ts"
+    "description": "San Marino RTV Sport (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8"
   }
 }

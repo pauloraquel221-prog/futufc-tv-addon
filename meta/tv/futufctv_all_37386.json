@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37386",
+    "type": "tv",
+    "name": "zenith (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "zenith (1080p) — FUTUFCTV (ativo_fr.m3u)",
+    "url": "https://live.azenagroup.com/zenith/index.m3u8"
+  }
+}

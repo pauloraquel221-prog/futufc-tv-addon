@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1670",
     "type": "tv",
-    "name": "[FR] RMC Sport 1",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Premiere 8 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] RMC Sport 1 — meu_futebol.json",
-    "url": "http://85.117.61.84/setanta3/index.m3u8"
+    "description": "Premiere 8 4K — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://181.78.197.59:8000/play/a07n/index.m3u8"
   }
 }

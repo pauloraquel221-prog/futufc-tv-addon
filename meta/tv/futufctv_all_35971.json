@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35971",
+    "type": "tv",
+    "name": "RTV Pendimi (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RTV Pendimi (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://www.rtvpendimi.com:19360/tvpendimi/tvpendimi.m3u8"
+  }
+}

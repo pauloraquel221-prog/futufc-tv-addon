@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9176",
+    "type": "tv",
+    "name": "Nova Sport 1 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Nova Sport 1 (HLS) — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://185.57.68.33:80/110/index.m3u8"
+  }
+}

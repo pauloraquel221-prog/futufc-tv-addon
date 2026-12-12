@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3555",
     "type": "tv",
-    "name": "SBT Capixaba",
-    "poster": "http://lgfp.one/SGW6",
-    "background": "http://lgfp.one/SGW6",
-    "logo": "http://lgfp.one/SGW6",
+    "name": "DISNEY+ 4 [HD] [oneplay]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Capixaba — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433231.m3u8"
+    "description": "DISNEY+ 4 [HD] [oneplay] — FUTUFCTV (iracema_esportes_2093_disney_4_fhd.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/300948.ts"
   }
 }

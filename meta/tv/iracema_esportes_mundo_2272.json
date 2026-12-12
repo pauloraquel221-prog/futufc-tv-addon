@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2272",
     "type": "tv",
-    "name": "BR: Grande Premio F1 TV",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[TR] S Sport 2 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "BR: Grande Premio F1 TV — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/326751.m3u8"
+    "description": "[TR] S Sport 2 [oneplay] — FUTUFCTV (iracema_esportes_2806_tr_s_sport_2.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436179.ts"
   }
 }

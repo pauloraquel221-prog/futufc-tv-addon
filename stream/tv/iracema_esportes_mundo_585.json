@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[ES] Movistar LaLiga 2",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434516.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[ES] LaLiga TV Hypermotion 2 [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434510.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

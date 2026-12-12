@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35456",
+    "type": "tv",
+    "name": "Tennis Channel (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Tennis Channel (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8"
+  }
+}

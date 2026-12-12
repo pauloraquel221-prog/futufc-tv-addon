@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_7944",
+    "type": "tv",
+    "name": "[FR] BFM Sport",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[FR] BFM Sport — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://168.196.127.137:6001/play/a06j/index.m3u8"
+  }
+}

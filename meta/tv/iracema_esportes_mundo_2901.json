@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2901",
     "type": "tv",
-    "name": "Formula 1 TV FHD",
-    "poster": "https://imgur.com/a/jyyyawL",
-    "background": "https://imgur.com/a/jyyyawL",
-    "logo": "https://imgur.com/a/jyyyawL",
+    "name": "Tigo Sports (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Formula 1 TV FHD — meu_futebol.json",
-    "url": ""
+    "description": "Tigo Sports (M3U) — FUTUFCTV (listag.json)",
+    "url": "http://168.196.127.137:6001/play/a0b0/index.m3u8"
   }
 }

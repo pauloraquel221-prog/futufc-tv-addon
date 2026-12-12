@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9535",
+    "type": "tv",
+    "name": "SPORTS [LISTA] • FHD 1080p [amagi]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "SPORTS [LISTA] • FHD 1080p [amagi] — FUTUFCTV (iracema_esportes_full_1046_nhl_network_1080p.json)",
+    "url": "https://nhl-firetv.amagi.tv/playlist.m3u8"
+  }
+}

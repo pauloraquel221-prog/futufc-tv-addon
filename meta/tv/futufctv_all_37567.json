@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37567",
+    "type": "tv",
+    "name": "Match! Ultra (1080p)",
+    "poster": "https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg",
+    "background": "https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg",
+    "logo": "https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Match! Ultra (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://31.148.5.241/kanal_3/index.m3u8"
+  }
+}

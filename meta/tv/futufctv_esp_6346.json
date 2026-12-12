@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6346",
+    "type": "tv",
+    "name": "RAI Sport (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "RAI Sport (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_888",
+    "type": "tv",
+    "name": "HBO PLUS HD",
+    "poster": "https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HBO PLUS HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438101.ts"
+  }
+}

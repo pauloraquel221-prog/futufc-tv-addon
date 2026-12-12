@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Combate FHD [H265]",
-      "url": "http://92.114.85.87:8016/play/a008/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "DAZN 1 (RTMP)",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2654",
+    "type": "tv",
+    "name": "RIT TV HD",
+    "poster": "https://img.onetv.plus/icones_channels/RITTV.png",
+    "background": "https://img.onetv.plus/icones_channels/RITTV.png",
+    "logo": "https://img.onetv.plus/icones_channels/RITTV.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RIT TV HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/236039.ts"
+  }
+}

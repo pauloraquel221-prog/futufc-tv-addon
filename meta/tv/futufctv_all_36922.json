@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36922",
+    "type": "tv",
+    "name": "Akaku 53 (Hawaii) (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Akaku 53 (Hawaii) (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch1/video.m3u8"
+  }
+}

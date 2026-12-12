@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36382",
+    "type": "tv",
+    "name": "Telechiara (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Telechiara (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://fms.tvavicenza.it:1935/telechiara/diretta/playlist.m3u8"
+  }
+}

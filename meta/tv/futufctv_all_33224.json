@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33224",
+    "type": "tv",
+    "name": "HBO",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/hbo-blanco-logoworld.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/hbo-blanco-logoworld.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/hbo-blanco-logoworld.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HBO — FUTUFCTV (lista1.m3u)",
+    "url": "http://138.59.177.78:9999/play/a098/index.m3u8"
+  }
+}

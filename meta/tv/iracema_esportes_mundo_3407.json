@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3407",
     "type": "tv",
-    "name": "Max 4 HD",
-    "poster": "http://gstaticontent.com/images/48978cd3e3eb7f9b057b64decd5df5b8.jpg",
-    "background": "http://gstaticontent.com/images/48978cd3e3eb7f9b057b64decd5df5b8.jpg",
-    "logo": "http://gstaticontent.com/images/48978cd3e3eb7f9b057b64decd5df5b8.jpg",
+    "name": "[USA] PPV 12",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Max 4 HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/76673.ts"
+    "description": "[USA] PPV 12 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://181.78.197.59:8000/play/a07z/index.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34765",
+    "type": "tv",
+    "name": "FTF Sports (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FTF Sports (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://a-cdn.klowdtv.com/live2/ftf_720p/playlist.m3u8"
+  }
+}

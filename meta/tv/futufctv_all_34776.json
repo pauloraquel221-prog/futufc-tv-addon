@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34776",
+    "type": "tv",
+    "name": "TV Meio (PI)",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvmeio.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvmeio.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvmeio.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Meio (PI) — FUTUFCTV (listag.m3u)",
+    "url": "https://isaocorp.cloudecast.com/redemeio/index.m3u8"
+  }
+}

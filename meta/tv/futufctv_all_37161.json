@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37161",
+    "type": "tv",
+    "name": "CityTV San Diego (360p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CityTV San Diego (360p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/sandiego/G1826_005/playlist.m3u8"
+  }
+}

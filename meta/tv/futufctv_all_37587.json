@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37587",
+    "type": "tv",
+    "name": "NFL Network (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "NFL Network (720p) — FUTUFCTV (sports.m3u)",
+    "url": "http://198.58.104.90:8989/nfl/index.m3u8"
+  }
+}

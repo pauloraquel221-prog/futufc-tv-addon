@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32769",
+    "type": "tv",
+    "name": "TVA Sports 1 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVA Sports 1 (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://srv-2-streaming.iptvin.site:8080/TVA-Sports-1/video.m3u8?token=cec5696c347271e6d7c7f729bd9a213957950933-9356285355-1676455885-1676412685"
+  }
+}

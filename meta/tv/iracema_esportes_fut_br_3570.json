@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3570",
     "type": "tv",
-    "name": "[ZA] SuperSport FIFA Extra",
-    "poster": "http://lgfp.one/WOK2",
-    "background": "http://lgfp.one/WOK2",
-    "logo": "http://lgfp.one/WOK2",
+    "name": "FUTUFC TV Top BR [HD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ZA] SuperSport FIFA Extra — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434358.m3u8"
+    "description": "FUTUFC TV Top BR [HD] — FUTUFCTV (iracema_esportes_sportv_topbr_364546_m3u8.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/556.m3u8"
   }
 }

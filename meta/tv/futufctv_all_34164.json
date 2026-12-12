@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34164",
+    "type": "tv",
+    "name": "Setanta Sports Ukraine (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Setanta Sports Ukraine (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u"
+  }
+}

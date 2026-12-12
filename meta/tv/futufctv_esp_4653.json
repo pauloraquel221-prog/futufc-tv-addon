@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_4653",
+    "type": "tv",
+    "name": "Golden Premiere",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Golden Premiere — FUTUFCTV (deportes_chile.m3u)",
+    "url": "http://138.59.177.78:9999/play/a095/index.m3u8"
+  }
+}

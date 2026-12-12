@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9023",
+    "type": "tv",
+    "name": "Flow Sports 2 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Flow Sports 2 (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8"
+  }
+}

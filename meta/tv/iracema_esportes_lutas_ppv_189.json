@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_lutas_ppv_189",
     "type": "tv",
-    "name": "[USA] PPV 14",
-    "poster": "http://lgfp.one/WHA6",
-    "background": "http://lgfp.one/WHA6",
-    "logo": "http://lgfp.one/WHA6",
+    "name": "[USA] NFL Washington Commanders",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] PPV 14 — meu_futebol.json",
-    "url": "http://45.5.117.57:8200/play/a032/index.m3u8"
+    "description": "[USA] NFL Washington Commanders — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431111.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1499",
     "type": "tv",
-    "name": "[DE] HBO MAX EVENT 12",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Combate 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] HBO MAX EVENT 12 — meu_futebol.json",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433439.m3u8"
+    "description": "Combate 4K — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://185.227.34.179:8080/disney-xd/index.m3u8"
   }
 }

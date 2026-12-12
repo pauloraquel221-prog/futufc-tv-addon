@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_17",
     "type": "tv",
-    "name": "ESPN 1 [FHD]",
+    "name": "[USA] ESPN U",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "ESPN 1 [FHD] — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30280.m3u8"
+    "description": "[USA] ESPN U — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://45.171.64.30:6060/play/a00w/index.m3u8"
   }
 }

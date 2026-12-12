@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36352",
+    "type": "tv",
+    "name": "Cafe Film",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Cafe Film — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cafefhls.wns.live/hls/stream.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37699",
+    "type": "tv",
+    "name": "Star Sports Select 1 HD (1080p)",
+    "poster": "https://i.imgur.com/Mh9tKPx.png",
+    "background": "https://i.imgur.com/Mh9tKPx.png",
+    "logo": "https://i.imgur.com/Mh9tKPx.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Star Sports Select 1 HD (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://103.151.60.162:2122/play/a026/index.m3u8?hls"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8955",
+    "type": "tv",
+    "name": "Eleven Sports 2 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Eleven Sports 2 (M3U) — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://92.114.85.87:8014/play/a004/index.m3u8"
+  }
+}

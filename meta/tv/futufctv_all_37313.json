@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37313",
+    "type": "tv",
+    "name": "TeleTusciaSabina 2000 (576p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TeleTusciaSabina 2000 (576p) [Not 24/7] — FUTUFCTV (ativo_it.m3u)",
+    "url": "http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/playlist.m3u8"
+  }
+}

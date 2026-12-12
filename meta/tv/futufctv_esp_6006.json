@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6006",
+    "type": "tv",
+    "name": "DirecTV Sports 2 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "DirecTV Sports 2 (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://daleplay.club:8080/live/UserMkeG/9zYuquSkXP/51d9a926-e9da-4ac2-b7f0-f2437e0d29a3.m3u"
+  }
+}

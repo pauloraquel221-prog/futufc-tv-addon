@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33282",
+    "type": "tv",
+    "name": "FX Latin America (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FX Latin America (1080p) — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://45.162.193.35/FX/index.m3u8"
+  }
+}

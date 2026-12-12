@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34019",
+    "type": "tv",
+    "name": "Sport TV 1 (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sport TV 1 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "http://217.174.225.146/hls/ch004_720/index.m3u8"
+  }
+}

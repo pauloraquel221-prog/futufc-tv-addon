@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_816",
+    "type": "tv",
+    "name": "ANIMAL PLANET HD",
+    "poster": "https://img.onetv.plus/icones_channels/Animal_Planet_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Animal_Planet_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Animal_Planet_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ANIMAL PLANET HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/437956.ts"
+  }
+}

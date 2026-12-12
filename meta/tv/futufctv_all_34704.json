@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34704",
+    "type": "tv",
+    "name": "Semillitas TV (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Semillitas TV (576p) — FUTUFCTV (listag.m3u)",
+    "url": "http://45.5.117.99:8000/play/a0g3/index.m3u8"
+  }
+}

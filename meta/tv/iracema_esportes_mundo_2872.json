@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2872",
     "type": "tv",
-    "name": "Caze TV 2 FHD",
-    "poster": "http://lgfp.one/WRG7",
-    "background": "http://lgfp.one/WRG7",
-    "logo": "http://lgfp.one/WRG7",
+    "name": "SPORTS [LISTA] • HD 720p",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Caze TV 2 FHD — meu_futebol.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72266.ts"
+    "description": "SPORTS [LISTA] • HD 720p — FUTUFCTV (iracema_esportes_3688_nba_tv_720p.json)",
+    "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8"
   }
 }

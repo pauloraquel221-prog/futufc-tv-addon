@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2641",
     "type": "tv",
-    "name": "SBT Naipi Foz do Iguaçu",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "KTV Sport (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Naipi Foz do Iguaçu — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356708.m3u8"
+    "description": "KTV Sport (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32829",
+    "type": "tv",
+    "name": "TSN 1 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TSN 1 (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8"
+  }
+}

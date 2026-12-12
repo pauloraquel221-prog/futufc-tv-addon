@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3805",
     "type": "tv",
-    "name": "SPORTYNET 7",
-    "poster": "http://lgfp.one/OOK2",
-    "background": "http://lgfp.one/OOK2",
-    "logo": "http://lgfp.one/OOK2",
+    "name": "FUTUFC • Ao Vivo",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SPORTYNET 7 — meu_futebol.json",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/431690.m3u8"
+    "description": "FUTUFC • Ao Vivo — FUTUFCTV (iracema_esportes_fut_br_1094.json)",
+    "url": "http://92.114.85.87:8016/play/a008/index.m3u8"
   }
 }

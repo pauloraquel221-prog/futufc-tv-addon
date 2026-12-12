@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36689",
+    "type": "tv",
+    "name": "Nashe HD (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Nashe HD (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://stream.mcquack.net/217/index.m3u8"
+  }
+}

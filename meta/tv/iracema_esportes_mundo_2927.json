@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2927",
     "type": "tv",
-    "name": "Globo EPTV Sul de Minas SD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "TNT Sports 4 (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo EPTV Sul de Minas SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131201.ts"
+    "description": "TNT Sports 4 (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35048",
+    "type": "tv",
+    "name": "Salaam TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Salaam TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8"
+  }
+}

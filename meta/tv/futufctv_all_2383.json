@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2383",
+    "type": "tv",
+    "name": "CNBC BRASIL HD",
+    "poster": "https://telaviva.com.br/wp-content/uploads/2024/03/CNBC.png",
+    "background": "https://telaviva.com.br/wp-content/uploads/2024/03/CNBC.png",
+    "logo": "https://telaviva.com.br/wp-content/uploads/2024/03/CNBC.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CNBC BRASIL HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/234146.ts"
+  }
+}

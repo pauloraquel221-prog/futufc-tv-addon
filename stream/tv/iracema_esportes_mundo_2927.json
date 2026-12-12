@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Globo EPTV Sul de Minas SD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131201.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TNT Sports 4 (HLS)",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

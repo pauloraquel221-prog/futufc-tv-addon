@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "BR: Metropoles Esportes 4",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72239.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Setanta Sports Ukraine (M3U)",
+      "url": "http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

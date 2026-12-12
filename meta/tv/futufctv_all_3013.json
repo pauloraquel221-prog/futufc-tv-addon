@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_3013",
+    "type": "tv",
+    "name": "NHK WORLD JAPAN FHD",
+    "poster": "https://img.onetv.plus/icones_channels/NHK.png",
+    "background": "https://img.onetv.plus/icones_channels/NHK.png",
+    "logo": "https://img.onetv.plus/icones_channels/NHK.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "NHK WORLD JAPAN FHD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/1773690.ts"
+  }
+}

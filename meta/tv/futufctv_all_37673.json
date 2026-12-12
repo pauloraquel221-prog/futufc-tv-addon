@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37673",
+    "type": "tv",
+    "name": "Sport (Slovakia) (1080p)",
+    "poster": "https://i.imgur.com/oAtcxNZ.png",
+    "background": "https://i.imgur.com/oAtcxNZ.png",
+    "logo": "https://i.imgur.com/oAtcxNZ.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sport (Slovakia) (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8"
+  }
+}

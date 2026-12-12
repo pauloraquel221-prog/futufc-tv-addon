@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_848",
     "type": "tv",
-    "name": "[TR] BeIn Sports Max 1",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[PT] SPORT TV 1 FHD [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[TR] BeIn Sports Max 1 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434499.m3u8"
+    "description": "[PT] SPORT TV 1 FHD [oneplay] — FUTUFCTV (iracema_esportes_2400_pt_sport_tv_1_fhd.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433418.ts"
   }
 }

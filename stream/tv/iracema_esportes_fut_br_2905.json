@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Max 5 HD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/130196.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

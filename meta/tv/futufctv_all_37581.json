@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37581",
+    "type": "tv",
+    "name": "Multivision Sports (720p) [Not 24/7]",
+    "poster": "https://i.imgur.com/wLjSSo2.jpg",
+    "background": "https://i.imgur.com/wLjSSo2.jpg",
+    "logo": "https://i.imgur.com/wLjSSo2.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Multivision Sports (720p) [Not 24/7] — FUTUFCTV (sports.m3u)",
+    "url": "https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8"
+  }
+}

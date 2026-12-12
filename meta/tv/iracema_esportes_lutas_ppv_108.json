@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_lutas_ppv_108",
     "type": "tv",
-    "name": "[ZA] SuperSport WWE",
+    "name": "[USA] Fight Network / MMA Network",
     "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ZA] SuperSport WWE — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434289.m3u8"
+    "description": "[USA] Fight Network / MMA Network — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "https://raw.githubusercontent.com/travino/tvpi/main/streams/tvp1.m3u"
   }
 }

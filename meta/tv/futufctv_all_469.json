@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_469",
+    "type": "tv",
+    "name": "CANAL FUTURA SD",
+    "poster": "https://cdn.mitvstatic.com/channels/br_futura-hd_m.png",
+    "background": "https://cdn.mitvstatic.com/channels/br_futura-hd_m.png",
+    "logo": "https://cdn.mitvstatic.com/channels/br_futura-hd_m.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CANAL FUTURA SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1773698.ts"
+  }
+}

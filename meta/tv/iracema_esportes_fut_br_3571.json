@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3571",
     "type": "tv",
-    "name": "[ZA] SuperSport FIFA Central",
-    "poster": "http://lgfp.one/WOK1",
-    "background": "http://lgfp.one/WOK1",
-    "logo": "http://lgfp.one/WOK1",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ZA] SuperSport FIFA Central — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_espn_4_td.json)",
+    "url": "http://179.1.87.75:8098/play/a0fu/index.m3u8"
   }
 }

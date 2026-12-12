@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1741",
     "type": "tv",
-    "name": "[UK] S Sports F1",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "UFC Fight Pass (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[UK] S Sports F1 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435722.m3u8"
+    "description": "UFC Fight Pass (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://61.221.215.25:8800/hls/47/index.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_9244",
+    "type": "tv",
+    "name": "Record News (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "Record News (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://186.219.52.187/record_news/index.m3u8"
+  }
+}

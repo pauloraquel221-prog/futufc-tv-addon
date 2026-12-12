@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37364",
+    "type": "tv",
+    "name": "M4 Sport (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "M4 Sport (1080p) — FUTUFCTV (ativo_TODOS_CANAIS_GLOBAIS_PREMIUM.m3u)",
+    "url": "http://88.212.7.14/live/uatlmvixrr/index.m3u8"
+  }
+}

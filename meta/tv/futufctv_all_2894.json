@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2894",
+    "type": "tv",
+    "name": "REDE BRASIL HD",
+    "poster": "https://rbsm.com.br/wp-content/uploads/2022/08/logo-rede-brasil-png.png",
+    "background": "https://rbsm.com.br/wp-content/uploads/2022/08/logo-rede-brasil-png.png",
+    "logo": "https://rbsm.com.br/wp-content/uploads/2022/08/logo-rede-brasil-png.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "REDE BRASIL HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/1338665.ts"
+  }
+}

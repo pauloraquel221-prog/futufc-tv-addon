@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9406",
+    "type": "tv",
+    "name": "RMC Sport Live 5 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "RMC Sport Live 5 (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8"
+  }
+}

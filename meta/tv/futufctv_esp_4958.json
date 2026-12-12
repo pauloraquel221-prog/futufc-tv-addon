@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_4958",
+    "type": "tv",
+    "name": "UFC (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "UFC (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228203/index.m3u8"
+  }
+}

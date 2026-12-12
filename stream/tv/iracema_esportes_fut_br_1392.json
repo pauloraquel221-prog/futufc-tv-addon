@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DYN SPORT 6",
-      "url": "https://raw.githubusercontent.com/travino/tvpi/main/streams/tvp1.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[USA] Fight Sport HD",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430622.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

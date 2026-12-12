@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35052",
+    "type": "tv",
+    "name": "Vaanavil TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Vaanavil TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8"
+  }
+}

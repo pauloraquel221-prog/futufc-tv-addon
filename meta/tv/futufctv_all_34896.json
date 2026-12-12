@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34896",
+    "type": "tv",
+    "name": "Siping TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Siping TV — FUTUFCTV (listag.m3u)",
+    "url": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598"
+  }
+}

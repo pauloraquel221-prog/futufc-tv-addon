@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_508",
     "type": "tv",
-    "name": "SBT Curitiba Rede Massa",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "BAND SERGIPE",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Curitiba Rede Massa — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/348108.m3u8"
+    "description": "BAND SERGIPE — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/123577.m3u8"
   }
 }

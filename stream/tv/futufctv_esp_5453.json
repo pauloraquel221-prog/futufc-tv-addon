@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TVA Sports 1 (RTMP)",
+      "url": "http://srv-7-streaming.iptvin.site:8080/espn_classic/video.m3u8?token=7762fa43b13d2b940b51611ff914136bf340eda5-9356285355-1676455885-1676412685",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

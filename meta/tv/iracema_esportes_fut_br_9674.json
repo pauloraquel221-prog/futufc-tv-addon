@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9674",
+    "type": "tv",
+    "name": "TVS Sports (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "TVS Sports (720p) [Not 24/7] — FUTUFCTV (sports.m3u)",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8"
+  }
+}

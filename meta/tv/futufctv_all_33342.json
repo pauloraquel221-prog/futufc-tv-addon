@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33342",
+    "type": "tv",
+    "name": "CLARO SPORTS MX/C.A.",
+    "poster": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "background": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "logo": "https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CLARO SPORTS MX/C.A. — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://dai.google.com/linear/hls/event/_OKWx76jT7mivD6d-25QAw/master.m3u8"
+  }
+}

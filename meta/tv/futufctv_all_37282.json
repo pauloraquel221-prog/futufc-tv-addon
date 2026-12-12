@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37282",
+    "type": "tv",
+    "name": "France 24 English (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "France 24 English (720p) — FUTUFCTV (ativo_fr.m3u)",
+    "url": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8"
+  }
+}

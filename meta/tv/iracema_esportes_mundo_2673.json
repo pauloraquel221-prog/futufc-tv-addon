@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2673",
     "type": "tv",
-    "name": "SBT PR",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "Nova Sport 5 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT PR — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/303873.m3u8"
+    "description": "Nova Sport 5 (RTMP) — FUTUFCTV (listag.json)",
+    "url": "http://de.online24.pm/play/1127/0E5BF0B5A9755BD/video.m3u8"
   }
 }

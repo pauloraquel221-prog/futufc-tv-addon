@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Globo RPC Cascavel SD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/133060.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] HBO MAX EVENT 23",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

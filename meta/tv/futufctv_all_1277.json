@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1277",
+    "type": "tv",
+    "name": "CGTN HD",
+    "poster": "https://m.media-amazon.com/images/I/31wgHL2U4fL.png",
+    "background": "https://m.media-amazon.com/images/I/31wgHL2U4fL.png",
+    "logo": "https://m.media-amazon.com/images/I/31wgHL2U4fL.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CGTN HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2053437.ts"
+  }
+}

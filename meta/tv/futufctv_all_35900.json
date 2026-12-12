@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35900",
+    "type": "tv",
+    "name": "Canal Metropolitano de Noticias",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal Metropolitano de Noticias — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8"
+  }
+}

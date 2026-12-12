@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37507",
+    "type": "tv",
+    "name": "Extreme Sports Channel (576p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Extreme_Sports_Channel.svg/960px-Extreme_Sports_Channel.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Extreme Sports Channel (576p) — FUTUFCTV (sports.m3u)",
+    "url": "http://46.32.176.50/extremesport/index.m3u8"
+  }
+}

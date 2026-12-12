@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8811",
+    "type": "tv",
+    "name": "Claro Sports (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Claro Sports (M3U8) — FUTUFCTV (listag.json)",
+    "url": "http://181.78.49.113:9999/play/a04a/index.m3u8"
+  }
+}

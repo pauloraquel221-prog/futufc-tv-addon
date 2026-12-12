@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_962",
+    "type": "tv",
+    "name": "RUNTIME AÇÃO",
+    "poster": "http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png",
+    "background": "http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png",
+    "logo": "http://st1.novomundo.live:8080/icon/3014-s-1756395577525.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RUNTIME AÇÃO — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/231438.ts"
+  }
+}

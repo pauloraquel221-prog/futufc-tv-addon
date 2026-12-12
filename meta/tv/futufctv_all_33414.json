@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33414",
+    "type": "tv",
+    "name": "BVC",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "BVC — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8"
+  }
+}

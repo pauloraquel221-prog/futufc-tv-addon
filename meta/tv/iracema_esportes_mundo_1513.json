@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1513",
     "type": "tv",
-    "name": "[DE] Magenta Sport 19 ᶠᴴᴰ",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "ESPN 3 [FHD] [oneplay]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] Magenta Sport 19 ᶠᴴᴰ — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433367.m3u8"
+    "description": "ESPN 3 [FHD] [oneplay] — FUTUFCTV (iracema_esportes_2117_espn_3_4k.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/254.ts"
   }
 }

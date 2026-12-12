@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_6542",
+    "type": "tv",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_match_tv_td.json)",
+    "url": "https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8"
+  }
+}

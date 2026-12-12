@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "ESPN 4 (RTMP)",
-      "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "ESPN 2 [FHD] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/251.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

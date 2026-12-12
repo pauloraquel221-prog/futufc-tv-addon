@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2613",
     "type": "tv",
-    "name": "SBT Cuiaba MT",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "Flow Sports (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Cuiaba MT — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433957.m3u8"
+    "description": "Flow Sports (HLS) — FUTUFCTV (listag.json)",
+    "url": "http://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8"
   }
 }

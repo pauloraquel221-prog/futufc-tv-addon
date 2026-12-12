@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36220",
+    "type": "tv",
+    "name": "Extra ProNews (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Extra ProNews (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://62.1.176.18:8888/extra/index.m3u8"
+  }
+}

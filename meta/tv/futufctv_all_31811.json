@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_31811",
+    "type": "tv",
+    "name": "NHK World Japan",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/nhk-world.svg",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/nhk-world.svg",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/nhk-world.svg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "NHK World Japan — FUTUFCTV (esportes_online.m3u)",
+    "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8"
+  }
+}

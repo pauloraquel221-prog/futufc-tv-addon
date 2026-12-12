@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9492",
+    "type": "tv",
+    "name": "Sport 2",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Sport 2 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://88.212.7.14/live/sport2_hun/index.m3u8"
+  }
+}

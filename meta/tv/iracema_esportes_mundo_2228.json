@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2228",
     "type": "tv",
-    "name": "[USA] PPV 16",
-    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "name": "[IL] Sport 5 Gold",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] PPV 16 — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434278.m3u8"
+    "description": "[IL] Sport 5 Gold — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435276.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35567",
+    "type": "tv",
+    "name": "Radio Meio Norte 99.9 FM",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/meionorte.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/meionorte.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/meionorte.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Radio Meio Norte 99.9 FM — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://webradio.amsolution.com.br/radio/8280/meionorte"
+  }
+}

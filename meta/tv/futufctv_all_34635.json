@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34635",
+    "type": "tv",
+    "name": "Cetelmón TV (404p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Cetelmón TV (404p) — FUTUFCTV (listag.m3u)",
+    "url": "http://player.cetelmon.tv/protecteddfd43c2f3a8b41f3f28582bf8993aca6/992_high.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3044",
     "type": "tv",
-    "name": "[PT] Record TV",
-    "poster": "http://lgfp.one/WNT6",
-    "background": "http://lgfp.one/WNT6",
-    "logo": "http://lgfp.one/WNT6",
+    "name": "FUTUFC TD [SD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[PT] Record TV — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/333837.m3u8"
+    "description": "FUTUFC TD [SD] — FUTUFCTV (iracema_esportes_a_spor_td.json)",
+    "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35536",
+    "type": "tv",
+    "name": "Nghệ An TV (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Nghệ An TV (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8"
+  }
+}

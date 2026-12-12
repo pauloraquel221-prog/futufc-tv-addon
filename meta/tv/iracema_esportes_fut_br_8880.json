@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8880",
+    "type": "tv",
+    "name": "DirecTV Sports 2 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "DirecTV Sports 2 (M3U) — FUTUFCTV (listag.json)",
+    "url": "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8"
+  }
+}

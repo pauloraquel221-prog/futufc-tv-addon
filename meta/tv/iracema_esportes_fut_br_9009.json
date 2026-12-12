@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9009",
+    "type": "tv",
+    "name": "FIFA+ (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "FIFA+ (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8"
+  }
+}

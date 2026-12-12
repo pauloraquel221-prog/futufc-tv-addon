@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34685",
+    "type": "tv",
+    "name": "Comercio TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Comercio TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://amg00082-tarima-amg00082c1-tunein-us-7960.playouts.now.amagi.tv/playlist/amg00082-tarima-comercio-tuneinus/playlist.m3u8"
+  }
+}

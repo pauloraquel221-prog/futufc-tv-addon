@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2269",
+    "type": "tv",
+    "name": "RECORD RECIFE FHD",
+    "poster": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RECORD RECIFE FHD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/1773725.ts"
+  }
+}

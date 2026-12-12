@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[ZA] Azam Sport 2",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72040.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "http://190.108.93.180:8000/play/a03e/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

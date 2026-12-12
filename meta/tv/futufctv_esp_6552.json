@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6552",
+    "type": "tv",
+    "name": "Max Sport 4 (1080p)",
+    "poster": "https://i.imgur.com/7IxXX6f.png",
+    "background": "https://i.imgur.com/7IxXX6f.png",
+    "logo": "https://i.imgur.com/7IxXX6f.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Max Sport 4 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://hls127.freeott.top:8080/BG_MAX_Sport_4_HD/video.m3u8"
+  }
+}

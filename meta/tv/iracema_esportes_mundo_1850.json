@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1850",
     "type": "tv",
-    "name": "[ZA] Azam Sports 4",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[DE] DYN SPORT 16 [ONLY DURING MATCH] [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ZA] Azam Sports 4 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/361.m3u8"
+    "description": "[DE] DYN SPORT 16 [ONLY DURING MATCH] [oneplay] — FUTUFCTV (iracema_esportes_2591_de_dyn_sport_16.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434030.ts"
   }
 }

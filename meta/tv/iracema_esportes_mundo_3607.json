@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3607",
     "type": "tv",
-    "name": "SBT Minas",
-    "poster": "http://lgfp.one/SGW6",
-    "background": "http://lgfp.one/SGW6",
-    "logo": "http://lgfp.one/SGW6",
+    "name": "ESPORTES_UNIFICADO [LISTA] • SD/AUTO [218]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Minas — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/379588.m3u8"
+    "description": "ESPORTES_UNIFICADO [LISTA] • SD/AUTO [218] — FUTUFCTV (iracema_esportes_full_0072_tnt.json)",
+    "url": "http://177.234.218.66:8084/play/a08o/index.m3u8"
   }
 }

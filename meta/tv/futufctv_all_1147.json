@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1147",
+    "type": "tv",
+    "name": "TVE HD",
+    "poster": "https://img.onetv.plus/icones_channels/TVE.png",
+    "background": "https://img.onetv.plus/icones_channels/TVE.png",
+    "logo": "https://img.onetv.plus/icones_channels/TVE.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVE HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1773700.ts"
+  }
+}

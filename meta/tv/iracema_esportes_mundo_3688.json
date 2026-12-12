@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3688",
     "type": "tv",
-    "name": "SBT SP SD",
-    "poster": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
-    "background": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
-    "logo": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+    "name": "FUTUFC Canais [FHD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT SP SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/77964.ts"
+    "description": "FUTUFC Canais [FHD] — FUTUFCTV (iracema_esportes_ge_tv_fhd_http_minhamelhordns_vip_80_41625496_52949419_23286.json)",
+    "url": "http://minhamelhordns.vip:80/41625496/52949419/232869"
   }
 }

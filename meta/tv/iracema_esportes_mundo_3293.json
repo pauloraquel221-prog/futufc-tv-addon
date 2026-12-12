@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3293",
     "type": "tv",
-    "name": "Globo TV Sergipe HD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[USA] NBA Phoenix Suns [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Sergipe HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131181.ts"
+    "description": "[USA] NBA Phoenix Suns [oneplay] — FUTUFCTV (iracema_esportes_3172_usa_nba_phoenix_suns.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431179.ts"
   }
 }

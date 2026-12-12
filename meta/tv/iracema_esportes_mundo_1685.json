@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1685",
     "type": "tv",
-    "name": "[FR] RMC Sport 7",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "SporTV [4K] [60FPS] [oneplay]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] RMC Sport 7 — meu_futebol.json",
-    "url": "http://45.170.130.224:8000/play/a020/index.m3u8"
+    "description": "SporTV [4K] [60FPS] [oneplay] — FUTUFCTV (iracema_esportes_2064_sportv_4k.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/364546.ts"
   }
 }

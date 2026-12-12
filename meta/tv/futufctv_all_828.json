@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_828",
+    "type": "tv",
+    "name": "HGTV HD",
+    "poster": "https://img.onetv.plus/icones_channels/HGTV.png",
+    "background": "https://img.onetv.plus/icones_channels/HGTV.png",
+    "logo": "https://img.onetv.plus/icones_channels/HGTV.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HGTV HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/674839.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37671",
+    "type": "tv",
+    "name": "Sport 3 (1080p)",
+    "poster": "https://i.imgur.com/qkvavfH.png",
+    "background": "https://i.imgur.com/qkvavfH.png",
+    "logo": "https://i.imgur.com/qkvavfH.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sport 3 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://stream.mcquack.net/393/index.m3u8"
+  }
+}

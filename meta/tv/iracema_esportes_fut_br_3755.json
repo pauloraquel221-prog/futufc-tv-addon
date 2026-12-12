@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3755",
     "type": "tv",
-    "name": "Max 5 FHD",
-    "poster": "http://gstaticontent.com/images/48978cd3e3eb7f9b057b64decd5df5b8.jpg",
-    "background": "http://gstaticontent.com/images/48978cd3e3eb7f9b057b64decd5df5b8.jpg",
-    "logo": "http://gstaticontent.com/images/48978cd3e3eb7f9b057b64decd5df5b8.jpg",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Max 5 FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140508.ts"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_fifa_german_td.json)",
+    "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8"
   }
 }

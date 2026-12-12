@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34771",
+    "type": "tv",
+    "name": "TV Show Fortaleza (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Show Fortaleza (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8"
+  }
+}

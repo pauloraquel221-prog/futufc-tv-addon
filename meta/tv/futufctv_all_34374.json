@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34374",
+    "type": "tv",
+    "name": "Voyo (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Voyo (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "http://streamfi-alphadgtl1.zettawiseroutes.com:8080/hls/stream_src.m3u8"
+  }
+}

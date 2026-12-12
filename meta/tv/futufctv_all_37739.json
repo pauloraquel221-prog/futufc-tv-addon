@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37739",
+    "type": "tv",
+    "name": "TVS Bowling Network (720p)",
+    "poster": "https://www.watchyour.tv/channels/logo/tvs-bowling-network.jpg",
+    "background": "https://www.watchyour.tv/channels/logo/tvs-bowling-network.jpg",
+    "logo": "https://www.watchyour.tv/channels/logo/tvs-bowling-network.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVS Bowling Network (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "ESPN 6 4K",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434253.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Eurosport 1 (RTMP)",
+      "url": "http://185.57.68.33:8091/232/tracks-v1a1/index.m3u8?cur=tva.org.ua&key=3i277",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

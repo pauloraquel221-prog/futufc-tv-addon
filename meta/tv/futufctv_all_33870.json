@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33870",
+    "type": "tv",
+    "name": "Canal 4 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal 4 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8"
+  }
+}

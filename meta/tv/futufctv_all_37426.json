@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37426",
+    "type": "tv",
+    "name": "BEK Sports West (720p)",
+    "poster": "https://i.imgur.com/1l3t5jd.png",
+    "background": "https://i.imgur.com/1l3t5jd.png",
+    "logo": "https://i.imgur.com/1l3t5jd.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "BEK Sports West (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8"
+  }
+}

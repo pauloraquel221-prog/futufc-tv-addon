@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33204",
+    "type": "tv",
+    "name": "Canal 13",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/canal13.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/canal13.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/canal13.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal 13 — FUTUFCTV (lista1.m3u)",
+    "url": "https://redirector.dps.live/hls/13cl/playlist.m3u8"
+  }
+}

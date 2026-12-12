@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36292",
+    "type": "tv",
+    "name": "Zee Bangla HD (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Zee Bangla HD (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9399",
+    "type": "tv",
+    "name": "RMC Sport 1 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "RMC Sport 1 (RTMP) — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://37.27.111.214:8080/live/7/hls.m3u8"
+  }
+}

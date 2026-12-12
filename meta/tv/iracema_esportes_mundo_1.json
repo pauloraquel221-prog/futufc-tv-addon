@@ -3,15 +3,15 @@
     "id": "iracema_esportes_mundo_1",
     "type": "tv",
     "name": "[ARG] TyC Sports",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ARG] TyC Sports — iracema_esportes_tv.json",
+    "description": "[ARG] TyC Sports — FUTUFCTV (iracema_esportes_pronto.json)",
     "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/400831.m3u8"
   }
 }

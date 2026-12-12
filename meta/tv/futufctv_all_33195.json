@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33195",
+    "type": "tv",
+    "name": "Disney Channel Latin America Mexico (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Disney Channel Latin America Mexico (720p) — FUTUFCTV (lista.m3u)",
+    "url": "http://45.166.93.156:9999/play/a0f3/index.m3u8"
+  }
+}

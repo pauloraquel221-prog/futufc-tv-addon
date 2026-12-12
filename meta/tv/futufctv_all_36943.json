@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36943",
+    "type": "tv",
+    "name": "Christian Youth Channel (CYC) (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Christian Youth Channel (CYC) (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://media.smc-host.com:1935/cycnow.com/cyc2/playlist.m3u8"
+  }
+}

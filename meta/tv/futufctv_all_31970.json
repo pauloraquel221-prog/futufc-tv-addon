@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_31970",
+    "type": "tv",
+    "name": "WHBQ-DT1 (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "WHBQ-DT1 (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-whbqbreaking-ono/playlist.m3u8"
+  }
+}

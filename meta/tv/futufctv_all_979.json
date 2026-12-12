@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_979",
+    "type": "tv",
+    "name": "GNT HD",
+    "poster": "https://img.onetv.plus/icones_channels/GNT_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/GNT_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/GNT_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "GNT HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235761.ts"
+  }
+}

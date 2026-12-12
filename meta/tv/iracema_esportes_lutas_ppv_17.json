@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_lutas_ppv_17",
     "type": "tv",
-    "name": "[24H] UFC 24H",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "name": "Combate HD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[24H] UFC 24H — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435725.m3u8"
+    "description": "Combate HD — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://187.245.231.226:8000/play/a0us/index.m3u8"
   }
 }

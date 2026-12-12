@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35268",
+    "type": "tv",
+    "name": "Zindagi TV (576p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Zindagi TV (576p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8"
+  }
+}

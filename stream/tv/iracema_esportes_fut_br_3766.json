@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Polsat Sport 2 (M3U)",
-      "url": "https://raw.githubusercontent.com/travino/tvpi/main/streams/tvp1.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TV Top BR [LIVE]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434910.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

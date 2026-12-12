@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35025",
+    "type": "tv",
+    "name": "Channel 16",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Channel 16 — FUTUFCTV (listag.m3u)",
+    "url": "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8"
+  }
+}

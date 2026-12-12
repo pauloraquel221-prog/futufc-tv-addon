@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5400",
+    "type": "tv",
+    "name": "Sportsnet+ (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet+ (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://ams-lp5.9c9media.com/hls-live/livepkgr/_definst_/liveNews/News48.m3u8"
+  }
+}

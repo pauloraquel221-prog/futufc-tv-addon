@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Eleven Sports 3 (M3U8)",
-      "url": "http://92.114.85.87:8018/play/a00h/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "https://5bf8041cb3fed.streamlock.net:443/AlcanceTV/AlcanceTV/playlist.m3u8?PlaylistM3UCL",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

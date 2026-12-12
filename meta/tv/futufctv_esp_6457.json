@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6457",
+    "type": "tv",
+    "name": "Alfa Sport (1080p) [Not 24/7]",
+    "poster": "https://i.imgur.com/vhMPYIW.png",
+    "background": "https://i.imgur.com/vhMPYIW.png",
+    "logo": "https://i.imgur.com/vhMPYIW.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Alfa Sport (1080p) [Not 24/7] — FUTUFCTV (sports.m3u)",
+    "url": "https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx"
+  }
+}

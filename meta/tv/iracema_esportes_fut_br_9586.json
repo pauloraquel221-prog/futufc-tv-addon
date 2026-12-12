@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9586",
+    "type": "tv",
+    "name": "Sportsnet 360 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet 360 (M3U) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+  }
+}

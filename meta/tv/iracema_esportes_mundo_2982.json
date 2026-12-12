@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2982",
     "type": "tv",
-    "name": "Globo NSC TV Centro Oeste SD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "Win Sports (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo NSC TV Centro Oeste SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135434.ts"
+    "description": "Win Sports (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8"
   }
 }

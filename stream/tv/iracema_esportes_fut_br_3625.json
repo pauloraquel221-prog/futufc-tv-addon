@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Brasileirao Serie A SD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/317065.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "http://45.186.106.207:8000/play/a08w/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

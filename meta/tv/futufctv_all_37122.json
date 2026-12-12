@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37122",
+    "type": "tv",
+    "name": "VTN Victory Television Network (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "VTN Victory Television Network (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://jk3lzkn4lw79-hls-live.5centscdn.com/VTN2/bcaafe9ad8d42834b08e762ac58596b8.sdp/playlist.m3u8"
+  }
+}

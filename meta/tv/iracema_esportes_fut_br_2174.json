@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2174",
     "type": "tv",
-    "name": "[IT] ACI Sport TV",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "FUTUFC • Ao Vivo",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[IT] ACI Sport TV — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431526.m3u8"
+    "description": "FUTUFC • Ao Vivo — FUTUFCTV (iracema_esportes_fut_br_1521.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434260.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_808",
+    "type": "tv",
+    "name": "ZOOMOO SD",
+    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3pZcpm9P-I5j3nJMnCY2Ngsod3EBx-KGmQ&s",
+    "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3pZcpm9P-I5j3nJMnCY2Ngsod3EBx-KGmQ&s",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3pZcpm9P-I5j3nJMnCY2Ngsod3EBx-KGmQ&s",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ZOOMOO SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438369.ts"
+  }
+}

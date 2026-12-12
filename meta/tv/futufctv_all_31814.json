@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_31814",
+    "type": "tv",
+    "name": "USA Network",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/usa-network-us.svg",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/usa-network-us.svg",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/usa-network-us.svg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "USA Network — FUTUFCTV (esportes_online.m3u)",
+    "url": "http://177.234.218.66:8084/play/a084/index.m3u8"
+  }
+}

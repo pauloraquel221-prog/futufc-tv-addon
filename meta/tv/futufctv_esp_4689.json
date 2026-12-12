@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_4689",
+    "type": "tv",
+    "name": "Fox News Channel (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Fox News Channel (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "http://138.121.15.230:9002/FOX-NEWS/index.m3u8"
+  }
+}

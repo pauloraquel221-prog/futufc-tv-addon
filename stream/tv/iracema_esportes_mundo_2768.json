@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "SPORTYNET 7",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434359.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "RMC Sport 1 (RTMP)",
+      "url": "https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

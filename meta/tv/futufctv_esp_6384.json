@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6384",
+    "type": "tv",
+    "name": "viju+ Premiere HD (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "viju+ Premiere HD (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "http://stream.mcquack.net/202/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35049",
+    "type": "tv",
+    "name": "Subhavaartha TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Subhavaartha TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://2mk9qae4rwyb-hls-live.wmncdn.net/shubhavartha/live.stream/playlist.m3u8"
+  }
+}

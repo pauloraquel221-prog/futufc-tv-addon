@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1631",
     "type": "tv",
-    "name": "[FR] Canal + Sport",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "PREMIERE 3 [HD] [oneplay]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] Canal + Sport — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357891.m3u8"
+    "description": "PREMIERE 3 [HD] [oneplay] — FUTUFCTV (iracema_esportes_2053_premiere_3_4k.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/532.ts"
   }
 }

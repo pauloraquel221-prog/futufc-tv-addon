@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37578",
+    "type": "tv",
+    "name": "More Than Sports TV (1080p)",
+    "poster": "https://i.imgur.com/SLrjImc.png",
+    "background": "https://i.imgur.com/SLrjImc.png",
+    "logo": "https://i.imgur.com/SLrjImc.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "More Than Sports TV (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8"
+  }
+}

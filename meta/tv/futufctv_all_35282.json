@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35282",
+    "type": "tv",
+    "name": "CAD TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CAD TV — FUTUFCTV (listag.m3u)",
+    "url": "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8"
+  }
+}

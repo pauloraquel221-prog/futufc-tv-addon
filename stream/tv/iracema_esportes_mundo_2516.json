@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "PFL MMA",
-      "url": "https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1BGTE1NQV9ITFM/playlist.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Claro Sports 1 (HLS)",
+      "url": "http://181.119.215.61:8000/play/a07o/index.m3u8?hls",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

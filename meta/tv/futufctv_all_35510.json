@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35510",
+    "type": "tv",
+    "name": "Zoomer TV (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Zoomer TV (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://d3p8ecnk6t4t73.cloudfront.net/scheduler/scheduleMaster/316.m3u8"
+  }
+}

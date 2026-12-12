@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37448",
+    "type": "tv",
+    "name": "Colimdo TV (720p)",
+    "poster": "https://i.imgur.com/ZeUgLCa.png",
+    "background": "https://i.imgur.com/ZeUgLCa.png",
+    "logo": "https://i.imgur.com/ZeUgLCa.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Colimdo TV (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8"
+  }
+}

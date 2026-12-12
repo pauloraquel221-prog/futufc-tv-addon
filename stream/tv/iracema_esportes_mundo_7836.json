@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "https://us-b4-p-e-ml19-audio.cdn.mdstrm.com/live-audio-aw/66b0f440b47ad3416c6a654a/playlist.m3u8?aid=6673187c6f5d5e97c952d9c6&pid=ayxZCte3JQvYBg36wjr682j7iiC4yxDo&sid=bhgKt0fo2eodSAL3eqEJIGxIDsKZN6DI&uid=o58U4bhvnV6hwxnLoBMzeOHKr5RKQ6nO&es=us-b4-p-e-ml19-audio.cdn.mdstrm.com&ote=1793150853220&ot=QHHVyfJ_FLzi5kzpYvNG9Q&proto=https&pz=us&cP=128000&awCollectionId=6673187c6f5d5e97c952d9c6&liveId=66b0f440b47ad3416c6a654a&listenerId=o58U4bhvnV6hwxnLoBMzeOHKr5RKQ6nO",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

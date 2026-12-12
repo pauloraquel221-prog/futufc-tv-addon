@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3433",
     "type": "tv",
-    "name": "OneFootball 03",
-    "poster": "http://clbtw.net/static/logos/canais/dazn.png",
-    "background": "http://clbtw.net/static/logos/canais/dazn.png",
-    "logo": "http://clbtw.net/static/logos/canais/dazn.png",
+    "name": "[USA] WWE",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "OneFootball 03 — iracema_esportes_tv.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184554.ts"
+    "description": "[USA] WWE — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430996.m3u8"
   }
 }

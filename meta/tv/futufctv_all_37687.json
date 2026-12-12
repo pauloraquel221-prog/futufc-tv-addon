@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37687",
+    "type": "tv",
+    "name": "Sportitalia Solocalcio (1080p)",
+    "poster": "https://i.imgur.com/hu56Ya5.png",
+    "background": "https://i.imgur.com/hu56Ya5.png",
+    "logo": "https://i.imgur.com/hu56Ya5.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sportitalia Solocalcio (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8"
+  }
+}

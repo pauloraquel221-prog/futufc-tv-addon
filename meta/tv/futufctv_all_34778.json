@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34778",
+    "type": "tv",
+    "name": "Play TV",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/playtv.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/playtv.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/playtv.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Play TV — FUTUFCTV (listag.m3u)",
+    "url": "https://isaocorp.cloudecast.com/playtv/tracks-v1a1/mono.m3u8"
+  }
+}

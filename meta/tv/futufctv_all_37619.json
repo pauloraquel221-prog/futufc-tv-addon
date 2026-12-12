@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37619",
+    "type": "tv",
+    "name": "Premier Sports (1080p)",
+    "poster": "https://i.imgur.com/BURPHzI.png",
+    "background": "https://i.imgur.com/BURPHzI.png",
+    "logo": "https://i.imgur.com/BURPHzI.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Premier Sports (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+  }
+}

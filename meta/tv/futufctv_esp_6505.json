@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6505",
+    "type": "tv",
+    "name": "ESPN 2 (Netherlands) (360p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN 2 (Netherlands) (360p) — FUTUFCTV (sports.m3u)",
+    "url": "https://lb.iptvnetwork.net/ls28/10042/playlist.m3u8"
+  }
+}

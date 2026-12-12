@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] PPV 04",
-      "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[FR] RMC Sport 6",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435621.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

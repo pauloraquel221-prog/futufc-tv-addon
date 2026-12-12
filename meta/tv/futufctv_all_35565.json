@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35565",
+    "type": "tv",
+    "name": "Gospel Cartoon",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/gospelcartoon.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/gospelcartoon.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/gospelcartoon.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Gospel Cartoon — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8"
+  }
+}

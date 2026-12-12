@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33280",
+    "type": "tv",
+    "name": "AMC Latin America (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "AMC Latin America (1080p) — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://45.162.193.35/AMC/index.m3u8"
+  }
+}

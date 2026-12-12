@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33237",
+    "type": "tv",
+    "name": "Europa Europa",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/4bc08cd16e8d.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/4bc08cd16e8d.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/4bc08cd16e8d.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Europa Europa — FUTUFCTV (lista1.m3u)",
+    "url": "http://181.78.106.127:5000/play/a0pn/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6677",
+    "type": "tv",
+    "name": "Nova Sport 3 (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Nova Sport 3 (M3U8) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8"
+  }
+}

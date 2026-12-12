@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5902",
+    "type": "tv",
+    "name": "Claro Sports (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Claro Sports (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/103.m3u8"
+  }
+}

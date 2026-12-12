@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37588",
+    "type": "tv",
+    "name": "NHL Network (1080p)",
+    "poster": "https://i.imgur.com/UNZ8bef.png",
+    "background": "https://i.imgur.com/UNZ8bef.png",
+    "logo": "https://i.imgur.com/UNZ8bef.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "NHL Network (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://nhl-firetv.amagi.tv/playlist.m3u8"
+  }
+}

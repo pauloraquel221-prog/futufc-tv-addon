@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37522",
+    "type": "tv",
+    "name": "FITE 24/7 (1080p)",
+    "poster": "https://i.imgur.com/ESV6qgH.png",
+    "background": "https://i.imgur.com/ESV6qgH.png",
+    "logo": "https://i.imgur.com/ESV6qgH.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FITE 24/7 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8"
+  }
+}

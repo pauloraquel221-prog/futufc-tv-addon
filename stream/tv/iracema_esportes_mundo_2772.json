@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "TV Globo Brasilia (1080p)",
-      "url": "http://79.127.238.228:14173/",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "RMC Sport 4 (HLS)",
+      "url": "https://dwamdstream106.akamaized.net/hls/live/2017965/dwstream106/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

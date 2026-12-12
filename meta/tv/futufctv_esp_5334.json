@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5334",
+    "type": "tv",
+    "name": "Sportsnet West (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet West (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://d3w4n3hhseniak.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/WPT-DistroTV/150.m3u"
+  }
+}

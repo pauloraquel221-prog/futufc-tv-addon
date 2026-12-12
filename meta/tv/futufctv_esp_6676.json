@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6676",
+    "type": "tv",
+    "name": "Nova Sport 1 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Nova Sport 1 (HLS) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8?wowzasessionid=@iprtlk"
+  }
+}

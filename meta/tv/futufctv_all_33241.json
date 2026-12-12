@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33241",
+    "type": "tv",
+    "name": "Adult Swim",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5054e465a674.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5054e465a674.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5054e465a674.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Adult Swim — FUTUFCTV (lista1.m3u)",
+    "url": "http://177.234.218.66:8084/play/a09g/index.m3u8"
+  }
+}

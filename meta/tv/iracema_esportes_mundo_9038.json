@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_9038",
+    "type": "tv",
+    "name": "HBO Max (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "HBO Max (M3U8) — FUTUFCTV (listag.json)",
+    "url": "http://168.228.44.241:9997/play/a00e/index.m3u8"
+  }
+}

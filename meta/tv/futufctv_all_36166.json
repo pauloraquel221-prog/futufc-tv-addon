@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36166",
+    "type": "tv",
+    "name": "AL24 News",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "AL24 News — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8"
+  }
+}

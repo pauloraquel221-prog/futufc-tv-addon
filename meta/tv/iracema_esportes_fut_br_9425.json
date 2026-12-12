@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9425",
+    "type": "tv",
+    "name": "Setanta Sports (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Setanta Sports (M3U) — FUTUFCTV (listag.json)",
+    "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b1628000.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_432",
+    "type": "tv",
+    "name": "PRIME BOX BRAZIL HD",
+    "poster": "https://img.onetv.plus/icones_channels/Prime_Box_Brazil_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Prime_Box_Brazil_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Prime_Box_Brazil_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "PRIME BOX BRAZIL HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/235706.ts"
+  }
+}

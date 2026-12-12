@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33171",
+    "type": "tv",
+    "name": "ESPN (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://152.228.154.144/stream/DKQ6M3GWVG1/176.m3u8"
+  }
+}

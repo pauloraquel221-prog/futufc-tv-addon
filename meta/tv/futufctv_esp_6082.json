@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6082",
+    "type": "tv",
+    "name": "Sport TV+ (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sport TV+ (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://raw.githubusercontent.com/purseena/Wiwok-dek-tok/refs/heads/main/SPORT%20TV+.m3u8"
+  }
+}

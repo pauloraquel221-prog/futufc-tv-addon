@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36238",
+    "type": "tv",
+    "name": "HGPTV (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HGPTV (720p) [Not 24/7] — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/8424fb7f-99a9-87ae-3861-f0620849d11c/source/index.m3u8"
+  }
+}

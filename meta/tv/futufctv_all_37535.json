@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37535",
+    "type": "tv",
+    "name": "Futbol (1080p)",
+    "poster": "https://i.imgur.com/RngmCDn.png",
+    "background": "https://i.imgur.com/RngmCDn.png",
+    "logo": "https://i.imgur.com/RngmCDn.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Futbol (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://live.teleradiocom.tj/8/3m.m3u8"
+  }
+}

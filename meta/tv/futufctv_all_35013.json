@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35013",
+    "type": "tv",
+    "name": "Júbilo TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Júbilo TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "http://173.249.60.54/hls/jubilotv.m3u8"
+  }
+}

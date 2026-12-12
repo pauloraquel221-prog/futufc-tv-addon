@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2218",
     "type": "tv",
-    "name": "[USA] PPV 13",
-    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "name": "[FR] RMC Sport News [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] PPV 13 — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435338.m3u8"
+    "description": "[FR] RMC Sport News [oneplay] — FUTUFCTV (iracema_esportes_2761_fr_rmc_sport_news.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435328.ts"
   }
 }

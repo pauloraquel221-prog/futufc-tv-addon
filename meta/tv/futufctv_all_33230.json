@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33230",
+    "type": "tv",
+    "name": "Cinecanal",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/c8528fe169b9.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/c8528fe169b9.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/c8528fe169b9.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Cinecanal — FUTUFCTV (lista1.m3u)",
+    "url": "http://38.87.224.19:2220/play/a019/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33242",
+    "type": "tv",
+    "name": "Discovery Channel",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/discoverychannellatinamerica-us.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/discoverychannellatinamerica-us.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/discoverychannellatinamerica-us.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Discovery Channel — FUTUFCTV (lista1.m3u)",
+    "url": "http://138.59.177.78:9999/play/a09p/index.m3u8"
+  }
+}

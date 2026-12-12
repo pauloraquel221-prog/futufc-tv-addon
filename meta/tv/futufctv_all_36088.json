@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36088",
+    "type": "tv",
+    "name": "Conexion Positiva Television",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Conexion Positiva Television — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://tvstream.conexionpositivaradio.com/memfs/69239c4d-4116-4f4f-b065-bf17e81b1411.m3u8"
+  }
+}

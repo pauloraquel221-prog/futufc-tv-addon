@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "DAZN 1 FHD",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434658.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[USA] FOX SPORTS SOUTH",
+      "url": "http://178.134.1.158:8081/eurosport/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

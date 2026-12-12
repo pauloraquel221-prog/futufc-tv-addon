@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "BR: Metropoles Esportes 2",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435716.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Setanta Sports Ukraine (M3U)",
+      "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36365",
+    "type": "tv",
+    "name": "SL 1",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SL 1 — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://slonehls.wns.live/hls/stream.m3u8"
+  }
+}

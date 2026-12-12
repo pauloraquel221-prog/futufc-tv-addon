@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] FUBO SPORTS NETWORK",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72020.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

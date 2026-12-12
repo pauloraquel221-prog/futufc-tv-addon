@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6318",
+    "type": "tv",
+    "name": "Win Sports+ (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Win Sports+ (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8"
+  }
+}

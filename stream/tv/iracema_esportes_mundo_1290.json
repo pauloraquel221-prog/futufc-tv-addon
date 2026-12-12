@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "UFC FIGHT PASS 1",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/431690.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Sport TV+ (M3U)",
+      "url": "https://raw.githubusercontent.com/edumserrano/pt-iptv/main/M3U/TVI.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

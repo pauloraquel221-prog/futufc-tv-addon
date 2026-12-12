@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37722",
+    "type": "tv",
+    "name": "Tigo Sports (Honduras) (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Tigo Sports (Honduras) (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://168.196.127.137:6001/play/a0ay/index.m3u8"
+  }
+}

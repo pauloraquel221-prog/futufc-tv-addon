@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6573",
+    "type": "tv",
+    "name": "Prime (Syria) (1080p)",
+    "poster": "https://prime1tv.com/wp-content/uploads/2025/12/7-1.png",
+    "background": "https://prime1tv.com/wp-content/uploads/2025/12/7-1.png",
+    "logo": "https://prime1tv.com/wp-content/uploads/2025/12/7-1.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Prime (Syria) (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://cdn.bestream.io/prime/prime.m3u8"
+  }
+}

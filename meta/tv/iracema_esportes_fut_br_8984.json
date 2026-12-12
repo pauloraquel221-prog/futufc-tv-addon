@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8984",
+    "type": "tv",
+    "name": "eSports Max TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "eSports Max TV — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8"
+  }
+}

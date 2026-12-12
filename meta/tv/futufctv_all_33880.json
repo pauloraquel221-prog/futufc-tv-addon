@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33880",
+    "type": "tv",
+    "name": "Flow Sports 1 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Flow Sports 1 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8"
+  }
+}

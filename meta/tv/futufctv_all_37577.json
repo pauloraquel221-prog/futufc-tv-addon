@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37577",
+    "type": "tv",
+    "name": "Monterrico TV",
+    "poster": "https://i.imgur.com/SuVO9T7.png",
+    "background": "https://i.imgur.com/SuVO9T7.png",
+    "logo": "https://i.imgur.com/SuVO9T7.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Monterrico TV — FUTUFCTV (sports.m3u)",
+    "url": "https://h.jcp.live.opencaster.com/play_src/index.m3u8"
+  }
+}

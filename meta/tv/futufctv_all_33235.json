@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33235",
+    "type": "tv",
+    "name": "AMC",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/amc-blanco.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/amc-blanco.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/amc-blanco.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "AMC — FUTUFCTV (lista1.m3u)",
+    "url": "http://181.78.197.59:8000/play/a06w/index.m3u8"
+  }
+}

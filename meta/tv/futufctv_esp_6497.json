@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6497",
+    "type": "tv",
+    "name": "DD Sports HD (1080p)",
+    "poster": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+    "background": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+    "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "DD Sports HD (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+  }
+}

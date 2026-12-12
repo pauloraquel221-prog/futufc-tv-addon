@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5757",
+    "type": "tv",
+    "name": "SuperSport (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SuperSport_logo.svg/600px-SuperSport_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SuperSport_logo.svg/600px-SuperSport_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SuperSport_logo.svg/600px-SuperSport_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "SuperSport (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV68.m3u8"
+  }
+}

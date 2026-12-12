@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1946",
     "type": "tv",
-    "name": "Астрахань.Ru Sport (720p)",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[DE] Edge Sport",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Астрахань.Ru Sport (720p) — iracema_esportes_tv.json",
-    "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
+    "description": "[DE] Edge Sport — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435301.m3u8"
   }
 }

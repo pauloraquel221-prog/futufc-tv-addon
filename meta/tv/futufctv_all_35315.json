@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35315",
+    "type": "tv",
+    "name": "Europa Plus TV SD (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Europa Plus TV SD (576p) — FUTUFCTV (listag.m3u)",
+    "url": "http://stream.mcquack.net/184/index.m3u8"
+  }
+}

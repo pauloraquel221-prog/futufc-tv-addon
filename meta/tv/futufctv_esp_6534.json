@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6534",
+    "type": "tv",
+    "name": "Eurosport 4K Czechia",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Eurosport 4K Czechia — FUTUFCTV (sports.m3u)",
+    "url": "http://88.212.15.50/live/esp_4k_atk/playlist.m3u8"
+  }
+}

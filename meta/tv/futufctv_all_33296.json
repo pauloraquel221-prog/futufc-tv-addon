@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33296",
+    "type": "tv",
+    "name": "Runtime Espanol (720p)",
+    "poster": "https://i.imgur.com/OMQq19N.png",
+    "background": "https://i.imgur.com/OMQq19N.png",
+    "logo": "https://i.imgur.com/OMQq19N.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Runtime Espanol (720p) — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8"
+  }
+}

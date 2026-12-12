@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33257",
+    "type": "tv",
+    "name": "NTV",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/ntv.svg",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/ntv.svg",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/ntv.svg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "NTV — FUTUFCTV (lista1.m3u)",
+    "url": "https://mdstrm.com/live-stream-playlist/5aaabe9e2c56420918184c6d.m3u8?PlaylistM3UCL"
+  }
+}

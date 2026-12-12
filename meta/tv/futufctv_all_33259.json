@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33259",
+    "type": "tv",
+    "name": "RWND",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/rewind-v2.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/rewind-v2.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/rewind-v2.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RWND — FUTUFCTV (lista1.m3u)",
+    "url": "https://www.rewindmusic.cl/stream/hls/playlist.m3u8"
+  }
+}

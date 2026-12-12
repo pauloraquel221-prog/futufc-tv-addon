@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1703",
+    "type": "tv",
+    "name": "Marasli O Protetor",
+    "poster": "https://image.tmdb.org/t/p/w500/zl5ygjZuL5o78Rba1iND5yePn6E.png",
+    "background": "https://image.tmdb.org/t/p/w500/zl5ygjZuL5o78Rba1iND5yePn6E.png",
+    "logo": "https://image.tmdb.org/t/p/w500/zl5ygjZuL5o78Rba1iND5yePn6E.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Marasli O Protetor — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342986.ts"
+  }
+}

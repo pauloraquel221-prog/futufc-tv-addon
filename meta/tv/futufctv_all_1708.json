@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1708",
+    "type": "tv",
+    "name": "O Domo de Vidro",
+    "poster": "https://image.tmdb.org/t/p/w500/njXYpGtbCamJqzmrN5SApFYU5jI.png",
+    "background": "https://image.tmdb.org/t/p/w500/njXYpGtbCamJqzmrN5SApFYU5jI.png",
+    "logo": "https://image.tmdb.org/t/p/w500/njXYpGtbCamJqzmrN5SApFYU5jI.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "O Domo de Vidro — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342991.ts"
+  }
+}

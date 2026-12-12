@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1585",
+    "type": "tv",
+    "name": "Dora a Aventureira",
+    "poster": "https://image.tmdb.org/t/p/w500/a1Gttw0n5dBHQcroFi4sg7V6F89.png",
+    "background": "https://image.tmdb.org/t/p/w500/a1Gttw0n5dBHQcroFi4sg7V6F89.png",
+    "logo": "https://image.tmdb.org/t/p/w500/a1Gttw0n5dBHQcroFi4sg7V6F89.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Dora a Aventureira — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342636.ts"
+  }
+}

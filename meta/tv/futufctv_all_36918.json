@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36918",
+    "type": "tv",
+    "name": "ABN Son of God",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ABN Son of God — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://mediaserver.abnvideos.com/streams/son_of_god_.m3u8"
+  }
+}

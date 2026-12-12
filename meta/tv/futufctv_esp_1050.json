@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_1050",
+    "type": "tv",
+    "name": "[ES] Movistar LaLiga 2",
+    "poster": "http://lgfp.one/WSH3",
+    "background": "http://lgfp.one/WSH3",
+    "logo": "http://lgfp.one/WSH3",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "[ES] Movistar LaLiga 2 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434523.ts"
+  }
+}

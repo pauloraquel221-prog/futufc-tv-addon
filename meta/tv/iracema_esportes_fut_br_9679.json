@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9679",
+    "type": "tv",
+    "name": "TyC Sports USA",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "TyC Sports USA — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "http://45.170.130.224:8000/play/a020/index.m3u8"
+  }
+}

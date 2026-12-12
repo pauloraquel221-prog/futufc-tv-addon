@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33840",
+    "type": "tv",
+    "name": "Teletica (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Teletica (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8"
+  }
+}

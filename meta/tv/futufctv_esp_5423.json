@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5423",
+    "type": "tv",
+    "name": "TVA Sports (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "TVA Sports (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://cdn.tv-rds.workers.dev/CosmoteSport3.m3u8"
+  }
+}

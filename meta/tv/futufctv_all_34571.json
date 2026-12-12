@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34571",
+    "type": "tv",
+    "name": "TV Camara (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Camara (720p) — FUTUFCTV (listag.m3u)",
+    "url": "http://45.162.64.114/TV_CAMARA/index.m3u8"
+  }
+}

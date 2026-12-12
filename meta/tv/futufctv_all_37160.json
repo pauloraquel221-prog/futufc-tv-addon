@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37160",
+    "type": "tv",
+    "name": "Calabasas Channel (480p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Calabasas Channel (480p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/calabasas/G0009_003/playlist.m3u8"
+  }
+}

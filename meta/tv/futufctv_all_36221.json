@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36221",
+    "type": "tv",
+    "name": "Ellinikos FM (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Ellinikos FM (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://rtmp.win:3603/live/ellinikosfmlive.m3u8"
+  }
+}

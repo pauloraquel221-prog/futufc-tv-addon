@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9284",
+    "type": "tv",
+    "name": "RAI Sport (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "RAI Sport (RTMP) — FUTUFCTV (listag.json)",
+    "url": "http://rtmp.streams.ovh:1935/radionapoliemme/radionapoliemme/playlist.m3u8"
+  }
+}

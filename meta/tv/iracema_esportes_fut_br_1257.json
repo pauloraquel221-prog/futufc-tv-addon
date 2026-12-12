@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1257",
     "type": "tv",
-    "name": "[CA] TSN 3",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "DAZN 4 [HD] [oneplay]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[CA] TSN 3 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433229.m3u8"
+    "description": "DAZN 4 [HD] [oneplay] — FUTUFCTV (iracema_esportes_2325_dazn_4.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132331.ts"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1567",
     "type": "tv",
-    "name": "[DE] MS Sport",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "ESPN 5 (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] MS Sport — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/247235.m3u8"
+    "description": "ESPN 5 (RTMP) — FUTUFCTV (listag.json)",
+    "url": "http://rtmp.info:8081/iqtv/envivo/playlist.m3u8?PlaylistM3UCL"
   }
 }

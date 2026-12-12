@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_526",
+    "type": "tv",
+    "name": "JOVEM PAN NEWS FHD",
+    "poster": "https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg",
+    "background": "https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg",
+    "logo": "https://media.gazetadopovo.com.br/2021/11/09172455/ALTERA%C3%87%C3%83O03_Logo_2.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "JOVEM PAN NEWS FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/234185.ts"
+  }
+}

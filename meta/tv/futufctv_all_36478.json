@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36478",
+    "type": "tv",
+    "name": "LoveWorld Arabic (360p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "LoveWorld Arabic (360p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8"
+  }
+}

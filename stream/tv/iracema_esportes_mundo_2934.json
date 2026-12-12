@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Globo Inter TV Cabugi FHD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71985.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TNT Sports Chile (M3U)",
+      "url": "https://vdochile.com:3131/live/redupxprlive.m3u8?PlaylistM3UCL",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

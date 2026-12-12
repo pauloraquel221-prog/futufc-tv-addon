@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37758",
+    "type": "tv",
+    "name": "World Poker Tour (1080p)",
+    "poster": "https://i.imgur.com/98kLMjj.png",
+    "background": "https://i.imgur.com/98kLMjj.png",
+    "logo": "https://i.imgur.com/98kLMjj.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "World Poker Tour (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1545",
+    "type": "tv",
+    "name": "Me Salva Dessa",
+    "poster": "https://image.tmdb.org/t/p/w500/6UYHP6Kr2DE61wxJXlSxmZnjyGy.png",
+    "background": "https://image.tmdb.org/t/p/w500/6UYHP6Kr2DE61wxJXlSxmZnjyGy.png",
+    "logo": "https://image.tmdb.org/t/p/w500/6UYHP6Kr2DE61wxJXlSxmZnjyGy.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Me Salva Dessa — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342534.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34485",
+    "type": "tv",
+    "name": "ZDF (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ZDF (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://s6.hopslan.com/tele5X/index.m3u8"
+  }
+}

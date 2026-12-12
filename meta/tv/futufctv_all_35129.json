@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35129",
+    "type": "tv",
+    "name": "DBS TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DBS TV — FUTUFCTV (listag.m3u)",
+    "url": "https://stream.dbstvstlucia.com/hls/dbstv_main.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2701",
+    "type": "tv",
+    "name": "HGTV HD",
+    "poster": "https://img.onetv.plus/icones_channels/HGTV.png",
+    "background": "https://img.onetv.plus/icones_channels/HGTV.png",
+    "logo": "https://img.onetv.plus/icones_channels/HGTV.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HGTV HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/674839.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9706",
+    "type": "tv",
+    "name": "Viaplay Sport (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Viaplay Sport (M3U) — FUTUFCTV (listag.json)",
+    "url": "http://amiko.kazaktelekom.com/iptv/75LBH2GAEC367T/9258/index.m3u8"
+  }
+}

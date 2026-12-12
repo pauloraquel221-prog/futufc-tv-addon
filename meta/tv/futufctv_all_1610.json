@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1610",
+    "type": "tv",
+    "name": "Larva Island",
+    "poster": "https://image.tmdb.org/t/p/w500/1e4fjXeB2roEnrF9pp7JxIw6T5w.png",
+    "background": "https://image.tmdb.org/t/p/w500/1e4fjXeB2roEnrF9pp7JxIw6T5w.png",
+    "logo": "https://image.tmdb.org/t/p/w500/1e4fjXeB2roEnrF9pp7JxIw6T5w.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Larva Island — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342661.ts"
+  }
+}

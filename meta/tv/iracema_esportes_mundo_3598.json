@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3598",
     "type": "tv",
-    "name": "SBT Maringá",
-    "poster": "http://lgfp.one/SGW6",
-    "background": "http://lgfp.one/SGW6",
-    "logo": "http://lgfp.one/SGW6",
+    "name": "ESPORTES_UNIFICADO [LISTA] • SD/AUTO",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Maringá — meu_futebol.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/350096.ts"
+    "description": "ESPORTES_UNIFICADO [LISTA] • SD/AUTO — FUTUFCTV (iracema_esportes_1015_dazn_ringside.json)",
+    "url": "https://jmp2.uk/plu-649b6898f2ec0000081a9460.m3u8"
   }
 }

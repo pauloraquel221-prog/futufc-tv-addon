@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37811",
+    "type": "tv",
+    "name": "Sport 1 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sport 1 (M3U) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8"
+  }
+}

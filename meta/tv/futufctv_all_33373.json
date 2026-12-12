@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33373",
+    "type": "tv",
+    "name": "TN NOTICIAS ARGENTINA",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TN NOTICIAS ARGENTINA — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8"
+  }
+}

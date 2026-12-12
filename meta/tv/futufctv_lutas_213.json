@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_lutas_213",
+    "type": "tv",
+    "name": "UFC Fight Pass (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "UFC, MMA & Lutas",
+      "FUTUFCTV"
+    ],
+    "description": "UFC Fight Pass (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://89.187.181.239:25461/live/RENO87/AaBbCc54321/711.m3u8"
+  }
+}

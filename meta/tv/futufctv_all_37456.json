@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37456",
+    "type": "tv",
+    "name": "Deportes TVC (1080p)",
+    "poster": "https://i.imgur.com/Y1t8xkL.png",
+    "background": "https://i.imgur.com/Y1t8xkL.png",
+    "logo": "https://i.imgur.com/Y1t8xkL.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Deportes TVC (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://162.19.255.233:8080/play/UNbAl57p9hXZClOu56FCTYXmD-MOS3u5IUkeXPpBt80/m3u8"
+  }
+}

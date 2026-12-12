@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36111",
+    "type": "tv",
+    "name": "RBW (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RBW (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/rbw_high/playlist.m3u8"
+  }
+}

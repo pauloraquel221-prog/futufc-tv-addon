@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_547",
+    "type": "tv",
+    "name": "FX HD LEGENDADO",
+    "poster": "http://www.tmsimg.com/assets/s98922_ll_h3_aa.png",
+    "background": "http://www.tmsimg.com/assets/s98922_ll_h3_aa.png",
+    "logo": "http://www.tmsimg.com/assets/s98922_ll_h3_aa.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FX HD LEGENDADO — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235843.ts"
+  }
+}

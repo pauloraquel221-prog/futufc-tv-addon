@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9227",
+    "type": "tv",
+    "name": "Pluto TV Sport",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Pluto TV Sport — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8"
+  }
+}

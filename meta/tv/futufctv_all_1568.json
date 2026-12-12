@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1568",
+    "type": "tv",
+    "name": "Animaniacs",
+    "poster": "https://image.tmdb.org/t/p/w500/bWVU9NGXVLINW9olpyJCTHv5ytU.png",
+    "background": "https://image.tmdb.org/t/p/w500/bWVU9NGXVLINW9olpyJCTHv5ytU.png",
+    "logo": "https://image.tmdb.org/t/p/w500/bWVU9NGXVLINW9olpyJCTHv5ytU.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Animaniacs — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342619.ts"
+  }
+}

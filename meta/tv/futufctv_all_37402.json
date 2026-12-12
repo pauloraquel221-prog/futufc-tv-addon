@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37402",
+    "type": "tv",
+    "name": "Arryadia (720p)",
+    "poster": "https://i.imgur.com/XjzK3gZ.png",
+    "background": "https://i.imgur.com/XjzK3gZ.png",
+    "logo": "https://i.imgur.com/XjzK3gZ.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Arryadia (720p) — FUTUFCTV (sports.m3u)",
+    "url": "http://149.100.11.252:8000/play/a065/index.m3u8"
+  }
+}

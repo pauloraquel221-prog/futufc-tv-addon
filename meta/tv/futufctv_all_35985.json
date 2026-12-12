@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35985",
+    "type": "tv",
+    "name": "Retromusica Television (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Retromusica Television (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://vdochile.com:3864/stream/play.m3u8"
+  }
+}

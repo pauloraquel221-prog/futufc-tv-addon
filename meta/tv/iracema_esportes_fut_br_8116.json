@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8116",
+    "type": "tv",
+    "name": "[IL] Yes Sport 2",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[IL] Yes Sport 2 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u"
+  }
+}

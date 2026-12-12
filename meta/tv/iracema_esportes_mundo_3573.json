@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3573",
     "type": "tv",
-    "name": "SBT Curitiba Rede Massa",
-    "poster": "http://lgfp.one/RMZ2",
-    "background": "http://lgfp.one/RMZ2",
-    "logo": "http://lgfp.one/RMZ2",
+    "name": "DSports 2 (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Curitiba Rede Massa — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/348108.m3u8"
+    "description": "DSports 2 (M3U8) — FUTUFCTV (listag.json)",
+    "url": "http://45.186.254.75:8000/play/a0en/index.m3u8"
   }
 }

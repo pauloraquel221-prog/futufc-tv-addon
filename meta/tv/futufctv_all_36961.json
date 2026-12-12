@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36961",
+    "type": "tv",
+    "name": "GlobalWorldTV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "GlobalWorldTV (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://media.streambrothers.com:1936/8052/8052/playlist.m3u8"
+  }
+}

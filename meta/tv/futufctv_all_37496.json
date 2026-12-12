@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37496",
+    "type": "tv",
+    "name": "Esport3 (1080p) [Geo-blocked]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Esport3 (1080p) [Geo-blocked] — FUTUFCTV (sports.m3u)",
+    "url": "https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8"
+  }
+}

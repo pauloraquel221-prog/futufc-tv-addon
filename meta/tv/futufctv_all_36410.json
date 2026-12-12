@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36410",
+    "type": "tv",
+    "name": "LBC (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "LBC (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://185.9.2.18/chid_327/index.m3u8"
+  }
+}

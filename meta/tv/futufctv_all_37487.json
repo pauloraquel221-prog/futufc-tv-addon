@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37487",
+    "type": "tv",
+    "name": "ESPN (Netherlands) (360p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN (Netherlands) (360p) — FUTUFCTV (sports.m3u)",
+    "url": "https://lb.iptvnetwork.net/ls28/10041/playlist.m3u8"
+  }
+}

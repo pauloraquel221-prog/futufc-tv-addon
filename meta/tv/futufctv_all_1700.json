@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1700",
+    "type": "tv",
+    "name": "La Casa de Papel",
+    "poster": "https://image.tmdb.org/t/p/w500/zIvngRPJ69v3gAMI9Cs3WV7NoZr.png",
+    "background": "https://image.tmdb.org/t/p/w500/zIvngRPJ69v3gAMI9Cs3WV7NoZr.png",
+    "logo": "https://image.tmdb.org/t/p/w500/zIvngRPJ69v3gAMI9Cs3WV7NoZr.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "La Casa de Papel — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342983.ts"
+  }
+}

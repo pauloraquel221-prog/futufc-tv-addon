@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TNT Sports 4 (M3U8)",
+      "url": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTU2OTA4MDkzMDE6Y2RubGl2ZXR2LnR2OmM3ZmIzNGViZTc0YmExNTkuMmJjMWZmMzAxZWVmNzFmZTc2MDQyYTMyNTg4NTM2ZDRiNGViNWQ1ZjYzZGRmYmRjZjI2ODliNDFmN2JlNWEwMg",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

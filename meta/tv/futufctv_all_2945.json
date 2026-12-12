@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2945",
+    "type": "tv",
+    "name": "SBT NEWS SD",
+    "poster": "https://m.media-amazon.com/images/I/6180UWchcYL.png",
+    "background": "https://m.media-amazon.com/images/I/6180UWchcYL.png",
+    "logo": "https://m.media-amazon.com/images/I/6180UWchcYL.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SBT NEWS SD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/1643582.ts"
+  }
+}

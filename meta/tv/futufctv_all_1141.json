@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1141",
+    "type": "tv",
+    "name": "NHK HD",
+    "poster": "https://img.onetv.plus/icones_channels/NHK.png",
+    "background": "https://img.onetv.plus/icones_channels/NHK.png",
+    "logo": "https://img.onetv.plus/icones_channels/NHK.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "NHK HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1773692.ts"
+  }
+}

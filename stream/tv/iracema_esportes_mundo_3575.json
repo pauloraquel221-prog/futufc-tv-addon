@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "SBT GO",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/358389.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "DSports 2 (RTMP)",
+      "url": "https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

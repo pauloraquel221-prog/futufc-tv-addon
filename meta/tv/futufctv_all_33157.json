@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33157",
+    "type": "tv",
+    "name": "Fox Deportes (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Fox Deportes (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://193.47.62.41/hls/DEDEDEDEAA.m3u8"
+  }
+}

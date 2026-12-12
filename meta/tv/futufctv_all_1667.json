@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1667",
+    "type": "tv",
+    "name": "Largados e Pelados",
+    "poster": "https://image.tmdb.org/t/p/w500/fW5bYttZEBLd36tnXH1R1WFRSOc.png",
+    "background": "https://image.tmdb.org/t/p/w500/fW5bYttZEBLd36tnXH1R1WFRSOc.png",
+    "logo": "https://image.tmdb.org/t/p/w500/fW5bYttZEBLd36tnXH1R1WFRSOc.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Largados e Pelados — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342950.ts"
+  }
+}

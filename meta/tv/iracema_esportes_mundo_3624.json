@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3624",
     "type": "tv",
-    "name": "SBT Noroeste MT",
-    "poster": "http://lgfp.one/SGW6",
-    "background": "http://lgfp.one/SGW6",
-    "logo": "http://lgfp.one/SGW6",
+    "name": "Fight Channel (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Noroeste MT — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433194.m3u8"
+    "description": "Fight Channel (HLS) — FUTUFCTV (listag.json)",
+    "url": "http://cdnua03.hls.tv/476/hls/c4a7acbb4f6a85595a117f7aa2099d65/4779/stream.m3u8"
   }
 }

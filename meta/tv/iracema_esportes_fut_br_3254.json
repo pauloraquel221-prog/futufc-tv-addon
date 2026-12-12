@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3254",
     "type": "tv",
-    "name": "[UK] Setanta Sports",
-    "poster": "http://lgfp.one/WYP6",
-    "background": "http://lgfp.one/WYP6",
-    "logo": "http://lgfp.one/WYP6",
+    "name": "FUTUFC TV Top BR [FHD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[UK] Setanta Sports — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TV Top BR [FHD] — FUTUFCTV (iracema_esportes_paramount_03_topbr_300935_m3u8.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/300935.m3u8"
   }
 }

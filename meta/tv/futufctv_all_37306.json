@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37306",
+    "type": "tv",
+    "name": "Telemantova (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Telemantova (1080p) — FUTUFCTV (ativo_it.m3u)",
+    "url": "https://5ce9406b73c33.streamlock.net/TeleMantova/livestream/playlist.m3u8"
+  }
+}

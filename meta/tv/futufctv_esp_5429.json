@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5429",
+    "type": "tv",
+    "name": "TVA Sports (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "TVA Sports (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://rtmp.infomaniak.ch/livecast/beats_1/playlist.m3u8"
+  }
+}

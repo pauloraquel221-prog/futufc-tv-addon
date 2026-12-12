@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_9598",
+    "type": "tv",
+    "name": "Sportivnyy (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "Sportivnyy (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://live-3.otcnet.ru/sportivny/index.m3u8"
+  }
+}

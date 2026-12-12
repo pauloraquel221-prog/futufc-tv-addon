@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2780",
+    "type": "tv",
+    "name": "AXN FHD",
+    "poster": "https://img.onetv.plus/icones_channels/AXN_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/AXN_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/AXN_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "AXN FHD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/438141.ts"
+  }
+}

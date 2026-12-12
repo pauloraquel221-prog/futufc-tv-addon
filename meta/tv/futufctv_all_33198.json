@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33198",
+    "type": "tv",
+    "name": "Primer TV (1080p)",
+    "poster": "https://i.imgur.com/PMptSP3.png",
+    "background": "https://i.imgur.com/PMptSP3.png",
+    "logo": "https://i.imgur.com/PMptSP3.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Primer TV (1080p) — FUTUFCTV (lista.m3u)",
+    "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "DirecTV Sports 2 (M3U)",
+      "url": "http://daleplay.club:8080/live/UserMkeG/9zYuquSkXP/51d9a926-e9da-4ac2-b7f0-f2437e0d29a3.m3u",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

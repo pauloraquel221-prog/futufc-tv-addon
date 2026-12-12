@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_943",
+    "type": "tv",
+    "name": "UNIVERSAL CHANNEL FHD",
+    "poster": "https://img.onetv.plus/icones_channels/Universal_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Universal_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Universal_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "UNIVERSAL CHANNEL FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438224.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5851",
+    "type": "tv",
+    "name": "ESPN 4 (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN 4 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
+  }
+}

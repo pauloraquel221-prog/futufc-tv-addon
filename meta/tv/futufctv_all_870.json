@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_870",
+    "type": "tv",
+    "name": "TELECINE PREMIUM HD",
+    "poster": "https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TELECINE PREMIUM HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438071.ts"
+  }
+}

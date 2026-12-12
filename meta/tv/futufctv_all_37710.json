@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37710",
+    "type": "tv",
+    "name": "TDM Sports (720p)",
+    "poster": "https://i.imgur.com/AsWLf8S.png",
+    "background": "https://i.imgur.com/AsWLf8S.png",
+    "logo": "https://i.imgur.com/AsWLf8S.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TDM Sports (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8"
+  }
+}

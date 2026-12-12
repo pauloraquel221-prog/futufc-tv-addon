@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35556",
+    "type": "tv",
+    "name": "RedeTV!",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/redetv.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/redetv.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/redetv.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RedeTV! — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/chunklist_w1074634538.m3u8"
+  }
+}

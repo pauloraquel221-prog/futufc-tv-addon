@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6453",
+    "type": "tv",
+    "name": "Disney Junior",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Disney Junior — FUTUFCTV (ativo_TODOS_CANAIS_GLOBAIS_PREMIUM.m3u)",
+    "url": "http://88.212.15.50/live/test_disney_junior/playlist.m3u8"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Sport TV (HLS)",
-      "url": "http://86.57.147.236/HLS/ctvby/playlist.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "http://pili-live-rtmp.luan2.hfmt.net/luan2/jjpd.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34877",
+    "type": "tv",
+    "name": "Radio Popular TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Radio Popular TV — FUTUFCTV (listag.m3u)",
+    "url": "https://tv.arkeo.cl:19360/8052/8052.m3u8"
+  }
+}

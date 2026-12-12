@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2801",
     "type": "tv",
-    "name": "Band SP FHD [H265]",
-    "poster": "http://gstaticontent.com/images/abb329697106ebb6f051ab5ab2d39dfd.png",
-    "background": "http://gstaticontent.com/images/abb329697106ebb6f051ab5ab2d39dfd.png",
-    "logo": "http://gstaticontent.com/images/abb329697106ebb6f051ab5ab2d39dfd.png",
+    "name": "Setanta Sports (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Band SP FHD [H265] — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/104943.ts"
+    "description": "Setanta Sports (M3U8) — FUTUFCTV (listag.json)",
+    "url": "https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35384",
+    "type": "tv",
+    "name": "KRAL Pop TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "KRAL Pop TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[UK] Sky Sports Cricket",
-      "url": "http://45.186.106.207:8000/play/a06s/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC Canais [HD]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/2341294.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

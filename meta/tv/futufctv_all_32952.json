@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32952",
+    "type": "tv",
+    "name": "RDS Info (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RDS Info (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://rplayer.surge.sh/?url=https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8"
+  }
+}

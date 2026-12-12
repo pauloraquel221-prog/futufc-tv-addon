@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34002",
+    "type": "tv",
+    "name": "Eurosport 2 (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Eurosport 2 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_EUROSPORT2/variant.m3u8"
+  }
+}

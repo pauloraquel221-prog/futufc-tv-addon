@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Magenta Sport 18",
-      "url": "http://138.204.86.4:8080/CAZE_TV/playlist.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC Canais [FHD]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/2341273.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

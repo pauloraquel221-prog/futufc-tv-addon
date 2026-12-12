@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "UFC Fight Pass FHD",
-      "url": "http://217.174.225.146/legacyhls/ch004_720/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[ES] DAZN 1 [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434488.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

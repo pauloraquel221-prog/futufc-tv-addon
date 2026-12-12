@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1312",
     "type": "tv",
-    "name": "[DE] DYN SPORT 11",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "SportyNet 1 4K",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] DYN SPORT 11 — meu_futebol.json",
-    "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
+    "description": "SportyNet 1 4K — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434801.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_670",
     "type": "tv",
-    "name": "[FR] beIN SPORTS 4 MAX",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[ES] Movistar Liga De Campeones 8",
+    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] beIN SPORTS 4 MAX — meu_futebol.json",
-    "url": "https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8"
+    "description": "[ES] Movistar Liga De Campeones 8 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8"
   }
 }

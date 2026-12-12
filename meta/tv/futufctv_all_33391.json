@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33391",
+    "type": "tv",
+    "name": "GARAGE TV",
+    "poster": "https://www.pngkey.com/png/full/139-1393003_el-garage-tv-garage-tv-logo.png",
+    "background": "https://www.pngkey.com/png/full/139-1393003_el-garage-tv-garage-tv-logo.png",
+    "logo": "https://www.pngkey.com/png/full/139-1393003_el-garage-tv-garage-tv-logo.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "GARAGE TV — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://stream1.sersat.com/hls/garagetv.m3u8"
+  }
+}

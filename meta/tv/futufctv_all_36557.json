@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36557",
+    "type": "tv",
+    "name": "aurLife HD (614p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "aurLife HD (614p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://124.109.47.101/hls/stream1.m3u8"
+  }
+}

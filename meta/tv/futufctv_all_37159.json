@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37159",
+    "type": "tv",
+    "name": "EWTN Espana",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "EWTN Espana — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/q6xkg9py/480/chunklist.m3u8"
+  }
+}

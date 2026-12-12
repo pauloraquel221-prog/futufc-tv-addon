@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_3527",
+    "type": "tv",
+    "name": "Ze Coleta",
+    "poster": "https://image.tmdb.org/t/p/w500/gCx3SaShMeJEPkk5hd445RWxqu6.png",
+    "background": "https://image.tmdb.org/t/p/w500/gCx3SaShMeJEPkk5hd445RWxqu6.png",
+    "logo": "https://image.tmdb.org/t/p/w500/gCx3SaShMeJEPkk5hd445RWxqu6.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Ze Coleta — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/2342705.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6609",
+    "type": "tv",
+    "name": "Sport TV7",
+    "poster": "https://i.imgur.com/2HmCAm5.png",
+    "background": "https://i.imgur.com/2HmCAm5.png",
+    "logo": "https://i.imgur.com/2HmCAm5.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sport TV7 — FUTUFCTV (sports.m3u)",
+    "url": "http://zntx.dyndns.org:8085/hls/stv7.m3u8"
+  }
+}

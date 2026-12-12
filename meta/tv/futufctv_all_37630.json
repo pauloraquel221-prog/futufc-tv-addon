@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37630",
+    "type": "tv",
+    "name": "Realitatea Sportiva (720p)",
+    "poster": "https://i.imgur.com/BaEyZto.png",
+    "background": "https://i.imgur.com/BaEyZto.png",
+    "logo": "https://i.imgur.com/BaEyZto.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Realitatea Sportiva (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8"
+  }
+}

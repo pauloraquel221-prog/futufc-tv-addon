@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3245",
     "type": "tv",
-    "name": "Globo TV Mirante Imperatriz SD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[UK] Strongman Champions League HD [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Mirante Imperatriz SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306778.ts"
+    "description": "[UK] Strongman Champions League HD [oneplay] — FUTUFCTV (iracema_esportes_2868_uk_strongman_champions_league_hd.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435626.ts"
   }
 }

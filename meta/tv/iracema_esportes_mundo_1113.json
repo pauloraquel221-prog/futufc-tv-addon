@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1113",
     "type": "tv",
-    "name": "[ES] ESPN 3",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "name": "[ZA] SuperSport Variety 4 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ES] ESPN 3 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434500.m3u8"
+    "description": "[ZA] SuperSport Variety 4 [oneplay] — FUTUFCTV (iracema_esportes_2474_za_supersport_variety_4.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433510.ts"
   }
 }

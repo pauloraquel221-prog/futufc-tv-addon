@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2292",
+    "type": "tv",
+    "name": "SBT SP - SAO PAULO HD",
+    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SBT SP - SAO PAULO HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/235985.ts"
+  }
+}

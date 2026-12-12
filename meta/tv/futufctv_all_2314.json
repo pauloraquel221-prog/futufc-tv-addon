@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2314",
+    "type": "tv",
+    "name": "SBT DF - BRASILIA HD",
+    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SBT DF - BRASILIA HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/235963.ts"
+  }
+}

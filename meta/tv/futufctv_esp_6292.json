@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6292",
+    "type": "tv",
+    "name": "Premier Sport (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Premier Sport (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://stream.kdlc.click/hls/0/stream.m3u8"
+  }
+}

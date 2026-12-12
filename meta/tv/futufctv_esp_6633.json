@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6633",
+    "type": "tv",
+    "name": "Trace Sport Stars SD",
+    "poster": "https://i.imgur.com/FabFP5A.png",
+    "background": "https://i.imgur.com/FabFP5A.png",
+    "logo": "https://i.imgur.com/FabFP5A.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Trace Sport Stars SD — FUTUFCTV (sports.m3u)",
+    "url": "https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8"
+  }
+}

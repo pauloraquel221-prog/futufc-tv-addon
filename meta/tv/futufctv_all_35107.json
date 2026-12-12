@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35107",
+    "type": "tv",
+    "name": "Fame95 FM",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Fame95 FM — FUTUFCTV (listag.m3u)",
+    "url": "https://rjrfame-ioriver-cdn.encoders.immergo.tv/master.m3u8"
+  }
+}

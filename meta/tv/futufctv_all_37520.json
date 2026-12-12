@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37520",
+    "type": "tv",
+    "name": "FightBox HD",
+    "poster": "https://i.imgur.com/mRsnztA.png",
+    "background": "https://i.imgur.com/mRsnztA.png",
+    "logo": "https://i.imgur.com/mRsnztA.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FightBox HD — FUTUFCTV (sports.m3u)",
+    "url": "https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8"
+  }
+}

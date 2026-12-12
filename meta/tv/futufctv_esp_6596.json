@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6596",
+    "type": "tv",
+    "name": "Sport 1 (Hungary)",
+    "poster": "https://i.imgur.com/X5X3tKC.png",
+    "background": "https://i.imgur.com/X5X3tKC.png",
+    "logo": "https://i.imgur.com/X5X3tKC.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sport 1 (Hungary) — FUTUFCTV (sports.m3u)",
+    "url": "http://88.212.7.14/live/sport1_hun/index.m3u8"
+  }
+}

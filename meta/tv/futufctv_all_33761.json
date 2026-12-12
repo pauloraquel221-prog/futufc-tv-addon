@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33761",
+    "type": "tv",
+    "name": "Claro Sports 1 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Claro Sports 1 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://rtmp.info/cabinafides/envivo/playlist.m3u8"
+  }
+}

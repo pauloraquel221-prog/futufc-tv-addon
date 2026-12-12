@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3017",
     "type": "tv",
-    "name": "[IT] Sky Sport 24 HD",
-    "poster": "http://lgfp.one/WXO1",
-    "background": "http://lgfp.one/WXO1",
-    "logo": "http://lgfp.one/WXO1",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[IT] Sky Sport 24 HD — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_cbs_td.json)",
+    "url": "https://ais-sa1.streamon.fm/7284_48k.aac/playlist.m3u8"
   }
 }

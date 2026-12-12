@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36844",
+    "type": "tv",
+    "name": "Canal 3 Impresionante (480p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal 3 Impresionante (480p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8"
+  }
+}

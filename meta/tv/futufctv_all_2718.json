@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2718",
+    "type": "tv",
+    "name": "DISCOVERY THEATER SD",
+    "poster": "https://img.onetv.plus/icones_channels/DISCOVERY_THEATER_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/DISCOVERY_THEATER_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/DISCOVERY_THEATER_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DISCOVERY THEATER SD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/438017.ts"
+  }
+}

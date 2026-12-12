@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2517",
     "type": "tv",
-    "name": "Prime Video 1",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Claro Sports 1 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Prime Video 1 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/208972.m3u8"
+    "description": "Claro Sports 1 (M3U) — FUTUFCTV (listag.json)",
+    "url": "http://201.207.54.159:8000/play/a065/index.m3u8"
   }
 }

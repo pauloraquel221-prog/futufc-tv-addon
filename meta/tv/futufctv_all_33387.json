@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33387",
+    "type": "tv",
+    "name": "CANAL E",
+    "poster": "https://i.ibb.co/zftBZ5j/canal-e.webp",
+    "background": "https://i.ibb.co/zftBZ5j/canal-e.webp",
+    "logo": "https://i.ibb.co/zftBZ5j/canal-e.webp",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CANAL E — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://unlimited1-buenosaires.dps.live/perfiltv/perfiltv.smil/playlist.m3u8"
+  }
+}

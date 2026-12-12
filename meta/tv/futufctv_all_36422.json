@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36422",
+    "type": "tv",
+    "name": "2M",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "2M — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://185.9.2.18/chid_218/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_771",
+    "type": "tv",
+    "name": "NOVO TEMPO HD",
+    "poster": "https://img.onetv.plus/icones_channels/Novo_Tempo.png",
+    "background": "https://img.onetv.plus/icones_channels/Novo_Tempo.png",
+    "logo": "https://img.onetv.plus/icones_channels/Novo_Tempo.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "NOVO TEMPO HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/236030.ts"
+  }
+}

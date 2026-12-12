@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37721",
+    "type": "tv",
+    "name": "Tigo Sports (Guatemala) (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Tigo Sports (Guatemala) (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://45.5.119.43:4000/play/a05t/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32689",
+    "type": "tv",
+    "name": "Sportsnet Ontario (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet Ontario (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://epg.pw/stream/90850035fb27d6b760a4be6a6ce8d02c9655dc22d79a657d5cf361342d9cb00c.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_4087",
+    "type": "tv",
+    "name": "FUTUFC • Ao Vivo",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "FUTUFC • Ao Vivo — FUTUFCTV (iracema_esportes_fut_br_1306.json)",
+    "url": "http://92.114.85.87:8014/play/a004/index.m3u8"
+  }
+}

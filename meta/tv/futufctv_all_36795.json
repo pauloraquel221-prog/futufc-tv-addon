@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36795",
+    "type": "tv",
+    "name": "Mir Seriala (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Mir Seriala (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://176.118.197.101/MirSeriala/index.m3u8"
+  }
+}

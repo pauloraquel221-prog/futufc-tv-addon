@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[ES] ESPN 2",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434499.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "ESPN 4 (HLS)",
+      "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

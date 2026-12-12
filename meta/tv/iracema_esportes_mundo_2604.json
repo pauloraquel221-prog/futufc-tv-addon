@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2604",
     "type": "tv",
-    "name": "SBT Cidade Verde Picos PI",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "Eleven Sports 3 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Cidade Verde Picos PI — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330634.m3u8"
+    "description": "Eleven Sports 3 (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8"
   }
 }

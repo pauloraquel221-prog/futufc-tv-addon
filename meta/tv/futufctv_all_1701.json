@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1701",
+    "type": "tv",
+    "name": "Lost",
+    "poster": "https://image.tmdb.org/t/p/w500/zmgbaAMRk65HlSFdScIYMWhyydQ.png",
+    "background": "https://image.tmdb.org/t/p/w500/zmgbaAMRk65HlSFdScIYMWhyydQ.png",
+    "logo": "https://image.tmdb.org/t/p/w500/zmgbaAMRk65HlSFdScIYMWhyydQ.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Lost — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342984.ts"
+  }
+}

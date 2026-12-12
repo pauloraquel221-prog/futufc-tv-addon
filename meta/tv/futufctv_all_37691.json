@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37691",
+    "type": "tv",
+    "name": "SporTV 3 (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/SporTV_2021.svg/600px-SporTV_2021.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SporTV 3 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://195.178.110.110/sportv3/index.m3u8"
+  }
+}

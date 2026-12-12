@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33208",
+    "type": "tv",
+    "name": "CHV Noticias",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/chv-noticias.svg",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/chv-noticias.svg",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/chv-noticias.svg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CHV Noticias — FUTUFCTV (lista1.m3u)",
+    "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/chvn/chvn.smil/playlist.m3u8"
+  }
+}

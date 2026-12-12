@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_314",
     "type": "tv",
-    "name": "Globo Inter TV Coronel Fabriciano",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Caze TV FHD",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo Inter TV Coronel Fabriciano — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/350667.m3u8"
+    "description": "Caze TV FHD — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://162.251.24.112:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.m3u?src=2&rate=1"
   }
 }

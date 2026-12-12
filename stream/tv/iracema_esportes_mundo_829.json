@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[TR] beIN Sports 1 FEED",
-      "url": "https://dearbulut.github.io/iptv/playlists/category/sports.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[PT] DAZN 1 [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433409.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

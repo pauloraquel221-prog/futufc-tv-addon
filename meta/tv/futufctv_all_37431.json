@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37431",
+    "type": "tv",
+    "name": "Boks TV (720p)",
+    "poster": "https://i.imgur.com/R1UjyfX.png",
+    "background": "https://i.imgur.com/R1UjyfX.png",
+    "logo": "https://i.imgur.com/R1UjyfX.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Boks TV (720p) — FUTUFCTV (sports.m3u)",
+    "url": "http://31.148.48.15/Boks_TV/index.m3u8"
+  }
+}

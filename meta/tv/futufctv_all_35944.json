@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35944",
+    "type": "tv",
+    "name": "Terra Viva (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Terra Viva (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://170.83.49.66:8083/TERRAVIVAHD/index.m3u8"
+  }
+}

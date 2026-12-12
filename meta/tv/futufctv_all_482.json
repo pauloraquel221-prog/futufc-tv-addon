@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_482",
+    "type": "tv",
+    "name": "CANAL TV SENADO HD",
+    "poster": "https://img.onetv.plus/icones_channels/TV_Senado.png",
+    "background": "https://img.onetv.plus/icones_channels/TV_Senado.png",
+    "logo": "https://img.onetv.plus/icones_channels/TV_Senado.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CANAL TV SENADO HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235951.ts"
+  }
+}

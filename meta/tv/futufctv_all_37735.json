@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37735",
+    "type": "tv",
+    "name": "TV Cuatro 4.3 (1080p)",
+    "poster": "https://i.imgur.com/Of044Jx.png",
+    "background": "https://i.imgur.com/Of044Jx.png",
+    "logo": "https://i.imgur.com/Of044Jx.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Cuatro 4.3 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://5ca3e84a76d30.streamlock.net/tv43gto/tv43gto.smil/.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34644",
+    "type": "tv",
+    "name": "Real Madrid TV English",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Real Madrid TV English — FUTUFCTV (listag.m3u)",
+    "url": "http://88.212.15.50/live/real_madrid_tv/index.m3u8"
+  }
+}

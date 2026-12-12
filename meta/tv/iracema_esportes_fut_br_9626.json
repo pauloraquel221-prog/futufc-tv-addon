@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9626",
+    "type": "tv",
+    "name": "Tigo Sports (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Tigo Sports (M3U) — FUTUFCTV (listag.json)",
+    "url": "https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8"
+  }
+}

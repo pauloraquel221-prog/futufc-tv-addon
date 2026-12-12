@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36172",
+    "type": "tv",
+    "name": "Red TVE Ventanas (432p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Red TVE Ventanas (432p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://s2.tvdatta.com:3825/live/redtvelive.m3u8"
+  }
+}

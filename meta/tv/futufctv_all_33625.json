@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33625",
+    "type": "tv",
+    "name": "Sportsnet Pacific (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet Pacific (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://epg.pw/stream/c024c33549e30b9dfd2e8f55711bcb63a77a01f18a2ed85eeb3667562d480b05.m3u8"
+  }
+}

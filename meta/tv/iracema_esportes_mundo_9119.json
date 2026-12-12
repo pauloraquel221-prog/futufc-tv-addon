@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_9119",
+    "type": "tv",
+    "name": "Newsmax Spanish (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "Newsmax Spanish (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8"
+  }
+}

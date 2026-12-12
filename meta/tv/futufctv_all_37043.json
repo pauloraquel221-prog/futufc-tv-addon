@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37043",
+    "type": "tv",
+    "name": "WHPS Detroit",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "WHPS Detroit — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.m3u8"
+  }
+}

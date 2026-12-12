@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3001",
     "type": "tv",
-    "name": "Globo RBS TV Bage HD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[ARG] Canal Showsport HD [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo RBS TV Bage HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306750.ts"
+    "description": "[ARG] Canal Showsport HD [oneplay] — FUTUFCTV (iracema_esportes_2530_arg_canal_showsport_hd.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434343.ts"
   }
 }

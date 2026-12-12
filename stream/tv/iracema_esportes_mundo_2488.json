@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "HBO Max MOSAICO DA CHAMPIONS [HD]",
-      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "BT Sport (RTMP)",
+      "url": "https://57068da1deb21.streamlock.net/bwr/bwr/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

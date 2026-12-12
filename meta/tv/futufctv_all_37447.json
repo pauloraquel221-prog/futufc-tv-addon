@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37447",
+    "type": "tv",
+    "name": "CCTV-16 HD (1080p)",
+    "poster": "https://i.imgur.com/ZzV6JQp.png",
+    "background": "https://i.imgur.com/ZzV6JQp.png",
+    "logo": "https://i.imgur.com/ZzV6JQp.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CCTV-16 HD (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://74.91.26.218:82/live/cctv16hd.m3u8"
+  }
+}

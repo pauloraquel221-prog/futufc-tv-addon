@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2672",
+    "type": "tv",
+    "name": "GLOOB SD",
+    "poster": "https://img.onetv.plus/icones_channels/GLOOB_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/GLOOB_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/GLOOB_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "GLOOB SD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/438333.ts"
+  }
+}

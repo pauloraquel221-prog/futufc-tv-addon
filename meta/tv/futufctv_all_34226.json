@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34226",
+    "type": "tv",
+    "name": "Polsat Sport Premium 1 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Polsat Sport Premium 1 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3126",
     "type": "tv",
-    "name": "Globo TV Anhanguera Itumbiara FHD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[FR] beINsports 6 MAX [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Anhanguera Itumbiara FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306653.ts"
+    "description": "[FR] beINsports 6 MAX [oneplay] — FUTUFCTV (iracema_esportes_2165_fr_beinsports_6_max.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435308.ts"
   }
 }

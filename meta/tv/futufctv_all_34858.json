@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34858",
+    "type": "tv",
+    "name": "ADA TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ADA TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://v4.tustreaming.cl/adatvchile/index.m3u8"
+  }
+}

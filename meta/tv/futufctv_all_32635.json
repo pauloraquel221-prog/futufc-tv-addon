@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32635",
+    "type": "tv",
+    "name": "Sportsnet West (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet West (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://localhost:8898/tsf4mst.m3u?&pkid=0&tmp=1&portal=1&channel=http://37.187.162.224:1557/live/drenbox16/kJdjsAImAT/4031.ts"
+  }
+}

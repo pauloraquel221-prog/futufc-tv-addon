@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1339",
+    "type": "tv",
+    "name": "News Now HD",
+    "poster": "https://i.imgur.com/i8wWOtn.png",
+    "background": "https://i.imgur.com/i8wWOtn.png",
+    "logo": "https://i.imgur.com/i8wWOtn.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "News Now HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2341199.ts"
+  }
+}

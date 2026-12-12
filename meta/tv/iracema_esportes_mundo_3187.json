@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3187",
     "type": "tv",
-    "name": "GLOBO TV GAZETA SUL ES",
-    "poster": "http://lgfp.one/RGY3",
-    "background": "http://lgfp.one/RGY3",
-    "logo": "http://lgfp.one/RGY3",
+    "name": "[FR] MultiSports 4 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "GLOBO TV GAZETA SUL ES — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/372.m3u8"
+    "description": "[FR] MultiSports 4 [oneplay] — FUTUFCTV (iracema_esportes_2750_fr_multisports_4.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435290.ts"
   }
 }

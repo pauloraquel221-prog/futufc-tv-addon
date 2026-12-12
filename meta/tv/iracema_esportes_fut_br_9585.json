@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9585",
+    "type": "tv",
+    "name": "Sportsnet 360 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet 360 (RTMP) — FUTUFCTV (listag.json)",
+    "url": "http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8"
+  }
+}

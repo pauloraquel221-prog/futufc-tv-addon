@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6246",
+    "type": "tv",
+    "name": "S Sport (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "S Sport (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://sk.cri.cn/hyhq.m3u8"
+  }
+}

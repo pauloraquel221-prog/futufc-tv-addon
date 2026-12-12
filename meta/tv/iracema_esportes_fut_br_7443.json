@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_7443",
+    "type": "tv",
+    "name": "[DE] Magenta Sport 4",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[DE] Magenta Sport 4 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://200.115.120.1:8000/play/ca040/index.m3u8"
+  }
+}

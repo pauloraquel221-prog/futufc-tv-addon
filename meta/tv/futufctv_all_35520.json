@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35520",
+    "type": "tv",
+    "name": "St. Pete TV (SPTV) (St Petersburg FL) (360p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "St. Pete TV (SPTV) (St Petersburg FL) (360p) — FUTUFCTV (listag.m3u)",
+    "url": "https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/stpete/G0187_003/playlist.m3u8"
+  }
+}

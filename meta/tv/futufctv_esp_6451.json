@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6451",
+    "type": "tv",
+    "name": "Disney Channel Latin America Panregional HD (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Disney Channel Latin America Panregional HD (1080p) — FUTUFCTV (ativo_TODOS_CANAIS_GLOBAIS_PREMIUM.m3u)",
+    "url": "http://138.59.227.20:8000/play/a06w/index.m3u8"
+  }
+}

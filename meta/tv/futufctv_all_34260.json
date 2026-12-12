@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34260",
+    "type": "tv",
+    "name": "Match! Boets (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Match! Boets (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8"
+  }
+}

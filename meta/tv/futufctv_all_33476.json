@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33476",
+    "type": "tv",
+    "name": "Correa Radiovision",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Correa Radiovision — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8"
+  }
+}

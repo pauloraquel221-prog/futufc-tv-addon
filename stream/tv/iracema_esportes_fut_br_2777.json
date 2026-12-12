@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Астрахань.Ru Sport (720p)",
-      "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=1axCFUwM5UmTNQNRotjmDg&e=2068506938&scheme=https",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

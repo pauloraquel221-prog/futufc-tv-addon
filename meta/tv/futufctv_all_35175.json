@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35175",
+    "type": "tv",
+    "name": "Rotterdam Podium TV (480p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Rotterdam Podium TV (480p) — FUTUFCTV (listag.m3u)",
+    "url": "http://ms10.mx-cd.net/tv/141-573565/Podium_Rotterdam.smil/playlist.m3u8"
+  }
+}

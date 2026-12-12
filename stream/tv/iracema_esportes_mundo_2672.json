@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "SBT Ponta Verde AL",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356691.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Nova Sport 4 (RTMP)",
+      "url": "http://de.online24.pm/play/1126/0E5BF0B5A9755BD/video.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

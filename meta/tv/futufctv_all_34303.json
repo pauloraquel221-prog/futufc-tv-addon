@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34303",
+    "type": "tv",
+    "name": "Nova Sport 1 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Nova Sport 1 (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://github.com/iprtl/m3u/raw/live/Streams/sicnoticias.m3u8"
+  }
+}

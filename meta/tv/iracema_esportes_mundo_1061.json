@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1061",
     "type": "tv",
-    "name": "Eurosport (M3U)",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[USA] SPORTSNET EAST",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Eurosport (M3U) — iracema_esportes_tv.json",
-    "url": "https://linear-80.frequency.stream/dist/localnow/80/hls/master/playlist.m3u8"
+    "description": "[USA] SPORTSNET EAST — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8?checkedby:iptvcat.com"
   }
 }

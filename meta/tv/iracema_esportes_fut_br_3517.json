@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3517",
     "type": "tv",
-    "name": "[USA] SPORTS NHL 9 LIVE EVENT",
-    "poster": "http://lgfp.one/WQH5",
-    "background": "http://lgfp.one/WQH5",
-    "logo": "http://lgfp.one/WQH5",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] SPORTS NHL 9 LIVE EVENT — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_enterr_10_bangla_td.json)",
+    "url": "https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8"
   }
 }

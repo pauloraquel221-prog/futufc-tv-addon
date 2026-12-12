@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33289",
+    "type": "tv",
+    "name": "Canal Cine Dios",
+    "poster": "https://i.imgur.com/S4xqZgV.png",
+    "background": "https://i.imgur.com/S4xqZgV.png",
+    "logo": "https://i.imgur.com/S4xqZgV.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal Cine Dios — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://canal.mediaserver.com.co/live/cinedios.m3u8"
+  }
+}

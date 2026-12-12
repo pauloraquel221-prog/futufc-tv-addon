@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35325",
+    "type": "tv",
+    "name": "Sochi Live HD (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sochi Live HD (720p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8"
+  }
+}

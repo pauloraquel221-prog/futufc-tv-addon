@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "HBO Max MOSAICO DA CHAMPIONS [HD]",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/283805.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "BEK Sports West (720p)",
+      "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

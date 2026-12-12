@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2804",
     "type": "tv",
-    "name": "Band sportes",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Setanta Sports 1 (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Band sportes — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/247.m3u8"
+    "description": "Setanta Sports 1 (M3U8) — FUTUFCTV (listag.json)",
+    "url": "http://cdn.ntv.ru/unknown_russia/playlist.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37446",
+    "type": "tv",
+    "name": "CCTV-5+ (1080p)",
+    "poster": "https://i.imgur.com/OK8mdJV.png",
+    "background": "https://i.imgur.com/OK8mdJV.png",
+    "logo": "https://i.imgur.com/OK8mdJV.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CCTV-5+ (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p"
+  }
+}

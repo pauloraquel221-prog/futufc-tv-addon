@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_983",
+    "type": "tv",
+    "name": "LIFETIME FHD",
+    "poster": "https://img.onetv.plus/icones_channels/LIFE_TIME.png",
+    "background": "https://img.onetv.plus/icones_channels/LIFE_TIME.png",
+    "logo": "https://img.onetv.plus/icones_channels/LIFE_TIME.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "LIFETIME FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235765.ts"
+  }
+}

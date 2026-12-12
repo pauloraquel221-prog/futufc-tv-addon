@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33225",
+    "type": "tv",
+    "name": "HBO 2",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/hbo2-usuario-blanco.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/hbo2-usuario-blanco.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/hbo2-usuario-blanco.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HBO 2 — FUTUFCTV (lista1.m3u)",
+    "url": "http://181.78.82.130:8000/play/a0rf/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1613",
+    "type": "tv",
+    "name": "Magos Contos da Arcadia",
+    "poster": "https://image.tmdb.org/t/p/w500/aTjrgRhjRs9piyKhxe4yBlu15fX.png",
+    "background": "https://image.tmdb.org/t/p/w500/aTjrgRhjRs9piyKhxe4yBlu15fX.png",
+    "logo": "https://image.tmdb.org/t/p/w500/aTjrgRhjRs9piyKhxe4yBlu15fX.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Magos Contos da Arcadia — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342664.ts"
+  }
+}

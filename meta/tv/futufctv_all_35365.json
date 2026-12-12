@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35365",
+    "type": "tv",
+    "name": "Seneweb TV [Geo-blocked]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Seneweb TV [Geo-blocked] — FUTUFCTV (listag.m3u)",
+    "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8"
+  }
+}

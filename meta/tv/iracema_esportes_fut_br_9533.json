@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9533",
+    "type": "tv",
+    "name": "SPORTS [LISTA] • FHD 1080p [197]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "SPORTS [LISTA] • FHD 1080p [197] — FUTUFCTV (iracema_esportes_full_0892_espn_4_brazil_1080p.json)",
+    "url": "http://181.78.197.59:8000/play/a07n/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33312",
+    "type": "tv",
+    "name": "Nat Geo HD",
+    "poster": "https://commons.wikimedia.org/wiki/File:Nat_Geo_Wild_HD_logo.png",
+    "background": "https://commons.wikimedia.org/wiki/File:Nat_Geo_Wild_HD_logo.png",
+    "logo": "https://commons.wikimedia.org/wiki/File:Nat_Geo_Wild_HD_logo.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Nat Geo HD — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://181.224.200.5:2277/play/5684/index.m3u8"
+  }
+}

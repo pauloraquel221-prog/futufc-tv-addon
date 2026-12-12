@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "ESPN Latin America Mexico (1080p)",
-      "url": "http://168.228.44.241:9997/play/a06p/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Eurosport 2 (HLS)",
+      "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_EUROSPORT/variant.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2933",
     "type": "tv",
-    "name": "Globo Inter TV Alto Litoral SD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "TNT Sports Box Office (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo Inter TV Alto Litoral SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131131.ts"
+    "description": "TNT Sports Box Office (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi-avc1_1500000=10005-mp4a_96000=20001.m3u8"
   }
 }

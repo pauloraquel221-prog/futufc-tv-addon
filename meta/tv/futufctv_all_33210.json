@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33210",
+    "type": "tv",
+    "name": "DW Español",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/dw.svg",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/dw.svg",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/dw.svg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DW Español — FUTUFCTV (lista1.m3u)",
+    "url": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6469",
+    "type": "tv",
+    "name": "beIN Sports 3 (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "beIN Sports 3 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://primetv.cc.cd/beinfhd33/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35392",
+    "type": "tv",
+    "name": "IBN TV Africa (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "IBN TV Africa (720p) — FUTUFCTV (listag.m3u)",
+    "url": "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8"
+  }
+}

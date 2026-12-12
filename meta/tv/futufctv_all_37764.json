@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37764",
+    "type": "tv",
+    "name": "YES",
+    "poster": "https://i.imgur.com/HARIGQl.png",
+    "background": "https://i.imgur.com/HARIGQl.png",
+    "logo": "https://i.imgur.com/HARIGQl.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "YES — FUTUFCTV (sports.m3u)",
+    "url": "https://customer-ujex1meek7koqd9x.cloudflarestream.com/4f0b316cdb0fbb7f8ca93860ed11d38b/manifest/video.m3u8"
+  }
+}

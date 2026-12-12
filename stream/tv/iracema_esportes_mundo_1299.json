@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "UFC Fight Pass FHD",
-      "url": "http://217.174.225.146/legacyhls/ch004_720/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Sportsnet (HLS)",
+      "url": "http://radioamd-i.akamaihd.net/hls/live/562166/cisl/master.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1660",
+    "type": "tv",
+    "name": "Corrida na Lama",
+    "poster": "https://image.tmdb.org/t/p/w500/xqzjz8XnnGkGAtfzMmUTSFOEl8Y.png",
+    "background": "https://image.tmdb.org/t/p/w500/xqzjz8XnnGkGAtfzMmUTSFOEl8Y.png",
+    "logo": "https://image.tmdb.org/t/p/w500/xqzjz8XnnGkGAtfzMmUTSFOEl8Y.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Corrida na Lama — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342943.ts"
+  }
+}

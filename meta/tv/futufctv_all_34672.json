@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34672",
+    "type": "tv",
+    "name": "ABN TV India (540p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ABN TV India (540p) — FUTUFCTV (listag.m3u)",
+    "url": "https://mediaserver.abnvideos.com/streams/abntvindia.m3u8"
+  }
+}

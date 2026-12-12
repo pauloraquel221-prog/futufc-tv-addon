@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2896",
     "type": "tv",
-    "name": "Formula 1 TV HD",
-    "poster": "https://imgur.com/a/jyyyawL",
-    "background": "https://imgur.com/a/jyyyawL",
-    "logo": "https://imgur.com/a/jyyyawL",
+    "name": "Tigo Sports (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Formula 1 TV HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71949.ts"
+    "description": "Tigo Sports (M3U8) — FUTUFCTV (listag.json)",
+    "url": "https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8"
   }
 }

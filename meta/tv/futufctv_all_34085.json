@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34085",
+    "type": "tv",
+    "name": "Eleven Sports 4 (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Eleven Sports 4 (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "http://92.114.85.87:8016/play/a008/index.m3u8"
+  }
+}

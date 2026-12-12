@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37169",
+    "type": "tv",
+    "name": "PHXTV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "PHXTV — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn3.wowza.com/5/bGZUOHp2TnhudnM2/phoenix/G1498_006/playlist.m3u8"
+  }
+}

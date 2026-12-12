@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34429",
+    "type": "tv",
+    "name": "BBC One (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "BBC One (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "http://a.files.bbci.co.uk/media/live/manifesto/audio_video/simulcast/hls/uk/abr_hdtv/ak/bbc_one_hd.m3u8"
+  }
+}

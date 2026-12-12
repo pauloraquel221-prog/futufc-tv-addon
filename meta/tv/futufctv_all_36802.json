@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36802",
+    "type": "tv",
+    "name": "Channel 8 International (576p) [Geo-blocked]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Channel 8 International (576p) [Geo-blocked] — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8"
+  }
+}

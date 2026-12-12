@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35557",
+    "type": "tv",
+    "name": "TV Padre Cicero",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvpadrecicero.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvpadrecicero.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvpadrecicero.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Padre Cicero — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8"
+  }
+}

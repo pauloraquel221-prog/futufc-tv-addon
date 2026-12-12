@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33436",
+    "type": "tv",
+    "name": "Canal 6 Viento Recio",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal 6 Viento Recio — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://stmvideo6.livecastv.com/vientorecio/vientorecio/playlist.m3u8"
+  }
+}

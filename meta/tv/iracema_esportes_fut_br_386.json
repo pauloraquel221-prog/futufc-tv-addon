@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_386",
     "type": "tv",
-    "name": "GLOBO TV INTEGRACAO UBERABA",
-    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "name": "Prime Video 2 [FHD] [oneplay]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "GLOBO TV INTEGRACAO UBERABA — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/122770.m3u8"
+    "description": "Prime Video 2 [FHD] [oneplay] — FUTUFCTV (iracema_esportes_2212_prime_video_2.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/208973.ts"
   }
 }

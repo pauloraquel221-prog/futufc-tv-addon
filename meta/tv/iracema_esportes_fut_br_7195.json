@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_7195",
+    "type": "tv",
+    "name": "[DE] DYN SPORT 8",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[DE] DYN SPORT 8 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+  }
+}

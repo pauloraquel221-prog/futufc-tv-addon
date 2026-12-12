@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35130",
+    "type": "tv",
+    "name": "Caribbean Hot 7 TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Caribbean Hot 7 TV — FUTUFCTV (listag.m3u)",
+    "url": "https://vids1.intacs.com/caribbeanhot7tv/ch7-1.stream/playlist.m3u8"
+  }
+}

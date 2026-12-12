@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[TR] beIN Box Office 1",
-      "url": "http://61.221.215.25:8800/hls/1/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC • Ao Vivo",
+      "url": "http://176.122.99.7:7000/ch118/video.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

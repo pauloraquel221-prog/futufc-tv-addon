@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35074",
+    "type": "tv",
+    "name": "Assirat TV (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Assirat TV (576p) — FUTUFCTV (listag.m3u)",
+    "url": "https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8"
+  }
+}

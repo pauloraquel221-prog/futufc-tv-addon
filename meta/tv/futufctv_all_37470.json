@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37470",
+    "type": "tv",
+    "name": "Equidia (1080p)",
+    "poster": "https://i.imgur.com/QPpbRcZ.png",
+    "background": "https://i.imgur.com/QPpbRcZ.png",
+    "logo": "https://i.imgur.com/QPpbRcZ.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Equidia (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8"
+  }
+}

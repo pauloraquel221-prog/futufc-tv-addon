@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_lutas_ppv_2503",
+    "type": "tv",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "UFC, MMA & Lutas",
+      "FUTUFCTV"
+    ],
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_first_channel_news_td.json)",
+    "url": "https://amtvusdvr.tulix.tv/am3abr/tracks-v1a1/mono.ts.m3u8"
+  }
+}

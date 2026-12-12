@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33449",
+    "type": "tv",
+    "name": "Canal 13 San Luis",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal 13 San Luis — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://stream.radiosmundiales.com:19360/sanluismas/sanluismas.m3u8"
+  }
+}

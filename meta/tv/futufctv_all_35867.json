@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35867",
+    "type": "tv",
+    "name": "Wavez FM",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Wavez FM — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35172",
+    "type": "tv",
+    "name": "ORTS (480p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ORTS (480p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://ms7.mx-cd.net/tv/200-1006554/ORTS_TV.smil/playlist.m3u8"
+  }
+}

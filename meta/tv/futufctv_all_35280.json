@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35280",
+    "type": "tv",
+    "name": "Alt Media TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Alt Media TV — FUTUFCTV (listag.m3u)",
+    "url": "https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8"
+  }
+}

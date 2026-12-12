@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] Magenta Sport 17",
-      "url": "http://85.117.61.84/setanta2/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "ESPN 2 (M3U8)",
+      "url": "http://190.108.93.180:8000/play/a03e/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

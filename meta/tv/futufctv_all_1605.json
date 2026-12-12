@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1605",
+    "type": "tv",
+    "name": "Jellystone",
+    "poster": "https://image.tmdb.org/t/p/w500/9DJCWQ8WItnbjPluUXx7rkbhIqG.png",
+    "background": "https://image.tmdb.org/t/p/w500/9DJCWQ8WItnbjPluUXx7rkbhIqG.png",
+    "logo": "https://image.tmdb.org/t/p/w500/9DJCWQ8WItnbjPluUXx7rkbhIqG.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Jellystone — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342656.ts"
+  }
+}

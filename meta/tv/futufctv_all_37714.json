@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37714",
+    "type": "tv",
+    "name": "Ten Sports Pakistan",
+    "poster": "https://i.imgur.com/7qS6TcE.png",
+    "background": "https://i.imgur.com/7qS6TcE.png",
+    "logo": "https://i.imgur.com/7qS6TcE.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Ten Sports Pakistan — FUTUFCTV (sports.m3u)",
+    "url": "http://121.91.61.106:8000/play/a04h/index.m3u8"
+  }
+}

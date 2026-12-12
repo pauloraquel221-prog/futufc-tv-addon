@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_31812",
+    "type": "tv",
+    "name": "Star TVE",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/star-tve.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/star-tve.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/star-tve.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Star TVE — FUTUFCTV (esportes_online.m3u)",
+    "url": "http://138.59.177.78:9999/play/a0o4/index.m3u8"
+  }
+}

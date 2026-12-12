@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "GLOBO TV RPC FOZ DO IGUACU",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TNT",
+      "url": "http://177.234.218.66:8084/play/a08o/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

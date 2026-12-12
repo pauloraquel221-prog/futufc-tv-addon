@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6461",
+    "type": "tv",
+    "name": "Awapa Sports TV (1080p) [Not 24/7]",
+    "poster": "https://i.imgur.com/MNw5cJH.jpg",
+    "background": "https://i.imgur.com/MNw5cJH.jpg",
+    "logo": "https://i.imgur.com/MNw5cJH.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Awapa Sports TV (1080p) [Not 24/7] — FUTUFCTV (sports.m3u)",
+    "url": "https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33651",
+    "type": "tv",
+    "name": "Fox Sports 2 (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Fox Sports 2 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8"
+  }
+}

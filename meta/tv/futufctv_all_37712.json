@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37712",
+    "type": "tv",
+    "name": "Teletrak TV (720p)",
+    "poster": "https://i.imgur.com/NoJvlig.png",
+    "background": "https://i.imgur.com/NoJvlig.png",
+    "logo": "https://i.imgur.com/NoJvlig.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Teletrak TV (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8"
+  }
+}

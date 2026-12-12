@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6619",
+    "type": "tv",
+    "name": "Star Sports 3 (576p)",
+    "poster": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_3/images/LOGO_HD/image.png",
+    "background": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_3/images/LOGO_HD/image.png",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_3/images/LOGO_HD/image.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Star Sports 3 (576p) — FUTUFCTV (sports.m3u)",
+    "url": "http://103.151.60.162:2122/play/a029/index.m3u8?hls"
+  }
+}

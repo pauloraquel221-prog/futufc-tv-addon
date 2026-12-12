@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2891",
     "type": "tv",
-    "name": "[FR] CANAL+ Sport 3",
-    "poster": "http://lgfp.one/WVK9",
-    "background": "http://lgfp.one/WVK9",
-    "logo": "http://lgfp.one/WVK9",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] CANAL+ Sport 3 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/234035.m3u8"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_bonao_tv_td.json)",
+    "url": "https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8"
   }
 }

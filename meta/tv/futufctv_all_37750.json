@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37750",
+    "type": "tv",
+    "name": "viju+ Sport HD (1080p)",
+    "poster": "https://i.imgur.com/fXESG0l.png",
+    "background": "https://i.imgur.com/fXESG0l.png",
+    "logo": "https://i.imgur.com/fXESG0l.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "viju+ Sport HD (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://46.53.200.153:7777/play/a01l/index.m3u8"
+  }
+}

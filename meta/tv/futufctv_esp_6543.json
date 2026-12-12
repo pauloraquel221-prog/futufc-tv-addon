@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6543",
+    "type": "tv",
+    "name": "FTF Sports (720p)",
+    "poster": "https://i.imgur.com/yvUjOI3.png",
+    "background": "https://i.imgur.com/yvUjOI3.png",
+    "logo": "https://i.imgur.com/yvUjOI3.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "FTF Sports (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8"
+  }
+}

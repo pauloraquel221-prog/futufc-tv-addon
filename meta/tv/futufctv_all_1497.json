@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1497",
+    "type": "tv",
+    "name": "Record of Ragnarok",
+    "poster": "https://image.tmdb.org/t/p/w500/dhgGdE7XHnLp0id0dIXTVLVTn9O.png",
+    "background": "https://image.tmdb.org/t/p/w500/dhgGdE7XHnLp0id0dIXTVLVTn9O.png",
+    "logo": "https://image.tmdb.org/t/p/w500/dhgGdE7XHnLp0id0dIXTVLVTn9O.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Record of Ragnarok — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342486.ts"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "BAND BRASILIA",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331649.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[IL] Yes Sport 2",
+      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

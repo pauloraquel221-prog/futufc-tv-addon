@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "UFC FIGHT PASS 3",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132343.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Sportsnet (M3U)",
+      "url": "http://45.225.95.154:8081/mcg/chileinforma/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

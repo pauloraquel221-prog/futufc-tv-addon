@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32932",
+    "type": "tv",
+    "name": "RDS (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RDS (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://fc.maa1804.com/d/fugwtjgrds/fugwtjgrds.m3u8"
+  }
+}

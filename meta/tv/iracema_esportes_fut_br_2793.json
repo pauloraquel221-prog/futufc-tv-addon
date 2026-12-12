@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2793",
     "type": "tv",
-    "name": "[FR] beIN Sport MAX 4",
-    "poster": "http://lgfp.one/WVG8",
-    "background": "http://lgfp.one/WVG8",
-    "logo": "http://lgfp.one/WVG8",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] beIN Sport MAX 4 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/436305.m3u8"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_arges_tv_td.json)",
+    "url": "https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35946",
+    "type": "tv",
+    "name": "TVC-Rio",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVC-Rio — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8"
+  }
+}

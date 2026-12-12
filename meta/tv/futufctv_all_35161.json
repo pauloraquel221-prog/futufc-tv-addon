@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35161",
+    "type": "tv",
+    "name": "Rapid TV (480p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Rapid TV (480p) — FUTUFCTV (listag.m3u)",
+    "url": "https://stream-hls.castr-cdn.com/6a05a899db0ebd344a759542/live_9655bc604f8211f19e748901a3f596d0/index.m3u8"
+  }
+}

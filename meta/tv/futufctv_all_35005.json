@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35005",
+    "type": "tv",
+    "name": "Baraza TV (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Baraza TV (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8"
+  }
+}

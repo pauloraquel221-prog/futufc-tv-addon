@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[FR] Eurosport 1",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435275.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "https://57068da1deb21.streamlock.net/bwr/bwr/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

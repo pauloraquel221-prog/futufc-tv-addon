@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2911",
     "type": "tv",
-    "name": "[FR] Extreme Sports Channel",
-    "poster": "http://clbtw.net/static/logos/canais/espnextra.png",
-    "background": "http://clbtw.net/static/logos/canais/espnextra.png",
-    "logo": "http://clbtw.net/static/logos/canais/espnextra.png",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] Extreme Sports Channel — iracema_esportes_tv.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71918.ts"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_cadena103_tv_td.json)",
+    "url": "https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8"
   }
 }

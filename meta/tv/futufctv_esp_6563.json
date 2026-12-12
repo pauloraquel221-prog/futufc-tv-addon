@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6563",
+    "type": "tv",
+    "name": "Oman Sports TV (1080p) [Not 24/7]",
+    "poster": "https://i.imgur.com/1omi7p8.png",
+    "background": "https://i.imgur.com/1omi7p8.png",
+    "logo": "https://i.imgur.com/1omi7p8.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Oman Sports TV (1080p) [Not 24/7] — FUTUFCTV (sports.m3u)",
+    "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_4814",
+    "type": "tv",
+    "name": "ESPN 2 FHD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN 2 FHD — FUTUFCTV (meu_futebol_clbtw.m3u)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71919.ts"
+  }
+}

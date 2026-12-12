@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_180",
     "type": "tv",
-    "name": "[DE] Amazon Prime Video 1",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[ES] ESPN Deportes",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] Amazon Prime Video 1 — meu_futebol.json",
-    "url": "http://181.209.38.115:8000/play/a00j/index.m3u8"
+    "description": "[ES] ESPN Deportes — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://88.212.7.14/live/fishing_hun/index.m3u8"
   }
 }

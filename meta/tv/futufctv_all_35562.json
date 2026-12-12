@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35562",
+    "type": "tv",
+    "name": "Rede Gospel",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/redegospel.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/redegospel.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/redegospel.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Rede Gospel — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
+  }
+}

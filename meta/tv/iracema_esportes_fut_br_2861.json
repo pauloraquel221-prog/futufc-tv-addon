@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2861",
     "type": "tv",
-    "name": "[FR] beINsports 8 MAX",
-    "poster": "http://lgfp.one/WVH7",
-    "background": "http://lgfp.one/WVH7",
-    "logo": "http://lgfp.one/WVH7",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] beINsports 8 MAX — iracema_esportes_tv.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131137.ts"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_belarus_5_td.json)",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8"
   }
 }

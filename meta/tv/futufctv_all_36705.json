@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36705",
+    "type": "tv",
+    "name": "Prodvizhenie (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Prodvizhenie (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8"
+  }
+}

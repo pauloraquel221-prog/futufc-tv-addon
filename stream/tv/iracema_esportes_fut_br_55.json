@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "ESPN 7 (M3U)",
-      "url": "http://162.251.24.112:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.mp3?src=2&rate=1&ref=:88/broadwave.m3u?src=2&rate=1",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "ESPN 3 [FHD][H265] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30277.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

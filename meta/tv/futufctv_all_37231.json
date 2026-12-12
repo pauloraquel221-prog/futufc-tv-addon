@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37231",
+    "type": "tv",
+    "name": "AgroCanal",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "AgroCanal — FUTUFCTV (ativo_br.m3u)",
+    "url": "https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8"
+  }
+}

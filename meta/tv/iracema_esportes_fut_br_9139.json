@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9139",
+    "type": "tv",
+    "name": "HTV Sports (1080i)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "HTV Sports (1080i) — FUTUFCTV (sports.m3u)",
+    "url": "https://vmttv.dpdns.org/tv360/?id=htv-the-thao"
+  }
+}

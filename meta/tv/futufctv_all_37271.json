@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37271",
+    "type": "tv",
+    "name": "NORTEvisión (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "NORTEvisión (1080p) — FUTUFCTV (ativo_es.m3u)",
+    "url": "http://amaru.dyndns.org:8870/0.m3u8"
+  }
+}

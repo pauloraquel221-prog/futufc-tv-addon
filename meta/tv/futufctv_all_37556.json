@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37556",
+    "type": "tv",
+    "name": "L1 (1080p)",
+    "poster": "https://i.imgur.com/eRmXneK.png",
+    "background": "https://i.imgur.com/eRmXneK.png",
+    "logo": "https://i.imgur.com/eRmXneK.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "L1 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://45.4.1.201:8000/play/a1ai/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1071",
+    "type": "tv",
+    "name": "APPLE TV FHD",
+    "poster": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
+    "background": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
+    "logo": "https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "APPLE TV FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1605475.ts"
+  }
+}

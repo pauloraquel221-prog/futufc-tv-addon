@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37626",
+    "type": "tv",
+    "name": "Racing.com (720p)",
+    "poster": "https://i.imgur.com/Q55HX1O.png",
+    "background": "https://i.imgur.com/Q55HX1O.png",
+    "logo": "https://i.imgur.com/Q55HX1O.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Racing.com (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index1500.m3u8"
+  }
+}

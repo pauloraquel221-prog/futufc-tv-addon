@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1209",
+    "type": "tv",
+    "name": "SPORTYNET 01 HD¹",
+    "poster": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "background": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "logo": "https://skycms.s3.amazonaws.com/images/37907079/sky-sportynetplus.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SPORTYNET 01 HD¹ — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1774565.ts"
+  }
+}

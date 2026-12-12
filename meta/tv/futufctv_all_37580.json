@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37580",
+    "type": "tv",
+    "name": "MSG (720p)",
+    "poster": "https://i.imgur.com/SEQFh0P.png",
+    "background": "https://i.imgur.com/SEQFh0P.png",
+    "logo": "https://i.imgur.com/SEQFh0P.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "MSG (720p) — FUTUFCTV (sports.m3u)",
+    "url": "http://23.237.104.106:8080/USA_MSG/index.m3u8"
+  }
+}

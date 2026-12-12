@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35432",
+    "type": "tv",
+    "name": "Now 80s (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Now 80s (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv/playlist/samsunguk-lightning-now80s-samsunguk/playlist.m3u8"
+  }
+}

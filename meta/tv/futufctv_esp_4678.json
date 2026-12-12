@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_4678",
+    "type": "tv",
+    "name": "DAZN TV (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "DAZN TV (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8"
+  }
+}

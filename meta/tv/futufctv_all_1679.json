@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1679",
+    "type": "tv",
+    "name": "A Tormenta",
+    "poster": "https://img.onetv.plus/icones_channels/A%20TORMENTA.png",
+    "background": "https://img.onetv.plus/icones_channels/A%20TORMENTA.png",
+    "logo": "https://img.onetv.plus/icones_channels/A%20TORMENTA.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "A Tormenta — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342962.ts"
+  }
+}

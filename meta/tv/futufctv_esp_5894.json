@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5894",
+    "type": "tv",
+    "name": "ESPN Deportes (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN Deportes (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://stream.revma.ihrhls.com/zc1613/hls.m3u8"
+  }
+}

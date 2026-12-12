@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33341",
+    "type": "tv",
+    "name": "WIN +",
+    "poster": "https://images.seeklogo.com/logo-png/64/1/win-sports-logo-png_seeklogo-644046.png",
+    "background": "https://images.seeklogo.com/logo-png/64/1/win-sports-logo-png_seeklogo-644046.png",
+    "logo": "https://images.seeklogo.com/logo-png/64/1/win-sports-logo-png_seeklogo-644046.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "WIN + — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://181.78.0.107:8006/play/a08x/index.m3u8"
+  }
+}

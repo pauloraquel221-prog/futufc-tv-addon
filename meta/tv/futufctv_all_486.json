@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_486",
+    "type": "tv",
+    "name": "REDE MINAS FHD",
+    "poster": "https://img.onetv.plus/icones_channels/REDE_MINAS.png",
+    "background": "https://img.onetv.plus/icones_channels/REDE_MINAS.png",
+    "logo": "https://img.onetv.plus/icones_channels/REDE_MINAS.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "REDE MINAS FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235954.ts"
+  }
+}

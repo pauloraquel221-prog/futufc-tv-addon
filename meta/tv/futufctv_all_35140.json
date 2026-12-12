@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35140",
+    "type": "tv",
+    "name": "Noroc TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Noroc TV — FUTUFCTV (listag.m3u)",
+    "url": "https://media.noroc.tv/noroc/bitrate_1080p.m3u8"
+  }
+}

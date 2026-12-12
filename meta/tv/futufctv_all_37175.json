@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37175",
+    "type": "tv",
+    "name": "Tempe Channel 11",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Tempe Channel 11 — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn3.wowza.com/5/cFh0V0QwUVc4SDl2/tempe/G0355_003/chunklist.m3u8"
+  }
+}

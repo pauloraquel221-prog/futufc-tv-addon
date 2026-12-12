@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33218",
+    "type": "tv",
+    "name": "ESPN Premium",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN Premium — FUTUFCTV (lista1.m3u)",
+    "url": "http://158.172.155.130:8000/play/a0ao/index.m3u8"
+  }
+}

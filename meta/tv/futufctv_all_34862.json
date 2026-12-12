@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34862",
+    "type": "tv",
+    "name": "Caracola TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Caracola TV — FUTUFCTV (listag.m3u)",
+    "url": "https://wifispeed.trapemn.tv:1936/comunales/caracola-tv/chunks.m3u8"
+  }
+}

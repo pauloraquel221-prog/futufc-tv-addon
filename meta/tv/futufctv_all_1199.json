@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1199",
+    "type": "tv",
+    "name": "CANAL GOAT 02 HD³",
+    "poster": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
+    "background": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
+    "logo": "https://img.onetv.plus/icones_channels/Canal_GOAT.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CANAL GOAT 02 HD³ — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1774555.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36941",
+    "type": "tv",
+    "name": "CAN TV36 (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CAN TV36 (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8"
+  }
+}

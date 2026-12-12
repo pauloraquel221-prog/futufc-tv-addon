@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1527",
+    "type": "tv",
+    "name": "Chaves",
+    "poster": "https://image.tmdb.org/t/p/w500/dvyxVOiJb3AExM3ZVRYR4HgV1ew.png",
+    "background": "https://image.tmdb.org/t/p/w500/dvyxVOiJb3AExM3ZVRYR4HgV1ew.png",
+    "logo": "https://image.tmdb.org/t/p/w500/dvyxVOiJb3AExM3ZVRYR4HgV1ew.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Chaves — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342516.ts"
+  }
+}

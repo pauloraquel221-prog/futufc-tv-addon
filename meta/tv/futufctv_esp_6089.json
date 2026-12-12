@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6089",
+    "type": "tv",
+    "name": "RMC Sport (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "RMC Sport (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://wz6.dnip.com.br/rvicosahd//rvicosahd.stream/playlist.m3u8"
+  }
+}

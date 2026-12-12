@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35528",
+    "type": "tv",
+    "name": "TAM TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TAM TV — FUTUFCTV (listag.m3u)",
+    "url": "https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36982",
+    "type": "tv",
+    "name": "MBC America (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "MBC America (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8"
+  }
+}

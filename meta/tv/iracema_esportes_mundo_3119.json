@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3119",
     "type": "tv",
-    "name": "Globo TV Anhanguera Anapolis FHD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[DE] Sportdigital Fussball [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Anhanguera Anapolis FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306751.ts"
+    "description": "[DE] Sportdigital Fussball [oneplay] — FUTUFCTV (iracema_esportes_2656_de_sportdigital_fussball.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433901.ts"
   }
 }

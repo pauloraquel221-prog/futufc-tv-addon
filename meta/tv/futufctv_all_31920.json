@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_31920",
+    "type": "tv",
+    "name": "Sport",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sport — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8"
+  }
+}

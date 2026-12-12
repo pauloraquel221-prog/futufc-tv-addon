@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2364",
+    "type": "tv",
+    "name": "REDE TV PAMPA HD",
+    "poster": "https://img.onetv.plus/icones_channels/Rede_TV!_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Rede_TV!_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Rede_TV!_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "REDE TV PAMPA HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/671616.ts"
+  }
+}

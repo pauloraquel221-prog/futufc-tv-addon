@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[UK] Premier Sports 1",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135428.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "http://media.smc-host.com:1935/csat.tv/smil:csat.smil/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

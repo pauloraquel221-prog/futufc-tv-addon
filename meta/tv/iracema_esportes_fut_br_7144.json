@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_7144",
+    "type": "tv",
+    "name": "[DE] DYN SPORT 20",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[DE] DYN SPORT 20 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://89.201.163.244:8080/hls/hdmi.m3u8"
+  }
+}

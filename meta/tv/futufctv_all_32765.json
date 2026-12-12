@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32765",
+    "type": "tv",
+    "name": "TVA Sports 1 (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVA Sports 1 (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/58427.m3u8"
+  }
+}

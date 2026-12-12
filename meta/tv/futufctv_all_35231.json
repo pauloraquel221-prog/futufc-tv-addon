@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35231",
+    "type": "tv",
+    "name": "Mega TV Jaen (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Mega TV Jaen (720p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://7.innovatestream.pe:19360/megatvjaen/megatvjaen.m3u8"
+  }
+}

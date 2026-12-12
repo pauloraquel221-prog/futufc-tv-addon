@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36182",
+    "type": "tv",
+    "name": "AXN CEE",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "AXN CEE — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://88.212.15.50/live/axn_hun/index.m3u8"
+  }
+}

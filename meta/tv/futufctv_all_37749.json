@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37749",
+    "type": "tv",
+    "name": "Varzesh TV",
+    "poster": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png",
+    "background": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Varzesh TV — FUTUFCTV (sports.m3u)",
+    "url": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8"
+  }
+}

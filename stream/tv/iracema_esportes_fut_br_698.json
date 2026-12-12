@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DAZN EVENT 16",
-      "url": "http://191.97.49.82:8001/play/a00m/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Record TV MT",
+      "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

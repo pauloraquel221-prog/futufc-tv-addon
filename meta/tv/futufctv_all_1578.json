@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1578",
+    "type": "tv",
+    "name": "Bob Esponja Calca Quadrada",
+    "poster": "https://image.tmdb.org/t/p/w500/uP3wp5UUlidOL4q7EURFOiHNe2s.png",
+    "background": "https://image.tmdb.org/t/p/w500/uP3wp5UUlidOL4q7EURFOiHNe2s.png",
+    "logo": "https://image.tmdb.org/t/p/w500/uP3wp5UUlidOL4q7EURFOiHNe2s.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Bob Esponja Calca Quadrada — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342629.ts"
+  }
+}

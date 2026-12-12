@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1638",
+    "type": "tv",
+    "name": "Peixonauta",
+    "poster": "https://image.tmdb.org/t/p/w500/w71hgz9xMI8ePGHh2DlqlpsSsqk.png",
+    "background": "https://image.tmdb.org/t/p/w500/w71hgz9xMI8ePGHh2DlqlpsSsqk.png",
+    "logo": "https://image.tmdb.org/t/p/w500/w71hgz9xMI8ePGHh2DlqlpsSsqk.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Peixonauta — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342689.ts"
+  }
+}

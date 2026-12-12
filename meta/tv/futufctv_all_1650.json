@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1650",
+    "type": "tv",
+    "name": "Ultraman",
+    "poster": "https://image.tmdb.org/t/p/w500/moR8zmEZ0BBVomEMUXJQVFLjDPW.png",
+    "background": "https://image.tmdb.org/t/p/w500/moR8zmEZ0BBVomEMUXJQVFLjDPW.png",
+    "logo": "https://image.tmdb.org/t/p/w500/moR8zmEZ0BBVomEMUXJQVFLjDPW.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Ultraman — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342701.ts"
+  }
+}

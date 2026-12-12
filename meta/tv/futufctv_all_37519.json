@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37519",
+    "type": "tv",
+    "name": "FightBox",
+    "poster": "https://i.imgur.com/mRsnztA.png",
+    "background": "https://i.imgur.com/mRsnztA.png",
+    "logo": "https://i.imgur.com/mRsnztA.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FightBox — FUTUFCTV (sports.m3u)",
+    "url": "https://webtvstream.bhtelecom.ba/fightbox.m3u8"
+  }
+}

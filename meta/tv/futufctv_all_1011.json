@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1011",
+    "type": "tv",
+    "name": "PRIME BOX BRAZIL SD",
+    "poster": "https://img.onetv.plus/icones_channels/Prime_Box_Brazil_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Prime_Box_Brazil_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Prime_Box_Brazil_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "PRIME BOX BRAZIL SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235705.ts"
+  }
+}

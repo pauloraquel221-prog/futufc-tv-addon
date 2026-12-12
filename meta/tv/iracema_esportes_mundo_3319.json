@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3319",
     "type": "tv",
-    "name": "GLOBO TV TRIBUNA SANTOS",
-    "poster": "http://lgfp.one/QXD4",
-    "background": "http://lgfp.one/QXD4",
-    "logo": "http://lgfp.one/QXD4",
+    "name": "[USA] NFL Buffalo Bills [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "GLOBO TV TRIBUNA SANTOS — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/102041.m3u8"
+    "description": "[USA] NFL Buffalo Bills [oneplay] — FUTUFCTV (iracema_esportes_3358_usa_nfl_buffalo_bills.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431076.ts"
   }
 }

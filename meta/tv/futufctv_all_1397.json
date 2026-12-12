@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1397",
+    "type": "tv",
+    "name": "Tv Cine Emotion HD",
+    "poster": "http://top-logos.xyz/pt/tvcineemotion.png",
+    "background": "http://top-logos.xyz/pt/tvcineemotion.png",
+    "logo": "http://top-logos.xyz/pt/tvcineemotion.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Tv Cine Emotion HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2341258.ts"
+  }
+}

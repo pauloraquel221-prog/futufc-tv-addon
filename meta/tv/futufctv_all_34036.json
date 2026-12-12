@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34036",
+    "type": "tv",
+    "name": "Sport TV+ (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sport TV+ (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://raw.githubusercontent.com/edumserrano/pt-iptv/main/M3U/TVI.m3u8"
+  }
+}

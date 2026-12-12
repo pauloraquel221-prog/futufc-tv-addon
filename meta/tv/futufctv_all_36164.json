@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36164",
+    "type": "tv",
+    "name": "Telemicro Internacional (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Telemicro Internacional (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://45.228.234.60:8880/play/a05f/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9265",
+    "type": "tv",
+    "name": "Premier Sport 1 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Premier Sport 1 (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/Premier1.m3u8"
+  }
+}

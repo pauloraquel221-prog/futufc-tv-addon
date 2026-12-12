@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1780",
+    "type": "tv",
+    "name": "Capital AM - 1040 AM - SP",
+    "poster": "https://cdn.instant.audio/images/logos/radiosaovivo-net/capital.png",
+    "background": "https://cdn.instant.audio/images/logos/radiosaovivo-net/capital.png",
+    "logo": "https://cdn.instant.audio/images/logos/radiosaovivo-net/capital.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Capital AM - 1040 AM - SP — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2386478.ts"
+  }
+}

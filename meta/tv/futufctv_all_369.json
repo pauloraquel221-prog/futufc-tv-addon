@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_369",
+    "type": "tv",
+    "name": "RECORD MT - VILA REAL HD",
+    "poster": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RECORD MT - VILA REAL HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/234703.ts"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "SBT RJ SD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/108683.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Setanta Sports+ (HLS)",
+      "url": "http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9599",
+    "type": "tv",
+    "name": "Sportsnet West (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet West (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://stream.revma.ihrhls.com/zc10055/hls.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35171",
+    "type": "tv",
+    "name": "Omroep Hoeksche Waard (480p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Omroep Hoeksche Waard (480p) — FUTUFCTV (listag.m3u)",
+    "url": "https://ms2.mx-cd.net/tv/272-2641704/Hoeksche_Waard_TV.smil/playlist.m3u8"
+  }
+}

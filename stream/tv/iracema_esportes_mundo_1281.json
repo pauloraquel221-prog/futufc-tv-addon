@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "UFC Fight Pass (RTMP)",
-      "url": "http://61.221.215.25:8800/hls/9/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Sport TV 4 (M3U)",
+      "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

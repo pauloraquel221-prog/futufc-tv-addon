@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34387",
+    "type": "tv",
+    "name": "DSports+ (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DSports+ (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://streaming-live.rtp.pt/liverepeater/rtpmadeira.smil/playlist.m3u8"
+  }
+}

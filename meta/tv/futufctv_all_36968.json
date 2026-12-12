@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36968",
+    "type": "tv",
+    "name": "History Latin America (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "History Latin America (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://190.93.224.42/HISTORY/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32849",
+    "type": "tv",
+    "name": "TSN 2 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TSN 2 (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5310",
+    "type": "tv",
+    "name": "Sportsnet West (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet West (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/Single%20Ch%20Streams/aseast.us.m3u8"
+  }
+}

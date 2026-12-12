@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37243",
+    "type": "tv",
+    "name": "Canal 25 Jundiaí (404p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal 25 Jundiaí (404p) [Not 24/7] — FUTUFCTV (ativo_br.m3u)",
+    "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
+  }
+}

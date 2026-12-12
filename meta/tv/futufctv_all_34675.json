@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34675",
+    "type": "tv",
+    "name": "Al Horreya TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Al Horreya TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8"
+  }
+}

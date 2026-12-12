@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DYN SPORT 10",
-      "url": "http://217.174.225.146/legacyhls/ch004_720/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TSN 1 (M3U8)",
+      "url": "https://tvsen5.aynaott.com/tsn1/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

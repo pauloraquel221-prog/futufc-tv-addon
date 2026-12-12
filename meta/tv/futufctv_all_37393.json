@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37393",
+    "type": "tv",
+    "name": "ACC Digital Network (1080p)",
+    "poster": "https://i.imgur.com/V6Kaqha.png",
+    "background": "https://i.imgur.com/V6Kaqha.png",
+    "logo": "https://i.imgur.com/V6Kaqha.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ACC Digital Network (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8"
+  }
+}

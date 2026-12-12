@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33541",
+    "type": "tv",
+    "name": "Xama TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Xama TV — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://srs.unsj.edu.ar/live/xama/xama.flv"
+  }
+}

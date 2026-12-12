@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37545",
+    "type": "tv",
+    "name": "HTSpor TV (1080p)",
+    "poster": "https://www.htspor.com/images/manifest/social-share-logo.png",
+    "background": "https://www.htspor.com/images/manifest/social-share-logo.png",
+    "logo": "https://www.htspor.com/images/manifest/social-share-logo.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HTSpor TV (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web"
+  }
+}

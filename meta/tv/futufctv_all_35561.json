@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35561",
+    "type": "tv",
+    "name": "Rede Seculo 21",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/rs21.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/rs21.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/rs21.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Rede Seculo 21 — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/playlist.m3u8"
+  }
+}

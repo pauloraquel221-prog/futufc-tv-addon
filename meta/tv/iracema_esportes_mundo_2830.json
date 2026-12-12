@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2830",
     "type": "tv",
-    "name": "BR: Metropoles Esportes 3",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Setanta Sports+ (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "BR: Metropoles Esportes 3 — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433990.m3u8"
+    "description": "Setanta Sports+ (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://linear-12.frequency.stream/dist/plex/12/hls/master/playlist.m3u8"
   }
 }

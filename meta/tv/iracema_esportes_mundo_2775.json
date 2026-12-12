@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2775",
     "type": "tv",
-    "name": "Xsports",
-    "poster": "https://img.faz-o-eli.online/xsports.png",
-    "background": "https://img.faz-o-eli.online/xsports.png",
-    "logo": "https://img.faz-o-eli.online/xsports.png",
+    "name": "S Sport (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Xsports — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433204.m3u8"
+    "description": "S Sport (M3U) — FUTUFCTV (listag.json)",
+    "url": "https://raw.githubusercontent.com/efendikral54-max/M3u-Listem/refs/heads/main/IPTVSevenler.m3u"
   }
 }

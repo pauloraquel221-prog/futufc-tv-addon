@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_497",
+    "type": "tv",
+    "name": "TERRA VIVA FHD",
+    "poster": "https://img.onetv.plus/icones_channels/Terra_Viva.png",
+    "background": "https://img.onetv.plus/icones_channels/Terra_Viva.png",
+    "logo": "https://img.onetv.plus/icones_channels/Terra_Viva.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TERRA VIVA FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/676753.ts"
+  }
+}

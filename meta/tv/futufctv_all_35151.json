@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35151",
+    "type": "tv",
+    "name": "CB TV Michoacan",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CB TV Michoacan — FUTUFCTV (listag.m3u)",
+    "url": "https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8"
+  }
+}

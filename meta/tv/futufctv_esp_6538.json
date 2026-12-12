@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6538",
+    "type": "tv",
+    "name": "Formula 1 AntenaPlay (576p) [Not 24/7]",
+    "poster": "https://assets.antenaplay.ro/2024/02/23/XUKfJwir4MxNeP4nHtG7.png",
+    "background": "https://assets.antenaplay.ro/2024/02/23/XUKfJwir4MxNeP4nHtG7.png",
+    "logo": "https://assets.antenaplay.ro/2024/02/23/XUKfJwir4MxNeP4nHtG7.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Formula 1 AntenaPlay (576p) [Not 24/7] — FUTUFCTV (sports.m3u)",
+    "url": "https://live4dai.antenaplay.ro/live2_sdi09/live2_sdi09_600k.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3242",
     "type": "tv",
-    "name": "GLOBO TV MIRANTE IMPERATRIZ",
-    "poster": "http://lgfp.one/PGV9",
-    "background": "http://lgfp.one/PGV9",
-    "logo": "http://lgfp.one/PGV9",
+    "name": "[UK] Space Live powered by sen FHD",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "GLOBO TV MIRANTE IMPERATRIZ — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331705.m3u8"
+    "description": "[UK] Space Live powered by sen FHD — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://45.5.118.152:8000/play/a063/index.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_lutas_ppv_50",
     "type": "tv",
-    "name": "UFC (M3U8)",
+    "name": "[USA] UFC",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "UFC (M3U8) — iracema_esportes_tv.json",
-    "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
+    "description": "[USA] UFC — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://181.78.197.59:8000/play/a07z/index.m3u8"
   }
 }

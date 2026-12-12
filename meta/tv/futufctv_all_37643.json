@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37643",
+    "type": "tv",
+    "name": "Russian Extreme Ultra (1440p)",
+    "poster": "https://i.imgur.com/Dk8VbAc.png",
+    "background": "https://i.imgur.com/Dk8VbAc.png",
+    "logo": "https://i.imgur.com/Dk8VbAc.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Russian Extreme Ultra (1440p) — FUTUFCTV (sports.m3u)",
+    "url": "http://46.53.200.153:7777/play/test_krask1/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34905",
+    "type": "tv",
+    "name": "Santel TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Santel TV — FUTUFCTV (listag.m3u)",
+    "url": "https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8"
+  }
+}

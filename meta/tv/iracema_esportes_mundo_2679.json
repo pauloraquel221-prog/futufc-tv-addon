@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2679",
     "type": "tv",
-    "name": "SBT PR",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "ONLINE • Globo+ GE Futebol 1 [HD] [4kplay]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT PR — meu_futebol.json",
-    "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8"
+    "description": "ONLINE • Globo+ GE Futebol 1 [HD] [4kplay] — FUTUFCTV (meu_futebol_globoplay_getv.json)",
+    "url": "http://4kplay33.icu/live/76626mhc/grw21928/357600.m3u8"
   }
 }

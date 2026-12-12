@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6578",
+    "type": "tv",
+    "name": "S Sport 2 (720p)",
+    "poster": "https://i.imgur.com/2jIItAy.png",
+    "background": "https://i.imgur.com/2jIItAy.png",
+    "logo": "https://i.imgur.com/2jIItAy.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "S Sport 2 (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://corestream.siteyaptim.live/s-sport2/index.m3u8"
+  }
+}

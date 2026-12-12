@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36465",
+    "type": "tv",
+    "name": "TeleHit (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TeleHit (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://190.61.47.54:8000/play/a029/index.m3u8"
+  }
+}

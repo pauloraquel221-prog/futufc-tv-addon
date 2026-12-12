@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "US1: NBA TV",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/440813.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "RMC Sport Live 5 (HLS)",
+      "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37538",
+    "type": "tv",
+    "name": "GEM Sport",
+    "poster": "https://www.gemgroup.tv/assets/images/channels/icon_34.png",
+    "background": "https://www.gemgroup.tv/assets/images/channels/icon_34.png",
+    "logo": "https://www.gemgroup.tv/assets/images/channels/icon_34.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "GEM Sport — FUTUFCTV (sports.m3u)",
+    "url": "https://steep-wildflower-284d.nhhwkiszzzvcuojxdo.workers.dev/?url=https://gg.hls2.xyz/live/IR+-+GEM+Sport/chunks.m3u8"
+  }
+}

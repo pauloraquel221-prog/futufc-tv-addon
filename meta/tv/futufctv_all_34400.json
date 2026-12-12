@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34400",
+    "type": "tv",
+    "name": "Win Sports+ (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Win Sports+ (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/streamPlaylist.m3u8"
+  }
+}

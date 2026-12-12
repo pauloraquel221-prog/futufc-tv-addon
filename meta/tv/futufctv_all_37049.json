@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37049",
+    "type": "tv",
+    "name": "WLTV-DT 23.1 (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "WLTV-DT 23.1 (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://168.228.44.241:9997/play/a09d/index.m3u8"
+  }
+}

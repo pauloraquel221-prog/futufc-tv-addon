@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Fox Deportes (M3U8)",
+      "url": "https://khala.futlivehd.com/global/tudn_usa/index.m3u8?token=851466e484b8e2c6bcc299c5979c18b3efbd8754-61-1795696214-1795642214",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

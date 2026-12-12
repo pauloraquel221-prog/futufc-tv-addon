@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TSN (HLS)",
+      "url": "https://sp04-ba.shcjh.org/videos/orange-prod/2019/12/05/0d8fe360-171c-11ea-8ed5-00d861528fee/hls/480/2a2cb826-1731-11ea-8ed5-00d861528fee.m3u8?horizontal=1",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

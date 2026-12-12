@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DYN SPORT 5",
-      "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[USA] PPV UFC FIGHT PASS [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431600.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

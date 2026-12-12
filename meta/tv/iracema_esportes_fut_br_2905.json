@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2905",
     "type": "tv",
-    "name": "[FR] CANAL+ Sport 4",
-    "poster": "http://lgfp.one/WVL1",
-    "background": "http://lgfp.one/WVL1",
-    "logo": "http://lgfp.one/WVL1",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] CANAL+ Sport 4 — futufc_all.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_brian_tv_td.json)",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8"
   }
 }

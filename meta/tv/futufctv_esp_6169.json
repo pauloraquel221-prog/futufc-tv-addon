@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6169",
+    "type": "tv",
+    "name": "Setanta Sports+ (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Setanta Sports+ (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8"
+  }
+}

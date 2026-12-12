@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35569",
+    "type": "tv",
+    "name": "Radio Grande 94.5 FM",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/grandefm.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/grandefm.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/grandefm.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Radio Grande 94.5 FM — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://player.srvaudio.com.br/player-ssl/9634"
+  }
+}

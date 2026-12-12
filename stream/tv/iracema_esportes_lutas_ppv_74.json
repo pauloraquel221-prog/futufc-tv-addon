@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "UFC Fight Pass FHD",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435942.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "UFC Fight Pass (M3U8)",
+      "url": "https://isaocorp.cloudecast.com/astraltv/index.fmp4.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

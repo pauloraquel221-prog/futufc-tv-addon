@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36897",
+    "type": "tv",
+    "name": "BBC News Europe (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "BBC News Europe (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://stream.mcquack.net/85/index.m3u8"
+  }
+}

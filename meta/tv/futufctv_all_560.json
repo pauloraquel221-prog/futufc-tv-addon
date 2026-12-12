@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_560",
+    "type": "tv",
+    "name": "HBO POP HD LEGENDADO",
+    "poster": "https://img.onetv.plus/icones_channels/HBO_POP_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/HBO_POP_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/HBO_POP_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HBO POP HD LEGENDADO — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235829.ts"
+  }
+}

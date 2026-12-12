@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2920",
     "type": "tv",
-    "name": "Globo EPTV Ribeirao Preto HD",
-    "poster": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
-    "background": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
-    "logo": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
+    "name": "TNT Sports 1 (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo EPTV Ribeirao Preto HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131178.ts"
+    "description": "TNT Sports 1 (M3U) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "http://1.1usd.tv:34000/ch236/mono.m3u8?token=1usdtv_kol218.FQLwEoHD4r5K2LNrRWktdNaqAirFMGhN7snmkusBGLPL6nWTZteIDWbfX9VCQlXS"
   }
 }

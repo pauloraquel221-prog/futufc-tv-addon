@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_3494",
+    "type": "tv",
+    "name": "Mundo Bita",
+    "poster": "https://image.tmdb.org/t/p/w500/i9u25mWoY8AlD6qWpxG05gJcYVi.png",
+    "background": "https://image.tmdb.org/t/p/w500/i9u25mWoY8AlD6qWpxG05gJcYVi.png",
+    "logo": "https://image.tmdb.org/t/p/w500/i9u25mWoY8AlD6qWpxG05gJcYVi.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Mundo Bita — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/2342672.ts"
+  }
+}

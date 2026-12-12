@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34276",
+    "type": "tv",
+    "name": "S Sport (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "S Sport (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://raw.githubusercontent.com/efendikral54-max/M3u-Listem/refs/heads/main/IPTVSevenler.m3u"
+  }
+}

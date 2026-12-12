@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6443",
+    "type": "tv",
+    "name": "Eurosport 1 Hungary",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Eurosport 1 Hungary — FUTUFCTV (ativo_ESPORTES_LUTAS_DAZN.m3u)",
+    "url": "http://88.212.7.14/live/esp1_hun/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33457",
+    "type": "tv",
+    "name": "Canal 79 Santa Clara del Mar (240p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal 79 Santa Clara del Mar (240p) — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8"
+  }
+}

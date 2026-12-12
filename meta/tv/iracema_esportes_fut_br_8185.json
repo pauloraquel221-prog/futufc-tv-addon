@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8185",
+    "type": "tv",
+    "name": "[PT] SPORT TV 3 FHD",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[PT] SPORT TV 3 FHD — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://45.5.117.57:8200/play/a058/index.m3u8"
+  }
+}

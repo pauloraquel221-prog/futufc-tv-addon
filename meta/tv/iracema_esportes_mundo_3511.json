@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3511",
     "type": "tv",
-    "name": "SBT",
-    "poster": "http://lgfp.one/DPF5",
-    "background": "http://lgfp.one/DPF5",
-    "logo": "http://lgfp.one/DPF5",
+    "name": "CANAL GOAT (JOGO 1) [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/381437.m3u8"
+    "description": "CANAL GOAT (JOGO 1) [oneplay] — FUTUFCTV (iracema_esportes_2208_canal_goat_fhd.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/247232.ts"
   }
 }

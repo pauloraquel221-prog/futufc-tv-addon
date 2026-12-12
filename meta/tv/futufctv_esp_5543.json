@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5543",
+    "type": "tv",
+    "name": "Fox Sports 1 (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Fox Sports 1 (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://191.52.214.5:8000/play/a026/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34359",
+    "type": "tv",
+    "name": "Pro Arena (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Pro Arena (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://91.235.165.117:8002/play/a098/index.m3u8"
+  }
+}

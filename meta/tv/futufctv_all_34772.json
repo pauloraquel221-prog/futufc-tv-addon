@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34772",
+    "type": "tv",
+    "name": "Cannes Lérins TV (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Cannes Lérins TV (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8"
+  }
+}

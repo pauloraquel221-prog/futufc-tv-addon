@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_lutas_ppv_5471",
+    "type": "tv",
+    "name": "UFC_LISTA [LISTA] • SD/AUTO [15]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "UFC, MMA & Lutas",
+      "FUTUFCTV"
+    ],
+    "description": "UFC_LISTA [LISTA] • SD/AUTO [15] — FUTUFCTV (iracema_esportes_full_1301_win_sports_m3u8.json)",
+    "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_988",
+    "type": "tv",
+    "name": "SABOR & ARTE HD",
+    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU6apU7FCrS95ZEA_eAu7BCchif_ZTJKdTqw&s",
+    "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU6apU7FCrS95ZEA_eAu7BCchif_ZTJKdTqw&s",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU6apU7FCrS95ZEA_eAu7BCchif_ZTJKdTqw&s",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SABOR & ARTE HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/676764.ts"
+  }
+}

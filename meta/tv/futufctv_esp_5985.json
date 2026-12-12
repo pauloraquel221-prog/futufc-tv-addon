@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5985",
+    "type": "tv",
+    "name": "Flow Sports 2 (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Flow Sports 2 (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8"
+  }
+}

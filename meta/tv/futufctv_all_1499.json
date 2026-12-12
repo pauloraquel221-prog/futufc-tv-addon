@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1499",
+    "type": "tv",
+    "name": "Sailor Moon",
+    "poster": "https://image.tmdb.org/t/p/w500/6PIY5PGYlXWSOTT7UFiM3Pfln82.png",
+    "background": "https://image.tmdb.org/t/p/w500/6PIY5PGYlXWSOTT7UFiM3Pfln82.png",
+    "logo": "https://image.tmdb.org/t/p/w500/6PIY5PGYlXWSOTT7UFiM3Pfln82.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sailor Moon — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342488.ts"
+  }
+}

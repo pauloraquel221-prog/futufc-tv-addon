@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_7497",
+    "type": "tv",
+    "name": "[DE] RTL+ Sport Event 1",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[DE] RTL+ Sport Event 1 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://185.57.68.33:80/110/index.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1959",
     "type": "tv",
-    "name": "[DE] Amazon Prime Video 1",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[DE] Magenta Sport 11 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] Amazon Prime Video 1 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/122753.m3u8"
+    "description": "[DE] Magenta Sport 11 [oneplay] — FUTUFCTV (iracema_esportes_2614_de_magenta_sport_11.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434004.ts"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6231",
+    "type": "tv",
+    "name": "Polsat Sport 2 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Polsat Sport 2 (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://raw.githubusercontent.com/travino/tvpi/main/streams/tvp1.m3u"
+  }
+}

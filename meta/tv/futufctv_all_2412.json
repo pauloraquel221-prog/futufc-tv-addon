@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2412",
+    "type": "tv",
+    "name": "CINEMAX FHD LEGENDADO",
+    "poster": "https://img.onetv.plus/icones_channels/CineMax_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/CineMax_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/CineMax_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CINEMAX FHD LEGENDADO — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/235847.ts"
+  }
+}

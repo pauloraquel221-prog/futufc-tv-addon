@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37623",
+    "type": "tv",
+    "name": "QazSport (1080p)",
+    "poster": "https://i.imgur.com/UDJ0P5Q.png",
+    "background": "https://i.imgur.com/UDJ0P5Q.png",
+    "logo": "https://i.imgur.com/UDJ0P5Q.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "QazSport (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://stream.mcquack.net/72/index.m3u8"
+  }
+}

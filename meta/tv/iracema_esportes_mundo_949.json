@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_949",
     "type": "tv",
-    "name": "[USA] FOX Sports Prime Ticket",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[UK] Sky Sports Main Event [oneplay]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] FOX Sports Prime Ticket — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431527.m3u8"
+    "description": "[UK] Sky Sports Main Event [oneplay] — FUTUFCTV (iracema_esportes_2860_uk_sky_sports_main_event.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435716.ts"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9455",
+    "type": "tv",
+    "name": "Setanta Sports Ukraine (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Setanta Sports Ukraine (RTMP) — FUTUFCTV (listag.json)",
+    "url": "http://autopilot.catcast.tv/content/37742/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36434",
+    "type": "tv",
+    "name": "One",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "One — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1618",
+    "type": "tv",
+    "name": "Molang",
+    "poster": "https://image.tmdb.org/t/p/w500/vHOKin5FECNxC6Nuv0Z7TDjPR9g.png",
+    "background": "https://image.tmdb.org/t/p/w500/vHOKin5FECNxC6Nuv0Z7TDjPR9g.png",
+    "logo": "https://image.tmdb.org/t/p/w500/vHOKin5FECNxC6Nuv0Z7TDjPR9g.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Molang — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342669.ts"
+  }
+}

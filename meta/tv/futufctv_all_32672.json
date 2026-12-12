@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32672",
+    "type": "tv",
+    "name": "Sportsnet Ontario (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet Ontario (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://example.com/watch/aHR0cHM6Ly93aW5kbmV3Lm5ld2tzby5ydS93aW5kL3ByZW1pdW00MjAvbW9uby5tM3U4.m3u8"
+  }
+}

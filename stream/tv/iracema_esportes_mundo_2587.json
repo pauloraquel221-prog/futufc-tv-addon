@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "SBT Campo Grande MS",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/381437.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Eleven Sports (HLS)",
+      "url": "https://cdn3.wowza.com/1/ZHdrMWt1NjlDSzFu/bzdDVG10/hls/live/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

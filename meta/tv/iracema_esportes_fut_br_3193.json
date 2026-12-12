@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3193",
     "type": "tv",
-    "name": "[TR] Exxen Sports 1",
-    "poster": "http://lgfp.one/WZB8",
-    "background": "http://lgfp.one/WZB8",
-    "logo": "http://lgfp.one/WZB8",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[TR] Exxen Sports 1 — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_comedy_central_td.json)",
+    "url": "https://ma.anixa.tv/clips/stream/comedy_central/playlist.php"
   }
 }

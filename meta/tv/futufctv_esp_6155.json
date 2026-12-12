@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6155",
+    "type": "tv",
+    "name": "Setanta Sports 2 (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Setanta Sports 2 (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8"
+  }
+}

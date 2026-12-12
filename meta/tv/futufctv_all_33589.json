@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33589",
+    "type": "tv",
+    "name": "Setanta Sports (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Setanta Sports (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://myott.tv/stream/E9LYLBWT7X/234.m3u8"
+  }
+}

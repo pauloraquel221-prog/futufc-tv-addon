@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3557",
     "type": "tv",
-    "name": "[ZA] Azam Sports 4",
-    "poster": "http://lgfp.one/WQI1",
-    "background": "http://lgfp.one/WQI1",
-    "logo": "http://lgfp.one/WQI1",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ZA] Azam Sports 4 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330083.m3u8"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_espn_3_td.json)",
+    "url": "http://45.186.106.207:8000/play/a08q/index.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33926",
+    "type": "tv",
+    "name": "DirecTV Sports 2 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DirecTV Sports 2 (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://190.117.20.37:8000/play/a08d/index.m3u8"
+  }
+}

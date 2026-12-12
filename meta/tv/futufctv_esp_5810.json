@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5810",
+    "type": "tv",
+    "name": "TVA Sports 1 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "TVA Sports 1 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://hls.savoir.media/live/stream.m3u8"
+  }
+}

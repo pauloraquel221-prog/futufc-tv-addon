@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3608",
     "type": "tv",
-    "name": "[ZA] SuperSport Variety 3",
-    "poster": "http://lgfp.one/WOJ7",
-    "background": "http://lgfp.one/WOJ7",
-    "logo": "http://lgfp.one/WOJ7",
+    "name": "FUTUFC TV Top BR [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ZA] SuperSport Variety 3 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330702.m3u8"
+    "description": "FUTUFC TV Top BR [LIVE] — FUTUFCTV (iracema_esportes_21_00_nba_nuggets_x_76ers_topbr_312829_m3u8.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/312829.m3u8"
   }
 }

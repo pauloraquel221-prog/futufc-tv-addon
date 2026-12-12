@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34081",
+    "type": "tv",
+    "name": "Eleven Sports 3 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Eleven Sports 3 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8"
+  }
+}

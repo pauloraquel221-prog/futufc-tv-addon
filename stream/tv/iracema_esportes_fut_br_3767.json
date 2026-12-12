@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Polsat Sport Premium 1 (M3U)",
-      "url": "https://tvpi.travny.workers.dev/tvp2.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "https://epg.pw/stream/6d892f009bcc58b350e263738418fc346e1e566f61e9d6b58174ba018eec2b90.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

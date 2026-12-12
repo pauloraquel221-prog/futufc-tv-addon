@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35949",
+    "type": "tv",
+    "name": "TVCOM Maceió (480p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVCOM Maceió (480p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
+  }
+}

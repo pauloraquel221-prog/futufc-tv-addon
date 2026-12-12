@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34902",
+    "type": "tv",
+    "name": "Fiesta TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Fiesta TV — FUTUFCTV (listag.m3u)",
+    "url": "https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8"
+  }
+}

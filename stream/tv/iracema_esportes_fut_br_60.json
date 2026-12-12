@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "ESPN Latin America Mexico (1080p)",
-      "url": "http://168.228.44.241:9997/play/a06p/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "ESPN 3 4K",
+      "url": "http://45.186.106.207:8000/play/a08v/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

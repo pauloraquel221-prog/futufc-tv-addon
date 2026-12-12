@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Premiere 5 4K",
-      "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Fox Sports 2 (HLS)",
+      "url": "https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

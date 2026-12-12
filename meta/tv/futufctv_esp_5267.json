@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5267",
+    "type": "tv",
+    "name": "CBS (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "CBS (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8"
+  }
+}

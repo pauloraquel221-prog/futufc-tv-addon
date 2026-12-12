@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34362",
+    "type": "tv",
+    "name": "Pro Arena (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Pro Arena (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8"
+  }
+}

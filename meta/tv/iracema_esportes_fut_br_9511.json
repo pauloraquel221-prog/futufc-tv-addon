@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9511",
+    "type": "tv",
+    "name": "Sport TV 4 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Sport TV 4 (M3U) — FUTUFCTV (listag.json)",
+    "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_594",
+    "type": "tv",
+    "name": "TELECINE PREMIUM HD LEGENDADO",
+    "poster": "https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TELECINE PREMIUM HD LEGENDADO — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235795.ts"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[PT] Record TV",
-      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC • Ao Vivo",
+      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103526.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

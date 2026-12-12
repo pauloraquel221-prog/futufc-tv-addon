@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "ESPN 5 (M3U)",
-      "url": "http://181.78.12.119:16123/play/ch90/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "DAZN TV (720p)",
+      "url": "https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

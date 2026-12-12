@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "GLOBO TV VERDES MARES FORTALEZA",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/65253.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Arena Sport 2 (HLS)",
+      "url": "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

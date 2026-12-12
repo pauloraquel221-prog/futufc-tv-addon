@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3246",
     "type": "tv",
-    "name": "GLOBO TV MIRANTE SAO LUIS",
-    "poster": "http://lgfp.one/ARY",
-    "background": "http://lgfp.one/ARY",
-    "logo": "http://lgfp.one/ARY",
+    "name": "[UK] talkSPORT [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "GLOBO TV MIRANTE SAO LUIS — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/368.m3u8"
+    "description": "[UK] talkSPORT [oneplay] — FUTUFCTV (iracema_esportes_2869_uk_talksport.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435723.ts"
   }
 }

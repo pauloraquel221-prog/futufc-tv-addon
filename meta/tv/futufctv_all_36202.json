@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36202",
+    "type": "tv",
+    "name": "France 24 French (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "France 24 French (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_900.m3u8"
+  }
+}

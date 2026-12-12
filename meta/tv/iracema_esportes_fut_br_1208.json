@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1208",
     "type": "tv",
-    "name": "[AU] Fox Sports News",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "DAZN (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/DAZN_logo.svg/600px-DAZN_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[AU] Fox Sports News — meu_futebol.json",
-    "url": "https://linear-253.frequency.stream/dist/xumo/253/hls/master/playlist.m3u8"
+    "description": "DAZN (M3U) — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8"
   }
 }

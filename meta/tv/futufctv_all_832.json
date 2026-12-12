@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_832",
+    "type": "tv",
+    "name": "HISTORY CHANNEL FHD",
+    "poster": "https://img.onetv.plus/icones_channels/History_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/History_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/History_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HISTORY CHANNEL FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/437982.ts"
+  }
+}

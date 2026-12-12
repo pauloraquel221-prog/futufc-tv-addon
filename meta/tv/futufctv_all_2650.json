@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2650",
+    "type": "tv",
+    "name": "REDE SUPER HD",
+    "poster": "https://img.onetv.plus/icones_channels/Rede_Super.png",
+    "background": "https://img.onetv.plus/icones_channels/Rede_Super.png",
+    "logo": "https://img.onetv.plus/icones_channels/Rede_Super.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "REDE SUPER HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/676759.ts"
+  }
+}

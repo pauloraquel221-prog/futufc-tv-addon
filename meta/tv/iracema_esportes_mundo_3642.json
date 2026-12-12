@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3642",
     "type": "tv",
-    "name": "SBT PIAUI",
-    "poster": "http://lgfp.one/RMZ8",
-    "background": "http://lgfp.one/RMZ8",
-    "logo": "http://lgfp.one/RMZ8",
+    "name": "Formula 1 TV SD",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT PIAUI — meu_futebol.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/350095.ts"
+    "description": "Formula 1 TV SD — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://190.61.101.11:7050/play/a08t/index.m3u8?hls"
   }
 }

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Globo NSC TV Centro Oeste HD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135433.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Win Sports (1080p)",
+      "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

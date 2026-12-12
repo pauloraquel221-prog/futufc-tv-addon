@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[TR] beIN Sports 1 FEED",
-      "url": "https://dearbulut.github.io/iptv/playlists/category/sports.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC Canais [HD]",
+      "url": "http://novomundo.live:80/live/41625496/52949419/1774606.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

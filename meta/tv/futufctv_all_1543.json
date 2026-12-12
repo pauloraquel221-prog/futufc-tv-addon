@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1543",
+    "type": "tv",
+    "name": "Babylon 5",
+    "poster": "https://image.tmdb.org/t/p/w500/rvERK2E0o0fFxLxqumH3hSUfsU1.png",
+    "background": "https://image.tmdb.org/t/p/w500/rvERK2E0o0fFxLxqumH3hSUfsU1.png",
+    "logo": "https://image.tmdb.org/t/p/w500/rvERK2E0o0fFxLxqumH3hSUfsU1.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Babylon 5 — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342532.ts"
+  }
+}

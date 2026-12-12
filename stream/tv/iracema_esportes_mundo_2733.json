@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "SBT TV Jornal PE",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433963.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "RAI Sport (M3U)",
+      "url": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35111",
+    "type": "tv",
+    "name": "YOUNIB Media TV (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "YOUNIB Media TV (720p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8"
+  }
+}

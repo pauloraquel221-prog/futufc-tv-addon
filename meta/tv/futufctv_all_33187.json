@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33187",
+    "type": "tv",
+    "name": "CBS (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CBS (M3U8) — FUTUFCTV (gerada_preview.m3u)",
+    "url": "http://av.xemtivinet.net:8080/hls/cartoon/index.m3u8"
+  }
+}

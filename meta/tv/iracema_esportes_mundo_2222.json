@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2222",
     "type": "tv",
-    "name": "[USA] PPV 15",
-    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "name": "[FR] TRACE Sport Stars",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] PPV 15 — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434275.m3u8"
+    "description": "[FR] TRACE Sport Stars — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/364546.m3u8"
   }
 }

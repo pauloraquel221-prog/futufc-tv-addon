@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34866",
+    "type": "tv",
+    "name": "La Granja TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "La Granja TV — FUTUFCTV (listag.m3u)",
+    "url": "https://oracle.streaminghd.cl/8126/8126/playlist.m3u8"
+  }
+}

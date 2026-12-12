@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] PPV 09",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30280.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "WBTV HBO Boxing (1080p) [Geo-blocked]",
+      "url": "https://live-manifest.production-public.tubi.io/live/9fe78734-1db2-49b4-af7b-3c89f5f256ad/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

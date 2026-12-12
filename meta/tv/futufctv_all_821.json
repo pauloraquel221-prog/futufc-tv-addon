@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_821",
+    "type": "tv",
+    "name": "E! SD",
+    "poster": "https://img.onetv.plus/icones_channels/E!.png",
+    "background": "https://img.onetv.plus/icones_channels/E!.png",
+    "logo": "https://img.onetv.plus/icones_channels/E!.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "E! SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/437974.ts"
+  }
+}

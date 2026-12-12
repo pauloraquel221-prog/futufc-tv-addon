@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32918",
+    "type": "tv",
+    "name": "TSN 5 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TSN 5 (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://122.155.203.9:8081/get/star/playlist.m3u8"
+  }
+}

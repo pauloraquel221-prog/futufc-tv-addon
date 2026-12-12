@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2792",
     "type": "tv",
-    "name": "Band Recife",
-    "poster": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_tnt.svg",
-    "background": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_tnt.svg",
-    "logo": "https://raw.githubusercontent.com/pauloraquel221-prog/futufc-tv-addon/main/assets/logos/logo_tnt.svg",
+    "name": "Setanta Sports (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Band Recife — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/376880.m3u8"
+    "description": "Setanta Sports (M3U) — FUTUFCTV (listag.json)",
+    "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b1628000.m3u8"
   }
 }

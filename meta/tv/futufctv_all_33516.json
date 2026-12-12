@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33516",
+    "type": "tv",
+    "name": "San Pedro TV (1080p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "San Pedro TV (1080p) [Not 24/7] — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://iptv.ixfo.com.ar:30443/live/sanpedrotv/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37679",
+    "type": "tv",
+    "name": "Sport TV6",
+    "poster": "https://i.imgur.com/qmlQkyI.png",
+    "background": "https://i.imgur.com/qmlQkyI.png",
+    "logo": "https://i.imgur.com/qmlQkyI.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sport TV6 — FUTUFCTV (sports.m3u)",
+    "url": "http://zntx.dyndns.org:8085/hls/stv6.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_4706",
+    "type": "tv",
+    "name": "FUTUFC TD [HD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "FUTUFC TD [HD] — FUTUFCTV (iracema_esportes_tv_centro_td.json)",
+    "url": "https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8"
+  }
+}

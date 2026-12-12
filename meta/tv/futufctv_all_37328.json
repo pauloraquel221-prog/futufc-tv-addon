@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37328",
+    "type": "tv",
+    "name": "Pocono Television Network (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Pocono Television Network (1080p) — FUTUFCTV (ativo_us.m3u)",
+    "url": "https://dfoiz3dv1euv7.cloudfront.net/ptnlive-s3/live1.m3u8"
+  }
+}

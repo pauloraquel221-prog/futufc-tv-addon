@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5947",
+    "type": "tv",
+    "name": "Claro Sports 2 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Claro Sports 2 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://38.224.22.255:8000/play/a05d/index.m3u8"
+  }
+}

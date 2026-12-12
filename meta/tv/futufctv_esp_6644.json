@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6644",
+    "type": "tv",
+    "name": "Willow Sports (1080p)",
+    "poster": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
+    "background": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Willow Sports (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+  }
+}

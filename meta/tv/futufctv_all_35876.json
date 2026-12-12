@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35876",
+    "type": "tv",
+    "name": "TV1000",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV1000 — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://stream.mcquack.net/100/tracks-v1a1/mono.ts.m3u8?ads=1&filter.tracks=v1a1"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9676",
+    "type": "tv",
+    "name": "TVS Women Sports (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "TVS Women Sports (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3024",
     "type": "tv",
-    "name": "[IT] Sky Sport Tennis FHD",
-    "poster": "http://lgfp.one/WXO4",
-    "background": "http://lgfp.one/WXO4",
-    "logo": "http://lgfp.one/WXO4",
+    "name": "FUTUFC • Ao Vivo",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[IT] Sky Sport Tennis FHD — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431529.m3u8"
+    "description": "FUTUFC • Ao Vivo — FUTUFCTV (iracema_esportes_fut_br_861.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431713.m3u8"
   }
 }

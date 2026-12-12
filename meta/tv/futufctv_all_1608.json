@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1608",
+    "type": "tv",
+    "name": "Justica Jovem",
+    "poster": "https://image.tmdb.org/t/p/w500/5jcBonxP3YBbnyiBs5BoZvxMQej.png",
+    "background": "https://image.tmdb.org/t/p/w500/5jcBonxP3YBbnyiBs5BoZvxMQej.png",
+    "logo": "https://image.tmdb.org/t/p/w500/5jcBonxP3YBbnyiBs5BoZvxMQej.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Justica Jovem — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342659.ts"
+  }
+}

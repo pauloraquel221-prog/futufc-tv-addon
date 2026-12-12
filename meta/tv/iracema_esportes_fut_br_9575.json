@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9575",
+    "type": "tv",
+    "name": "Sportsnet (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://rogers-hls.leanstream.co/rogers/cal960.stream/playlist.m3u8"
+  }
+}

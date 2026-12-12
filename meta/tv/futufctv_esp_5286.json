@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5286",
+    "type": "tv",
+    "name": "Sportsnet East (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet East (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://epg.pw/stream/06542a0ac87ec27b16f5e096012b684d8b14df05357d6189bdef61ffa47d1486.m3u8"
+  }
+}

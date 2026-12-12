@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "SBT PiauÍ",
-      "url": "http://79.127.238.228:14173/",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Nova Sport 4 (RTMP)",
+      "url": "http://de.online24.pm/play/1125/0E5BF0B5A9755BD/video.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

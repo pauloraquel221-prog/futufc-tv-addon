@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Claro Sports (RTMP)",
-      "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] DYN SPORT 20 [ONLY DURING MATCH] [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434035.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

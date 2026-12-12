@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "BR: Metropoles Esportes 3",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72238.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Setanta Sports+ (HLS)",
+      "url": "https://cdnua03.hls.tv/677/hls/2f150728f5400a70b2c3bf51765365cc/94/stream.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

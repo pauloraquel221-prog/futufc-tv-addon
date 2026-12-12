@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32290",
+    "type": "tv",
+    "name": "UFC (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "UFC (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://rt-doc.secure.footprint.net/1101_2500Kb.m3u8"
+  }
+}

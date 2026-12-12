@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33307",
+    "type": "tv",
+    "name": "El Gourmet HD",
+    "poster": "https://commons.wikimedia.org/wiki/File:Elgourmetlogo2015.png",
+    "background": "https://commons.wikimedia.org/wiki/File:Elgourmetlogo2015.png",
+    "logo": "https://commons.wikimedia.org/wiki/File:Elgourmetlogo2015.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "El Gourmet HD — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://181.224.200.5:2277/play/a00n/index.m3u8"
+  }
+}

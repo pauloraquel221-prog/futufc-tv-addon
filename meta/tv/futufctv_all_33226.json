@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33226",
+    "type": "tv",
+    "name": "HBO Plus",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5d60a21c5de1.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5d60a21c5de1.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5d60a21c5de1.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HBO Plus — FUTUFCTV (lista1.m3u)",
+    "url": "http://138.59.177.78:9999/play/a099/index.m3u8"
+  }
+}

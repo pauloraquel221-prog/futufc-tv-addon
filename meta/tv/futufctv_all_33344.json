@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33344",
+    "type": "tv",
+    "name": "DeporTV",
+    "poster": "https://commons.wikimedia.org/wiki/File:DeporTV_(2020_Logo_oficial).png",
+    "background": "https://commons.wikimedia.org/wiki/File:DeporTV_(2020_Logo_oficial).png",
+    "logo": "https://commons.wikimedia.org/wiki/File:DeporTV_(2020_Logo_oficial).png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DeporTV — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108831"
+  }
+}

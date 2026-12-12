@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1272",
+    "type": "tv",
+    "name": "TOONCAST SD",
+    "poster": "https://img.nnl.pw/draco/tooncast.png",
+    "background": "https://img.nnl.pw/draco/tooncast.png",
+    "logo": "https://img.nnl.pw/draco/tooncast.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TOONCAST SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1774628.ts"
+  }
+}

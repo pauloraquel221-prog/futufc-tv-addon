@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34495",
+    "type": "tv",
+    "name": "ZDF (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ZDF (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://zdf-hls-06.akamaized.net/hls/live/2016301/none/high/master.m3u8"
+  }
+}

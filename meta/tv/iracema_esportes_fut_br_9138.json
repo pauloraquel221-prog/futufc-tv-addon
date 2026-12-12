@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9138",
+    "type": "tv",
+    "name": "HBO Max 9",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "HBO Max 9 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://168.228.44.241:9997/play/a00c/index.m3u8"
+  }
+}

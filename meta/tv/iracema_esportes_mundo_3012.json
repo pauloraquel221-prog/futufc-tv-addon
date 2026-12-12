@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3012",
     "type": "tv",
-    "name": "Globo RBS TV Erechim FHD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[CA] WWE Network",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo RBS TV Erechim FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306683.ts"
+    "description": "[CA] WWE Network — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433254.m3u8"
   }
 }

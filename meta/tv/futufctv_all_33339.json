@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33339",
+    "type": "tv",
+    "name": "Chiqui toons",
+    "poster": "https://imgur.com/HSeNYiI",
+    "background": "https://imgur.com/HSeNYiI",
+    "logo": "https://imgur.com/HSeNYiI",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Chiqui toons — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://live-evg25.tv360.bitel.com.pe/bitel/chikitoonsSRT/chunks.m3u8"
+  }
+}

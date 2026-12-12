@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5957",
+    "type": "tv",
+    "name": "Tigo Sports (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Tigo Sports (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8"
+  }
+}

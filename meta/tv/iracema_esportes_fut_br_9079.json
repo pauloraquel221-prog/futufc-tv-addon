@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9079",
+    "type": "tv",
+    "name": "FTF Sports (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "FTF Sports (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8"
+  }
+}

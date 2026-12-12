@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3354",
     "type": "tv",
-    "name": "[USA] F1",
-    "poster": "http://lgfp.one/WLE1",
-    "background": "http://lgfp.one/WLE1",
-    "logo": "http://lgfp.one/WLE1",
+    "name": "FUTUFC TV Top BR [FHD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] F1 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/122753.m3u8"
+    "description": "FUTUFC TV Top BR [FHD] — FUTUFCTV (iracema_esportes_xsports_topbr_322392_m3u8.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/322392.m3u8"
   }
 }

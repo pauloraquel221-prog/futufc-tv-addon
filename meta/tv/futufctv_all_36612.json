@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36612",
+    "type": "tv",
+    "name": "IDJTV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "IDJTV — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv"
+  }
+}

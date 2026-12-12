@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3328",
     "type": "tv",
-    "name": "Globo TV Vanguarda Taubate FHD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[USA] NFL Detroit Lions",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Vanguarda Taubate FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/100375.ts"
+    "description": "[USA] NFL Detroit Lions — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431083.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8859",
+    "type": "tv",
+    "name": "Cosmote Sport 2 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Cosmote Sport 2 (RTMP) — FUTUFCTV (listag.json)",
+    "url": "https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8"
+  }
+}

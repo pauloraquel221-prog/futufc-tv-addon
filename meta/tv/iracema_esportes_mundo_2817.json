@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2817",
     "type": "tv",
-    "name": "BR: Grande Premio F1 TV",
-    "poster": "http://lgfp.one/UZA7",
-    "background": "http://lgfp.one/UZA7",
-    "logo": "http://lgfp.one/UZA7",
+    "name": "Setanta Sports Qazaqstan (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "BR: Grande Premio F1 TV — meu_futebol.json",
-    "url": ""
+    "description": "Setanta Sports Qazaqstan (M3U) — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "https://dlir9brl2ge8j.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9u2v4ro40jww6-ssai-prd/playlist.m3u8"
   }
 }

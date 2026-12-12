@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3740",
     "type": "tv",
-    "name": "SBT VTV Santos Campinas FHD",
-    "poster": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
-    "background": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
-    "logo": "http://gstaticontent.com/images/cdeca592bbb91b4c697cb75440c2bf83.png",
+    "name": "FUTUFC Canais [FHD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT VTV Santos Campinas FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/350093.ts"
+    "description": "FUTUFC Canais [FHD] — FUTUFCTV (iracema_esportes_espn_3_nm_437934_m3u8.json)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/437930.m3u8"
   }
 }

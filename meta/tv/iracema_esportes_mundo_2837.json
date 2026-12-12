@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2837",
     "type": "tv",
-    "name": "Brasileirao Serie C 2 SD",
-    "poster": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
-    "background": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
-    "logo": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+    "name": "Setanta Sports+ (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Brasileirao Serie C 2 SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/157412.ts"
+    "description": "Setanta Sports+ (M3U) — FUTUFCTV (listag.json)",
+    "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BD/setanta_sport_a6cc10d8.m3u8"
   }
 }

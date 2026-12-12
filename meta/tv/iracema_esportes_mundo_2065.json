@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2065",
     "type": "tv",
-    "name": "[FR] CANAL+ Premier League",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[DE] ORF Sport+ [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] CANAL+ Premier League — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357600.m3u8"
+    "description": "[DE] ORF Sport+ [oneplay] — FUTUFCTV (iracema_esportes_2637_de_orf_sport.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433660.ts"
   }
 }

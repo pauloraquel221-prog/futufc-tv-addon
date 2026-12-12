@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34236",
+    "type": "tv",
+    "name": "Match TV (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Match TV (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://cdnua03.hls.tv/524/hls/38723e07ee57679b516a78958abde705/4245/stream.m3u8"
+  }
+}

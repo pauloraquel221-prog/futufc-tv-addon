@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37558",
+    "type": "tv",
+    "name": "Lazio Style Channel HD (720p)",
+    "poster": "https://i.imgur.com/vDB8HFq.png",
+    "background": "https://i.imgur.com/vDB8HFq.png",
+    "logo": "https://i.imgur.com/vDB8HFq.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Lazio Style Channel HD (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3500",
     "type": "tv",
-    "name": "Record News 4K",
-    "poster": "http://lgfp.one/VEK",
-    "background": "http://lgfp.one/VEK",
-    "logo": "http://lgfp.one/VEK",
+    "name": "BR: NBA PASS 04 [HD] [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Record News 4K — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/43843.m3u8"
+    "description": "BR: NBA PASS 04 [HD] [oneplay] — FUTUFCTV (iracema_esportes_3527_br_nba_pass_04.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/440737.ts"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33000",
+    "type": "tv",
+    "name": "Fox Sports (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Fox Sports (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://topwin-tv.my.id/2/master.m3u8?id=foxsport1"
+  }
+}

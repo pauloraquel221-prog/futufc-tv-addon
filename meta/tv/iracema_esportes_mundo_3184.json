@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3184",
     "type": "tv",
-    "name": "Globo TV Gazeta Alagoas FHD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[FR] MultiSports 1 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Gazeta Alagoas FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131158.ts"
+    "description": "[FR] MultiSports 1 [oneplay] — FUTUFCTV (iracema_esportes_2747_fr_multisports_1.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435287.ts"
   }
 }

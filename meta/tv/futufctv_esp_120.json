@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_120",
+    "type": "tv",
+    "name": "ELEVEN SPORTS 5 SD",
+    "poster": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png",
+    "background": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png",
+    "logo": "https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "ELEVEN SPORTS 5 SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/233161.ts"
+  }
+}

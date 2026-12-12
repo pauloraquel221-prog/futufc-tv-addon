@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9445",
+    "type": "tv",
+    "name": "Setanta Sports Eurasia (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Setanta Sports Eurasia (M3U8) — FUTUFCTV (listag.json)",
+    "url": "http://cdn2.ujjina.com:1935/iptvbhtv/livebhtvtv/playlist.m3u"
+  }
+}

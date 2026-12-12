@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_1011",
+    "type": "tv",
+    "name": "[FR] CANAL+ Sport 4",
+    "poster": "http://lgfp.one/WVL1",
+    "background": "http://lgfp.one/WVL1",
+    "logo": "http://lgfp.one/WVL1",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "[FR] CANAL+ Sport 4 — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435341.ts"
+  }
+}

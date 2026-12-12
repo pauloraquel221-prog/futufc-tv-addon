@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "UFC FIGHT PASS 1",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/132344.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Sport TV 2 (RTMP)",
+      "url": "https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[ZA] SuperSport Variety 4",
-      "url": "http://181.78.12.119:16123/play/ch90/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "http://45.70.168.162:12339/play/a00f/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

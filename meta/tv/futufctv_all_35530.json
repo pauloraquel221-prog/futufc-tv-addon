@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35530",
+    "type": "tv",
+    "name": "Somos TV (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Somos TV (720p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8"
+  }
+}

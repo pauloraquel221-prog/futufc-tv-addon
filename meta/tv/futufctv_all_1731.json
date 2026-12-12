@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1731",
+    "type": "tv",
+    "name": "The Witcher",
+    "poster": "https://image.tmdb.org/t/p/w500/aeFeAfus6Y52MM4FabHWCj9XEW7.png",
+    "background": "https://image.tmdb.org/t/p/w500/aeFeAfus6Y52MM4FabHWCj9XEW7.png",
+    "logo": "https://image.tmdb.org/t/p/w500/aeFeAfus6Y52MM4FabHWCj9XEW7.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "The Witcher — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2343014.ts"
+  }
+}

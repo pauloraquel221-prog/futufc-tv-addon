@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35573",
+    "type": "tv",
+    "name": "Radio Tropical 105.9 FM",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tropical.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tropical.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tropical.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Radio Tropical 105.9 FM — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://stm2.matutos.com.br:10136/stream"
+  }
+}

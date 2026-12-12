@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_975",
+    "type": "tv",
+    "name": "FOOD NETWORK SD",
+    "poster": "https://img.onetv.plus/icones_channels/Food_network_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Food_network_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Food_network_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FOOD NETWORK SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235757.ts"
+  }
+}

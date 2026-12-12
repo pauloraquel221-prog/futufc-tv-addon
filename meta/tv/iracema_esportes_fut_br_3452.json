@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3452",
     "type": "tv",
-    "name": "[USA] Marquee Sports Network HD",
-    "poster": "http://lgfp.one/WQL1",
-    "background": "http://lgfp.one/WQL1",
-    "logo": "http://lgfp.one/WQL1",
+    "name": "FUTUFC TV Top BR [HD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] Marquee Sports Network HD — iracema_esportes_tv.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72021.ts"
+    "description": "FUTUFC TV Top BR [HD] — FUTUFCTV (iracema_esportes_globo_tv_asa_branca_topbr_32428_m3u8.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/121123.m3u8"
   }
 }

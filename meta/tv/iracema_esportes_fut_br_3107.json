@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3107",
     "type": "tv",
-    "name": "[TR] beIN Movies Action",
-    "poster": "http://lgfp.one/WZR6",
-    "background": "http://lgfp.one/WZR6",
-    "logo": "http://lgfp.one/WZR6",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[TR] beIN Movies Action — meu_futebol.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/140514.ts"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_claro_sports_1_td.json)",
+    "url": "http://181.119.215.61:8000/play/a07z/index.m3u8?hls"
   }
 }

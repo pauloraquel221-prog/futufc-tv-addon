@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2928",
     "type": "tv",
-    "name": "GLOBO INTEGRACAO ARAXA",
-    "poster": "http://lgfp.one/ORR1",
-    "background": "http://lgfp.one/ORR1",
-    "logo": "http://lgfp.one/ORR1",
+    "name": "TNT Sports 4 (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "GLOBO INTEGRACAO ARAXA — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/43847.m3u8"
+    "description": "TNT Sports 4 (M3U8) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "http://cdn.balelbrus.com/bigteisti20/08946946/index.m3u8?token=eG1lbnRzMnx8V0RnNU1EZ3hNek16TURZMWVBPT0="
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3355",
     "type": "tv",
-    "name": "[USA] FNTSY SPORTS NETWORK",
-    "poster": "http://lgfp.one/WQJ9",
-    "background": "http://lgfp.one/WQJ9",
-    "logo": "http://lgfp.one/WQJ9",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] FNTSY SPORTS NETWORK — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_directv_sports_td.json)",
+    "url": "https://jireh-1-hls-audio-us-isp.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/hztear/playlist/manifest/gotardisz/audio/now/livestream1.m3u8?dpssid=b26897717986ad4e5702714b&sid=ba5t1l1xb216607591176ad4e5702714a&ndvc=1"
   }
 }

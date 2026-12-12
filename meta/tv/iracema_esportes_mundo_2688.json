@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2688",
     "type": "tv",
-    "name": "SBT RJ FHD",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "Pluto TV E-Sports",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT RJ FHD — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433962.m3u8"
+    "description": "Pluto TV E-Sports — FUTUFCTV (sports.m3u)",
+    "url": "https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8"
   }
 }

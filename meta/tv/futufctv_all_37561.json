@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37561",
+    "type": "tv",
+    "name": "MadeinBO TV (1080p)",
+    "poster": "https://i.imgur.com/47X44DD.png",
+    "background": "https://i.imgur.com/47X44DD.png",
+    "logo": "https://i.imgur.com/47X44DD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "MadeinBO TV (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://srvx1.selftv.video/dmchannel/live/playlist.m3u8"
+  }
+}

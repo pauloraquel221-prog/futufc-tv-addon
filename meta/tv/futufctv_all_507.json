@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_507",
+    "type": "tv",
+    "name": "BLOOMBERG HD",
+    "poster": "http://www.tmsimg.com/assets/s53168_ll_h3_ac.png",
+    "background": "http://www.tmsimg.com/assets/s53168_ll_h3_ac.png",
+    "logo": "http://www.tmsimg.com/assets/s53168_ll_h3_ac.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "BLOOMBERG HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/234143.ts"
+  }
+}

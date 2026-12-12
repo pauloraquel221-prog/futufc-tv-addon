@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35563",
+    "type": "tv",
+    "name": "XTreme",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/xtreme.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/xtreme.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/xtreme.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "XTreme — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://alanza.iptv2022.com/Xtreme_TV/index.m3u8"
+  }
+}

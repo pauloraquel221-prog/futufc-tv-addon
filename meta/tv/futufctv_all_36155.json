@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36155",
+    "type": "tv",
+    "name": "Vega Teve (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Vega Teve (720p) [Not 24/7] — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cloud5.livescast.com:19360/canalvegateve/canalvegateve.m3u8"
+  }
+}

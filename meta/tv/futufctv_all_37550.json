@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37550",
+    "type": "tv",
+    "name": "ITV Deportes (720p)",
+    "poster": "https://iili.io/J1kV1Bn.png",
+    "background": "https://iili.io/J1kV1Bn.png",
+    "logo": "https://iili.io/J1kV1Bn.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ITV Deportes (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://thm-it-roku.otteravision.com/thm/it/it.m3u8"
+  }
+}

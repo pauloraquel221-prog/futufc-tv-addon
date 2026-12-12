@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2898",
     "type": "tv",
-    "name": "[FR] CANAL+ Sport 360",
-    "poster": "http://lgfp.one/WTN5",
-    "background": "http://lgfp.one/WTN5",
-    "logo": "http://lgfp.one/WTN5",
+    "name": "FUTUFC • Ao Vivo",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] CANAL+ Sport 360 — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435621.m3u8"
+    "description": "FUTUFC • Ao Vivo — FUTUFCTV (iracema_esportes_fut_br_436.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/122758.m3u8"
   }
 }

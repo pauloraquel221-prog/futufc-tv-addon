@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2799",
     "type": "tv",
-    "name": "[FR] beIN Sport Max 6",
-    "poster": "http://lgfp.one/WVH0",
-    "background": "http://lgfp.one/WVH0",
-    "logo": "http://lgfp.one/WVH0",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] beIN Sport Max 6 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435892.m3u8"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_assirat_tv_td.json)",
+    "url": "https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8"
   }
 }

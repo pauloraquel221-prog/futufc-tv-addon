@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5290",
+    "type": "tv",
+    "name": "Sportsnet East (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet East (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://rogerslive-i.akamaihd.net/hls/live/202800/event/007.m3u8"
+  }
+}

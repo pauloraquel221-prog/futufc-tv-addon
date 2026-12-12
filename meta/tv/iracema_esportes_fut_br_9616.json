@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9616",
+    "type": "tv",
+    "name": "Tigo Sports (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Tigo Sports (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://168.196.127.137:6001/play/a0b0/index.m3u8"
+  }
+}

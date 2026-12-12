@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33877",
+    "type": "tv",
+    "name": "Flow Sports (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Flow Sports (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "http://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8"
+  }
+}

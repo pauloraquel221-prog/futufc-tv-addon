@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34531",
+    "type": "tv",
+    "name": "Catve Master TV (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Catve Master TV (720p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8"
+  }
+}

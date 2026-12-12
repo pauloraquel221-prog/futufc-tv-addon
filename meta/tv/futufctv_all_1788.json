@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1788",
+    "type": "tv",
+    "name": "Jovem Pan FM 101.7 - SC",
+    "poster": "https://cdn.instant.audio/images/logos/radiosaovivo-net/jovem-pan-floripa.png",
+    "background": "https://cdn.instant.audio/images/logos/radiosaovivo-net/jovem-pan-floripa.png",
+    "logo": "https://cdn.instant.audio/images/logos/radiosaovivo-net/jovem-pan-floripa.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Jovem Pan FM 101.7 - SC — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2386486.ts"
+  }
+}

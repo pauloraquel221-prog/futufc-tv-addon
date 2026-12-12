@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35260",
+    "type": "tv",
+    "name": "God Stands TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "God Stands TV — FUTUFCTV (listag.m3u)",
+    "url": "https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8"
+  }
+}

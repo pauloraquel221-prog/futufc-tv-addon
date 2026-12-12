@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[IL] Yes Sport 2",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71982.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

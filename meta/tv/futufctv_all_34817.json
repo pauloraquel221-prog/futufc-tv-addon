@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34817",
+    "type": "tv",
+    "name": "Qwest TV Jazz & Beyond (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Qwest TV Jazz & Beyond (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwestjazz-samsungtv/playlist.m3u8"
+  }
+}

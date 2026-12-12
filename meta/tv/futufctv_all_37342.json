@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37342",
+    "type": "tv",
+    "name": "AMC Series Latin America (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "AMC Series Latin America (1080p) — FUTUFCTV (ativo_us.m3u)",
+    "url": "http://45.171.64.30:6060/play/a005/index.m3u8"
+  }
+}

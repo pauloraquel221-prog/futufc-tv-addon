@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9719",
+    "type": "tv",
+    "name": "Viaplay (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Viaplay (M3U8) — FUTUFCTV (listag.json)",
+    "url": "https://jmp2.uk/plu-68f0f642a25ba0aab3e64e66.m3u8"
+  }
+}

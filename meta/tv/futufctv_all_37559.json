@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37559",
+    "type": "tv",
+    "name": "Loverseny kozvetites (420p)",
+    "poster": "https://i.imgur.com/IGajR6G.png",
+    "background": "https://i.imgur.com/IGajR6G.png",
+    "logo": "https://i.imgur.com/IGajR6G.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Loverseny kozvetites (420p) — FUTUFCTV (sports.m3u)",
+    "url": "http://87.229.103.60:1935/liverelay/loverseny2.sdp/playlist.m3u8"
+  }
+}

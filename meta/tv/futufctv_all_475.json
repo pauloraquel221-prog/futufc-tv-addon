@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_475",
+    "type": "tv",
+    "name": "CANAL TV BRASIL FHD",
+    "poster": "https://img.onetv.plus/icones_channels/TV_brasil_2.png",
+    "background": "https://img.onetv.plus/icones_channels/TV_brasil_2.png",
+    "logo": "https://img.onetv.plus/icones_channels/TV_brasil_2.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CANAL TV BRASIL FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235940.ts"
+  }
+}

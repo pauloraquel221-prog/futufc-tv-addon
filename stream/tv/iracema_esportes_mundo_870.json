@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[UK] Sky Sports F1",
-      "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[PT] SPORT TV 5 FHD",
+      "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108827",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

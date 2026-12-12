@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33433",
+    "type": "tv",
+    "name": "Canal 5 Santa Fe (240p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal 5 Santa Fe (240p) — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8"
+  }
+}

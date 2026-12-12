@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37685",
+    "type": "tv",
+    "name": "Sportitalia (1080p)",
+    "poster": "https://i.imgur.com/0CJGGgd.png",
+    "background": "https://i.imgur.com/0CJGGgd.png",
+    "logo": "https://i.imgur.com/0CJGGgd.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sportitalia (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://edge-001.streamup.eu/sportitalia/sihd_abr/playlist.m3u8"
+  }
+}

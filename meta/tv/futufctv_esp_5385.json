@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5385",
+    "type": "tv",
+    "name": "Sportsnet+ (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet+ (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363df32/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNkZjMyOjE3OTU2NzI4MTcxMDY6Y2RubGl2ZXR2LnR2OmE3NjQ2NTJkNzJlMDljMWIuYmUwYTBhNGRlYTFkMTIyY2QwYTQ3YWM2YjQ4NWRkZDliMmJlZTM5ODU2NTZlYmU3MTA4N2MwMjMwMjQ1YmFmNg"
+  }
+}

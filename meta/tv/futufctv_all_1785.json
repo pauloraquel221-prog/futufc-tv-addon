@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1785",
+    "type": "tv",
+    "name": "FM O Dia 100.5 - RJ",
+    "poster": "https://www.fmodia.com.br/wp-content/uploads/2023/09/cropped-logo-fm-o-dia-topo-1.png",
+    "background": "https://www.fmodia.com.br/wp-content/uploads/2023/09/cropped-logo-fm-o-dia-topo-1.png",
+    "logo": "https://www.fmodia.com.br/wp-content/uploads/2023/09/cropped-logo-fm-o-dia-topo-1.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FM O Dia 100.5 - RJ — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2386483.ts"
+  }
+}

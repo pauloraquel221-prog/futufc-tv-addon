@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2689",
     "type": "tv",
-    "name": "SBT RN",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "Pluto TV Sport",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT RN — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433953.m3u8"
+    "description": "Pluto TV Sport — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8"
   }
 }

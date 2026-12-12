@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9491",
+    "type": "tv",
+    "name": "Sport 1 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Sport 1 (RTMP) — FUTUFCTV (listag.json)",
+    "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_CN/variant.m3u8"
+  }
+}

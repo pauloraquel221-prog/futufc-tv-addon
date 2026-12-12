@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2978",
     "type": "tv",
-    "name": "Globo NSC TV Blumenau SD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "Viasat Sport Premium (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo NSC TV Blumenau SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131192.ts"
+    "description": "Viasat Sport Premium (HLS) — FUTUFCTV (listag.json)",
+    "url": "http://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/322/stream.m3u8"
   }
 }

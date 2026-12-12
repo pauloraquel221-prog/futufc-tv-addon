@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5433",
+    "type": "tv",
+    "name": "TVA Sports (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "TVA Sports (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://dai.google.com/linear/hls/event/FK1bjW0AThepH1W7CJrByg/master.m3u8"
+  }
+}

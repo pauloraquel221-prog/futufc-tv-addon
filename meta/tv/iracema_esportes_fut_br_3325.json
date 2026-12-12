@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3325",
     "type": "tv",
-    "name": "[USA] BALLY SPORTS MIDWEST",
-    "poster": "http://lgfp.one/WPW9",
-    "background": "http://lgfp.one/WPW9",
-    "logo": "http://lgfp.one/WPW9",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] BALLY SPORTS MIDWEST — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_didgah_tv_td.json)",
+    "url": "https://media.streambrothers.com:1936/8276/8276/playlist.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2491",
     "type": "tv",
-    "name": "NBA TV",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Canal Esporte",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "NBA TV — iracema_esportes_tv_td.json",
-    "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8"
+    "description": "Canal Esporte — FUTUFCTV (listag.json)",
+    "url": "https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8"
   }
 }

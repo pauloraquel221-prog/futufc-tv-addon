@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3195",
     "type": "tv",
-    "name": "[TR] S Sport",
-    "poster": "http://clbtw.net/static/logos/canais/sportv2.png",
-    "background": "http://clbtw.net/static/logos/canais/sportv2.png",
-    "logo": "http://clbtw.net/static/logos/canais/sportv2.png",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[TR] S Sport — iracema_esportes_tv.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/276093.ts"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_comedy_central_td.json)",
+    "url": "http://team-tv.co:81/comedy/index.m3u8"
   }
 }

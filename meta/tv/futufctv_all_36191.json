@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36191",
+    "type": "tv",
+    "name": "Teleganés (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Teleganés (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8"
+  }
+}

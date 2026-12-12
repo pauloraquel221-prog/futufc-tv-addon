@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32854",
+    "type": "tv",
+    "name": "TSN 2 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TSN 2 (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://211.23.114.106:8505/http/61.221.81.94:8088/hls/73/815/ch50.m3u8"
+  }
+}

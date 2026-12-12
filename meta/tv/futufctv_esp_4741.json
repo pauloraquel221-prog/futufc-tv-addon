@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_4741",
+    "type": "tv",
+    "name": "Stingray Soccer Anthems (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Stingray Soccer Anthems (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://lotus.stingray.com/manifest/ose-347ads-montreal/samsungtvplus/master.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_825",
+    "type": "tv",
+    "name": "H2 HD",
+    "poster": "https://img.onetv.plus/icones_channels/H2_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/H2_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/H2_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "H2 HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/437978.ts"
+  }
+}

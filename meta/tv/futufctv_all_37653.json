@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37653",
+    "type": "tv",
+    "name": "SKI TV (1080p) [Not 24/7]",
+    "poster": "https://i.imgur.com/S6qgwLG.png",
+    "background": "https://i.imgur.com/S6qgwLG.png",
+    "logo": "https://i.imgur.com/S6qgwLG.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SKI TV (1080p) [Not 24/7] — FUTUFCTV (sports.m3u)",
+    "url": "https://d2xeo83q8fcni6.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/SkiTV-SportsTribal/193.m3u8"
+  }
+}

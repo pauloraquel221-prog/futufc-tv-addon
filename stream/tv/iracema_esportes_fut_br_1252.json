@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[CA] SportsNet World",
-      "url": "https://tvpi.travny.workers.dev/tvphistoria.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "DAZN 3 (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-ID/sphere_by_lionsgate_8d6be540.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

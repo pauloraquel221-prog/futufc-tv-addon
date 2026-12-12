@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3268",
     "type": "tv",
-    "name": "GLOBO TV RBS PORTO ALEGRE",
-    "poster": "http://lgfp.one/VFI",
-    "background": "http://lgfp.one/VFI",
-    "logo": "http://lgfp.one/VFI",
+    "name": "[USA] NBA [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "GLOBO TV RBS PORTO ALEGRE — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/365.m3u8"
+    "description": "[USA] NBA [oneplay] — FUTUFCTV (iracema_esportes_3156_usa_nba.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431168.ts"
   }
 }

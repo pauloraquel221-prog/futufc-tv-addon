@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35977",
+    "type": "tv",
+    "name": "AM Canal",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "AM Canal — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://streaming.bitsur.cl:3534/live/vdo1102live.m3u8"
+  }
+}

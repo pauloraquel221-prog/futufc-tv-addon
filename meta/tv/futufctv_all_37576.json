@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37576",
+    "type": "tv",
+    "name": "Monster Jam (720p)",
+    "poster": "https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png",
+    "background": "https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Monster Jam (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8"
+  }
+}

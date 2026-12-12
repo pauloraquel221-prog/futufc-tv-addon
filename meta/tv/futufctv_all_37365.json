@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37365",
+    "type": "tv",
+    "name": "DiviSport (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DiviSport (1080p) — FUTUFCTV (ativo_TODOS_CANAIS_GLOBAIS_PREMIUM.m3u)",
+    "url": "http://stream.mcquack.net/457/index.m3u8"
+  }
+}

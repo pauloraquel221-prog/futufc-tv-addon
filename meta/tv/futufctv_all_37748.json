@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37748",
+    "type": "tv",
+    "name": "USA Network (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "USA Network (720p) — FUTUFCTV (sports.m3u)",
+    "url": "http://190.197.41.183/USA_NETWORK/index.m3u8"
+  }
+}

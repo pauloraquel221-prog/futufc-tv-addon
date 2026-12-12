@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1727",
+    "type": "tv",
+    "name": "The Crown",
+    "poster": "https://image.tmdb.org/t/p/w500/8fm76nc1eDF8T9ciPS0Bi8ogriz.png",
+    "background": "https://image.tmdb.org/t/p/w500/8fm76nc1eDF8T9ciPS0Bi8ogriz.png",
+    "logo": "https://image.tmdb.org/t/p/w500/8fm76nc1eDF8T9ciPS0Bi8ogriz.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "The Crown — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2343010.ts"
+  }
+}

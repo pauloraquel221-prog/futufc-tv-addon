@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8760",
+    "type": "tv",
+    "name": "Bandamax (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Bandamax (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://181.78.106.127:5000/play/ca064/index.m3u8"
+  }
+}

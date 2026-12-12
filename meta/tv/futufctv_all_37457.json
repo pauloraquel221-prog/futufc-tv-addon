@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37457",
+    "type": "tv",
+    "name": "DeporTV (1080p)",
+    "poster": "https://i.imgur.com/THk9ARS.png",
+    "background": "https://i.imgur.com/THk9ARS.png",
+    "logo": "https://i.imgur.com/THk9ARS.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DeporTV (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://158.172.155.130:8000/play/a09y/index.m3u8"
+  }
+}

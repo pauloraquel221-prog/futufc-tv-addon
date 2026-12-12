@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3453",
     "type": "tv",
-    "name": "[USA] Marquee Sports Plus HD",
-    "poster": "http://lgfp.one/WQK5",
-    "background": "http://lgfp.one/WQK5",
-    "logo": "http://lgfp.one/WQK5",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] Marquee Sports Plus HD — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/121121.m3u8"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_el_camino_tv_td.json)",
+    "url": "https://5d32e2b9b7eed.streamlock.net:4443/ectv/ectv/playlist.m3u8"
   }
 }

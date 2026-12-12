@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_4908",
+    "type": "tv",
+    "name": "Premiere 5 SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Premiere_FC_logo.svg/600px-Premiere_FC_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Premiere 5 SD — FUTUFCTV (meu_futebol_clbtw.m3u)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72252.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_9707",
+    "type": "tv",
+    "name": "Univision Latin America (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "Univision Latin America (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://190.93.224.42/UNIVISION/index.m3u8"
+  }
+}

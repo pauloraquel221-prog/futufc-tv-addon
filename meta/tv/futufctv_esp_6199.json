@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6199",
+    "type": "tv",
+    "name": "Arena Sport (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Arena Sport (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://rgelive.akamaized.net/hls/live/2043151/radiolive/playlist.m3u8"
+  }
+}

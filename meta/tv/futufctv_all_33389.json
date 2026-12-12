@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33389",
+    "type": "tv",
+    "name": "FIVE TV",
+    "poster": "https://i.ibb.co/DPTYZw54/file-000000001c04720e912ad552117bd16f.png",
+    "background": "https://i.ibb.co/DPTYZw54/file-000000001c04720e912ad552117bd16f.png",
+    "logo": "https://i.ibb.co/DPTYZw54/file-000000001c04720e912ad552117bd16f.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FIVE TV — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://panel.host-live.com:19360/8118/8118.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_630",
     "type": "tv",
-    "name": "[ES] Movistar Liga De Campeones 8",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[ES] Movistar LaLiga 4",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ES] Movistar Liga De Campeones 8 — meu_futebol.json",
-    "url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8"
+    "description": "[ES] Movistar LaLiga 4 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434525.m3u8"
   }
 }

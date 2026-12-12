@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33636",
+    "type": "tv",
+    "name": "TSN (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TSN (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://epg.pw/stream/8ad045860c27937ea51c9e445ee19109fe1cc6055d76af17b4dffd7931a946b8.m3u8"
+  }
+}

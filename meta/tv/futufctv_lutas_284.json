@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_lutas_284",
+    "type": "tv",
+    "name": "Fight Network (1080p)",
+    "poster": "https://i.imgur.com/vlKPZHR.png",
+    "background": "https://i.imgur.com/vlKPZHR.png",
+    "logo": "https://i.imgur.com/vlKPZHR.png",
+    "posterShape": "landscape",
+    "genres": [
+      "UFC, MMA & Lutas",
+      "FUTUFCTV"
+    ],
+    "description": "Fight Network (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8"
+  }
+}

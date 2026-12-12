@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33188",
+    "type": "tv",
+    "name": "Sportsnet (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet (M3U8) — FUTUFCTV (gerada_preview.m3u)",
+    "url": "http://fl2.moveonjoy.com/CARTOON_NETWORK/index.m3u8"
+  }
+}

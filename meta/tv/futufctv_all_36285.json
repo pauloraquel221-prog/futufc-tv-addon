@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36285",
+    "type": "tv",
+    "name": "Sony Entertainment Television HD (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sony Entertainment Television HD (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://38.96.178.205/SONYHD/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6548",
+    "type": "tv",
+    "name": "M Sports (1080p)",
+    "poster": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png",
+    "background": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png",
+    "logo": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "M Sports (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://cdn.rabta.stream/M-Sports/index.m3u8"
+  }
+}

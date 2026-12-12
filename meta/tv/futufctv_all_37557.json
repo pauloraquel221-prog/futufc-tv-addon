@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37557",
+    "type": "tv",
+    "name": "L'Equipe (1080p)",
+    "poster": "https://i.imgur.com/t35zhM9.png",
+    "background": "https://i.imgur.com/t35zhM9.png",
+    "logo": "https://i.imgur.com/t35zhM9.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "L'Equipe (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8"
+  }
+}

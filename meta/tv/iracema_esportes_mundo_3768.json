@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3768",
     "type": "tv",
-    "name": "SportyNet 2 FHD [H265]",
-    "poster": "https://img.faz-o-eli.online/sportynet.png",
-    "background": "https://img.faz-o-eli.online/sportynet.png",
-    "logo": "https://img.faz-o-eli.online/sportynet.png",
+    "name": "FUTUFC Canais [FHD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SportyNet 2 FHD [H265] — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184578.ts"
+    "description": "FUTUFC Canais [FHD] — FUTUFCTV (iracema_esportes_globo_ma_mirante_imperatriz_nm_235522_m3u8.json)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235524.m3u8"
   }
 }

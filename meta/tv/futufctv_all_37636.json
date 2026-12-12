@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37636",
+    "type": "tv",
+    "name": "Red Bull TV SD (1080p)",
+    "poster": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
+    "background": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
+    "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Red Bull TV SD (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1436",
+    "type": "tv",
+    "name": "Arrow",
+    "poster": "https://image.tmdb.org/t/p/w500/4iUVM06fZsEdlo1yYNBMVSOwfcR.png",
+    "background": "https://image.tmdb.org/t/p/w500/4iUVM06fZsEdlo1yYNBMVSOwfcR.png",
+    "logo": "https://image.tmdb.org/t/p/w500/4iUVM06fZsEdlo1yYNBMVSOwfcR.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Arrow — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342425.ts"
+  }
+}

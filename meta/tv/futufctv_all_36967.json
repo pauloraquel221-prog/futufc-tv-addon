@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36967",
+    "type": "tv",
+    "name": "HMI PROMZ NEWS (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HMI PROMZ NEWS (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8"
+  }
+}

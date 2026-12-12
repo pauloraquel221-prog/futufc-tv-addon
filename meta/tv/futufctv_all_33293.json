@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33293",
+    "type": "tv",
+    "name": "De Pelicula US (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/DPel%C3%ADcula_2021.svg/960px-DPel%C3%ADcula_2021.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/DPel%C3%ADcula_2021.svg/960px-DPel%C3%ADcula_2021.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/DPel%C3%ADcula_2021.svg/960px-DPel%C3%ADcula_2021.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "De Pelicula US (720p) — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://138.121.15.230:9002/DEPELICULA/index.m3u8"
+  }
+}

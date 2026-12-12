@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37662",
+    "type": "tv",
+    "name": "Sony Sports Ten 4 Kannada (576p)",
+    "poster": "https://jiotvimages.cdn.jio.com/dare_images/images/SonyTen4Kan.png",
+    "background": "https://jiotvimages.cdn.jio.com/dare_images/images/SonyTen4Kan.png",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/SonyTen4Kan.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sony Sports Ten 4 Kannada (576p) — FUTUFCTV (sports.m3u)",
+    "url": "http://103.151.60.162:2122/play/a021/index.m3u8?hls"
+  }
+}

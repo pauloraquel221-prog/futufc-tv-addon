@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_68",
     "type": "tv",
-    "name": "[ARG] ESPN Extra",
+    "name": "ESPN 4 (HLS)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ARG] ESPN Extra — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434361.m3u8"
+    "description": "ESPN 4 (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8"
   }
 }

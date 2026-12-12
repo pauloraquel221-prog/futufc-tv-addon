@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2891",
     "type": "tv",
-    "name": "FIGHT NETWORK",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Tigo Sports (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "FIGHT NETWORK — meu_futebol.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71960.ts"
+    "description": "Tigo Sports (M3U) — FUTUFCTV (listag.json)",
+    "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
   }
 }

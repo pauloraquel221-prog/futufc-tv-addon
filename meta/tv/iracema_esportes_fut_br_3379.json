@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3379",
     "type": "tv",
-    "name": "[USA] Fox Sports College Central HD",
-    "poster": "http://lgfp.one/WGT6",
-    "background": "http://lgfp.one/WGT6",
-    "logo": "http://lgfp.one/WGT6",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] Fox Sports College Central HD — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431526.m3u8"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_dog_the_bounty_hunter_td.json)",
+    "url": "https://amg00276-amg00276c11-rakuten-uk-3446.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-dogthebountyhunterall-rakutenuk/playlist.m3u8"
   }
 }

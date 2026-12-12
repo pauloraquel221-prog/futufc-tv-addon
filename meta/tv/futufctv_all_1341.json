@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1341",
+    "type": "tv",
+    "name": "Rtp Noticias HD",
+    "poster": "https://i.imgur.com/ZtCm9wM.jpeg",
+    "background": "https://i.imgur.com/ZtCm9wM.jpeg",
+    "logo": "https://i.imgur.com/ZtCm9wM.jpeg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Rtp Noticias HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2341201.ts"
+  }
+}

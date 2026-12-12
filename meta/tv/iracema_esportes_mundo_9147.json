@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_9147",
+    "type": "tv",
+    "name": "OneFootball 1 FHD",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "OneFootball 1 FHD — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://61.221.215.25:8800/hls/1/index.m3u8"
+  }
+}

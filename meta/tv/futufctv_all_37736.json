@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37736",
+    "type": "tv",
+    "name": "TVMatic Fight (720p)",
+    "poster": "https://i.imgur.com/l5PBcKN.png",
+    "background": "https://i.imgur.com/l5PBcKN.png",
+    "logo": "https://i.imgur.com/l5PBcKN.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVMatic Fight (720p) — FUTUFCTV (sports.m3u)",
+    "url": "http://cdn.tvmatic.net/fight.m3u8"
+  }
+}

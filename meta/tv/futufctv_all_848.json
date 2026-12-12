@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_848",
+    "type": "tv",
+    "name": "DISCOVERY TLC SD",
+    "poster": "https://img.onetv.plus/icones_channels/TLC_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/TLC_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/TLC_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DISCOVERY TLC SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438035.ts"
+  }
+}

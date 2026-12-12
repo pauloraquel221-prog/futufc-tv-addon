@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6566",
+    "type": "tv",
+    "name": "Pluto TV Sport (Germany)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2020.svg/600px-Pluto_TV_logo_2020.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Pluto TV Sport (Germany) — FUTUFCTV (sports.m3u)",
+    "url": "https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8"
+  }
+}

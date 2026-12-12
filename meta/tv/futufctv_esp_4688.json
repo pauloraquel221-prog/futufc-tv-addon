@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_4688",
+    "type": "tv",
+    "name": "Fox News Channel (144p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Fox News Channel (144p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "http://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8"
+  }
+}

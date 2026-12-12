@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1621",
     "type": "tv",
-    "name": "[DE] Magenta Sport 2",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "FUTUFC Canais [FHD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] Magenta Sport 2 — iracema_esportes_tv.json",
-    "url": "https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8"
+    "description": "FUTUFC Canais [FHD] — FUTUFCTV (iracema_esportes_combate_nm_438043_m3u8.json)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438039.m3u8"
   }
 }

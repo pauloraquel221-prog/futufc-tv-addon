@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33311",
+    "type": "tv",
+    "name": "ID HD",
+    "poster": "https://commons.wikimedia.org/wiki/File:ID_HD_logo_2017.jpg",
+    "background": "https://commons.wikimedia.org/wiki/File:ID_HD_logo_2017.jpg",
+    "logo": "https://commons.wikimedia.org/wiki/File:ID_HD_logo_2017.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ID HD — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://181.224.200.5:2277/play/a00m/index.m3u8"
+  }
+}

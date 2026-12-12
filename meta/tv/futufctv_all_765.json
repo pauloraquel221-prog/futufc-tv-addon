@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_765",
+    "type": "tv",
+    "name": "CANÇÃO NOVA HD",
+    "poster": "https://img.onetv.plus/icones_channels/Cancao_Nova.png",
+    "background": "https://img.onetv.plus/icones_channels/Cancao_Nova.png",
+    "logo": "https://img.onetv.plus/icones_channels/Cancao_Nova.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CANÇÃO NOVA HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/236024.ts"
+  }
+}

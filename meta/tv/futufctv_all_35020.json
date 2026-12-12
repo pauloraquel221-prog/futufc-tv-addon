@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35020",
+    "type": "tv",
+    "name": "TV Centro 27.2 HD (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Centro 27.2 HD (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8"
+  }
+}

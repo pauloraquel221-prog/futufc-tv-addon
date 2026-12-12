@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34556",
+    "type": "tv",
+    "name": "SIC TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SIC TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8"
+  }
+}

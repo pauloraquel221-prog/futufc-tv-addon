@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_653",
     "type": "tv",
-    "name": "[FR] beIN Sport MAX 4",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[ES] Movistar Liga De Campeones 4 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] beIN Sport MAX 4 — meu_futebol.json",
-    "url": "http://181.78.49.113:9999/play/a01i/index.m3u8"
+    "description": "[ES] Movistar Liga De Campeones 4 [oneplay] — FUTUFCTV (iracema_esportes_2387_es_movistar_liga_de_campeones_4.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434528.ts"
   }
 }

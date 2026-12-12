@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6611",
+    "type": "tv",
+    "name": "Sport TV+",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sport TV+ — FUTUFCTV (sports.m3u)",
+    "url": "http://znty.dyndns.org:5010/hls/sportv+.m3u8"
+  }
+}

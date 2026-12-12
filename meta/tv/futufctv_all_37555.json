@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37555",
+    "type": "tv",
+    "name": "Kozoom TV (1080p)",
+    "poster": "https://i.imgur.com/M1Ee79b.png",
+    "background": "https://i.imgur.com/M1Ee79b.png",
+    "logo": "https://i.imgur.com/M1Ee79b.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Kozoom TV (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8"
+  }
+}

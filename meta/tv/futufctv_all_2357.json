@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2357",
+    "type": "tv",
+    "name": "REDE MINAS SD",
+    "poster": "https://img.onetv.plus/icones_channels/REDE_MINAS.png",
+    "background": "https://img.onetv.plus/icones_channels/REDE_MINAS.png",
+    "logo": "https://img.onetv.plus/icones_channels/REDE_MINAS.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "REDE MINAS SD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/1774443.ts"
+  }
+}

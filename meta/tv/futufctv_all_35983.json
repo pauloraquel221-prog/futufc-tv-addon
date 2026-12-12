@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35983",
+    "type": "tv",
+    "name": "El Canal Feliz (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "El Canal Feliz (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://streaming.multicontenidos.cl:8081/live/canalfeliz/playlist.m3u8"
+  }
+}

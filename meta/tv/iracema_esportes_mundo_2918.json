@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2918",
     "type": "tv",
-    "name": "Globo EPTV Campinas SD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "TNT Sports 1 (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo EPTV Campinas SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131210.ts"
+    "description": "TNT Sports 1 (M3U) — FUTUFCTV (listag.json)",
+    "url": "https://varun-iptv.netlify.app/m3u/discoverybengali.m3u8"
   }
 }

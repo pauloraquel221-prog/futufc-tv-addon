@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2182",
     "type": "tv",
-    "name": "[USA] Off the Record",
-    "poster": "https://img.faz-o-eli.online/record.png",
-    "background": "https://img.faz-o-eli.online/record.png",
-    "logo": "https://img.faz-o-eli.online/record.png",
+    "name": "[FR] RMC Sport 1 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] Off the Record — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/56179.m3u8"
+    "description": "[FR] RMC Sport 1 [oneplay] — FUTUFCTV (iracema_esportes_2753_fr_rmc_sport_1.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435320.ts"
   }
 }

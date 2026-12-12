@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Prime Video 1",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/123577.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Claro Sports 1 (M3U)",
+      "url": "https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8?PlaylistM3UCL",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

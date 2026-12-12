@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37579",
+    "type": "tv",
+    "name": "Movistar Deportes (1080p)",
+    "poster": "https://i.imgur.com/Zt3iE86.png",
+    "background": "https://i.imgur.com/Zt3iE86.png",
+    "logo": "https://i.imgur.com/Zt3iE86.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Movistar Deportes (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://45.4.1.201:8000/play/a13e/index.m3u8"
+  }
+}

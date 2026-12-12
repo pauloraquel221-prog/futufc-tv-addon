@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9537",
+    "type": "tv",
+    "name": "SPORTS [LISTA] • HD 720p [104]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "SPORTS [LISTA] • HD 720p [104] — FUTUFCTV (iracema_esportes_full_1041_nba_tv.json)",
+    "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8864",
+    "type": "tv",
+    "name": "DD Sports HD (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "DD Sports HD (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+  }
+}

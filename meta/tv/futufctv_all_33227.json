@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33227",
+    "type": "tv",
+    "name": "HBO Family",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/11d0e5a776c6.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/11d0e5a776c6.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/11d0e5a776c6.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HBO Family — FUTUFCTV (lista1.m3u)",
+    "url": "http://181.78.82.130:8000/play/a0l6/index.m3u8"
+  }
+}

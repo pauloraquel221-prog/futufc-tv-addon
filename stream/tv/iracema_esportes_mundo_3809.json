@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "TV Globo Brasilia (1080p)",
-      "url": "http://79.127.238.228:14173/",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC • Ao Vivo",
+      "url": "http://181.78.49.113:9999/play/a01i/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

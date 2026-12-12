@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Globo NSC TV Joinville HD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131167.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Астрахань.Ru Sport (720p)",
+      "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

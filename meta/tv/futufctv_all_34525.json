@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34525",
+    "type": "tv",
+    "name": "Band Sports (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rede_Bandeirantes_logo.svg/600px-Rede_Bandeirantes_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Band Sports (720p) — FUTUFCTV (listag.m3u)",
+    "url": "http://45.162.64.114/BAND_SPORTS/index.m3u8"
+  }
+}

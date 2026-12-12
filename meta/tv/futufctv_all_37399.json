@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37399",
+    "type": "tv",
+    "name": "Arena4",
+    "poster": "https://i.imgur.com/uAaQDr6.png",
+    "background": "https://i.imgur.com/uAaQDr6.png",
+    "logo": "https://i.imgur.com/uAaQDr6.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Arena4 — FUTUFCTV (sports.m3u)",
+    "url": "http://88.212.7.14/live/arena4/index.m3u8"
+  }
+}

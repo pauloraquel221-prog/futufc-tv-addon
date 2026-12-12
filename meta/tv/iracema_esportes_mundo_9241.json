@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_9241",
+    "type": "tv",
+    "name": "Realitatea Sportiva (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "Realitatea Sportiva (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8"
+  }
+}

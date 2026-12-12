@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37547",
+    "type": "tv",
+    "name": "Inter TV (Italy) (1080p)",
+    "poster": "https://i.imgur.com/FUTqh2L.png",
+    "background": "https://i.imgur.com/FUTqh2L.png",
+    "logo": "https://i.imgur.com/FUTqh2L.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Inter TV (Italy) (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8"
+  }
+}

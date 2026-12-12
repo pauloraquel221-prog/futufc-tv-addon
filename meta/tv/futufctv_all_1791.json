@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1791",
+    "type": "tv",
+    "name": "Metropole FM 101.3 - BA",
+    "poster": "https://cdn.instant.audio/images/logos/radiosaovivo-net/metropole.png",
+    "background": "https://cdn.instant.audio/images/logos/radiosaovivo-net/metropole.png",
+    "logo": "https://cdn.instant.audio/images/logos/radiosaovivo-net/metropole.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Metropole FM 101.3 - BA — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2386489.ts"
+  }
+}

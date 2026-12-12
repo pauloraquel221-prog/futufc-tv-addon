@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33298",
+    "type": "tv",
+    "name": "A&E HD",
+    "poster": "https://commons.wikimedia.org/wiki/File:A%26E_HD.png",
+    "background": "https://commons.wikimedia.org/wiki/File:A%26E_HD.png",
+    "logo": "https://commons.wikimedia.org/wiki/File:A%26E_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "A&E HD — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3375"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1662",
+    "type": "tv",
+    "name": "Febre do Ouro",
+    "poster": "https://image.tmdb.org/t/p/w500/7QtMTYieyexPz2oqQ3DSwtC23ZF.png",
+    "background": "https://image.tmdb.org/t/p/w500/7QtMTYieyexPz2oqQ3DSwtC23ZF.png",
+    "logo": "https://image.tmdb.org/t/p/w500/7QtMTYieyexPz2oqQ3DSwtC23ZF.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Febre do Ouro — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342945.ts"
+  }
+}

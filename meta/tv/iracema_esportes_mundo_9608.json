@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_9608",
+    "type": "tv",
+    "name": "SportsMax (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "SportsMax (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://cdnlive.klicgo.net/hrmax/live/chunklist_w713107667.m3u8"
+  }
+}

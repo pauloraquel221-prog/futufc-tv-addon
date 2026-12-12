@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33441",
+    "type": "tv",
+    "name": "Canal 9 Link",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal 9 Link — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8"
+  }
+}

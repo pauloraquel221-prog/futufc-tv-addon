@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35904",
+    "type": "tv",
+    "name": "EUTV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "EUTV (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
+  }
+}

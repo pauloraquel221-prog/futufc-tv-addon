@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_529",
+    "type": "tv",
+    "name": "RECORD NEWS FHD",
+    "poster": "https://img.onetv.plus/icones_channels/Record_News_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Record_News_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Record_News_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RECORD NEWS FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/234191.ts"
+  }
+}

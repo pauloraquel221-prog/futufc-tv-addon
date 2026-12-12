@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2494",
+    "type": "tv",
+    "name": "NSPORTS HD",
+    "poster": "https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png",
+    "background": "https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png",
+    "logo": "https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "NSPORTS HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/233152.ts"
+  }
+}

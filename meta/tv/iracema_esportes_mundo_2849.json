@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2849",
     "type": "tv",
-    "name": "Canal Goat 2 FHD",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Sport 1",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Canal Goat 2 FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/242172.ts"
+    "description": "Sport 1 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://88.212.7.14/live/sport1_hun/index.m3u8"
   }
 }

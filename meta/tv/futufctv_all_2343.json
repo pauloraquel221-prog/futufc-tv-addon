@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2343",
+    "type": "tv",
+    "name": "CANAL FUTURA HD",
+    "poster": "https://cdn.mitvstatic.com/channels/br_futura-hd_m.png",
+    "background": "https://cdn.mitvstatic.com/channels/br_futura-hd_m.png",
+    "logo": "https://cdn.mitvstatic.com/channels/br_futura-hd_m.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CANAL FUTURA HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/1773697.ts"
+  }
+}

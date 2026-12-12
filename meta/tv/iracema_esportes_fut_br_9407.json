@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9407",
+    "type": "tv",
+    "name": "RMC Sport 4 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "RMC Sport 4 (HLS) — FUTUFCTV (listag.json)",
+    "url": "http://static.france24.com:80/live/F24_FR_HI_HLS/live_tv.m3u8"
+  }
+}

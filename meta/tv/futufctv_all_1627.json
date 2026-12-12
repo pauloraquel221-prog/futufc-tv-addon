@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1627",
+    "type": "tv",
+    "name": "O Novo Show do Pica-Pau",
+    "poster": "https://image.tmdb.org/t/p/w500/cns7dHsouZO1p4daS6WQFIIA5a3.png",
+    "background": "https://image.tmdb.org/t/p/w500/cns7dHsouZO1p4daS6WQFIIA5a3.png",
+    "logo": "https://image.tmdb.org/t/p/w500/cns7dHsouZO1p4daS6WQFIIA5a3.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "O Novo Show do Pica-Pau — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342678.ts"
+  }
+}

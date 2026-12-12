@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1554",
+    "type": "tv",
+    "name": "Vidrados",
+    "poster": "https://img.onetv.plus/icones_channels/VIDRADOS.png",
+    "background": "https://img.onetv.plus/icones_channels/VIDRADOS.png",
+    "logo": "https://img.onetv.plus/icones_channels/VIDRADOS.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Vidrados — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342543.ts"
+  }
+}

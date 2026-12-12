@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34769",
+    "type": "tv",
+    "name": "TV Marajoara (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Marajoara (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8"
+  }
+}

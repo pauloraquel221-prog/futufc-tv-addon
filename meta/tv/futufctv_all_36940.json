@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36940",
+    "type": "tv",
+    "name": "Canal de la Fe (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal de la Fe (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/dad6a736-9efb-40ce-89b6-81d1d54f92bd/master.m3u8"
+  }
+}

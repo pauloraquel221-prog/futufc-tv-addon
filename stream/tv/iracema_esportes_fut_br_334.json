@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "GLOBO PETROLINA PE",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/333836.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] Amazon Prime Video 1",
+      "url": "http://181.209.38.115:8000/play/a00j/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

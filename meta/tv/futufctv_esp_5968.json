@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5968",
+    "type": "tv",
+    "name": "Tigo Sports (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Tigo Sports (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8"
+  }
+}

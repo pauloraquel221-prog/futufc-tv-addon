@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33313",
+    "type": "tv",
+    "name": "Discovery Turbo",
+    "poster": "https://commons.wikimedia.org/wiki/File:Discovery_Turbo_logo.svg",
+    "background": "https://commons.wikimedia.org/wiki/File:Discovery_Turbo_logo.svg",
+    "logo": "https://commons.wikimedia.org/wiki/File:Discovery_Turbo_logo.svg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Discovery Turbo — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3344"
+  }
+}

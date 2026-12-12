@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2989",
     "type": "tv",
-    "name": "Globo NSC TV Criciuma HD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "Win Sports (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo NSC TV Criciuma HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/135427.ts"
+    "description": "Win Sports (M3U8) — FUTUFCTV (listag.json)",
+    "url": "http://179.1.87.75:8098/play/a0dr/index.m3u8"
   }
 }

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[ES] beIN Sports ñ",
-      "url": "http://92.114.85.87:8014/play/a00a/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] Sky Sport Golf FHD",
+      "url": "http://92.114.85.87:8014/play/a004/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

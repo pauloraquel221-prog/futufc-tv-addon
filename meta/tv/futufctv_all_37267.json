@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37267",
+    "type": "tv",
+    "name": "Estepona Televisión (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Estepona Televisión (720p) — FUTUFCTV (ativo_es.m3u)",
+    "url": "https://cloudvideo.servers10.com:8081/8022/index.m3u8"
+  }
+}

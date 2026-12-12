@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_31859",
+    "type": "tv",
+    "name": "Fox Soul (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Fox Soul (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://foxsoul-vizio.amagi.tv/playlist.m3u8"
+  }
+}

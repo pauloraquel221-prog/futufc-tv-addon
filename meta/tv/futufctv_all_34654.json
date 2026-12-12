@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34654",
+    "type": "tv",
+    "name": "Padre Pio TV (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Padre Pio TV (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8"
+  }
+}

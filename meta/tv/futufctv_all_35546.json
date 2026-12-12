@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35546",
+    "type": "tv",
+    "name": "Canal Esporte",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal Esporte — FUTUFCTV (listag.m3u)",
+    "url": "https://op-group1-swiftservehd-1.dens.tv/h/h250/index.m3u8"
+  }
+}

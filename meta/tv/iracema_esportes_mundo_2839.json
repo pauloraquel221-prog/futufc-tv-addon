@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2839",
     "type": "tv",
-    "name": "Brasileirao Serie C 3 HD",
-    "poster": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
-    "background": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
-    "logo": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+    "name": "Setanta Sports+ (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Brasileirao Serie C 3 HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/157414.ts"
+    "description": "Setanta Sports+ (RTMP) — FUTUFCTV (listag.json)",
+    "url": "https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8"
   }
 }

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "HBO Max MOSAICO DA CHAMPIONS [HD]",
-      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "https://rjrfame-ioriver-cdn.encoders.immergo.tv/master.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

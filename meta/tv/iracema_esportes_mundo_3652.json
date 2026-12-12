@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3652",
     "type": "tv",
-    "name": "SBT Rede Massa PR HD",
-    "poster": "http://clbtw.net/static/logos/canais/sbt.png",
-    "background": "http://clbtw.net/static/logos/canais/sbt.png",
-    "logo": "http://clbtw.net/static/logos/canais/sbt.png",
+    "name": "FUTUFC Canais [4K]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Rede Massa PR HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72305.ts"
+    "description": "FUTUFC Canais [4K] — FUTUFCTV (iracema_esportes_espn_4k_http_minhamelhordns_vip_80_41625496_52949419_231459.json)",
+    "url": "http://minhamelhordns.vip:80/41625496/52949419/231459"
   }
 }

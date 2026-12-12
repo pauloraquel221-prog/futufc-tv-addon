@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_lutas_ppv_1313",
+    "type": "tv",
+    "name": "FUTUFC TD [HD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "UFC, MMA & Lutas",
+      "FUTUFCTV"
+    ],
+    "description": "FUTUFC TD [HD] — FUTUFCTV (iracema_esportes_tv_slo_2_td.json)",
+    "url": "https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8"
+  }
+}

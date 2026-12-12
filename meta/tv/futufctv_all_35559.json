@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35559",
+    "type": "tv",
+    "name": "Astraltv",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/astraltv.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/astraltv.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/astraltv.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Astraltv — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://isaocorp.cloudecast.com/astraltv/tracks-v1a1/mono.m3u8"
+  }
+}

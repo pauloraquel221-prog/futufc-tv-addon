@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35490",
+    "type": "tv",
+    "name": "Chino Hills City TV Channel 3/41 (360p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Chino Hills City TV Channel 3/41 (360p) — FUTUFCTV (listag.m3u)",
+    "url": "https://edge-f.swagit.com/live/chinohillsca/live-1-a/playlist.m3u8"
+  }
+}

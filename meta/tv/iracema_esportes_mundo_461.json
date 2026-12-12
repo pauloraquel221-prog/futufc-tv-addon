@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_461",
     "type": "tv",
-    "name": "[DE] Sky Sport Bundesliga FHD",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[DE] Sky Sport Bundesliga 6",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] Sky Sport Bundesliga FHD — meu_futebol.json",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/431534.m3u8"
+    "description": "[DE] Sky Sport Bundesliga 6 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://191.97.49.82:8001/play/a00m/index.m3u8"
   }
 }

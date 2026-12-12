@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1340",
+    "type": "tv",
+    "name": "Record News HD",
+    "poster": "http://top-logos.xyz/pt/recordnews.png",
+    "background": "http://top-logos.xyz/pt/recordnews.png",
+    "logo": "http://top-logos.xyz/pt/recordnews.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Record News HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2341200.ts"
+  }
+}

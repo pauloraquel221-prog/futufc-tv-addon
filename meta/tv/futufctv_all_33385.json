@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33385",
+    "type": "tv",
+    "name": "Bravo TV",
+    "poster": "https://geo.edge.pontiscloud.com:9002/images/2561/CH_LOGO/160/160/0/0/23653274077154.png",
+    "background": "https://geo.edge.pontiscloud.com:9002/images/2561/CH_LOGO/160/160/0/0/23653274077154.png",
+    "logo": "https://geo.edge.pontiscloud.com:9002/images/2561/CH_LOGO/160/160/0/0/23653274077154.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Bravo TV — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1013",
     "type": "tv",
-    "name": "beIN Sports XTRA en Espanol (1080p)",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[USA] Fox Sports HD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "beIN Sports XTRA en Espanol (1080p) — iracema_esportes_tv.json",
-    "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
+    "description": "[USA] Fox Sports HD — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431529.m3u8"
   }
 }

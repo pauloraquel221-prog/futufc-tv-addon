@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35273",
+    "type": "tv",
+    "name": "Szlagier TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Szlagier TV — FUTUFCTV (listag.m3u)",
+    "url": "http://92.114.85.87:8010/play/a00l/index.m3u8"
+  }
+}

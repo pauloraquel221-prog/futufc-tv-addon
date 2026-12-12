@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_77",
     "type": "tv",
-    "name": "[ARG] ESPN Premium",
+    "name": "ESPN 4 (M3U8)",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ARG] ESPN Premium — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434176.m3u8"
+    "description": "ESPN 4 (M3U8) — FUTUFCTV (listag.json)",
+    "url": "http://179.1.87.75:8098/play/a0ge/index.m3u8"
   }
 }

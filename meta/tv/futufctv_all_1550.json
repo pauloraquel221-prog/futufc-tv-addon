@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1550",
+    "type": "tv",
+    "name": "The Voice Brasil",
+    "poster": "https://image.tmdb.org/t/p/w500/s2mJbAUtK02gA4QF1fgyEUGpiqZ.png",
+    "background": "https://image.tmdb.org/t/p/w500/s2mJbAUtK02gA4QF1fgyEUGpiqZ.png",
+    "logo": "https://image.tmdb.org/t/p/w500/s2mJbAUtK02gA4QF1fgyEUGpiqZ.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "The Voice Brasil — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342539.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37463",
+    "type": "tv",
+    "name": "Dynamo Kyiv TV (1080p)",
+    "poster": "https://i.imgur.com/ymxmyyG.png",
+    "background": "https://i.imgur.com/ymxmyyG.png",
+    "logo": "https://i.imgur.com/ymxmyyG.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Dynamo Kyiv TV (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://stream.mcquack.net/396/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_572",
+    "type": "tv",
+    "name": "SPACE FHD LEGENDADO",
+    "poster": "https://img.onetv.plus/icones_channels/SPACE_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/SPACE_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/SPACE_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SPACE FHD LEGENDADO — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235817.ts"
+  }
+}

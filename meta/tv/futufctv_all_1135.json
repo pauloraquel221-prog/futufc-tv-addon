@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1135",
+    "type": "tv",
+    "name": "CANAL RURAL HD 3",
+    "poster": "https://img.onetv.plus/icones_channels/Canal_Rural.png",
+    "background": "https://img.onetv.plus/icones_channels/Canal_Rural.png",
+    "logo": "https://img.onetv.plus/icones_channels/Canal_Rural.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CANAL RURAL HD 3 — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1770180.ts"
+  }
+}

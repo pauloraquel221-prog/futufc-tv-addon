@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_675",
     "type": "tv",
-    "name": "[FR] beIN SPORTS 5 MAX",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[ES] Movistar Liga De Campeones FHD",
+    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] beIN SPORTS 5 MAX — meu_futebol.json",
-    "url": "http://88.212.7.14/live/esp1_hun/index.m3u8"
+    "description": "[ES] Movistar Liga De Campeones FHD — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434252.m3u8"
   }
 }

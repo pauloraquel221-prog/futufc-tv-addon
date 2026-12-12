@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1607",
+    "type": "tv",
+    "name": "Johnny Test",
+    "poster": "https://image.tmdb.org/t/p/w500/mAoSwO1WtJQmISby9EBomF5Ybcf.png",
+    "background": "https://image.tmdb.org/t/p/w500/mAoSwO1WtJQmISby9EBomF5Ybcf.png",
+    "logo": "https://image.tmdb.org/t/p/w500/mAoSwO1WtJQmISby9EBomF5Ybcf.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Johnny Test — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342658.ts"
+  }
+}

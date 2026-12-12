@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_643",
     "type": "tv",
-    "name": "TV Globo Brasilia (1080p)",
+    "name": "Globo TV Rede Amazônica Cacoal",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "TV Globo Brasilia (1080p) — iracema_esportes_tv.json",
-    "url": "http://79.127.238.228:14173/"
+    "description": "Globo TV Rede Amazônica Cacoal — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/350662.m3u8"
   }
 }

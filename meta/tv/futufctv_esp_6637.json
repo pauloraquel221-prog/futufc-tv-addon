@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6637",
+    "type": "tv",
+    "name": "TVS Classic Sports (360p)",
+    "poster": "https://i.imgur.com/auR0Mi6.png",
+    "background": "https://i.imgur.com/auR0Mi6.png",
+    "logo": "https://i.imgur.com/auR0Mi6.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "TVS Classic Sports (360p) — FUTUFCTV (sports.m3u)",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_7415",
+    "type": "tv",
+    "name": "[DE] Magenta Sport 16",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[DE] Magenta Sport 16 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://181.78.49.113:9999/play/a06h/index.m3u8"
+  }
+}

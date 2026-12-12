@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35176",
+    "type": "tv",
+    "name": "Regio90 TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Regio90 TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://ms2.mx-cd.net/dtv-02/260-2403096/Regio90TV.smil/playlist.m3u8"
+  }
+}

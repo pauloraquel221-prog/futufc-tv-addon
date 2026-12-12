@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37688",
+    "type": "tv",
+    "name": "Sportivnyy (1080p)",
+    "poster": "https://i.imgur.com/ujS6mMo.png",
+    "background": "https://i.imgur.com/ujS6mMo.png",
+    "logo": "https://i.imgur.com/ujS6mMo.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sportivnyy (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://live-3.otcnet.ru/sportivny/index.m3u8"
+  }
+}

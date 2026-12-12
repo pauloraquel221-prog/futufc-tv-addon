@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "SBT TV JANGADEIRO",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433850.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "RAI Sport (HLS)",
+      "url": "https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

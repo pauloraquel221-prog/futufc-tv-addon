@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34470",
+    "type": "tv",
+    "name": "ITV4 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ITV4 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd08&isp=6"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37692",
+    "type": "tv",
+    "name": "Sqala TV (720p)",
+    "poster": "https://i.imgur.com/DJ05m8s.png",
+    "background": "https://i.imgur.com/DJ05m8s.png",
+    "logo": "https://i.imgur.com/DJ05m8s.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sqala TV (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8"
+  }
+}

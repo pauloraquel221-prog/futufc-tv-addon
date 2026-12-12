@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_444",
+    "type": "tv",
+    "name": "SBT GO - SERRA DOURADA FHD",
+    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SBT GO - SERRA DOURADA FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235966.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37733",
+    "type": "tv",
+    "name": "Turf Movil (720p)",
+    "poster": "https://i.imgur.com/TwIe4lK.png",
+    "background": "https://i.imgur.com/TwIe4lK.png",
+    "logo": "https://i.imgur.com/TwIe4lK.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Turf Movil (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id="
+  }
+}

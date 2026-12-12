@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2711",
+    "type": "tv",
+    "name": "DISCOVERY H&H FHD",
+    "poster": "https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png",
+    "background": "https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png",
+    "logo": "https://cdn.mitvstatic.com/channels/br_discovery-home-health-hd_m.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DISCOVERY H&H FHD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/438001.ts"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[ZA] SuperSport Cricket",
-      "url": "http://vaiagora.vip:80/live/NinoCaique/282TVWvdm/223831.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "http://181.78.12.119:16123/play/ch18/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

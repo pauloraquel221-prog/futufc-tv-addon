@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1705",
+    "type": "tv",
+    "name": "Meu Nome e Farah",
+    "poster": "https://image.tmdb.org/t/p/w500/v9Pq4jRuKMdCdwDaqEX8oM1TM3s.png",
+    "background": "https://image.tmdb.org/t/p/w500/v9Pq4jRuKMdCdwDaqEX8oM1TM3s.png",
+    "logo": "https://image.tmdb.org/t/p/w500/v9Pq4jRuKMdCdwDaqEX8oM1TM3s.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Meu Nome e Farah — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342988.ts"
+  }
+}

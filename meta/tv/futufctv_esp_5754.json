@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5754",
+    "type": "tv",
+    "name": "Sport TV (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sport TV (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "http://86.57.147.236/HLS/ctvby/playlist.m3u8"
+  }
+}

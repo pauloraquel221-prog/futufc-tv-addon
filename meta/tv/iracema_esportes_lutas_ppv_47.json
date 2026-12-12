@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_lutas_ppv_47",
     "type": "tv",
-    "name": "[USA] UFC",
+    "name": "[USA] PPV UFC FIGHT PASS",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] UFC — iracema_esportes_tv_combate_ppv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435709.m3u8"
+    "description": "[USA] PPV UFC FIGHT PASS — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
   }
 }

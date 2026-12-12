@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2349",
+    "type": "tv",
+    "name": "CANAL TV CULTURA HD",
+    "poster": "https://img.onetv.plus/icones_channels/TV_Cultura.png",
+    "background": "https://img.onetv.plus/icones_channels/TV_Cultura.png",
+    "logo": "https://img.onetv.plus/icones_channels/TV_Cultura.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CANAL TV CULTURA HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/235943.ts"
+  }
+}

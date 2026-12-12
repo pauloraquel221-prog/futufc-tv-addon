@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37396",
+    "type": "tv",
+    "name": "ADO TV (720p)",
+    "poster": "https://i.imgur.com/pxFamLr.png",
+    "background": "https://i.imgur.com/pxFamLr.png",
+    "logo": "https://i.imgur.com/pxFamLr.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ADO TV (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8"
+  }
+}

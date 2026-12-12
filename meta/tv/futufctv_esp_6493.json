@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6493",
+    "type": "tv",
+    "name": "Combate (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Combate (720p) — FUTUFCTV (sports.m3u)",
+    "url": "http://143.14.134.107/167/index.m3u8"
+  }
+}

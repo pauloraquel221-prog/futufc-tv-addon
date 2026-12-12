@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34522",
+    "type": "tv",
+    "name": "Canale 5 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canale 5 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8"
+  }
+}

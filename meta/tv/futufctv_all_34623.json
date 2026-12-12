@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34623",
+    "type": "tv",
+    "name": "TV Globo Brasilia (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Globo Brasilia (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "http://79.127.238.228:14173/"
+  }
+}

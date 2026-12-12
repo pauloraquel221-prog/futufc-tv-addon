@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33386",
+    "type": "tv",
+    "name": "EL TRECE",
+    "poster": "https://i.ibb.co/RT2dTYB/el-trece.png",
+    "background": "https://i.ibb.co/RT2dTYB/el-trece.png",
+    "logo": "https://i.ibb.co/RT2dTYB/el-trece.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "EL TRECE — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://livetrx01.vodgc.net/eltrecetv/index.m3u8"
+  }
+}

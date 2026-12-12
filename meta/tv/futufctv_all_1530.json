@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1530",
+    "type": "tv",
+    "name": "Game Shakers",
+    "poster": "https://image.tmdb.org/t/p/w500/p21S0BLFMCjncSbyb3LKu7lxgC2.png",
+    "background": "https://image.tmdb.org/t/p/w500/p21S0BLFMCjncSbyb3LKu7lxgC2.png",
+    "logo": "https://image.tmdb.org/t/p/w500/p21S0BLFMCjncSbyb3LKu7lxgC2.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Game Shakers — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342519.ts"
+  }
+}

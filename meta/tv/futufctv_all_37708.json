@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37708",
+    "type": "tv",
+    "name": "Talent TV (720p)",
+    "poster": "https://talenttv.lk/logo-footer.png",
+    "background": "https://talenttv.lk/logo-footer.png",
+    "logo": "https://talenttv.lk/logo-footer.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Talent TV (720p) — FUTUFCTV (sports.m3u)",
+    "url": "http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8"
+  }
+}

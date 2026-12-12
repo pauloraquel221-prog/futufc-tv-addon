@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35571",
+    "type": "tv",
+    "name": "Radio Picos Gospel",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/picosgospel.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/picosgospel.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/picosgospel.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Radio Picos Gospel — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://stream.zeno.fm/80ng4xm1r5quv"
+  }
+}

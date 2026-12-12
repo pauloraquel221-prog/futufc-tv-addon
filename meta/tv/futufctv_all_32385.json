@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32385",
+    "type": "tv",
+    "name": "Paramount+ (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Paramount+ (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://samuelgoldwyn-films-roku.amagi.tv/playlist.m3u8"
+  }
+}

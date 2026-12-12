@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34266",
+    "type": "tv",
+    "name": "Match! Arena (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Match! Arena (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8"
+  }
+}

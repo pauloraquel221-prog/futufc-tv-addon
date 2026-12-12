@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3238",
     "type": "tv",
-    "name": "[UK] GFN Football FHD",
-    "poster": "http://lgfp.one/WZC4",
-    "background": "http://lgfp.one/WZC4",
-    "logo": "http://lgfp.one/WZC4",
+    "name": "FUTUFC TV Top BR [FHD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[UK] GFN Football FHD — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TV Top BR [FHD] — FUTUFCTV (iracema_esportes_music_box_brasil_topbr_4_m3u8.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30176.m3u8"
   }
 }

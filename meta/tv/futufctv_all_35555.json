@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35555",
+    "type": "tv",
+    "name": "RedeTV! O Dia (PI)",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvodia.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvodia.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvodia.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RedeTV! O Dia (PI) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8"
+  }
+}

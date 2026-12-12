@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2854",
     "type": "tv",
-    "name": "[FR] beINsports 6 MAX",
-    "poster": "http://lgfp.one/WVH6",
-    "background": "http://lgfp.one/WVH6",
-    "logo": "http://lgfp.one/WVH6",
+    "name": "FUTUFC • Ao Vivo",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] beINsports 6 MAX — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/400057.m3u8"
+    "description": "FUTUFC • Ao Vivo — FUTUFCTV (iracema_esportes_fut_br_392.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330461.m3u8"
   }
 }

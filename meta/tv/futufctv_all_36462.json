@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36462",
+    "type": "tv",
+    "name": "Tlnovelas Mexico (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Tlnovelas Mexico (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://167.249.23.102:8000/play/a0g8/index.m3u8"
+  }
+}

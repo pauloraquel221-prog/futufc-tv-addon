@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33236",
+    "type": "tv",
+    "name": "DHE",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/dhe.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/dhe.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/dhe.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DHE — FUTUFCTV (lista1.m3u)",
+    "url": "http://38.87.224.19:2220/play/a02r/index.m3u8"
+  }
+}

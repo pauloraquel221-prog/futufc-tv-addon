@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35560",
+    "type": "tv",
+    "name": "Rede Vida",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/redevida.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/redevida.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/redevida.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Rede Vida — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index_1.m3u8"
+  }
+}

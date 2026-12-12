@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Space 4K",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/90633.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "https://host.streamingnation.live:3940/live/caobatvlive.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33277",
+    "type": "tv",
+    "name": "Venus",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/eb4a659dba75.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/eb4a659dba75.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/eb4a659dba75.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Venus — FUTUFCTV (lista1.m3u)",
+    "url": "http://158.172.217.18:8000/play/a0nd/index.m3u8"
+  }
+}

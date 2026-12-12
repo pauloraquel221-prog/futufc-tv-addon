@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6369",
+    "type": "tv",
+    "name": "Tigo Sports (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Tigo Sports (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "http://168.196.127.137:6001/play/a0ay/index.m3u8"
+  }
+}

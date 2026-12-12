@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37441",
+    "type": "tv",
+    "name": "Canal+ Sport (1080p) [Geo-blocked]",
+    "poster": "https://i.imgur.com/EOXnU15.png",
+    "background": "https://i.imgur.com/EOXnU15.png",
+    "logo": "https://i.imgur.com/EOXnU15.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal+ Sport (1080p) [Geo-blocked] — FUTUFCTV (sports.m3u)",
+    "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8"
+  }
+}

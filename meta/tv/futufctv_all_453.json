@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_453",
+    "type": "tv",
+    "name": "SBT PR - REDE MASSA HD",
+    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SBT PR - REDE MASSA HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235976.ts"
+  }
+}

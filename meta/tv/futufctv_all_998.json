@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_998",
+    "type": "tv",
+    "name": "VIVA FHD",
+    "poster": "http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",
+    "background": "http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",
+    "logo": "http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "VIVA FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235775.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6193",
+    "type": "tv",
+    "name": "Arena Sport (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Arena Sport (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
+  }
+}

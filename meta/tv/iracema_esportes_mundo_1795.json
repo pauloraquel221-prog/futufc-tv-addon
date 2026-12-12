@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1795",
     "type": "tv",
-    "name": "[USA] Fight Sport HD",
-    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "name": "[CA] TVA Sports",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] Fight Sport HD — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/352.m3u8"
+    "description": "[CA] TVA Sports — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://45.171.64.30:6060/play/a00w/index.m3u8"
   }
 }

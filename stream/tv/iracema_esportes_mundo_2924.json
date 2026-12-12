@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Globo EPTV Sao Carlos SD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72592.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TNT Sports 2 (RTMP)",
+      "url": "https://rt-glb.rttv.com/live/rtnews/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8967",
+    "type": "tv",
+    "name": "EP104-Mundo_do_futebol",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "EP104-Mundo_do_futebol — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://raw.githubusercontent.com/mariosanthos/arquivo2/main/EP104-Mundo_do_futebol.mkv"
+  }
+}

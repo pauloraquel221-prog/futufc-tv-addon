@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_9191",
+    "type": "tv",
+    "name": "PFL MMA (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "PFL MMA (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://jmp2.uk/plu-64f6163a30ab3300083d870e.m3u8"
+  }
+}

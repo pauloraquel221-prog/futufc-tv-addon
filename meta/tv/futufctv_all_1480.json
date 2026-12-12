@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1480",
+    "type": "tv",
+    "name": "Level E",
+    "poster": "https://image.tmdb.org/t/p/w500/12goWaECVDgO6NrGxQ0TK1YUPiJ.png",
+    "background": "https://image.tmdb.org/t/p/w500/12goWaECVDgO6NrGxQ0TK1YUPiJ.png",
+    "logo": "https://image.tmdb.org/t/p/w500/12goWaECVDgO6NrGxQ0TK1YUPiJ.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Level E — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342469.ts"
+  }
+}

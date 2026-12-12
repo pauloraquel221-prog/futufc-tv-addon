@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33269",
+    "type": "tv",
+    "name": "M1",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/m1.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/m1.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/m1.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "M1 — FUTUFCTV (lista1.m3u)",
+    "url": "http://stream.mcquack.net/218/index.m3u8"
+  }
+}

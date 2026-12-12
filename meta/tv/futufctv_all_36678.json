@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36678",
+    "type": "tv",
+    "name": "Mir 24 (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Mir 24 (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://5.188.159.128:8070/mir_24/index.m3u8"
+  }
+}

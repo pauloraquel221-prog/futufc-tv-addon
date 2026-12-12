@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] PPV 05",
-      "url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[CA] WWE Network",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433254.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

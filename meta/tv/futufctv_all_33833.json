@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33833",
+    "type": "tv",
+    "name": "Teletica (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Teletica (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://g2qd375ol7an-hls-live.5centscdn.com/Radio/eae835e83c0494a376229f254f7d3392.sdp/playlist.m3u8"
+  }
+}

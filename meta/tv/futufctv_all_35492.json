@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35492",
+    "type": "tv",
+    "name": "Gilroy CMAP TV Channel 17 (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Gilroy CMAP TV Channel 17 (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://livestream.telvue.com/cmap1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
+  }
+}

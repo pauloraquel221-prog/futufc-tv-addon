@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1388",
     "type": "tv",
-    "name": "[DE] DYN SPORT 17",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[ARG] ESPN [oneplay]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] DYN SPORT 17 — meu_futebol.json",
-    "url": "http://181.78.49.113:9999/play/a01i/index.m3u8"
+    "description": "[ARG] ESPN [oneplay] — FUTUFCTV (iracema_esportes_2119_espn_4k.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434358.ts"
   }
 }

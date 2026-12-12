@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8203",
+    "type": "tv",
+    "name": "[PT] SPORT TV 7",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[PT] SPORT TV 7 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://190.108.91.206:9050/play/a0bb/index.m3u8"
+  }
+}

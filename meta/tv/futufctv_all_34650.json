@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34650",
+    "type": "tv",
+    "name": "Euro Indie Music Chart TV (360p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Euro Indie Music Chart TV (360p) — FUTUFCTV (listag.m3u)",
+    "url": "http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8"
+  }
+}

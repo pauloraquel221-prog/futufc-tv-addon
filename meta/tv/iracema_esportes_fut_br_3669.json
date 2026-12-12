@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3669",
     "type": "tv",
-    "name": "Formula 1 TV HD",
-    "poster": "https://imgur.com/a/jyyyawL",
-    "background": "https://imgur.com/a/jyyyawL",
-    "logo": "https://imgur.com/a/jyyyawL",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Formula 1 TV HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71949.ts"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_espn_deportes_td.json)",
+    "url": "https://stream.revma.ihrhls.com/zc1613/hls.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3657",
     "type": "tv",
-    "name": "Eleven Sports 3 (RTMP)",
-    "poster": "http://lgfp.one/WVL2",
-    "background": "http://lgfp.one/WVL2",
-    "logo": "http://lgfp.one/WVL2",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Eleven Sports 3 (RTMP) — iracema_esportes_tv.json",
-    "url": "https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_espn_deportes_td.json)",
+    "url": "https://stream.zenolive.com/zr5fhpha568uv.m3u"
   }
 }

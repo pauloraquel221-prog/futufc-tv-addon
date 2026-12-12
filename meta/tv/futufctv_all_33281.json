@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33281",
+    "type": "tv",
+    "name": "Cinecanal Pacific (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Cinecanal Pacific (1080p) — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://138.121.15.230:9002/CINECANAL/index.m3u8"
+  }
+}

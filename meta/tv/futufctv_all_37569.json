@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37569",
+    "type": "tv",
+    "name": "Max Sport 2 (1080p)",
+    "poster": "https://i.imgur.com/33m1wPN.png",
+    "background": "https://i.imgur.com/33m1wPN.png",
+    "logo": "https://i.imgur.com/33m1wPN.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Max Sport 2 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://hls127.freeott.top:8080/BG_MAX_Sport_2_HD/video.m3u8"
+  }
+}

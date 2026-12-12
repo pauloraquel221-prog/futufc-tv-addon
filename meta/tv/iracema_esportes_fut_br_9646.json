@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9646",
+    "type": "tv",
+    "name": "TSN 1 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "TSN 1 (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://madrid-cope-flucast.flumotion.com/cope/madrid.mp3.m3u"
+  }
+}

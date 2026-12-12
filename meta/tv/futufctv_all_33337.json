@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33337",
+    "type": "tv",
+    "name": "animakids",
+    "poster": "https://imgur.com/a/MNfwk9H",
+    "background": "https://imgur.com/a/MNfwk9H",
+    "logo": "https://imgur.com/a/MNfwk9H",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "animakids — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/animakids/chunks.m3u8"
+  }
+}

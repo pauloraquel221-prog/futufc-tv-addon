@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34301",
+    "type": "tv",
+    "name": "Nova Sport (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Nova Sport (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://wdrhf.akamaized.net/hls/live/2027973/wdr2aachenundregion/master.m3u8"
+  }
+}

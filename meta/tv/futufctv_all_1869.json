@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1869",
+    "type": "tv",
+    "name": "17:00 ELCHE x SEVILLA 4",
+    "poster": "https://img.onetv.plus/icones_channels/CazeTV.png",
+    "background": "https://img.onetv.plus/icones_channels/CazeTV.png",
+    "logo": "https://img.onetv.plus/icones_channels/CazeTV.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "17:00 ELCHE x SEVILLA 4 — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2409826.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33600",
+    "type": "tv",
+    "name": "CBS (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CBS (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://www.bloomberg.com/media-manifest/streams/us.m3u8"
+  }
+}

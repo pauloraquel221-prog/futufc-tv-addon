@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33276",
+    "type": "tv",
+    "name": "Playboy",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/45698fbc3e27.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/45698fbc3e27.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/45698fbc3e27.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Playboy — FUTUFCTV (lista1.m3u)",
+    "url": "http://190.108.83.69:8000/play/a02p/index.m3u8"
+  }
+}

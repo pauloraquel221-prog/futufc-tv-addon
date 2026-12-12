@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33646",
+    "type": "tv",
+    "name": "TSN 4 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TSN 4 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://epg.pw/stream/023bb7943c2a21f0d43a2e421e22d2128cbd271c90db9f5e5f4779e458da4933.m3u8"
+  }
+}

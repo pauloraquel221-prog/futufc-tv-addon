@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8960",
+    "type": "tv",
+    "name": "Eleven Sports 4 (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Eleven Sports 4 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://92.114.85.87:8002/play/a00h/index.m3u8"
+  }
+}

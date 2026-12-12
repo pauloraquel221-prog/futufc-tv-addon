@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37549",
+    "type": "tv",
+    "name": "IRIB 3",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "IRIB 3 — FUTUFCTV (sports.m3u)",
+    "url": "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8"
+  }
+}

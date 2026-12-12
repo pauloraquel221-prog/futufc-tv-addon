@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33435",
+    "type": "tv",
+    "name": "Canal 6 Posadas (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal 6 Posadas (1080p) — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37640",
+    "type": "tv",
+    "name": "Right Now TV (720p)",
+    "poster": "https://i.imgur.com/u8zXUOg.png",
+    "background": "https://i.imgur.com/u8zXUOg.png",
+    "logo": "https://i.imgur.com/u8zXUOg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Right Now TV (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8"
+  }
+}

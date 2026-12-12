@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3145",
     "type": "tv",
-    "name": "Globo TV Asa Branca HD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[FR] Canal+ Foot [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Asa Branca HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/102555.ts"
+    "description": "[FR] Canal+ Foot [oneplay] — FUTUFCTV (iracema_esportes_2709_fr_canal_foot.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435334.ts"
   }
 }

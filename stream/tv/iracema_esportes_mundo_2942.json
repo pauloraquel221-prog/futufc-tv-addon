@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "GLOBO INTER TV DOS VALES",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/373.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Trace Sport Stars (1080p)",
+      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

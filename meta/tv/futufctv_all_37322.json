@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37322",
+    "type": "tv",
+    "name": "ABN Freedom of Speech",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ABN Freedom of Speech — FUTUFCTV (ativo_us.m3u)",
+    "url": "https://mediaserver.abnvideos.com/streams/freedom_of_speech.m3u8"
+  }
+}

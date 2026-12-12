@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35564",
+    "type": "tv",
+    "name": "Os Jetsons",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/Jetsons.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/Jetsons.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/Jetsons.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Os Jetsons — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8"
+  }
+}

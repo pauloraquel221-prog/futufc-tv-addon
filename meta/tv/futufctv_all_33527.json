@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33527",
+    "type": "tv",
+    "name": "Telefe Rosario",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Telefe Rosario — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://cdn-cirion01.sensa.com.ar/output/ARR2/TelefeRosarioH/playlist.m3u8"
+  }
+}

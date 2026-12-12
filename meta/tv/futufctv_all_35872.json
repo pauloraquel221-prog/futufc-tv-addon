@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35872",
+    "type": "tv",
+    "name": "ATV (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ATV (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8"
+  }
+}

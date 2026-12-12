@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33272",
+    "type": "tv",
+    "name": "Music Box Classic",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/music-box-classic.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/music-box-classic.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/music-box-classic.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Music Box Classic — FUTUFCTV (lista1.m3u)",
+    "url": "http://88.212.15.50/live/mb_classic/index.m3u8"
+  }
+}

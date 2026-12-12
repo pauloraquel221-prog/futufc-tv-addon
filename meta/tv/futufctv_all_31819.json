@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_31819",
+    "type": "tv",
+    "name": "AS3 Sport TV (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "AS3 Sport TV (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8"
+  }
+}

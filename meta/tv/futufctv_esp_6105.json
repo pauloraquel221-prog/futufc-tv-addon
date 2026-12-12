@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6105",
+    "type": "tv",
+    "name": "Eleven Sports (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Eleven Sports (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "http://92.114.85.87:8002/play/a00e/index.m3u8"
+  }
+}

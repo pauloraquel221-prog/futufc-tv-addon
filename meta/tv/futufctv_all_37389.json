@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37389",
+    "type": "tv",
+    "name": "5Plus (1080p)",
+    "poster": "https://i.imgur.com/L3RA9Lv.png",
+    "background": "https://i.imgur.com/L3RA9Lv.png",
+    "logo": "https://i.imgur.com/L3RA9Lv.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "5Plus (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://89.33.29.115:8080/sportplus/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1541",
+    "type": "tv",
+    "name": "Amor na Selva",
+    "poster": "https://image.tmdb.org/t/p/w500/xoCpcSrLlLlzoWta2TWPmJ3TVHR.png",
+    "background": "https://image.tmdb.org/t/p/w500/xoCpcSrLlLlzoWta2TWPmJ3TVHR.png",
+    "logo": "https://image.tmdb.org/t/p/w500/xoCpcSrLlLlzoWta2TWPmJ3TVHR.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Amor na Selva — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342530.ts"
+  }
+}

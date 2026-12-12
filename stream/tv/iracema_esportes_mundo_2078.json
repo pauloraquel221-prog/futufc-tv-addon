@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[PT] Record TV",
-      "url": "https://raw.github.com/PS3-Pro/PlayStation-TV/main/lists/content/series/THE.LAS.OF.US.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] RTL+ Sport Event 2",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433519.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

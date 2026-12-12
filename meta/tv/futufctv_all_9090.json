@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_9090",
+    "type": "tv",
+    "name": "[ARG] Caras TV",
+    "poster": "http://lgfp.one/WRP5",
+    "background": "http://lgfp.one/WRP5",
+    "logo": "http://lgfp.one/WRP5",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "[ARG] Caras TV — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434345.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36536",
+    "type": "tv",
+    "name": "Millenium 109 FM",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Millenium 109 FM — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://videoserver.tmcreativos.com:19360/nqvnhujhrx/nqvnhujhrx.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_3043",
+    "type": "tv",
+    "name": "LMC + FHD",
+    "poster": "https://img.onetv.plus/icones_channels/LMC%2B.png",
+    "background": "https://img.onetv.plus/icones_channels/LMC%2B.png",
+    "logo": "https://img.onetv.plus/icones_channels/LMC%2B.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "LMC + FHD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/2053460.ts"
+  }
+}

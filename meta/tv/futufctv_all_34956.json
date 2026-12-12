@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34956",
+    "type": "tv",
+    "name": "TV Plata (720p) [Geo-blocked]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Plata (720p) [Geo-blocked] — FUTUFCTV (listag.m3u)",
+    "url": "https://ss2.tvrdomi.com:1936/tvplata/tvplata/playlist.m3u8"
+  }
+}

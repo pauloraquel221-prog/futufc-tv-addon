@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_9714",
+    "type": "tv",
+    "name": "UFC_LISTA [LISTA] • SD/AUTO",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "UFC_LISTA [LISTA] • SD/AUTO — FUTUFCTV (iracema_esportes_30_ufc_m3u8.json)",
+    "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
+  }
+}

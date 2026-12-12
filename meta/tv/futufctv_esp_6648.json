@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6648",
+    "type": "tv",
+    "name": "SuperSport (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SuperSport_logo.svg/600px-SuperSport_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SuperSport_logo.svg/600px-SuperSport_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/SuperSport_logo.svg/600px-SuperSport_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "SuperSport (M3U) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "http://cdnx1.plusx.tv:8880/nowsport/mono.m3u8?token=cb776083b1e1b6f9bb2222"
+  }
+}

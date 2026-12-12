@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2697",
+    "type": "tv",
+    "name": "H2 SD",
+    "poster": "https://img.onetv.plus/icones_channels/H2_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/H2_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/H2_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "H2 SD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/437980.ts"
+  }
+}

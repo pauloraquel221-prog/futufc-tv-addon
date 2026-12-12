@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1498",
+    "type": "tv",
+    "name": "SAKAMOTO DAYS",
+    "poster": "https://image.tmdb.org/t/p/w500/4hOUNaSr76WDgxcsRL3ygaA39Ad.png",
+    "background": "https://image.tmdb.org/t/p/w500/4hOUNaSr76WDgxcsRL3ygaA39Ad.png",
+    "logo": "https://image.tmdb.org/t/p/w500/4hOUNaSr76WDgxcsRL3ygaA39Ad.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SAKAMOTO DAYS — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342487.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1902",
+    "type": "tv",
+    "name": "VIVA 4K",
+    "poster": "http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",
+    "background": "http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",
+    "logo": "http://www.tmsimg.com/assets/s94120_ll_h3_aa.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "VIVA 4K — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/231478.ts"
+  }
+}

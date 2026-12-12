@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6547",
+    "type": "tv",
+    "name": "Jiangsu Sports & Leisure Channel (576p)",
+    "poster": "https://www.tvchinese.net/uploads/tv/jsty.jpg",
+    "background": "https://www.tvchinese.net/uploads/tv/jsty.jpg",
+    "logo": "https://www.tvchinese.net/uploads/tv/jsty.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Jiangsu Sports & Leisure Channel (576p) — FUTUFCTV (sports.m3u)",
+    "url": "http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY"
+  }
+}

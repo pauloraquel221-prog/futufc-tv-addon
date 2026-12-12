@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33308",
+    "type": "tv",
+    "name": "History 2",
+    "poster": "https://commons.wikimedia.org/wiki/File:H2_channel_logo.PNG",
+    "background": "https://commons.wikimedia.org/wiki/File:H2_channel_logo.PNG",
+    "logo": "https://commons.wikimedia.org/wiki/File:H2_channel_logo.PNG",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "History 2 — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://181.224.200.5:2277/play/a01b/index.m3u8"
+  }
+}

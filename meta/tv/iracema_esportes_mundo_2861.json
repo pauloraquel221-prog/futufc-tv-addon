@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2861",
     "type": "tv",
-    "name": "Canal Goat 2 FHD",
-    "poster": "http://lgfp.one/ORP7",
-    "background": "http://lgfp.one/ORP7",
-    "logo": "http://lgfp.one/ORP7",
+    "name": "SPORTS [LISTA] • 4K UHD [15]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Canal Goat 2 FHD — futufc_all.json",
-    "url": ""
+    "description": "SPORTS [LISTA] • 4K UHD [15] — FUTUFCTV (iracema_esportes_full_0034_like_gecko_chrome_130_0_0_0_safari_537.json)",
+    "url": "http://88.212.15.50/live/esp_4k_atk/playlist.m3u8"
   }
 }

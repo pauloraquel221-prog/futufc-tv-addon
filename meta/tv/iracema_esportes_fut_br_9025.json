@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9025",
+    "type": "tv",
+    "name": "Flow Sports 2 (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Flow Sports 2 (M3U8) — FUTUFCTV (listag.json)",
+    "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Brasileirao Serie C 2 SD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/157412.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Setanta Sports+ (M3U)",
+      "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BD/setanta_sport_a6cc10d8.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

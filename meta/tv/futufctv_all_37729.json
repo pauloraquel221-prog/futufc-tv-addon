@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37729",
+    "type": "tv",
+    "name": "TRT Spor (720p)",
+    "poster": "https://i.imgur.com/6tv0zxh.png",
+    "background": "https://i.imgur.com/6tv0zxh.png",
+    "logo": "https://i.imgur.com/6tv0zxh.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TRT Spor (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://corestream.siteyaptim.live/trt-spor/index.m3u8"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DYN SPORT 12",
-      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TSN 4 (HLS)",
+      "url": "https://bein-xtra-xumo.amagi.tv/hls/amagi_hls_data_beinAAAAA-bein-xtra-xumoA/CDN/master.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

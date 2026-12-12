@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9238",
+    "type": "tv",
+    "name": "Polsat Sport 1 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Polsat Sport 1 (M3U) — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "https://tvpi.travny.workers.dev/tvphistoria.m3u"
+  }
+}

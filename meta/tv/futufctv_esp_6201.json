@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6201",
+    "type": "tv",
+    "name": "Arena Sport 1 (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Arena Sport 1 (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8"
+  }
+}

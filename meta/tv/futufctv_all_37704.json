@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37704",
+    "type": "tv",
+    "name": "Sukan RTM (1080p) [Geo-blocked]",
+    "poster": "https://i.imgur.com/1pYYSu2.png",
+    "background": "https://i.imgur.com/1pYYSu2.png",
+    "logo": "https://i.imgur.com/1pYYSu2.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sukan RTM (1080p) [Geo-blocked] — FUTUFCTV (sports.m3u)",
+    "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:sukan/manifest.mpd"
+  }
+}

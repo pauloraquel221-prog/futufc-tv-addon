@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6123",
+    "type": "tv",
+    "name": "Eleven Sports 3 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Eleven Sports 3 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8"
+  }
+}

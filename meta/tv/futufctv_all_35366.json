@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35366",
+    "type": "tv",
+    "name": "Shalom TV (360p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Shalom TV (360p) — FUTUFCTV (listag.m3u)",
+    "url": "https://media.streambrothers.com:1936/8400/8400/playlist.m3u8"
+  }
+}

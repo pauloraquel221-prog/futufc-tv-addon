@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8933",
+    "type": "tv",
+    "name": "DSports+ (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "DSports+ (M3U8) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "https://jmp2.uk/plu-6866525c8a412a0e95c438b4.m3u8"
+  }
+}

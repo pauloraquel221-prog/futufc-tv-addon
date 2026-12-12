@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8085",
+    "type": "tv",
+    "name": "[FR] RMC Sport News",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[FR] RMC Sport News — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://181.78.211.244:8005/play/a0b5/index.m3u8"
+  }
+}

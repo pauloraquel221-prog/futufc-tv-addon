@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "SporTV 4K",
-      "url": "http://138.204.86.4:8080/CAZE_TV/playlist.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Sport TV 1 (HLS)",
+      "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

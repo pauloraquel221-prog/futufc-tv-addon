@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] ESPN U",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430622.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "beIN Sports XTRA en Espanol (1080p)",
+      "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

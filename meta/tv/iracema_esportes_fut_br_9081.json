@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9081",
+    "type": "tv",
+    "name": "Garage TV Latin America",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Garage TV Latin America — FUTUFCTV (listag.json)",
+    "url": "https://stream1.sersat.com/hls/garagetv.m3u8"
+  }
+}

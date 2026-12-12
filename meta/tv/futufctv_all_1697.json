@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1697",
+    "type": "tv",
+    "name": "Game of Thrones",
+    "poster": "https://image.tmdb.org/t/p/w500/mRZyf33e4JgqqV8Rz96kQf0qeGv.png",
+    "background": "https://image.tmdb.org/t/p/w500/mRZyf33e4JgqqV8Rz96kQf0qeGv.png",
+    "logo": "https://image.tmdb.org/t/p/w500/mRZyf33e4JgqqV8Rz96kQf0qeGv.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Game of Thrones — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342980.ts"
+  }
+}

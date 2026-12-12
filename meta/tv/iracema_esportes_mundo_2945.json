@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2945",
     "type": "tv",
-    "name": "Globo Inter TV dos Vales SD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "Trace Sport Stars Russia (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo Inter TV dos Vales SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71990.ts"
+    "description": "Trace Sport Stars Russia (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8"
   }
 }

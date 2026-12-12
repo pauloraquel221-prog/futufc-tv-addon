@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36511",
+    "type": "tv",
+    "name": "Vision Latina (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Vision Latina (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/64917431-2f51-0a46-d4d0-04d111b2393f/master.m3u8"
+  }
+}

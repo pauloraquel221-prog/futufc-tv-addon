@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36602",
+    "type": "tv",
+    "name": "DeParinti.ro (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DeParinti.ro (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1306",
     "type": "tv",
-    "name": "[AU] 9 GEM Sports",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Sportsnet 360 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[AU] 9 GEM Sports — meu_futebol.json",
-    "url": "http://158.172.217.18:8000/play/a00d/index.m3u8"
+    "description": "Sportsnet 360 (RTMP) — FUTUFCTV (listag.json)",
+    "url": "http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8"
   }
 }

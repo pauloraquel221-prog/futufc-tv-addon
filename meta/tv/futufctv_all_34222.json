@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34222",
+    "type": "tv",
+    "name": "Polsat Sport 3 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Polsat Sport 3 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8"
+  }
+}

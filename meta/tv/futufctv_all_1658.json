@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1658",
+    "type": "tv",
+    "name": "Aeroporto Area Restrita Estados Unidos",
+    "poster": "https://image.tmdb.org/t/p/w500/pCqHBSqyXYbtT4jn80lLJw2Ki4I.png",
+    "background": "https://image.tmdb.org/t/p/w500/pCqHBSqyXYbtT4jn80lLJw2Ki4I.png",
+    "logo": "https://image.tmdb.org/t/p/w500/pCqHBSqyXYbtT4jn80lLJw2Ki4I.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Aeroporto Area Restrita Estados Unidos — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342941.ts"
+  }
+}

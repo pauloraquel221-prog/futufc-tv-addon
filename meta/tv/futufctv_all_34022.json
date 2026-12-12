@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34022",
+    "type": "tv",
+    "name": "Sport TV 4 (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sport_TV_logo.svg/600px-Sport_TV_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sport TV 4 (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8"
+  }
+}

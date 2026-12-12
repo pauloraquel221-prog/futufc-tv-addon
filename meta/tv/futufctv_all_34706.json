@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34706",
+    "type": "tv",
+    "name": "St Lucie Public Schools",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "St Lucie Public Schools — FUTUFCTV (listag.m3u)",
+    "url": "https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8"
+  }
+}

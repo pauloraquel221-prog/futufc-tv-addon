@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_481",
+    "type": "tv",
+    "name": "CANAL TV JUSTIÇA FHD",
+    "poster": "https://img.onetv.plus/icones_channels/TV_Justica.png",
+    "background": "https://img.onetv.plus/icones_channels/TV_Justica.png",
+    "logo": "https://img.onetv.plus/icones_channels/TV_Justica.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CANAL TV JUSTIÇA FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235948.ts"
+  }
+}

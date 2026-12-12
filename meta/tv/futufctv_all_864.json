@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_864",
+    "type": "tv",
+    "name": "TELECINE FUN HD",
+    "poster": "https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TELECINE FUN HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438059.ts"
+  }
+}

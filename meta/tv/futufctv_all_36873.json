@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36873",
+    "type": "tv",
+    "name": "PTS 3",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "PTS 3 — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv"
+  }
+}

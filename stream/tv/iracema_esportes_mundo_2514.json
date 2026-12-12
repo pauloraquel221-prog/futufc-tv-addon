@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Outros Eventos | Esportes",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/435719.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Claro Sports 1 (HLS)",
+      "url": "http://181.119.215.61:8000/play/a07z/index.m3u8?hls",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1447",
+    "type": "tv",
+    "name": "Bleach",
+    "poster": "https://image.tmdb.org/t/p/w500/c9iFgEgSsQae88d8jsF7O9otxg6.png",
+    "background": "https://image.tmdb.org/t/p/w500/c9iFgEgSsQae88d8jsF7O9otxg6.png",
+    "logo": "https://image.tmdb.org/t/p/w500/c9iFgEgSsQae88d8jsF7O9otxg6.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Bleach — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342436.ts"
+  }
+}

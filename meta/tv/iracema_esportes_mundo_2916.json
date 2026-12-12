@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2916",
     "type": "tv",
-    "name": "Globo EPTV Campinas FHD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "TNT Sports (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo EPTV Campinas FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131150.ts"
+    "description": "TNT Sports (M3U8) — FUTUFCTV (listag.json)",
+    "url": "http://190.60.37.115:8001/play/a0wu/index.m3u8"
   }
 }

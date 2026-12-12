@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35312",
+    "type": "tv",
+    "name": "365 days TV (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "365 days TV (576p) — FUTUFCTV (listag.m3u)",
+    "url": "http://stream.mcquack.net/70/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34582",
+    "type": "tv",
+    "name": "TV Cultura",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Cultura — FUTUFCTV (listag.m3u)",
+    "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
+  }
+}

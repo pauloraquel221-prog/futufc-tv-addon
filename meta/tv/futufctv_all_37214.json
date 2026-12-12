@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37214",
+    "type": "tv",
+    "name": "Đà Nẵng TV2 (1080p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Đà Nẵng TV2 (1080p) [Not 24/7] — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8"
+  }
+}

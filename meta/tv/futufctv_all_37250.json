@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37250",
+    "type": "tv",
+    "name": "DumDum (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DumDum (720p) — FUTUFCTV (ativo_br.m3u)",
+    "url": "http://186.219.52.187/zoomoo/index.m3u8"
+  }
+}

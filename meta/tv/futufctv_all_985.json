@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_985",
+    "type": "tv",
+    "name": "MODO VIAGEM HD",
+    "poster": "https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "MODO VIAGEM HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235767.ts"
+  }
+}

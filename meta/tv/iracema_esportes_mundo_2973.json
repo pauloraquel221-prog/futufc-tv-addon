@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2973",
     "type": "tv",
-    "name": "Globo Nordeste SD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "Viasat Sport (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo Nordeste SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72003.ts"
+    "description": "Viasat Sport (M3U8) — FUTUFCTV (listag.json)",
+    "url": "http://176.122.99.7:7000/ch117/video.m3u8"
   }
 }

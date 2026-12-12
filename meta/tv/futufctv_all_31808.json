@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_31808",
+    "type": "tv",
+    "name": "RedBull TV World",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/red-bull-tv.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/red-bull-tv.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/red-bull-tv.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RedBull TV World — FUTUFCTV (deportes_chile.m3u)",
+    "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
+  }
+}

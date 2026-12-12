@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[TR] beINSPORTS MAX 2",
-      "url": "http://181.78.49.113:9999/play/a06h/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "https://aym-as.otteravision.com/aym/as/as_1080p.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

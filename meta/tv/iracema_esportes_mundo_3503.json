@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3503",
     "type": "tv",
-    "name": "SBT",
-    "poster": "http://lgfp.one/DPF5",
-    "background": "http://lgfp.one/DPF5",
-    "logo": "http://lgfp.one/DPF5",
+    "name": "BR: NBA PASS 06 [HD] [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/358387.m3u8"
+    "description": "BR: NBA PASS 06 [HD] [oneplay] — FUTUFCTV (iracema_esportes_3529_br_nba_pass_06.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/440739.ts"
   }
 }

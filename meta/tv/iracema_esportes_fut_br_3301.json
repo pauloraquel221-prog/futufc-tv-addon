@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3301",
     "type": "tv",
-    "name": "[UK] Sky Sports Tennis",
-    "poster": "http://lgfp.one/WWX1",
-    "background": "http://lgfp.one/WWX1",
-    "logo": "http://lgfp.one/WWX1",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[UK] Sky Sports Tennis — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_deal_or_no_deal_td.json)",
+    "url": "https://amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungau/playlist.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36920",
+    "type": "tv",
+    "name": "ACTV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ACTV — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_4953",
+    "type": "tv",
+    "name": "X Sports SD",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "X Sports SD — FUTUFCTV (meu_futebol_clbtw.m3u)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/340451.ts"
+  }
+}

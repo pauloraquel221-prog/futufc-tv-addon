@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34742",
+    "type": "tv",
+    "name": "Star Sports Select 2 HD (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Star Sports Select 2 HD (720p) — FUTUFCTV (listag.m3u)",
+    "url": "http://tvsen7.aynascope.net/ssport2hd/index.m3u8"
+  }
+}

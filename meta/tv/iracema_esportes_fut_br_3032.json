@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3032",
     "type": "tv",
-    "name": "[PT] Eurosport 2 FHD",
-    "poster": "http://lgfp.one/WOA6",
-    "background": "http://lgfp.one/WOA6",
-    "logo": "http://lgfp.one/WOA6",
+    "name": "FUTUFC • Ao Vivo",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[PT] Eurosport 2 FHD — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433416.m3u8"
+    "description": "FUTUFC • Ao Vivo — FUTUFCTV (iracema_esportes_fut_br_928.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/371453.m3u8"
   }
 }

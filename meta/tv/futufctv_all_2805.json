@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2805",
+    "type": "tv",
+    "name": "TCM SD",
+    "poster": "https://img.onetv.plus/icones_channels/TCM.png",
+    "background": "https://img.onetv.plus/icones_channels/TCM.png",
+    "logo": "https://img.onetv.plus/icones_channels/TCM.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TCM SD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/438210.ts"
+  }
+}

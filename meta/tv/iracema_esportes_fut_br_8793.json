@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8793",
+    "type": "tv",
+    "name": "CBS Sports HQ (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "CBS Sports HQ (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8"
+  }
+}

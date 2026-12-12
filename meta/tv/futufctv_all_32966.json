@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32966",
+    "type": "tv",
+    "name": "Fox Sports (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Fox Sports (M3U8) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://stream1.freetv.fun/swerve-sports-1.m3u8"
+  }
+}

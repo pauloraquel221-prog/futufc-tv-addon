@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37683",
+    "type": "tv",
+    "name": "Sport+ Qazaqstan (1080p)",
+    "poster": "https://i.imgur.com/vIV7x6n.png",
+    "background": "https://i.imgur.com/vIV7x6n.png",
+    "logo": "https://i.imgur.com/vIV7x6n.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sport+ Qazaqstan (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://fs.uplink.kz/sport+/mono.m3u8?token=onlinetv"
+  }
+}

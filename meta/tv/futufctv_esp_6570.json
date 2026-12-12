@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6570",
+    "type": "tv",
+    "name": "Polsat Sport Fight (1080p)",
+    "poster": "https://i.imgur.com/8x1FV3o.png",
+    "background": "https://i.imgur.com/8x1FV3o.png",
+    "logo": "https://i.imgur.com/8x1FV3o.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Polsat Sport Fight (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://57.128.210.196:8080/194/index.m3u8"
+  }
+}

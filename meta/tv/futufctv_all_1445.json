@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1445",
+    "type": "tv",
+    "name": "Beyblade X",
+    "poster": "https://image.tmdb.org/t/p/w500/sC8VGgUi1KSJpx9TjAWj8Z3Ee1A.png",
+    "background": "https://image.tmdb.org/t/p/w500/sC8VGgUi1KSJpx9TjAWj8Z3Ee1A.png",
+    "logo": "https://image.tmdb.org/t/p/w500/sC8VGgUi1KSJpx9TjAWj8Z3Ee1A.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Beyblade X — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342434.ts"
+  }
+}

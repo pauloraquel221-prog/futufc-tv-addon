@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34872",
+    "type": "tv",
+    "name": "Polar TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Polar TV — FUTUFCTV (listag.m3u)",
+    "url": "https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8"
+  }
+}

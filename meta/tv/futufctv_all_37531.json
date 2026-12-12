@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37531",
+    "type": "tv",
+    "name": "FTV (Bolivia) (720p)",
+    "poster": "https://i.imgur.com/YOr1Oac.png",
+    "background": "https://i.imgur.com/YOr1Oac.png",
+    "logo": "https://i.imgur.com/YOr1Oac.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FTV (Bolivia) (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://master.tucableip.com/ftvhd/index.m3u8"
+  }
+}

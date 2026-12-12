@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36950",
+    "type": "tv",
+    "name": "Disney Junior (480p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Disney Junior (480p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://tvsen5.aynascope.net/disney/index.m3u8"
+  }
+}

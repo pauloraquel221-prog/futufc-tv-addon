@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5920",
+    "type": "tv",
+    "name": "Claro Sports 1 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Claro Sports 1 (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://190.117.20.37:8000/play/a08d/index.m3u"
+  }
+}

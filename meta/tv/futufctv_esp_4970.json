@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_4970",
+    "type": "tv",
+    "name": "UFC (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "UFC (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://66.90.93.26:1935/live/canal086.stream/chunklist_w600485621.m3u8"
+  }
+}

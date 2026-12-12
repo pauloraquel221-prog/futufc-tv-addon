@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6529",
+    "type": "tv",
+    "name": "Eurosport 1 Polska (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Eurosport 1 Polska (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://57.128.210.196:8080/264/index.m3u8"
+  }
+}

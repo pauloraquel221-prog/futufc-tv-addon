@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[PT] SPORT TV 2 FHD",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433419.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [SD]",
+      "url": "https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

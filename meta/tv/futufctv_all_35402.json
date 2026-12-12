@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35402",
+    "type": "tv",
+    "name": "Frecuencia Musical TV [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Frecuencia Musical TV [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://s2.tvdatta.com:3307/hybrid/play.m3u8"
+  }
+}

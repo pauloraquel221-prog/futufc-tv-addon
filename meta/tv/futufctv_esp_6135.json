@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6135",
+    "type": "tv",
+    "name": "Viasat Sport (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Viasat Sport (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_4/variant.m3u8"
+  }
+}

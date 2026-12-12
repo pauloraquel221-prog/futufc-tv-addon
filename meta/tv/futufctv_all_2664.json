@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2664",
+    "type": "tv",
+    "name": "CARTOON NETWORK HD",
+    "poster": "https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/CN_CARTOON_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CARTOON NETWORK HD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/438313.ts"
+  }
+}

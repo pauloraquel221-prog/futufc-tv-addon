@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6500",
+    "type": "tv",
+    "name": "Eleven Sports 2 (1080p)",
+    "poster": "https://i.imgur.com/bTIRgqG.png",
+    "background": "https://i.imgur.com/bTIRgqG.png",
+    "logo": "https://i.imgur.com/bTIRgqG.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Eleven Sports 2 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://92.114.85.87:8002/play/a00f/index.m3u8"
+  }
+}

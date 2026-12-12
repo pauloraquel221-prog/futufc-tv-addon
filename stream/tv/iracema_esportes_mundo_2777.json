@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "XSPORTS YT",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/379592.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "S Sport (M3U)",
+      "url": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/top50.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

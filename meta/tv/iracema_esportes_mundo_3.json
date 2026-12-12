@@ -3,15 +3,15 @@
     "id": "iracema_esportes_mundo_3",
     "type": "tv",
     "name": "[ARG] TyC Sports",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ARG] TyC Sports — meu_futebol.json",
+    "description": "[ARG] TyC Sports — FUTUFCTV (iracema_esportes_pronto.json)",
     "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
   }
 }

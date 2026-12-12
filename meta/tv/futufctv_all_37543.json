@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37543",
+    "type": "tv",
+    "name": "Golf Channel Latin America (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Golf Channel Latin America (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://15.204.246.24:8080/GolfChannelHD/index.m3u8"
+  }
+}

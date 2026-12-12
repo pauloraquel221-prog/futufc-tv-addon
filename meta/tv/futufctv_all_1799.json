@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1799",
+    "type": "tv",
+    "name": "Rádio Nova Paradiso 89.5 FM - RJ",
+    "poster": "https://img.radios.com.br/radio/md/radio14223_1743774985.jpeg",
+    "background": "https://img.radios.com.br/radio/md/radio14223_1743774985.jpeg",
+    "logo": "https://img.radios.com.br/radio/md/radio14223_1743774985.jpeg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Rádio Nova Paradiso 89.5 FM - RJ — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2386497.ts"
+  }
+}

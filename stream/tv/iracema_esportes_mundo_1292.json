@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "UFC FIGHT PASS 1",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433906.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Sport TV+ (M3U8)",
+      "url": "https://raw.githubusercontent.com/purseena/Wiwok-dek-tok/refs/heads/main/SPORT%20TV%206.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

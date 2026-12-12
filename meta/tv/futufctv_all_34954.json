@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34954",
+    "type": "tv",
+    "name": "TV Luz (480p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Luz (480p) — FUTUFCTV (listag.m3u)",
+    "url": "https://host.streamingnation.live/p/3780/live/tvluzlive.m3u8"
+  }
+}

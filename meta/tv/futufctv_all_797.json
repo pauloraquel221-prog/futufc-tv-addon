@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_797",
+    "type": "tv",
+    "name": "DISCOVERY KIDS HD",
+    "poster": "https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/DISCOVERY_KIDS_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DISCOVERY KIDS HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438325.ts"
+  }
+}

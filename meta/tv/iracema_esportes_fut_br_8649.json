@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8649",
+    "type": "tv",
+    "name": "[USA] SPORTSNET ONTARIO",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[USA] SPORTSNET ONTARIO — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://190.108.93.180:8000/play/a032/index.m3u8"
+  }
+}

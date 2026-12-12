@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1742",
+    "type": "tv",
+    "name": "The Gifted",
+    "poster": "https://image.tmdb.org/t/p/w500/jp6i4ifV7qOKT2XRqs5frnvZfPx.png",
+    "background": "https://image.tmdb.org/t/p/w500/jp6i4ifV7qOKT2XRqs5frnvZfPx.png",
+    "logo": "https://image.tmdb.org/t/p/w500/jp6i4ifV7qOKT2XRqs5frnvZfPx.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "The Gifted — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2343025.ts"
+  }
+}

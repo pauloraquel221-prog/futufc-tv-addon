@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36331",
+    "type": "tv",
+    "name": "MTV (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "MTV (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8"
+  }
+}

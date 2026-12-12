@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_6908",
+    "type": "tv",
+    "name": "futebol",
+    "poster": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "futebol — FUTUFCTV (catalogo-esportes-completo.json)",
+    "url": "https://cdn-icons-png.flaticon.com/512/53/53283.png"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5642",
+    "type": "tv",
+    "name": "Fox Deportes (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Fox Deportes (M3U) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://stream.flynetwifi.com:1935/live/mobile-074/playlist.m3u8"
+  }
+}

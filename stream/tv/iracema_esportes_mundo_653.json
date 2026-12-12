@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[FR] beIN Sport MAX 4",
-      "url": "http://181.78.49.113:9999/play/a01i/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[ES] Movistar Liga De Campeones 4 [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434528.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

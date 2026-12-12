@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3123",
     "type": "tv",
-    "name": "Globo TV Anhanguera FHD",
-    "poster": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
-    "background": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
-    "logo": "http://gstaticontent.com/images/37974de0d1d16f3b56bec27eca38a765.png",
+    "name": "[DE] SPORTEUROPE TV 7 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Anhanguera FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72043.ts"
+    "description": "[DE] SPORTEUROPE TV 7 [oneplay] — FUTUFCTV (iracema_esportes_2679_de_sporteurope_tv_7.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433894.ts"
   }
 }

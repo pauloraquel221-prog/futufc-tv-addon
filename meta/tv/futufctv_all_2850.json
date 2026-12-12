@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2850",
+    "type": "tv",
+    "name": "FOOD NETWORK FHD",
+    "poster": "https://img.onetv.plus/icones_channels/Food_network_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Food_network_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Food_network_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FOOD NETWORK FHD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/235759.ts"
+  }
+}

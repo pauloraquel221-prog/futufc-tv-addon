@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37010",
+    "type": "tv",
+    "name": "RTH-TV2 Gospel (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RTH-TV2 Gospel (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4202592/playlist.m3u8"
+  }
+}

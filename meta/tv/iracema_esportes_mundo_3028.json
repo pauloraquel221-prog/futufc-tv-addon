@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3028",
     "type": "tv",
-    "name": "Globo RBS TV Santa Cruz do Sul SD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[DE] Amazon Prime Video 2",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/600px-Amazon_Prime_Video_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo RBS TV Santa Cruz do Sul SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306609.ts"
+    "description": "[DE] Amazon Prime Video 2 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8"
   }
 }

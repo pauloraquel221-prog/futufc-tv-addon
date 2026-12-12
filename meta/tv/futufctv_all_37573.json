@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37573",
+    "type": "tv",
+    "name": "MLB Strike Zone (720p)",
+    "poster": "https://i.imgur.com/uMI1ySO.png",
+    "background": "https://i.imgur.com/uMI1ySO.png",
+    "logo": "https://i.imgur.com/uMI1ySO.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "MLB Strike Zone (720p) — FUTUFCTV (sports.m3u)",
+    "url": "http://23.237.104.106:8080/USA_MLB_STRIKE_ZONE/index.m3u8"
+  }
+}

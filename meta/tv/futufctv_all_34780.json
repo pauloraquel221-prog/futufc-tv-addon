@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34780",
+    "type": "tv",
+    "name": "TV Pai Eterno",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/paieterno.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/paieterno.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/paieterno.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Pai Eterno — FUTUFCTV (listag.m3u)",
+    "url": "https://video09.logicahost.com.br/paieterno/paieterno/chunklist_w1610240856.m3u8"
+  }
+}

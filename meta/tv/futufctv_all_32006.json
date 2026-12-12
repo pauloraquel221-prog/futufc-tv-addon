@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32006",
+    "type": "tv",
+    "name": "Combate 4K",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Combate 4K — FUTUFCTV (meu_futebol_clbtw.m3u)",
+    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71844.ts"
+  }
+}

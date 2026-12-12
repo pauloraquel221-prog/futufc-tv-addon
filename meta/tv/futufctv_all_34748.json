@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34748",
+    "type": "tv",
+    "name": "Sky Sports 1 (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sky Sports 1 (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "http://45.228.234.9:8000/play/a06b/index.m3u8"
+  }
+}

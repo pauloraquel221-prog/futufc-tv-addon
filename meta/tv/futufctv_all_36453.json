@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36453",
+    "type": "tv",
+    "name": "Azteca 7 (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Azteca 7 (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://187.245.231.226:8000/play/a0uz/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36501",
+    "type": "tv",
+    "name": "RTV Purmerend (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RTV Purmerend (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://ms2.mx-cd.net/dtv-10/268-2641474/RTV_Purmerend_TV.smil/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1789",
+    "type": "tv",
+    "name": "Kiss FM 92.5 - SP",
+    "poster": "https://cdn.instant.audio/images/logos/radiosaovivo-net/kiss.png",
+    "background": "https://cdn.instant.audio/images/logos/radiosaovivo-net/kiss.png",
+    "logo": "https://cdn.instant.audio/images/logos/radiosaovivo-net/kiss.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Kiss FM 92.5 - SP — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2386487.ts"
+  }
+}

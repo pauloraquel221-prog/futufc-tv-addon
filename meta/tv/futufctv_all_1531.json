@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1531",
+    "type": "tv",
+    "name": "Kenan e Kel",
+    "poster": "https://image.tmdb.org/t/p/w500/hr2i30SDXvJ7LyVDCH4WdsBXAui.png",
+    "background": "https://image.tmdb.org/t/p/w500/hr2i30SDXvJ7LyVDCH4WdsBXAui.png",
+    "logo": "https://image.tmdb.org/t/p/w500/hr2i30SDXvJ7LyVDCH4WdsBXAui.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Kenan e Kel — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342520.ts"
+  }
+}

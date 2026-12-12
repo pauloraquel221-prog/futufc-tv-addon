@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3196",
     "type": "tv",
-    "name": "Globo TV Grande Rio HD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[PT] NBA TV [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Grande Rio HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306768.ts"
+    "description": "[PT] NBA TV [oneplay] — FUTUFCTV (iracema_esportes_2803_tr_nba_tv.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433335.ts"
   }
 }

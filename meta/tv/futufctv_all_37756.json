@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37756",
+    "type": "tv",
+    "name": "Win+ Futbol (1080p)",
+    "poster": "https://i.imgur.com/0UN87vB.png",
+    "background": "https://i.imgur.com/0UN87vB.png",
+    "logo": "https://i.imgur.com/0UN87vB.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Win+ Futbol (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://181.78.12.119:16123/play/ch19/index.m3u8"
+  }
+}

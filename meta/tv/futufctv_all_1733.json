@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1733",
+    "type": "tv",
+    "name": "Um Espiao Infiltrado",
+    "poster": "https://image.tmdb.org/t/p/w500/qnprL58bwt2CswTZU5txlV5klCW.png",
+    "background": "https://image.tmdb.org/t/p/w500/qnprL58bwt2CswTZU5txlV5klCW.png",
+    "logo": "https://image.tmdb.org/t/p/w500/qnprL58bwt2CswTZU5txlV5klCW.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Um Espiao Infiltrado — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2343016.ts"
+  }
+}

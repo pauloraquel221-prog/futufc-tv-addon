@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_31978",
+    "type": "tv",
+    "name": "WXXV-TV News (Biloxi MS) (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "WXXV-TV News (Biloxi MS) (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u8"
+  }
+}

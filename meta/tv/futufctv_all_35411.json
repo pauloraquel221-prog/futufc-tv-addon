@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35411",
+    "type": "tv",
+    "name": "Aathavan TV (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Aathavan TV (576p) — FUTUFCTV (listag.m3u)",
+    "url": "https://oj7lnxonyg82-hls-live.5centscdn.com/uks/24263a839810d2041a349baaeef36a79.sdp/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1520",
+    "type": "tv",
+    "name": "Yu Yu Hakusho",
+    "poster": "https://image.tmdb.org/t/p/w500/csmFVVcS2KfM6e02qLBgmncpYwZ.png",
+    "background": "https://image.tmdb.org/t/p/w500/csmFVVcS2KfM6e02qLBgmncpYwZ.png",
+    "logo": "https://image.tmdb.org/t/p/w500/csmFVVcS2KfM6e02qLBgmncpYwZ.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Yu Yu Hakusho — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342509.ts"
+  }
+}

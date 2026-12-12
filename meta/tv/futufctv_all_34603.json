@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34603",
+    "type": "tv",
+    "name": "TV Pantanal MS (360p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Pantanal MS (360p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8"
+  }
+}

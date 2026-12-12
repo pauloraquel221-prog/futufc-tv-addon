@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3139",
     "type": "tv",
-    "name": "Globo TV Anhanguera Rio Verde FHD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[FR] CANAL+ Decale [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Anhanguera Rio Verde FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306761.ts"
+    "description": "[FR] CANAL+ Decale [oneplay] — FUTUFCTV (iracema_esportes_2705_fr_canal_decale.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434923.ts"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37190",
+    "type": "tv",
+    "name": "Lara en Redes",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Lara en Redes — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://streamtv.laraenredes.com:3020/hybrid/play.m3u8"
+  }
+}

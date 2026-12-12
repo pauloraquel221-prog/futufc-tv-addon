@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6330",
+    "type": "tv",
+    "name": "TNT Sports UK (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "TNT Sports UK (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://teleonline.github.io/listas/tv.m3u8"
+  }
+}

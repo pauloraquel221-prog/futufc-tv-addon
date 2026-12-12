@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1171",
+    "type": "tv",
+    "name": "POLISHOP SD",
+    "poster": "http://www.tmsimg.com/assets/s75915_ll_h3_aa.png",
+    "background": "http://www.tmsimg.com/assets/s75915_ll_h3_aa.png",
+    "logo": "http://www.tmsimg.com/assets/s75915_ll_h3_aa.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "POLISHOP SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1774527.ts"
+  }
+}

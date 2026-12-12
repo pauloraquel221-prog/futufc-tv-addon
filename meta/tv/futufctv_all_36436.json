@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36436",
+    "type": "tv",
+    "name": "Channel 13",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Channel 13 — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://sunplay-cdn.bitratelabs.com/live/local-channel-fhd/ch13-28754fda0a7f338e8fccfe7206ab9be8_1080p/index.m3u8"
+  }
+}

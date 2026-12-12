@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] DYN SPORT 16",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430516.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Viaplay (M3U8)",
+      "url": "https://stv2.boliviaplay.com.bo/hls/stream.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

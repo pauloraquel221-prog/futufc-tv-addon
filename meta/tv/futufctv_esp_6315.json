@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6315",
+    "type": "tv",
+    "name": "Win Sports+ (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Win Sports+ (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://190.60.37.154:45000/play/a00q/index.m3u8"
+  }
+}

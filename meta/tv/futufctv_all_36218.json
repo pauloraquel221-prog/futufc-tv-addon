@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36218",
+    "type": "tv",
+    "name": "OTV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "OTV (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://5dcabf026b188.streamlock.net/OceansTV/livestream/playlist.m3u8"
+  }
+}

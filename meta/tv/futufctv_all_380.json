@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_380",
+    "type": "tv",
+    "name": "RECORD RN - TROPICAL FHD",
+    "poster": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RECORD RN - TROPICAL FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235907.ts"
+  }
+}

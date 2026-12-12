@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33517",
+    "type": "tv",
+    "name": "Senal U",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Senal U — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://live20.bozztv.com/giatv/giatv-canal30tda/canal30tda/chunks.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37300",
+    "type": "tv",
+    "name": "RTTR Trento (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RTTR Trento (720p) — FUTUFCTV (ativo_it.m3u)",
+    "url": "https://5f204aff97bee.streamlock.net/RTTRlive/livestream/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6668",
+    "type": "tv",
+    "name": "Setanta Sports Eurasia (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Setanta Sports Eurasia (M3U8) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8"
+  }
+}

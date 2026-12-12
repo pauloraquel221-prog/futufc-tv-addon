@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9033",
+    "type": "tv",
+    "name": "Fox Deportes (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Fox Deportes (M3U) — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://23.237.104.106:8080/USA_BTN/index.m3u8"
+  }
+}

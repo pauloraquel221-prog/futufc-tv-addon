@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1649",
+    "type": "tv",
+    "name": "Turma CoComelon",
+    "poster": "https://image.tmdb.org/t/p/w500/sCRzEpa9HH6AoyaaC6porourJs.png",
+    "background": "https://image.tmdb.org/t/p/w500/sCRzEpa9HH6AoyaaC6porourJs.png",
+    "logo": "https://image.tmdb.org/t/p/w500/sCRzEpa9HH6AoyaaC6porourJs.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Turma CoComelon — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342700.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37562",
+    "type": "tv",
+    "name": "Match4 (1080p)",
+    "poster": "https://i.imgur.com/hzexBLX.png",
+    "background": "https://i.imgur.com/hzexBLX.png",
+    "logo": "https://i.imgur.com/hzexBLX.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Match4 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://141.94.193.53:80/Match4_HD/index.m3u8"
+  }
+}

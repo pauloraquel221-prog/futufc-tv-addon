@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1767",
+    "type": "tv",
+    "name": "Trace Brasil HD",
+    "poster": "https://www.woo.pt/content/dam/woo/assets/images/tv/m%C3%BAsica_canal%20base_tracebrasil.jpg",
+    "background": "https://www.woo.pt/content/dam/woo/assets/images/tv/m%C3%BAsica_canal%20base_tracebrasil.jpg",
+    "logo": "https://www.woo.pt/content/dam/woo/assets/images/tv/m%C3%BAsica_canal%20base_tracebrasil.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Trace Brasil HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2386399.ts"
+  }
+}

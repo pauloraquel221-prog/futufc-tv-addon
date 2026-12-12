@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6363",
+    "type": "tv",
+    "name": "ESPN 2 Latin America Colombia (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN 2 Latin America Colombia (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "http://190.61.47.54:8000/play/a005/index.m3u8"
+  }
+}

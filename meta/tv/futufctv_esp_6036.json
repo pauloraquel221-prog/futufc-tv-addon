@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6036",
+    "type": "tv",
+    "name": "Eurosport (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Eurosport (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://linear-80.frequency.stream/dist/localnow/80/hls/master/playlist.m3u8"
+  }
+}

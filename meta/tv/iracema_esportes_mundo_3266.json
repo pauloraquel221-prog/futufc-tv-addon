@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3266",
     "type": "tv",
-    "name": "Globo TV Paraiba SD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[USA] Fight Network / MMA Network",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Paraiba SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306781.ts"
+    "description": "[USA] Fight Network / MMA Network — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/371450.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2867",
     "type": "tv",
-    "name": "Caze TV FHD",
-    "poster": "https://img.faz-o-eli.online/cazetv.png",
-    "background": "https://img.faz-o-eli.online/cazetv.png",
-    "logo": "https://img.faz-o-eli.online/cazetv.png",
+    "name": "SPORTS [LISTA] • FHD 1080p [amagi]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Caze TV FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/76671.ts"
+    "description": "SPORTS [LISTA] • FHD 1080p [amagi] — FUTUFCTV (iracema_esportes_full_1046_nhl_network_1080p.json)",
+    "url": "https://nhl-firetv.amagi.tv/playlist.m3u8"
   }
 }

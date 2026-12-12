@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33229",
+    "type": "tv",
+    "name": "HBO Xtreme",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/hbo_xtreme.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/hbo_xtreme.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/hbo_xtreme.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "HBO Xtreme — FUTUFCTV (lista1.m3u)",
+    "url": "http://181.78.197.59:8000/play/a07h/index.m3u8"
+  }
+}

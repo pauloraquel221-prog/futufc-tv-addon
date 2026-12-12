@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2773",
     "type": "tv",
-    "name": "US1: NBA TV",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "RMC Sport Live 5 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "US1: NBA TV — iracema_esportes_tv_td.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/440813.m3u8"
+    "description": "RMC Sport Live 5 (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8"
   }
 }

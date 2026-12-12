@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_367",
+    "type": "tv",
+    "name": "RECORD MT - CONQUISTA HD",
+    "poster": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Record_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RECORD MT - CONQUISTA HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/234698.ts"
+  }
+}

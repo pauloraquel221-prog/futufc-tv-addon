@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36343",
+    "type": "tv",
+    "name": "AFN TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "AFN TV — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8"
+  }
+}

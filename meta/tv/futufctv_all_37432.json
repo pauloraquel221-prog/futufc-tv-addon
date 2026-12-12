@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37432",
+    "type": "tv",
+    "name": "Brondby TV",
+    "poster": "https://images.pluto.tv/channels/685029cda1e091e16ff57fc8/colorLogoPNG_1750246109707.png",
+    "background": "https://images.pluto.tv/channels/685029cda1e091e16ff57fc8/colorLogoPNG_1750246109707.png",
+    "logo": "https://images.pluto.tv/channels/685029cda1e091e16ff57fc8/colorLogoPNG_1750246109707.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Brondby TV — FUTUFCTV (sports.m3u)",
+    "url": "https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8"
+  }
+}

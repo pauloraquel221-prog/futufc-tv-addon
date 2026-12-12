@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_981",
+    "type": "tv",
+    "name": "LIFETIME SD",
+    "poster": "https://img.onetv.plus/icones_channels/LIFE_TIME.png",
+    "background": "https://img.onetv.plus/icones_channels/LIFE_TIME.png",
+    "logo": "https://img.onetv.plus/icones_channels/LIFE_TIME.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "LIFETIME SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235763.ts"
+  }
+}

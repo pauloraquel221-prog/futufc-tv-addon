@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37278",
+    "type": "tv",
+    "name": "TVO Jesus (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVO Jesus (720p) — FUTUFCTV (ativo_es.m3u)",
+    "url": "https://cloud.tvomix.com/TVOJESUS/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_3521",
+    "type": "tv",
+    "name": "Tubacao",
+    "poster": "https://image.tmdb.org/t/p/w500/2ZubDNTnZ5BNQHipHbTtd4ywSkQ.png",
+    "background": "https://image.tmdb.org/t/p/w500/2ZubDNTnZ5BNQHipHbTtd4ywSkQ.png",
+    "logo": "https://image.tmdb.org/t/p/w500/2ZubDNTnZ5BNQHipHbTtd4ywSkQ.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Tubacao — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/2342699.ts"
+  }
+}

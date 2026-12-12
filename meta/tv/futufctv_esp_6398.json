@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6398",
+    "type": "tv",
+    "name": "Prime Asia TV (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Prime Asia TV (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "http://primeasia.selfip.net/Samsung/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37471",
+    "type": "tv",
+    "name": "ERT Sports 1 (1080p)",
+    "poster": "https://i.imgur.com/EsczO2H.png",
+    "background": "https://i.imgur.com/EsczO2H.png",
+    "logo": "https://i.imgur.com/EsczO2H.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ERT Sports 1 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://hbbtvapp.ert.gr/stream.php/v/vid_ertsports_mpeg.2ts"
+  }
+}

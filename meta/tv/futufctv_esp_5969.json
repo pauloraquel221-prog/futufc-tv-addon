@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5969",
+    "type": "tv",
+    "name": "Tigo Sports (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Tigo Sports (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8"
+  }
+}

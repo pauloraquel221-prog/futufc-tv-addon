@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3427",
     "type": "tv",
-    "name": "[USA] FOX SPORTS SOUTH",
-    "poster": "http://lgfp.one/WGU6",
-    "background": "http://lgfp.one/WGU6",
-    "logo": "http://lgfp.one/WGU6",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] FOX SPORTS SOUTH — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_dsports_td.json)",
+    "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8"
   }
 }

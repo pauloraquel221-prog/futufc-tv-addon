@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36591",
+    "type": "tv",
+    "name": "Nova TV Brasov (576p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Nova TV Brasov (576p) [Not 24/7] — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://novapress.ro:2022/live/nova/playlist.m3u8"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TSN 1 (M3U8)",
+      "url": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhjOjE3OTU2ODE4MDU1MzI6Y2RubGl2ZXR2LnR2OjUyNTNlYTMyODlhODc4ZWEuMGNjNDc4ZDVmY2Y0NDcwZWFmOGVjMzEyMTg3N2ZhMTcyNzMxM2JjYTY0ODg4ZjFiYmJiZDJiNzFhNTNlMGMzNQ",
+      "behaviorHints": {
+        "notWebReady": false,
+        "proxyHeaders": {
+          "request": {
+            "User-Agent": "IPTVSmartersPro",
+            "Accept": "*/*",
+            "Connection": "keep-alive"
+          }
+        }
+      }
+    }
+  ]
+}

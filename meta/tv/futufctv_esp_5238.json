@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5238",
+    "type": "tv",
+    "name": "CBS (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "CBS (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://111.118.21.79/etv1sb/phd385/playlist.m3u8"
+  }
+}

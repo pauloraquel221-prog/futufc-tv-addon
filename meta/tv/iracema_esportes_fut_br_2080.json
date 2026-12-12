@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2080",
     "type": "tv",
-    "name": "[FR] CANAL+ Sport 1",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "FUTUFC • Ao Vivo",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] CANAL+ Sport 1 — iracema_esportes_tv.json",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/356687.m3u8"
+    "description": "FUTUFC • Ao Vivo — FUTUFCTV (iracema_esportes_fut_br_1429.json)",
+    "url": "http://181.78.211.244:8005/play/a0b5/index.m3u8"
   }
 }

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3027",
     "type": "tv",
-    "name": "Globo RBS TV Santa Cruz do Sul HD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[DE] DF1 TV FHD [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo RBS TV Santa Cruz do Sul HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306608.ts"
+    "description": "[DE] DF1 TV FHD [oneplay] — FUTUFCTV (iracema_esportes_2567_de_df1_tv_fhd.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433800.ts"
   }
 }

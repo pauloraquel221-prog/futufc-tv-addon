@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1614",
+    "type": "tv",
+    "name": "Masha e o Urso",
+    "poster": "https://image.tmdb.org/t/p/w500/aDToc2R9INHiRMVZfKbUDqbzW0m.png",
+    "background": "https://image.tmdb.org/t/p/w500/aDToc2R9INHiRMVZfKbUDqbzW0m.png",
+    "logo": "https://image.tmdb.org/t/p/w500/aDToc2R9INHiRMVZfKbUDqbzW0m.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Masha e o Urso — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342665.ts"
+  }
+}

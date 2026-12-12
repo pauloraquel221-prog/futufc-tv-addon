@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3226",
     "type": "tv",
-    "name": "Globo TV Liberal Castanhal FHD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[UK] FIFA+ German HD [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo TV Liberal Castanhal FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306770.ts"
+    "description": "[UK] FIFA+ German HD [oneplay] — FUTUFCTV (iracema_esportes_2825_uk_fifa_german_hd.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435428.ts"
   }
 }

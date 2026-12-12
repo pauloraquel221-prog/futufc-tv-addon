@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "SportyNet 4 FHD",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433912.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "RMC Sport (HLS)",
+      "url": "https://27943.live.streamtheworld.com/RTE_1_INTAACLC/HLS/playlist.m3u8?tdsdk=rte",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

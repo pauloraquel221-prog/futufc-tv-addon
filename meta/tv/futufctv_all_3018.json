@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_3018",
+    "type": "tv",
+    "name": "TVE Bahia FHD",
+    "poster": "https://sinaprobahia.com.br/wp-content/uploads/2019/09/tve-1.png",
+    "background": "https://sinaprobahia.com.br/wp-content/uploads/2019/09/tve-1.png",
+    "logo": "https://sinaprobahia.com.br/wp-content/uploads/2019/09/tve-1.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVE Bahia FHD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/1773693.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34212",
+    "type": "tv",
+    "name": "Fight Channel (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Fight Channel (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "http://cdnua03.hls.tv/476/hls/c4a7acbb4f6a85595a117f7aa2099d65/4779/stream.m3u8"
+  }
+}

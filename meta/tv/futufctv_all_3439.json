@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_3439",
+    "type": "tv",
+    "name": "Alien TV",
+    "poster": "https://image.tmdb.org/t/p/w500/q9rI6rggGsO7tua4hsthFy1mL7R.png",
+    "background": "https://image.tmdb.org/t/p/w500/q9rI6rggGsO7tua4hsthFy1mL7R.png",
+    "logo": "https://image.tmdb.org/t/p/w500/q9rI6rggGsO7tua4hsthFy1mL7R.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Alien TV — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/2342617.ts"
+  }
+}

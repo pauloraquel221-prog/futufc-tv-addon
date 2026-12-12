@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34348",
+    "type": "tv",
+    "name": "Match4 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Match4 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://141.94.193.53:80/MAX4_HD/index.m3u8"
+  }
+}

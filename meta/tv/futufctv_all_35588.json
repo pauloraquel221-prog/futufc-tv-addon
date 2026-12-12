@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35588",
+    "type": "tv",
+    "name": "Radio Capital do Mel",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/capitaldomel.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/capitaldomel.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/capitaldomel.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Radio Capital do Mel — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://stream.zeno.fm/m5b9rewcomkuv"
+  }
+}

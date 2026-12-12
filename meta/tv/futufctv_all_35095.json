@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35095",
+    "type": "tv",
+    "name": "Setareh TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Setareh TV — FUTUFCTV (listag.m3u)",
+    "url": "https://setarehhls.wns.live/hls/stream.m3u8"
+  }
+}

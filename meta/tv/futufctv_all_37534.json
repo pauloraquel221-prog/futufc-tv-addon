@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37534",
+    "type": "tv",
+    "name": "FUEL TV US (1080p) [Geo-blocked]",
+    "poster": "https://i.imgur.com/I8mviBy.png",
+    "background": "https://i.imgur.com/I8mviBy.png",
+    "logo": "https://i.imgur.com/I8mviBy.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FUEL TV US (1080p) [Geo-blocked] — FUTUFCTV (sports.m3u)",
+    "url": "https://amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37711",
+    "type": "tv",
+    "name": "Teledeporte",
+    "poster": "https://i.ibb.co/0jxLdjnY/TDP.png",
+    "background": "https://i.ibb.co/0jxLdjnY/TDP.png",
+    "logo": "https://i.ibb.co/0jxLdjnY/TDP.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Teledeporte — FUTUFCTV (sports.m3u)",
+    "url": "https://rtve01p.origin.c21livecloud.com/live-origin/tdp-hls/bitrate_1.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32782",
+    "type": "tv",
+    "name": "TSN (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TSN (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://xxx.sdhdbd1.com/52av/20191209/%e6%97%a5%e9%9f%a9%e6%97%a0%e7%a0%81/%e5%96%9c%e6%ac%a2%e4%b8%8a%e5%a5%b9/SD/playlist.m3u8"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Nova Sport 1 (HLS)",
-      "url": "http://185.57.68.33:80/110/index.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] DYN SPORT 3",
+      "url": "http://92.114.85.87:8016/play/a008/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

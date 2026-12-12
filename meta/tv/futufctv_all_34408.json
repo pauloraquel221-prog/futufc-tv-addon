@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34408",
+    "type": "tv",
+    "name": "GolTV (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "GolTV (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://ztnr.rtve.es/ztnr/3987218.m3u8"
+  }
+}

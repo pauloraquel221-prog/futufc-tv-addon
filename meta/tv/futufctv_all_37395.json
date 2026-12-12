@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37395",
+    "type": "tv",
+    "name": "Adjarasport 1",
+    "poster": "https://i.imgur.com/SVV5xHC.png",
+    "background": "https://i.imgur.com/SVV5xHC.png",
+    "logo": "https://i.imgur.com/SVV5xHC.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Adjarasport 1 — FUTUFCTV (sports.m3u)",
+    "url": "https://live20.bozztv.com/dvrfl05/gin-adjara/index.m3u8"
+  }
+}

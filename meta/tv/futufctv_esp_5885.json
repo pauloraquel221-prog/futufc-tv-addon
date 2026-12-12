@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5885",
+    "type": "tv",
+    "name": "ESPN Deportes (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN Deportes (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://stream2.cinerama.uz/1264/tracks-v1a1/mono.m3u8"
+  }
+}

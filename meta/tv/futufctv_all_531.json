@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_531",
+    "type": "tv",
+    "name": "AMC HD LEGENDADO",
+    "poster": "https://img.onetv.plus/icones_channels/AMC_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/AMC_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/AMC_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "AMC HD LEGENDADO — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235855.ts"
+  }
+}

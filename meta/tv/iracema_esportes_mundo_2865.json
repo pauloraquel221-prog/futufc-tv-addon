@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2865",
     "type": "tv",
-    "name": "Canal Goat SD",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "SPORTS [LISTA] • FHD 1080p [197]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Canal Goat SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218847.ts"
+    "description": "SPORTS [LISTA] • FHD 1080p [197] — FUTUFCTV (iracema_esportes_full_0892_espn_4_brazil_1080p.json)",
+    "url": "http://181.78.197.59:8000/play/a07n/index.m3u8"
   }
 }

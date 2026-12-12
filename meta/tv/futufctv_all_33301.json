@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33301",
+    "type": "tv",
+    "name": "CineMax",
+    "poster": "https://commons.wikimedia.org/wiki/File:Cinemax_Logo.png",
+    "background": "https://commons.wikimedia.org/wiki/File:Cinemax_Logo.png",
+    "logo": "https://commons.wikimedia.org/wiki/File:Cinemax_Logo.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CineMax — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3382"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_13051",
+    "type": "tv",
+    "name": "ANTENA 1 FM",
+    "poster": "http://lgfp.one/SBB1",
+    "background": "http://lgfp.one/SBB1",
+    "logo": "http://lgfp.one/SBB1",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ANTENA 1 FM — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/370859.ts"
+  }
+}

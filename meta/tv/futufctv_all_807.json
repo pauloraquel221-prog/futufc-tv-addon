@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_807",
+    "type": "tv",
+    "name": "TV RATIMBUM FHD",
+    "poster": "https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png",
+    "background": "https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png",
+    "logo": "https://tvratimbum.com.br/linha-do-tempo/logos/logo-2004.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV RATIMBUM FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438359.ts"
+  }
+}

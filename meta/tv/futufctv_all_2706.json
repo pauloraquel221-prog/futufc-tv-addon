@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2706",
+    "type": "tv",
+    "name": "DISCOVERY CHANNEL SD",
+    "poster": "https://img.onetv.plus/icones_channels/DISCOVERY_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/DISCOVERY_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/DISCOVERY_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DISCOVERY CHANNEL SD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/437993.ts"
+  }
+}

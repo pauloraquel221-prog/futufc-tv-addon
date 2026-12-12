@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1443",
+    "type": "tv",
+    "name": "Ataque dos Titas",
+    "poster": "https://image.tmdb.org/t/p/w500/qSntvVN1vTFZJQRcUzzAPcb0KPO.png",
+    "background": "https://image.tmdb.org/t/p/w500/qSntvVN1vTFZJQRcUzzAPcb0KPO.png",
+    "logo": "https://image.tmdb.org/t/p/w500/qSntvVN1vTFZJQRcUzzAPcb0KPO.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Ataque dos Titas — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342432.ts"
+  }
+}

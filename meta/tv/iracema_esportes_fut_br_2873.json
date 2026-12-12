@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2873",
     "type": "tv",
-    "name": "[FR] CANAL+ Premier League",
-    "poster": "http://lgfp.one/WVK5",
-    "background": "http://lgfp.one/WVK5",
-    "logo": "http://lgfp.one/WVK5",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] CANAL+ Premier League — futufc_all.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_beyblade_td.json)",
+    "url": "https://amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladefr-rakutenfr/playlist.m3u8"
   }
 }

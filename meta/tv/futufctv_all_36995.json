@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36995",
+    "type": "tv",
+    "name": "NBC LX Home (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "NBC LX Home (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8"
+  }
+}

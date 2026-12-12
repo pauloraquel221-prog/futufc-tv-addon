@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_1453",
     "type": "tv",
-    "name": "[DE] EUROSPORT 360 2",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[USA] PPV 16 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] EUROSPORT 360 2 — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434251.m3u8"
+    "description": "[USA] PPV 16 [oneplay] — FUTUFCTV (iracema_esportes_3461_usa_ppv_16.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431598.ts"
   }
 }

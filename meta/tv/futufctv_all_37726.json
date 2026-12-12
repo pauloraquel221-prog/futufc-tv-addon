@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37726",
+    "type": "tv",
+    "name": "TJK TV (1080p)",
+    "poster": "https://i.imgur.com/3zHdkYG.png",
+    "background": "https://i.imgur.com/3zHdkYG.png",
+    "logo": "https://i.imgur.com/3zHdkYG.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TJK TV (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://tjktv-live.tjk.org/tjktv.m3u8"
+  }
+}

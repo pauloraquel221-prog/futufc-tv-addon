@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6173",
+    "type": "tv",
+    "name": "Setanta Sports+ (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Setanta Sports+ (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "http://iptv.prosto.tv:7000/ch13/video.m3u8"
+  }
+}

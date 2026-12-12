@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33303",
+    "type": "tv",
+    "name": "Animal Planet HD",
+    "poster": "https://imgur.com/a/E3b4Vqg",
+    "background": "https://imgur.com/a/E3b4Vqg",
+    "logo": "https://imgur.com/a/E3b4Vqg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Animal Planet HD — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://181.224.200.5:2277/play/a00r/index.m3u8"
+  }
+}

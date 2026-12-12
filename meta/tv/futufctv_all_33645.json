@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33645",
+    "type": "tv",
+    "name": "TSN 4 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TSN 4 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://38b891c9.rossteleccom.net/iptv/LNE7CK973BXBGD/6445/index.m3u8"
+  }
+}

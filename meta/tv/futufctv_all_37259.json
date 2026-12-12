@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37259",
+    "type": "tv",
+    "name": "iSTUFF (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "iSTUFF (720p) [Not 24/7] — FUTUFCTV (ativo_de.m3u)",
+    "url": "https://relay2.cdn.fem-net.de/hls/loop/istuff_live/istuff_live-720p.m3u8"
+  }
+}

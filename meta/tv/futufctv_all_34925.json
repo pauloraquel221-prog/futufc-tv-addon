@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34925",
+    "type": "tv",
+    "name": "Claro Visión TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Claro Visión TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8"
+  }
+}

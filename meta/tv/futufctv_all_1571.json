@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1571",
+    "type": "tv",
+    "name": "As Aventuras do Gato de Botas",
+    "poster": "https://image.tmdb.org/t/p/w500/9AwZxguQAQ0i8BfsP3BOuAUoiS2.png",
+    "background": "https://image.tmdb.org/t/p/w500/9AwZxguQAQ0i8BfsP3BOuAUoiS2.png",
+    "logo": "https://image.tmdb.org/t/p/w500/9AwZxguQAQ0i8BfsP3BOuAUoiS2.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "As Aventuras do Gato de Botas — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342622.ts"
+  }
+}

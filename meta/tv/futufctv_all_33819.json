@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33819",
+    "type": "tv",
+    "name": "Telemetro (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Telemetro (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "http://181.78.121.15:8000/play/a001/index.m3u8"
+  }
+}

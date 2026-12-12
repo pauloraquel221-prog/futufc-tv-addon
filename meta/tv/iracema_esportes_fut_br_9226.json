@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9226",
+    "type": "tv",
+    "name": "Pluto TV E-Sports",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Pluto TV E-Sports — FUTUFCTV (sports.m3u)",
+    "url": "https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8"
+  }
+}

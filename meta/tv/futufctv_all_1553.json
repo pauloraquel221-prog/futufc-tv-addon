@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1553",
+    "type": "tv",
+    "name": "Vai Que Cola",
+    "poster": "https://image.tmdb.org/t/p/w500/9A9xgpR9jVTQ26CMPtCoe8CFkZs.png",
+    "background": "https://image.tmdb.org/t/p/w500/9A9xgpR9jVTQ26CMPtCoe8CFkZs.png",
+    "logo": "https://image.tmdb.org/t/p/w500/9A9xgpR9jVTQ26CMPtCoe8CFkZs.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Vai Que Cola — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342542.ts"
+  }
+}

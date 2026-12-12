@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34643",
+    "type": "tv",
+    "name": "Platzi TV (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Platzi TV (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8"
+  }
+}

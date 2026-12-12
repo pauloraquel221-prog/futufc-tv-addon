@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9578",
+    "type": "tv",
+    "name": "Sportsnet (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet (M3U) — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://45.225.95.154:8081/mcg/chileinforma/playlist.m3u8"
+  }
+}

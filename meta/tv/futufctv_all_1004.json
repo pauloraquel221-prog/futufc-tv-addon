@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1004",
+    "type": "tv",
+    "name": "CANAL OFF FHD",
+    "poster": "https://img.onetv.plus/icones_channels/OFF_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/OFF_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/OFF_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CANAL OFF FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235710.ts"
+  }
+}

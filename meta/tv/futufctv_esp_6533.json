@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6533",
+    "type": "tv",
+    "name": "Eurosport 3 Polska",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Eurosport_1_2015.svg/600px-Eurosport_1_2015.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Eurosport 3 Polska — FUTUFCTV (sports.m3u)",
+    "url": "http://91.228.35.249:8001/1:0:1:3D:1964:13E:820000:0:0:0"
+  }
+}

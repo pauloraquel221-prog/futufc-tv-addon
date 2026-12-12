@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35295",
+    "type": "tv",
+    "name": "Credo TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Credo TV — FUTUFCTV (listag.m3u)",
+    "url": "https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8"
+  }
+}

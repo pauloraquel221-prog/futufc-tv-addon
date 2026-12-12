@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1143",
+    "type": "tv",
+    "name": "TVE Bahia SD",
+    "poster": "https://sinaprobahia.com.br/wp-content/uploads/2019/09/tve-1.png",
+    "background": "https://sinaprobahia.com.br/wp-content/uploads/2019/09/tve-1.png",
+    "logo": "https://sinaprobahia.com.br/wp-content/uploads/2019/09/tve-1.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVE Bahia SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1773695.ts"
+  }
+}

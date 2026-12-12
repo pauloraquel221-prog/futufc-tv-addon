@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33234",
+    "type": "tv",
+    "name": "Sony Movies",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/sonymovieslatinamerica-us.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/sonymovieslatinamerica-us.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/sonymovieslatinamerica-us.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sony Movies — FUTUFCTV (lista1.m3u)",
+    "url": "http://177.234.218.66:8084/play/a07l/index.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3635",
     "type": "tv",
-    "name": "Brasileirao Serie C 3 SD",
-    "poster": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
-    "background": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
-    "logo": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Brasileirao Serie C 3 SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/157415.ts"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_espn_7_td.json)",
+    "url": "http://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36438",
+    "type": "tv",
+    "name": "De Pelicula Latin America (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "De Pelicula Latin America (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://38.19.41.46:8081/DEPELICULA/index.m3u8"
+  }
+}

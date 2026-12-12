@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37680",
+    "type": "tv",
+    "name": "Sport TV7",
+    "poster": "https://i.imgur.com/2HmCAm5.png",
+    "background": "https://i.imgur.com/2HmCAm5.png",
+    "logo": "https://i.imgur.com/2HmCAm5.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sport TV7 — FUTUFCTV (sports.m3u)",
+    "url": "http://zntx.dyndns.org:8085/hls/stv7.m3u8"
+  }
+}

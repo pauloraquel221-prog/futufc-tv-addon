@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33943",
+    "type": "tv",
+    "name": "DSports 2 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DSports 2 (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://45.185.163.75:8000/play/a016/index.m3u8"
+  }
+}

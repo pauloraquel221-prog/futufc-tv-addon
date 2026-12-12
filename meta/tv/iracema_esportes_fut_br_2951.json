@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2951",
     "type": "tv",
-    "name": "[FR] RMC Sport LIVE 9",
-    "poster": "http://lgfp.one/WVJ7",
-    "background": "http://lgfp.one/WVJ7",
-    "logo": "http://lgfp.one/WVJ7",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] RMC Sport LIVE 9 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430627.m3u8"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_cb_tv_michoacan_td.json)",
+    "url": "https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8"
   }
 }

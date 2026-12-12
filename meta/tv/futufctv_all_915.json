@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_915",
+    "type": "tv",
+    "name": "CINEMAX HD",
+    "poster": "https://img.onetv.plus/icones_channels/CineMax_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/CineMax_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/CineMax_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CINEMAX HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438167.ts"
+  }
+}

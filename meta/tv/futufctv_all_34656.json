@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34656",
+    "type": "tv",
+    "name": "Radio Birikina TV (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Radio Birikina TV (720p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://56b50ada2d659.streamlock.net/RadioBirikinaTV/livestream/playlist.m3u8"
+  }
+}

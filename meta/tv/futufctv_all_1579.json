@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1579",
+    "type": "tv",
+    "name": "Capitao Fall",
+    "poster": "https://image.tmdb.org/t/p/w500/gfrP0O8YWeFIlchXebDquDOBI0u.png",
+    "background": "https://image.tmdb.org/t/p/w500/gfrP0O8YWeFIlchXebDquDOBI0u.png",
+    "logo": "https://image.tmdb.org/t/p/w500/gfrP0O8YWeFIlchXebDquDOBI0u.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Capitao Fall — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342630.ts"
+  }
+}

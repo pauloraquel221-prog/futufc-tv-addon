@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6270",
+    "type": "tv",
+    "name": "Nova Sport 1 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Nova Sport 1 (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://cdntv.online/low/9mlxywika2/55.m3u8"
+  }
+}

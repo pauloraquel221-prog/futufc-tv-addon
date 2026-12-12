@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34779",
+    "type": "tv",
+    "name": "TV Sonata",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvsoneta.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvsoneta.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvsoneta.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Sonata — FUTUFCTV (listag.m3u)",
+    "url": "https://video04.logicahost.com.br/isonata/isonata/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34921",
+    "type": "tv",
+    "name": "Bonao TV (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Bonao TV (720p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8"
+  }
+}

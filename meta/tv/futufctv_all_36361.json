@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36361",
+    "type": "tv",
+    "name": "Omide Iran",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Omide Iran — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://oitnhls.wns.live/hls/stream.m3u8"
+  }
+}

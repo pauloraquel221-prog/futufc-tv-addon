@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2979",
     "type": "tv",
-    "name": "[IL] Sport 5 Gold",
-    "poster": "http://lgfp.one/WZP0",
-    "background": "http://lgfp.one/WZP0",
-    "logo": "http://lgfp.one/WZP0",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[IL] Sport 5 Gold — iracema_esportes_tv.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131172.ts"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_cbs_td.json)",
+    "url": "http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1216149699.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1858",
+    "type": "tv",
+    "name": "16:30 HAMBURGER SV x SCHALKE 04 1",
+    "poster": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/SporTV_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "16:30 HAMBURGER SV x SCHALKE 04 1 — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2409815.ts"
+  }
+}

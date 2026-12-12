@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34799",
+    "type": "tv",
+    "name": "Caras TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Caras TV — FUTUFCTV (listag.m3u)",
+    "url": "http://190.61.90.17:40000/play/a043/index.m3u8"
+  }
+}

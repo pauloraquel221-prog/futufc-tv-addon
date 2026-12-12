@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1511",
+    "type": "tv",
+    "name": "Super Onze Ares No Tenbin",
+    "poster": "https://img.onetv.plus/icones_channels/SUPER_ONZE.png",
+    "background": "https://img.onetv.plus/icones_channels/SUPER_ONZE.png",
+    "logo": "https://img.onetv.plus/icones_channels/SUPER_ONZE.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Super Onze Ares No Tenbin — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342500.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37387",
+    "type": "tv",
+    "name": "TeleRama (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TeleRama (576p) — FUTUFCTV (ativo_it.m3u)",
+    "url": "https://58d921499d3d3.streamlock.net/TeleRama/livestream/playlist.m3u8"
+  }
+}

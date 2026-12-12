@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34798",
+    "type": "tv",
+    "name": "Cadena103.TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Cadena103.TV — FUTUFCTV (listag.m3u)",
+    "url": "https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8"
+  }
+}

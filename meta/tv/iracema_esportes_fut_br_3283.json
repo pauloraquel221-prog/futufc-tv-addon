@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3283",
     "type": "tv",
-    "name": "[UK] Sky Sports Main Event",
-    "poster": "http://lgfp.one/WWW4",
-    "background": "http://lgfp.one/WWW4",
-    "logo": "http://lgfp.one/WWW4",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[UK] Sky Sports Main Event — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_dazn_td.json)",
+    "url": "https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8"
   }
 }

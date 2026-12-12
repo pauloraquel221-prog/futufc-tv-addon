@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34599",
+    "type": "tv",
+    "name": "TV Metropole (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Metropole (720p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
+  }
+}

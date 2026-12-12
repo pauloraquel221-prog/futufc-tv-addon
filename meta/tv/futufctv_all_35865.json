@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35865",
+    "type": "tv",
+    "name": "Cool FM 98.9 (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Cool FM 98.9 (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8"
+  }
+}

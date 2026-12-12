@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3767",
     "type": "tv",
-    "name": "SportyNet 2 4K",
-    "poster": "http://lgfp.one/OOK2",
-    "background": "http://lgfp.one/OOK2",
-    "logo": "http://lgfp.one/OOK2",
+    "name": "FUTUFC • Ao Vivo",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SportyNet 2 4K — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/400831.m3u8"
+    "description": "FUTUFC • Ao Vivo — FUTUFCTV (iracema_esportes_fut_br_1062.json)",
+    "url": "http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8"
   }
 }

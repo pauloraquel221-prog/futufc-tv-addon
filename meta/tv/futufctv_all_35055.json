@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35055",
+    "type": "tv",
+    "name": "Dhool TV (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Dhool TV (576p) — FUTUFCTV (listag.m3u)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8"
+  }
+}

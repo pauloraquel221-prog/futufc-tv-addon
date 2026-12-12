@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37669",
+    "type": "tv",
+    "name": "Sport 2 (Hungary)",
+    "poster": "https://i.imgur.com/UxflVoU.png",
+    "background": "https://i.imgur.com/UxflVoU.png",
+    "logo": "https://i.imgur.com/UxflVoU.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sport 2 (Hungary) — FUTUFCTV (sports.m3u)",
+    "url": "http://88.212.7.14/live/sport2_hun/index.m3u8"
+  }
+}

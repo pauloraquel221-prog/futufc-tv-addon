@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36211",
+    "type": "tv",
+    "name": "France 4",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "France 4 — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://149.62.177.107:9999/France_4/index.m3u8"
+  }
+}

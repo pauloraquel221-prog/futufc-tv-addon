@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36834",
+    "type": "tv",
+    "name": "Prima SK",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Prima SK — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8"
+  }
+}

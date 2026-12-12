@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2979",
     "type": "tv",
-    "name": "Globo NSC TV Centro Oeste",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Willow Sports (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo NSC TV Centro Oeste — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/355697.m3u8"
+    "description": "Willow Sports (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6577",
+    "type": "tv",
+    "name": "RTSH Sport (1080p)",
+    "poster": "https://i.imgur.com/J6NKXyJ.png",
+    "background": "https://i.imgur.com/J6NKXyJ.png",
+    "logo": "https://i.imgur.com/J6NKXyJ.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "RTSH Sport (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://178.33.11.6:8696/live/rtshsport/playlist.m3u8"
+  }
+}

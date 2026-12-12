@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1584",
+    "type": "tv",
+    "name": "Desencanto",
+    "poster": "https://image.tmdb.org/t/p/w500/sWZ9u9oCkJRJWaZ826MLcrUvF6d.png",
+    "background": "https://image.tmdb.org/t/p/w500/sWZ9u9oCkJRJWaZ826MLcrUvF6d.png",
+    "logo": "https://image.tmdb.org/t/p/w500/sWZ9u9oCkJRJWaZ826MLcrUvF6d.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Desencanto — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342635.ts"
+  }
+}

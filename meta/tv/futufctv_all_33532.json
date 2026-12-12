@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33532",
+    "type": "tv",
+    "name": "TV Maná Argentina (576p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV Maná Argentina (576p) [Not 24/7] — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6606",
+    "type": "tv",
+    "name": "Sport TV2",
+    "poster": "https://i.imgur.com/0jSR6yG.png",
+    "background": "https://i.imgur.com/0jSR6yG.png",
+    "logo": "https://i.imgur.com/0jSR6yG.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sport TV2 — FUTUFCTV (sports.m3u)",
+    "url": "http://znty.dyndns.org:5010/hls/stv2.m3u8"
+  }
+}

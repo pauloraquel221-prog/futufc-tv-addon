@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37554",
+    "type": "tv",
+    "name": "KHL (720p)",
+    "poster": "https://i.imgur.com/RgdHdOV.png",
+    "background": "https://i.imgur.com/RgdHdOV.png",
+    "logo": "https://i.imgur.com/RgdHdOV.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "KHL (720p) — FUTUFCTV (sports.m3u)",
+    "url": "http://31.148.48.15/KHL_TV/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33482",
+    "type": "tv",
+    "name": "Eco TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Eco TV — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8"
+  }
+}

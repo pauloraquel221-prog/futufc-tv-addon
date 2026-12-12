@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32361",
+    "type": "tv",
+    "name": "UFC Fight Pass (HLS)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/600px-UFC_Logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "UFC Fight Pass (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://pgatour-roku.amagi.tv/playlist.m3u8"
+  }
+}

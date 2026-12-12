@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36380",
+    "type": "tv",
+    "name": "Tele Abruzzo (384p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Tele Abruzzo (384p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://uk4.streamingpulse.com:1935/TeleabruzzoTV/TeleabruzzoTV/playlist.m3u8"
+  }
+}

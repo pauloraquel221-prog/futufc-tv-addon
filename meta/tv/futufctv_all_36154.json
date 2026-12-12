@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36154",
+    "type": "tv",
+    "name": "TVN (1080p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVN (1080p) [Not 24/7] — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8"
+  }
+}

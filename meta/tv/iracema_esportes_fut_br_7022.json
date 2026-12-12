@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_7022",
+    "type": "tv",
+    "name": "[CA] SportsNet One [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[CA] SportsNet One [oneplay] — FUTUFCTV (iracema_esportes_2456_usa_sportsnet_one.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433198.ts"
+  }
+}

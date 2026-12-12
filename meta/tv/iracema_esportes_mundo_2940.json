@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2940",
     "type": "tv",
-    "name": "Globo Inter TV Costa Branca HD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "TNT Sports Ultimate (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo Inter TV Costa Branca HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/350088.ts"
+    "description": "TNT Sports Ultimate (M3U8) — FUTUFCTV (listag.json)",
+    "url": "https://csm-e-stv-eb.tls1.yospace.com/csm/extlive/stv01,prd-ml-stv-edi-subs.m3u8"
   }
 }

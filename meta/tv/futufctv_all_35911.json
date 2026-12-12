@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35911",
+    "type": "tv",
+    "name": "Music Box Brazil (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Music Box Brazil (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://170.83.49.66:8083/MUSICBOXBRASILHD/index.m3u8"
+  }
+}

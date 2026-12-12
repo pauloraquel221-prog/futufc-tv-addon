@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2787",
     "type": "tv",
-    "name": "Band News SD",
-    "poster": "http://gstaticontent.com/images/abb329697106ebb6f051ab5ab2d39dfd.png",
-    "background": "http://gstaticontent.com/images/abb329697106ebb6f051ab5ab2d39dfd.png",
-    "logo": "http://gstaticontent.com/images/abb329697106ebb6f051ab5ab2d39dfd.png",
+    "name": "Setanta Sports (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Band News SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71792.ts"
+    "description": "Setanta Sports (HLS) — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://85.117.61.84/setanta3/index.m3u8"
   }
 }

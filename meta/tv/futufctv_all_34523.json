@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34523",
+    "type": "tv",
+    "name": "Italia 1 (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Italia 1 (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8"
+  }
+}

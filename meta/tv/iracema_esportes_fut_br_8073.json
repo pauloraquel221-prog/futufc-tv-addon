@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8073",
+    "type": "tv",
+    "name": "[FR] RMC Sport 5",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[FR] RMC Sport 5 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://45.225.95.154:8081/mcg/chileinforma/playlist.m3u8"
+  }
+}

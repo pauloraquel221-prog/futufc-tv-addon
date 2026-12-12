@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35177",
+    "type": "tv",
+    "name": "RTV Maastricht (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RTV Maastricht (720p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "http://stream.rtvmaastricht.nl:8081/rtvm_live/tv/playlist.m3u8"
+  }
+}

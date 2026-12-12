@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34777",
+    "type": "tv",
+    "name": "Cariri TV",
+    "poster": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvcariri.png",
+    "background": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvcariri.png",
+    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/tvcariri.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Cariri TV — FUTUFCTV (listag.m3u)",
+    "url": "https://video05.logicahost.com.br/cariritv/cariritv/chunklist_w1172451183.m3u8"
+  }
+}

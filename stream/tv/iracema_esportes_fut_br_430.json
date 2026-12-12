@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Globo TV Sudoeste",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/329761.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "TNT [SD] LEG [oneplay]",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/123505.ts",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6214",
+    "type": "tv",
+    "name": "Arena Sport 6 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Arena Sport 6 (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "http://pili-live-rtmp.luan2.hfmt.net/luan2/jjpd.m3u8"
+  }
+}

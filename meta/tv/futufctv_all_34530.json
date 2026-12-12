@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34530",
+    "type": "tv",
+    "name": "Classique TV (360p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Classique TV (360p) — FUTUFCTV (listag.m3u)",
+    "url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8"
+  }
+}

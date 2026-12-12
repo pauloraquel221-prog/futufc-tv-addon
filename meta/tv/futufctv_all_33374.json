@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33374",
+    "type": "tv",
+    "name": "CANAL 26",
+    "poster": "https://i.ibb.co/SB9pjpJ/canal-26.png",
+    "background": "https://i.ibb.co/SB9pjpJ/canal-26.png",
+    "logo": "https://i.ibb.co/SB9pjpJ/canal-26.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CANAL 26 — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
+  }
+}

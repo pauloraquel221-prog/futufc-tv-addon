@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37316",
+    "type": "tv",
+    "name": "La7 Cinema (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "La7 Cinema (720p) — FUTUFCTV (ativo_it.m3u)",
+    "url": "http://102.129.186.182:81/la7d/index.m3u8"
+  }
+}

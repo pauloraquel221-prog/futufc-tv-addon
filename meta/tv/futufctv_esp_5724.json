@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5724",
+    "type": "tv",
+    "name": "BEIN SPORTS EXTRA",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/BeIN_Sports_logo.svg/600px-BeIN_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "BEIN SPORTS EXTRA — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8"
+  }
+}

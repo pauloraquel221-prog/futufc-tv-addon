@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2627",
     "type": "tv",
-    "name": "SBT Interior SP",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "Globo+ GE Futebol 1 [HD] [oneplay]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rede_Globo_logo.svg/600px-Rede_Globo_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Interior SP — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/331448.m3u8"
+    "description": "Globo+ GE Futebol 1 [HD] [oneplay] — FUTUFCTV (iracema_esportes_2223_globo_ge_futebol_1.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357600.ts"
   }
 }

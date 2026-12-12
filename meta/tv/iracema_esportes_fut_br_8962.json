@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8962",
+    "type": "tv",
+    "name": "Eleven Sports 4 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Eleven Sports 4 (HLS) — FUTUFCTV (listag.json)",
+    "url": "http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8"
+  }
+}

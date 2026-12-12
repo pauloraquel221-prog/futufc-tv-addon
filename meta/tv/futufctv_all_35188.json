@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35188",
+    "type": "tv",
+    "name": "Divya Darshan TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Divya Darshan TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "http://live.divyadarshantv.com/hls/stream.m3u8"
+  }
+}

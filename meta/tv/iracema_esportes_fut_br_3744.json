@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3744",
     "type": "tv",
-    "name": "Max 1 HD",
-    "poster": "http://gstaticontent.com/images/48978cd3e3eb7f9b057b64decd5df5b8.jpg",
-    "background": "http://gstaticontent.com/images/48978cd3e3eb7f9b057b64decd5df5b8.jpg",
-    "logo": "http://gstaticontent.com/images/48978cd3e3eb7f9b057b64decd5df5b8.jpg",
+    "name": "FUTUFC TV Top BR [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Max 1 HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71904.ts"
+    "description": "FUTUFC TV Top BR [LIVE] — FUTUFCTV (iracema_esportes_beinsports_haber_topbr_435952_m3u8.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435952.m3u8"
   }
 }

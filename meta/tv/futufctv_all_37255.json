@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37255",
+    "type": "tv",
+    "name": "GloboNews (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "GloboNews (1080p) — FUTUFCTV (ativo_br.m3u)",
+    "url": "http://79.127.238.228:14093"
+  }
+}

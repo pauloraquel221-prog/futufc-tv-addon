@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37731",
+    "type": "tv",
+    "name": "TSN4 (720p)",
+    "poster": "https://i.imgur.com/qJyAWU8.png",
+    "background": "https://i.imgur.com/qJyAWU8.png",
+    "logo": "https://i.imgur.com/qJyAWU8.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TSN4 (720p) — FUTUFCTV (sports.m3u)",
+    "url": "http://109.104.153.220:80/TSN-4/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6263",
+    "type": "tv",
+    "name": "Nova Sport (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Nova Sport (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://d5ms27yy6exnf.cloudfront.net/live/omroepflevoland/radio/index.m3u8"
+  }
+}

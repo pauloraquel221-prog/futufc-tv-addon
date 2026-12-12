@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37319",
+    "type": "tv",
+    "name": "ON FM (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ON FM (720p) — FUTUFCTV (ativo_pt.m3u)",
+    "url": "https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2623",
     "type": "tv",
-    "name": "SBT Interior SP",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "FTF Sports (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Interior SP — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/439469.m3u8"
+    "description": "FTF Sports (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8"
   }
 }

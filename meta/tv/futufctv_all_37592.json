@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37592",
+    "type": "tv",
+    "name": "Olympic Channel (1080p) [Geo-blocked]",
+    "poster": "https://i.imgur.com/wPQVVtj.png",
+    "background": "https://i.imgur.com/wPQVVtj.png",
+    "logo": "https://i.imgur.com/wPQVVtj.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Olympic Channel (1080p) [Geo-blocked] — FUTUFCTV (sports.m3u)",
+    "url": "https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_1.m3u8"
+  }
+}

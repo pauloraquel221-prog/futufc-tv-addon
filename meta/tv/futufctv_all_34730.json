@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34730",
+    "type": "tv",
+    "name": "ESPN (432p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN (432p) — FUTUFCTV (listag.m3u)",
+    "url": "http://tvsen7.aynascope.net/espn/index.m3u8"
+  }
+}

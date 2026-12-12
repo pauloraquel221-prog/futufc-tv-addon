@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_3382",
+    "type": "tv",
+    "name": "Super Cubo",
+    "poster": "https://image.tmdb.org/t/p/w500/sdzOXHyUt8KV9kit7r3Vu4O1uT7.png",
+    "background": "https://image.tmdb.org/t/p/w500/sdzOXHyUt8KV9kit7r3Vu4O1uT7.png",
+    "logo": "https://image.tmdb.org/t/p/w500/sdzOXHyUt8KV9kit7r3Vu4O1uT7.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Super Cubo — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/2342498.ts"
+  }
+}

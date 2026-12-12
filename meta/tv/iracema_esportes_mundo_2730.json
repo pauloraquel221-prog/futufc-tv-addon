@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2730",
     "type": "tv",
-    "name": "SBT TV JANGADEIRO",
-    "poster": "https://img.faz-o-eli.online/sbt.png",
-    "background": "https://img.faz-o-eli.online/sbt.png",
-    "logo": "https://img.faz-o-eli.online/sbt.png",
+    "name": "RAI Sport (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT TV JANGADEIRO — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433850.m3u8"
+    "description": "RAI Sport (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8"
   }
 }

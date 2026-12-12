@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2829",
     "type": "tv",
-    "name": "BR: Metropoles Esportes 4",
-    "poster": "http://lgfp.one/WOO3",
-    "background": "http://lgfp.one/WOO3",
-    "logo": "http://lgfp.one/WOO3",
+    "name": "Setanta Sports+ (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "BR: Metropoles Esportes 4 — meu_futebol.json",
-    "url": ""
+    "description": "Setanta Sports+ (M3U) — FUTUFCTV (listag.json)",
+    "url": "https://stream.sstv.ge/live/sstv/playlist.m3u8"
   }
 }

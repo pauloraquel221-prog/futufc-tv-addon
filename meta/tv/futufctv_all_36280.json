@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36280",
+    "type": "tv",
+    "name": "Rengoni (396p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Rengoni (396p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/rengonitv/playlist.m3u8"
+  }
+}

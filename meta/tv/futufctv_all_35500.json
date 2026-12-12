@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35500",
+    "type": "tv",
+    "name": "Palm Beach County TV Channel 20 (Palm Beach County FL) (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Palm Beach County TV Channel 20 (Palm Beach County FL) (720p) — FUTUFCTV (listag.m3u)",
+    "url": "https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8"
+  }
+}

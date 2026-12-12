@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6252",
+    "type": "tv",
+    "name": "S Sport Plus (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "S Sport Plus (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "https://anthology-live.duckdns.org/live/ssportplus9.m3u8?username=anthology&password=falsisdevwashere&source=mahsunsports"
+  }
+}

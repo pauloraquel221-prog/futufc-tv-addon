@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[USA] PPV UFC FIGHT PASS",
-      "url": "https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] DAZN EVENT 27",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

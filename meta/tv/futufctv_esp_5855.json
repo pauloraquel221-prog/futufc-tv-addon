@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5855",
+    "type": "tv",
+    "name": "ESPN 5 (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN 5 (M3U8) — FUTUFCTV (listag.m3u)",
+    "url": "http://168.196.127.137:6001/play/a06j/index.m3u8"
+  }
+}

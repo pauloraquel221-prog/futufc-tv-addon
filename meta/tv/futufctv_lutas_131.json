@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_lutas_131",
+    "type": "tv",
+    "name": "TVS Boxing (360p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "UFC, MMA & Lutas",
+      "FUTUFCTV"
+    ],
+    "description": "TVS Boxing (360p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8"
+  }
+}

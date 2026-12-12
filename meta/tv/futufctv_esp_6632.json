@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6632",
+    "type": "tv",
+    "name": "Trace Sport Stars (1080p)",
+    "poster": "https://i.imgur.com/FabFP5A.png",
+    "background": "https://i.imgur.com/FabFP5A.png",
+    "logo": "https://i.imgur.com/FabFP5A.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Trace Sport Stars (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+  }
+}

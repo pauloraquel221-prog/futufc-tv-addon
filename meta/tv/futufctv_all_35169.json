@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35169",
+    "type": "tv",
+    "name": "KempenTV (480p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "KempenTV (480p) — FUTUFCTV (listag.m3u)",
+    "url": "http://ms7.mx-cd.net/tv/Omroep_de_Kempen.smil/playlist.m3u8"
+  }
+}

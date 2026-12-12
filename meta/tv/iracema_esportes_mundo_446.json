@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_446",
     "type": "tv",
-    "name": "[DE] Sky Sport Bundesliga 7",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[DE] Sky Sport Bundesliga 4 [oneplay]",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sky_Sports_logo_2020.svg/600px-Sky_Sports_logo_2020.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] Sky Sport Bundesliga 7 — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431529.m3u8"
+    "description": "[DE] Sky Sport Bundesliga 4 [oneplay] — FUTUFCTV (iracema_esportes_2360_de_sky_sport_bundesliga_4.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433988.ts"
   }
 }

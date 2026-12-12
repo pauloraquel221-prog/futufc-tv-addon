@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37532",
+    "type": "tv",
+    "name": "Fubo Sports Network (1080p)",
+    "poster": "https://i.imgur.com/qFNRJLb.png",
+    "background": "https://i.imgur.com/qFNRJLb.png",
+    "logo": "https://i.imgur.com/qFNRJLb.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Fubo Sports Network (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://dnf08l6u6uxnz.cloudfront.net/master.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_31866",
+    "type": "tv",
+    "name": "Futbol TV (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Futbol TV (1080p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8"
+  }
+}

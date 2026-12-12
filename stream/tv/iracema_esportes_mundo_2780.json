@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "BAND CEARA",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/331661.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "S Sport (M3U8)",
+      "url": "https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/d5e6bad6-9955-4397-b1ad-0fbf0d1eb54b/2.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

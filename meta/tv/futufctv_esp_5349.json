@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5349",
+    "type": "tv",
+    "name": "Sportsnet West (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet West (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8"
+  }
+}

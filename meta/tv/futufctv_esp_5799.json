@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5799",
+    "type": "tv",
+    "name": "Sportsnet East (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Sportsnet East (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/ldsAAAAAA-timeline-samsungau/playlist.m3u8"
+  }
+}

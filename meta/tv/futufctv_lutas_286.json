@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_lutas_286",
+    "type": "tv",
+    "name": "MMA TV (576p)",
+    "poster": "https://i.imgur.com/Qxco1eW.png",
+    "background": "https://i.imgur.com/Qxco1eW.png",
+    "logo": "https://i.imgur.com/Qxco1eW.png",
+    "posterShape": "landscape",
+    "genres": [
+      "UFC, MMA & Lutas",
+      "FUTUFCTV"
+    ],
+    "description": "MMA TV (576p) — FUTUFCTV (sports.m3u)",
+    "url": "http://31.148.48.15/M1_Global/index.m3u8"
+  }
+}

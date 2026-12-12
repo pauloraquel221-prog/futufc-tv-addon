@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3349",
     "type": "tv",
-    "name": "[USA] CHGO Sports",
-    "poster": "http://lgfp.one/WQJ5",
-    "background": "http://lgfp.one/WQJ5",
-    "logo": "http://lgfp.one/WQJ5",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] CHGO Sports — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_directv_sports_td.json)",
+    "url": "https://unlimited4-us.dps.live/agricultura/gotardis/audio/now/livestream1.m3u8"
   }
 }

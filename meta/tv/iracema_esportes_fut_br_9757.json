@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9757",
+    "type": "tv",
+    "name": "Willow Sports (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Willow Sports (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+  }
+}

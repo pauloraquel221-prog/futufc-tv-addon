@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_800",
+    "type": "tv",
+    "name": "GLOOB HD",
+    "poster": "https://img.onetv.plus/icones_channels/GLOOB_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/GLOOB_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/GLOOB_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "GLOOB HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438331.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32563",
+    "type": "tv",
+    "name": "CBS (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/CBS_logo.svg/600px-CBS_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CBS (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "http://live.rzw.com.cn/kzpd/sd/live.m3u8"
+  }
+}

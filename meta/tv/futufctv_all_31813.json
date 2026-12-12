@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_31813",
+    "type": "tv",
+    "name": "TVE Internacional",
+    "poster": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tve-internacional-int.png",
+    "background": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tve-internacional-int.png",
+    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tve-internacional-int.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TVE Internacional — FUTUFCTV (esportes_online.m3u)",
+    "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8"
+  }
+}

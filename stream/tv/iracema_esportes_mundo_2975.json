@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "GLOBO NSC TV BLUMENAU",
-      "url": "http://4kplay33.icu/live/76626mhc/grw21928/376.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Viasat Sport (M3U8)",
+      "url": "http://176.122.99.7:7000/ch326/video.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

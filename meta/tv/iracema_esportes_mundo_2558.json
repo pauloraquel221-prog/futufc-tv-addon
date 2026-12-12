@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2558",
     "type": "tv",
-    "name": "Record News 4K",
-    "poster": "https://img.faz-o-eli.online/record.png",
-    "background": "https://img.faz-o-eli.online/record.png",
-    "logo": "https://img.faz-o-eli.online/record.png",
+    "name": "DD Sports HD (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Record News 4K — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356692.m3u8"
+    "description": "DD Sports HD (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
   }
 }

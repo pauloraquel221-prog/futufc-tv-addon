@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35073",
+    "type": "tv",
+    "name": "247 Box TV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "247 Box TV — FUTUFCTV (listag.m3u)",
+    "url": "https://hls.247box.live/hls/stream.m3u8"
+  }
+}

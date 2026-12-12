@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_3392",
+    "type": "tv",
+    "name": "Yu-Gi-Oh",
+    "poster": "https://image.tmdb.org/t/p/w500/o8Ha2eebaQYZv9QuyLTjFbnNS4w.png",
+    "background": "https://image.tmdb.org/t/p/w500/o8Ha2eebaQYZv9QuyLTjFbnNS4w.png",
+    "logo": "https://image.tmdb.org/t/p/w500/o8Ha2eebaQYZv9QuyLTjFbnNS4w.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Yu-Gi-Oh — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/2342508.ts"
+  }
+}

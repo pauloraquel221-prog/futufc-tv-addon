@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Premiere 6",
-      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/30289.m3u8",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "ESPN 5 (RTMP)",
+      "url": "http://rtmp.info:8081/iqtv/envivo/playlist.m3u8?PlaylistM3UCL",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

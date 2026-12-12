@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37458",
+    "type": "tv",
+    "name": "Digi Sport 2 HD (1080i)",
+    "poster": "https://i.imgur.com/KWDUi3v.png",
+    "background": "https://i.imgur.com/KWDUi3v.png",
+    "logo": "https://i.imgur.com/KWDUi3v.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Digi Sport 2 HD (1080i) — FUTUFCTV (sports.m3u)",
+    "url": "https://lbgo.bozztv.com/ssh101/ssh101/digisport222/playlist.m3u8"
+  }
+}

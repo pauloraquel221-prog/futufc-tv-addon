@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34927",
+    "type": "tv",
+    "name": "Del Pueblo TV [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Del Pueblo TV [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://vdopanel.jlahozconsulting.com:3869/hybrid/play.m3u8"
+  }
+}

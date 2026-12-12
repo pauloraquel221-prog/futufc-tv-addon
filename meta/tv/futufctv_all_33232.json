@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33232",
+    "type": "tv",
+    "name": "Space",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/space-logoworld.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/space-logoworld.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/space-logoworld.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Space — FUTUFCTV (lista1.m3u)",
+    "url": "http://177.234.218.66:8084/play/a09e/index.m3u8"
+  }
+}

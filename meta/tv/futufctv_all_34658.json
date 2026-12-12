@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34658",
+    "type": "tv",
+    "name": "Rete 55",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Rete 55 — FUTUFCTV (listag.m3u)",
+    "url": "https://live1.giocabet.tv/stream/6/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_lutas_276",
+    "type": "tv",
+    "name": "Fight Channel (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "UFC, MMA & Lutas",
+      "FUTUFCTV"
+    ],
+    "description": "Fight Channel (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://epg.pw/stream/84d1300cf1ee21ee11fab2ea616001c446772122834ff44bf5c7e4b6fd07f397.m3u8"
+  }
+}

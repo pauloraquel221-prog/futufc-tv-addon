@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37331",
+    "type": "tv",
+    "name": "Discovery Turbo (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Discovery Turbo (720p) — FUTUFCTV (ativo_us.m3u)",
+    "url": "http://41.205.93.154/ESPNNEWS/index.m3u8"
+  }
+}

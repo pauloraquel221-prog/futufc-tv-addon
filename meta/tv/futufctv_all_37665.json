@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37665",
+    "type": "tv",
+    "name": "Spiler 1",
+    "poster": "https://i.imgur.com/pbk8c4x.png",
+    "background": "https://i.imgur.com/pbk8c4x.png",
+    "logo": "https://i.imgur.com/pbk8c4x.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Spiler 1 — FUTUFCTV (sports.m3u)",
+    "url": "http://88.212.7.14/live/spiler1/index.m3u8"
+  }
+}

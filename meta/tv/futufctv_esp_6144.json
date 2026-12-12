@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6144",
+    "type": "tv",
+    "name": "Viasat Sport Premium (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Viasat Sport Premium (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "http://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/mono.m3u8?checkedby:zaltv.co"
+  }
+}

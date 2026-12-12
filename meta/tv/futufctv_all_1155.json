@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1155",
+    "type": "tv",
+    "name": "WOOHOO FHD",
+    "poster": "https://img.onetv.plus/icones_channels/Woohoo.png",
+    "background": "https://img.onetv.plus/icones_channels/Woohoo.png",
+    "logo": "https://img.onetv.plus/icones_channels/Woohoo.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "WOOHOO FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1773707.ts"
+  }
+}

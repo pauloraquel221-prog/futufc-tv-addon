@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33310",
+    "type": "tv",
+    "name": "Home & Health HD",
+    "poster": "https://commons.wikimedia.org/wiki/File:Discovery_Home_%26_Health_logo.svg",
+    "background": "https://commons.wikimedia.org/wiki/File:Discovery_Home_%26_Health_logo.svg",
+    "logo": "https://commons.wikimedia.org/wiki/File:Discovery_Home_%26_Health_logo.svg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Home & Health HD — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "http://181.224.200.5:2277/play/a00p/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_32930",
+    "type": "tv",
+    "name": "RDS (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RDS (HLS) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://v5.jindangao.com/gg/g9/47/hls/index.m3u8"
+  }
+}

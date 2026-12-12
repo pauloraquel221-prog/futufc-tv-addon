@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5650",
+    "type": "tv",
+    "name": "Fox Deportes (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/FOX_Sports_logo.svg/600px-FOX_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Fox Deportes (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8"
+  }
+}

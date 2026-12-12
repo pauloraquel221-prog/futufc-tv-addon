@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35391",
+    "type": "tv",
+    "name": "IBN TV (480p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "IBN TV (480p) — FUTUFCTV (listag.m3u)",
+    "url": "http://138.68.138.119:8080/live/5a8993709ea19/index.m3u8"
+  }
+}

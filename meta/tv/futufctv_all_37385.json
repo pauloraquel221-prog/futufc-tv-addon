@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37385",
+    "type": "tv",
+    "name": "Vosges Télévision (576p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Vosges Télévision (576p) [Not 24/7] — FUTUFCTV (ativo_fr.m3u)",
+    "url": "https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8"
+  }
+}

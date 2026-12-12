@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5845",
+    "type": "tv",
+    "name": "ESPN 4 (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/600px-ESPN_wordmark.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "ESPN 4 (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "http://45.134.141.161:80/ARG/TELEFE_HD/index.m3u8"
+  }
+}

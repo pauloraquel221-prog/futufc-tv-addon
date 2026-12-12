@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_9722",
+    "type": "tv",
+    "name": "UFC_LISTA [LISTA] • SD/AUTO",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "UFC_LISTA [LISTA] • SD/AUTO — FUTUFCTV (iracema_esportes_3551_match_strana_hls.json)",
+    "url": "https://live.mnb.mn/hls/mnb_sport.stream.m3u8"
+  }
+}

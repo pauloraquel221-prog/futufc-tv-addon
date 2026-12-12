@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3562",
     "type": "tv",
-    "name": "[ZA] SuperSport Action",
-    "poster": "http://lgfp.one/WEL6",
-    "background": "http://lgfp.one/WEL6",
-    "logo": "http://lgfp.one/WEL6",
+    "name": "FUTUFC TV Top BR [HD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ZA] SuperSport Action — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/430926.m3u8"
+    "description": "FUTUFC TV Top BR [HD] — FUTUFCTV (iracema_esportes_sport_digital_topbr_433756_m3u8.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433756.m3u8"
   }
 }

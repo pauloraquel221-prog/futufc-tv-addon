@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3614",
     "type": "tv",
-    "name": "SBT Naipi Foz do Iguaçu",
-    "poster": "http://lgfp.one/SGW6",
-    "background": "http://lgfp.one/SGW6",
-    "logo": "http://lgfp.one/SGW6",
+    "name": "FIFA+ German (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "SBT Naipi Foz do Iguaçu — meu_futebol.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/72621.ts"
+    "description": "FIFA+ German (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8"
   }
 }

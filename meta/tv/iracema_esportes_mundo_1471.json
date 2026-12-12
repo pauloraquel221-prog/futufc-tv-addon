@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1471",
     "type": "tv",
-    "name": "[DE] Magenta Sport 10",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Combate SD",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Canal_Combate_logo.svg/600px-Canal_Combate_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[DE] Magenta Sport 10 — meu_futebol.json",
-    "url": "http://4kplay33.icu/live/76626mhc/grw21928/433346.m3u8"
+    "description": "Combate SD — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://37.27.111.214:8080/live/7/hls.m3u8"
   }
 }

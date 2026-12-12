@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_3313",
+    "type": "tv",
+    "name": "Raio Negro",
+    "poster": "https://image.tmdb.org/t/p/w500/52lAve2HbtYJbgNb5NBeAlbz0wr.png",
+    "background": "https://image.tmdb.org/t/p/w500/52lAve2HbtYJbgNb5NBeAlbz0wr.png",
+    "logo": "https://image.tmdb.org/t/p/w500/52lAve2HbtYJbgNb5NBeAlbz0wr.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Raio Negro — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/2342429.ts"
+  }
+}

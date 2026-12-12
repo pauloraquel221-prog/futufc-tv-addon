@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_2253",
     "type": "tv",
-    "name": "[TR] beIN Movies Action",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "FUTUFC Canais [HD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[TR] beIN Movies Action — iracema_esportes_tv.json",
-    "url": "http://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/216/stream.m3u8"
+    "description": "FUTUFC Canais [HD] — FUTUFCTV (iracema_esportes_nba_league_pass_04_nm_1774594_m3u8.json)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1774596.m3u8"
   }
 }

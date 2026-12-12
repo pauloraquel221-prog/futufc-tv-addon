@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2714",
+    "type": "tv",
+    "name": "DISCOVERY ID FHD",
+    "poster": "https://content.osn.com/bob/745x419/DCX.jpg",
+    "background": "https://content.osn.com/bob/745x419/DCX.jpg",
+    "logo": "https://content.osn.com/bob/745x419/DCX.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "DISCOVERY ID FHD — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/437995.ts"
+  }
+}

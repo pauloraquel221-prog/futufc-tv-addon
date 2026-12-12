@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_8205",
+    "type": "tv",
+    "name": "[FR] Canal+ Box Office",
+    "poster": "http://lgfp.one/WTV0",
+    "background": "http://lgfp.one/WTV0",
+    "logo": "http://lgfp.one/WTV0",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "[FR] Canal+ Box Office — FUTUFCTV (OnePlayFastPro)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434920.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1744",
+    "type": "tv",
+    "name": "Cinema Lacamentos",
+    "poster": "http://69.162.119.170:8790/logos/24hs.png",
+    "background": "http://69.162.119.170:8790/logos/24hs.png",
+    "logo": "http://69.162.119.170:8790/logos/24hs.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Cinema Lacamentos — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2343156.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_mundo_4408",
+    "type": "tv",
+    "name": "FUTUFC Canais [HD]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes Mundo",
+      "FUTUFCTV"
+    ],
+    "description": "FUTUFC Canais [HD] — FUTUFCTV (iracema_esportes_nfl_tv_nm_829095_m3u8.json)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/829095.m3u8"
+  }
+}

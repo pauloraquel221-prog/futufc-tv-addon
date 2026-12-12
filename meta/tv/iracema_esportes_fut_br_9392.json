@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9392",
+    "type": "tv",
+    "name": "RMC Sport (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "RMC Sport (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://wdrhf.akamaized.net/hls/live/2028169/wdrevent/192/seglist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36904",
+    "type": "tv",
+    "name": "Viasat Epic Drama Poland (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Viasat Epic Drama Poland (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://92.114.85.87:8001/play/a00x/index.m3u8"
+  }
+}

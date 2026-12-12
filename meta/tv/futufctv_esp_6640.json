@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6640",
+    "type": "tv",
+    "name": "TVS Women Sports (720p)",
+    "poster": "https://i.imgur.com/8hC4PfF.png",
+    "background": "https://i.imgur.com/8hC4PfF.png",
+    "logo": "https://i.imgur.com/8hC4PfF.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "TVS Women Sports (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8"
+  }
+}

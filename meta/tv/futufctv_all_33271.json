@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33271",
+    "type": "tv",
+    "name": "Music Box Hits",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/music-box-hits.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/music-box-hits.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/music-box-hits.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Music Box Hits — FUTUFCTV (lista1.m3u)",
+    "url": "http://88.212.15.50/live/mb_hits/index.m3u8"
+  }
+}

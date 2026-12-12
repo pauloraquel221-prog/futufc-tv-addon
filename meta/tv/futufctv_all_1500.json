@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1500",
+    "type": "tv",
+    "name": "Sandy e Junior",
+    "poster": "https://image.tmdb.org/t/p/w500/pG2lrwIIwiIzAwQw5RCCCJ590lL.png",
+    "background": "https://image.tmdb.org/t/p/w500/pG2lrwIIwiIzAwQw5RCCCJ590lL.png",
+    "logo": "https://image.tmdb.org/t/p/w500/pG2lrwIIwiIzAwQw5RCCCJ590lL.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sandy e Junior — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342489.ts"
+  }
+}

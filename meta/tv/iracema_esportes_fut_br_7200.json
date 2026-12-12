@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_7200",
+    "type": "tv",
+    "name": "[DE] DYN SPORT 9",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[DE] DYN SPORT 9 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://38.224.22.255:8000/play/a05d/index.m3u8"
+  }
+}

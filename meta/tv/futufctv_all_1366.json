@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1366",
+    "type": "tv",
+    "name": "Tvi FHD",
+    "poster": "http://top-logos.xyz/pt/5tvi.png",
+    "background": "http://top-logos.xyz/pt/5tvi.png",
+    "logo": "http://top-logos.xyz/pt/5tvi.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Tvi FHD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2341226.ts"
+  }
+}

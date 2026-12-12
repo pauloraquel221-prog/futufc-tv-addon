@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36339",
+    "type": "tv",
+    "name": "Karbala Documentary",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Karbala Documentary — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://ktvlive.online/stream/hls/ch3.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2936",
     "type": "tv",
-    "name": "Globo Inter TV Cabugi SD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "TNT Sports Premium",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo Inter TV Cabugi SD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131186.ts"
+    "description": "TNT Sports Premium — FUTUFCTV (deportes_chile.m3u)",
+    "url": "http://190.60.46.228:8888/play/a026/index.m3u8"
   }
 }

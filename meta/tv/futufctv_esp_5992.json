@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5992",
+    "type": "tv",
+    "name": "DirecTV Sports (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "DirecTV Sports (M3U) — FUTUFCTV (listag.m3u)",
+    "url": "https://unlimited4-us.dps.live/agricultura/gotardis/audio/now/livestream1.m3u8"
+  }
+}

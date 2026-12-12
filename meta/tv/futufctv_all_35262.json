@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35262",
+    "type": "tv",
+    "name": "King TV (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "King TV (720p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8"
+  }
+}

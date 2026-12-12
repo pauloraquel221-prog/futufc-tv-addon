@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3333",
     "type": "tv",
-    "name": "[USA] BALLY SPORTS NORTH",
-    "poster": "http://lgfp.one/WQK4",
-    "background": "http://lgfp.one/WQK4",
-    "logo": "http://lgfp.one/WQK4",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] BALLY SPORTS NORTH — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_directv_sports_2_td.json)",
+    "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-MXD/aym_sports_256fe359.m3u8"
   }
 }

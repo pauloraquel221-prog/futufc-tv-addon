@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34250",
+    "type": "tv",
+    "name": "Match! Fighter (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Match! Fighter (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"
+  }
+}

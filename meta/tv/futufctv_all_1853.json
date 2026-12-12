@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1853",
+    "type": "tv",
+    "name": "14:00 CORUM x AMEDSPOR 2",
+    "poster": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "14:00 CORUM x AMEDSPOR 2 — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2409810.ts"
+  }
+}

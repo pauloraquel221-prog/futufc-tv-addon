@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3694",
     "type": "tv",
-    "name": "HBO Max 10",
-    "poster": "http://lgfp.one/ARR",
-    "background": "http://lgfp.one/ARR",
-    "logo": "http://lgfp.one/ARR",
+    "name": "FUTUFC TV Top BR [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "HBO Max 10 — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/351.m3u8"
+    "description": "FUTUFC TV Top BR [LIVE] — FUTUFCTV (iracema_esportes_bein_sports_max_4_topbr_434880_m3u8.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434880.m3u8"
   }
 }

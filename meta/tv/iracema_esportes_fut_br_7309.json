@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_7309",
+    "type": "tv",
+    "name": "[DE] HBO MAX EVENT 16",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "[DE] HBO MAX EVENT 16 — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://138.204.86.4:8080/CAZE_TV/playlist.m3u8"
+  }
+}

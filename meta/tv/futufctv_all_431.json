@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_431",
+    "type": "tv",
+    "name": "SBT AM - AMAZONAS HD",
+    "poster": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "background": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "logo": "https://img.onetv.plus/icones_channels/SBT_Campinas.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "SBT AM - AMAZONAS HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/676684.ts"
+  }
+}

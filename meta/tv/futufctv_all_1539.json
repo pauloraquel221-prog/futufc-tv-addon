@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1539",
+    "type": "tv",
+    "name": "A Grande Conquista",
+    "poster": "https://image.tmdb.org/t/p/w500/ezUPr9YMDGLVBpW8MHhIt6cTcES.png",
+    "background": "https://image.tmdb.org/t/p/w500/ezUPr9YMDGLVBpW8MHhIt6cTcES.png",
+    "logo": "https://image.tmdb.org/t/p/w500/ezUPr9YMDGLVBpW8MHhIt6cTcES.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "A Grande Conquista — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342528.ts"
+  }
+}

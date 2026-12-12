@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1596",
+    "type": "tv",
+    "name": "Heidi",
+    "poster": "https://image.tmdb.org/t/p/w500/vq61HwjqGJunGriXZXBMba7H7JN.png",
+    "background": "https://image.tmdb.org/t/p/w500/vq61HwjqGJunGriXZXBMba7H7JN.png",
+    "logo": "https://image.tmdb.org/t/p/w500/vq61HwjqGJunGriXZXBMba7H7JN.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Heidi — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/2342647.ts"
+  }
+}

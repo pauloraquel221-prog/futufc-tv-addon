@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2056",
     "type": "tv",
-    "name": "[FR] beINsports 6 MAX",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[DE] MS Sport [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[FR] beINsports 6 MAX — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/122753.m3u8"
+    "description": "[DE] MS Sport [oneplay] — FUTUFCTV (iracema_esportes_2635_de_ms_sport.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433868.ts"
   }
 }

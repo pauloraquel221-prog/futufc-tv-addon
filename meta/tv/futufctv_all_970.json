@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_970",
+    "type": "tv",
+    "name": "CURTA! HD",
+    "poster": "https://img.onetv.plus/icones_channels/Curta_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Curta_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Curta_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CURTA! HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235752.ts"
+  }
+}

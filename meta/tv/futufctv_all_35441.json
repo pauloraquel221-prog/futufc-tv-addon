@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35441",
+    "type": "tv",
+    "name": "Bloomberg TV (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Bloomberg TV (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8"
+  }
+}

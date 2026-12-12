@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6494",
+    "type": "tv",
+    "name": "CRTV Sports and Entertainment SD (360p)",
+    "poster": "https://i.imgur.com/DiIei9F.png",
+    "background": "https://i.imgur.com/DiIei9F.png",
+    "logo": "https://i.imgur.com/DiIei9F.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "CRTV Sports and Entertainment SD (360p) — FUTUFCTV (sports.m3u)",
+    "url": "https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8"
+  }
+}

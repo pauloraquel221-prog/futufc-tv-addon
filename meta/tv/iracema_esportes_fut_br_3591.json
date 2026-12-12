@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3591",
     "type": "tv",
-    "name": "[ZA] SuperSport Motorsport",
-    "poster": "http://lgfp.one/WOK4",
-    "background": "http://lgfp.one/WOK4",
-    "logo": "http://lgfp.one/WOK4",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[ZA] SuperSport Motorsport — meu_futebol.json",
-    "url": ""
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_espn_4_td.json)",
+    "url": "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8"
   }
 }

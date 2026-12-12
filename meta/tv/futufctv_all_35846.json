@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35846",
+    "type": "tv",
+    "name": "Disney Jr. Latin America North HD (1080p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/600px-Disney%2B_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Disney Jr. Latin America North HD (1080p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://181.78.14.26:4000/play/a073/index.m3u8"
+  }
+}

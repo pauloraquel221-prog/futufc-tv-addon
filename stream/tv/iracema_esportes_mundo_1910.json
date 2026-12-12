@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Polsat Sport Premium 1 (M3U)",
-      "url": "https://tvpi.travny.workers.dev/tvp2.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] DYN SPORT 5",
+      "url": "https://raw.githubusercontent.com/Edgar-Reyna/ListaIPTV/refs/heads/main/FULLTV.M3U",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

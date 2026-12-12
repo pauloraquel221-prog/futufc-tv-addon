@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35967",
+    "type": "tv",
+    "name": "NACTV",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "NACTV — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8"
+  }
+}

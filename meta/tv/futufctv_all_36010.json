@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36010",
+    "type": "tv",
+    "name": "CCTV-11 (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CCTV-11 (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://74.91.26.218:82/live/cctv11hd.m3u8"
+  }
+}

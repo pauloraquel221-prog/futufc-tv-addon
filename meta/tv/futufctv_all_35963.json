@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35963",
+    "type": "tv",
+    "name": "CityNews Edmonton",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CityNews Edmonton — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8"
+  }
+}

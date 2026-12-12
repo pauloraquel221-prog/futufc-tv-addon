@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2084",
     "type": "tv",
-    "name": "[UK] Fight Network",
-    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "name": "[DE] RTL+ Sport Event 3 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[UK] Fight Network — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435693.m3u8"
+    "description": "[DE] RTL+ Sport Event 3 [oneplay] — FUTUFCTV (iracema_esportes_2642_de_rtl_sport_event_3.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/433940.ts"
   }
 }

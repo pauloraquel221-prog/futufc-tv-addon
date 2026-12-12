@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36029",
+    "type": "tv",
+    "name": "CGTN Documentary (576p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CGTN Documentary (576p) [Not 24/7] — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://news.cgtn.com/resource/live/document/cgtn-doc.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3273",
     "type": "tv",
-    "name": "Globo Tv Rede Amazonas Macapa",
-    "poster": "http://lgfp.one/QAN8",
-    "background": "http://lgfp.one/QAN8",
-    "logo": "http://lgfp.one/QAN8",
+    "name": "[USA] NBA Charlotte Hornets (match Time)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo Tv Rede Amazonas Macapa — iracema_esportes_tv.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/330658.m3u8"
+    "description": "[USA] NBA Charlotte Hornets (match Time) — FUTUFCTV (iracema_esportes_pronto.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/431165.m3u8"
   }
 }

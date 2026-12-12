@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2833",
     "type": "tv",
-    "name": "Brasileirao Serie C 1 HD",
-    "poster": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
-    "background": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
-    "logo": "http://gstaticontent.com/images/d71a6a98c5c853503ec304c5f182f9b3.jpg",
+    "name": "Setanta Sports+ (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Brasileirao Serie C 1 HD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/157408.ts"
+    "description": "Setanta Sports+ (M3U) — FUTUFCTV (listag.json)",
+    "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BD/star_sports_1_hindi_b4d51c45.m3u8"
   }
 }

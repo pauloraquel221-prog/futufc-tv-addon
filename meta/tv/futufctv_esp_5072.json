@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5072",
+    "type": "tv",
+    "name": "Paramount+ (RTMP)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/600px-Paramount_Plus.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Paramount+ (RTMP) — FUTUFCTV (gerada_corrigida.m3u)",
+    "url": "https://i.mjh.nz/au/Sydney/tv.320203000307.m3u8"
+  }
+}

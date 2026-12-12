@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37468",
+    "type": "tv",
+    "name": "Eleven Sports 4 (1080p)",
+    "poster": "https://i.imgur.com/SEKXaAW.png",
+    "background": "https://i.imgur.com/SEKXaAW.png",
+    "logo": "https://i.imgur.com/SEKXaAW.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Eleven Sports 4 (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://92.114.85.87:8002/play/a00h/index.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_8790",
+    "type": "tv",
+    "name": "BT Sport (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "BT Sport (RTMP) — FUTUFCTV (listag.json)",
+    "url": "https://57068da1deb21.streamlock.net/bwr/bwr/playlist.m3u8"
+  }
+}

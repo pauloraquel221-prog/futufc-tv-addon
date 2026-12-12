@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6579",
+    "type": "tv",
+    "name": "S Sport (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/a/a9/S_Sport_logo1.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/a/a9/S_Sport_logo1.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a9/S_Sport_logo1.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "S Sport (720p) — FUTUFCTV (sports.m3u)",
+    "url": "https://corestream.siteyaptim.live/s-sport/index.m3u8"
+  }
+}

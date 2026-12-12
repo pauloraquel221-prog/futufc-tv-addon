@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_587",
+    "type": "tv",
+    "name": "TELECINE FUN FHD LEGENDADO",
+    "poster": "https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png",
+    "background": "https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TELECINE FUN FHD LEGENDADO — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/235802.ts"
+  }
+}

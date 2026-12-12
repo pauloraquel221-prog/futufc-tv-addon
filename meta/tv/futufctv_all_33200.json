@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33200",
+    "type": "tv",
+    "name": "Amazon Sat (1080p)",
+    "poster": "https://i.imgur.com/7rjCS5i.png",
+    "background": "https://i.imgur.com/7rjCS5i.png",
+    "logo": "https://i.imgur.com/7rjCS5i.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Amazon Sat (1080p) — FUTUFCTV (lista.m3u)",
+    "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
+  }
+}

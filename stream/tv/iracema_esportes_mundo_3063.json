@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Globo Rede Amazonica Rio Branco HD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131162.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "[DE] HBO MAX EVENT 18",
+      "url": "http://181.78.49.113:9999/play/a06h/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

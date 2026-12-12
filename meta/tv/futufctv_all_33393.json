@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33393",
+    "type": "tv",
+    "name": "Argentinisima Satelital",
+    "poster": "https://geo.edge.pontiscloud.com:9002/images/4027/CH_LOGO/160/160/0/0/480102480757.png",
+    "background": "https://geo.edge.pontiscloud.com:9002/images/4027/CH_LOGO/160/160/0/0/480102480757.png",
+    "logo": "https://geo.edge.pontiscloud.com:9002/images/4027/CH_LOGO/160/160/0/0/480102480757.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Argentinisima Satelital — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://stream1.sersat.com/hls/argentinisima.m3u8"
+  }
+}

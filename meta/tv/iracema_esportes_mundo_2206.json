@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2206",
     "type": "tv",
-    "name": "[USA] PPV 07",
-    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
-    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "name": "[FR] RMC Sport 7 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] PPV 07 — meu_futebol.json",
-    "url": "http://38.224.22.255:8000/play/a0bz/index.m3u8"
+    "description": "[FR] RMC Sport 7 [oneplay] — FUTUFCTV (iracema_esportes_2759_fr_rmc_sport_7.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/435326.ts"
   }
 }

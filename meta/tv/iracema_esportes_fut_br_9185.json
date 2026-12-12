@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9185",
+    "type": "tv",
+    "name": "Nova Sport 4 (M3U)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Nova Sport 4 (M3U) — FUTUFCTV (listag.json)",
+    "url": "https://live.neatv.gr:8888/hls/neatv_high/index.m3u8"
+  }
+}

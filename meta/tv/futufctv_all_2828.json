@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_2828",
+    "type": "tv",
+    "name": "CINE 03",
+    "poster": "http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png",
+    "background": "http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png",
+    "logo": "http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CINE 03 — FUTUFCTV (105-env-novomundo)",
+    "url": "http://novomundo.live/live/41625496/52949419/235862.ts"
+  }
+}

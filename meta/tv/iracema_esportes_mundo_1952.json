@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1952",
     "type": "tv",
-    "name": "[24H] Formula 1 Dirigir Para Viver",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "[DE] Magenta Sport 10 [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[24H] Formula 1 Dirigir Para Viver — meu_futebol.json",
-    "url": "http://92.114.85.87:8014/play/a00a/index.m3u8"
+    "description": "[DE] Magenta Sport 10 [oneplay] — FUTUFCTV (iracema_esportes_2613_de_magenta_sport_10.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/434003.ts"
   }
 }

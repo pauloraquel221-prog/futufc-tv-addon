@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_3027",
     "type": "tv",
-    "name": "[IT] Sky Sport Uno FHD",
-    "poster": "http://lgfp.one/WXO5",
-    "background": "http://lgfp.one/WXO5",
-    "logo": "http://lgfp.one/WXO5",
+    "name": "FUTUFC TD [LIVE]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[IT] Sky Sport Uno FHD — iracema_esportes_tv.json",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/184553.ts"
+    "description": "FUTUFC TD [LIVE] — FUTUFCTV (iracema_esportes_cctv_billiards_td.json)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub"
   }
 }

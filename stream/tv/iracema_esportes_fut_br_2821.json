@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Formula 1 TV HD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/71949.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "FUTUFC TD [LIVE]",
+      "url": "http://138.121.15.230:9002/BABY-TV/index.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

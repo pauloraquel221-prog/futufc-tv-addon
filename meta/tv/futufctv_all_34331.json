@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34331",
+    "type": "tv",
+    "name": "Premier Sport 2 (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Premier Sport 2 (HLS) — FUTUFCTV (listag.m3u)",
+    "url": "https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/Premier2.m3u8"
+  }
+}

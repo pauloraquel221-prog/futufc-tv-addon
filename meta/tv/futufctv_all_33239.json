@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_33239",
+    "type": "tv",
+    "name": "Sony Channel",
+    "poster": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/sonychannelandes-us.png",
+    "background": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/sonychannelandes-us.png",
+    "logo": "https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/sonychannelandes-us.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Sony Channel — FUTUFCTV (lista1.m3u)",
+    "url": "http://177.234.218.66:8084/play/a07n/index.m3u8"
+  }
+}

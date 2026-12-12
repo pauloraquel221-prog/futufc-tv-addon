@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34999",
+    "type": "tv",
+    "name": "Zylo ScreamIN (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Zylo ScreamIN (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8"
+  }
+}

@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_3000",
     "type": "tv",
-    "name": "Globo RBS TV Bage FHD",
-    "poster": "http://clbtw.net/static/logos/canais/globo.png",
-    "background": "http://clbtw.net/static/logos/canais/globo.png",
-    "logo": "http://clbtw.net/static/logos/canais/globo.png",
+    "name": "[24H] Street Fighter II Victory [oneplay]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Globo RBS TV Bage FHD — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/306749.ts"
+    "description": "[24H] Street Fighter II Victory [oneplay] — FUTUFCTV (meu_futebol_clbtw.json)",
+    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/228519.ts"
   }
 }

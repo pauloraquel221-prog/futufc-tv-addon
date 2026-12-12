@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6661",
+    "type": "tv",
+    "name": "TNT Sports 4 (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "TNT Sports 4 (M3U8) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTU2OTA4MDkzMDE6Y2RubGl2ZXR2LnR2OmM3ZmIzNGViZTc0YmExNTkuMmJjMWZmMzAxZWVmNzFmZTc2MDQyYTMyNTg4NTM2ZDRiNGViNWQ1ZjYzZGRmYmRjZjI2ODliNDFmN2JlNWEwMg"
+  }
+}

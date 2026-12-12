@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37595",
+    "type": "tv",
+    "name": "Overtime (1080p)",
+    "poster": "https://i.imgur.com/9S9k4IK.png",
+    "background": "https://i.imgur.com/9S9k4IK.png",
+    "logo": "https://i.imgur.com/9S9k4IK.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Overtime (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8"
+  }
+}

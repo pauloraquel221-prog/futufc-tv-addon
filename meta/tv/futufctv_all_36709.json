@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36709",
+    "type": "tv",
+    "name": "RT en Espanol (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RT en Espanol (720p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8"
+  }
+}

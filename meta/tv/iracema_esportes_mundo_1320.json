@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_1320",
     "type": "tv",
-    "name": "[AU] Sports First",
-    "poster": "https://img.faz-o-eli.online/combate.png",
-    "background": "https://img.faz-o-eli.online/combate.png",
-    "logo": "https://img.faz-o-eli.online/combate.png",
+    "name": "Sportsnet Pacific (M3U8)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[AU] Sports First — meu_futebol.json",
-    "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8"
+    "description": "Sportsnet Pacific (M3U8) — FUTUFCTV (listag.json)",
+    "url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/NYATPQRGKEU6YS4EESFD97EW/6481/index.m3u8"
   }
 }

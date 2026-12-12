@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_34298",
+    "type": "tv",
+    "name": "Nova Sport (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Nova Sport (RTMP) — FUTUFCTV (listag.m3u)",
+    "url": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u"
+  }
+}

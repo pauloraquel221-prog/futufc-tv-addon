@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "[DE] RTL+ Sport Event 2",
-      "url": "https://tvpi.travny.workers.dev/tvphistoria.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "ESPN 6 (M3U)",
+      "url": "https://stream.zeno.fm/0c2setohoirtv.m3u",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

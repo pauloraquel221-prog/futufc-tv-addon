@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_918",
+    "type": "tv",
+    "name": "FILM&ARTS HD",
+    "poster": "https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png",
+    "background": "https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png",
+    "logo": "https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FILM&ARTS HD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/438173.ts"
+  }
+}

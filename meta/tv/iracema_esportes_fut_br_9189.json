@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9189",
+    "type": "tv",
+    "name": "Nova Sport 4 (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "Nova Sport 4 (RTMP) — FUTUFCTV (listag.json)",
+    "url": "http://de.online24.pm/play/1125/0E5BF0B5A9755BD/video.m3u8"
+  }
+}

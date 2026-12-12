@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_mundo_2783",
     "type": "tv",
-    "name": "Band News 4K",
-    "poster": "http://clbtw.net/static/logos/canais/bandnews.png",
-    "background": "http://clbtw.net/static/logos/canais/bandnews.png",
-    "logo": "http://clbtw.net/static/logos/canais/bandnews.png",
+    "name": "S Sport Plus (RTMP)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
     "posterShape": "landscape",
     "genres": [
       "Esportes Mundo",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Band News 4K — CLBTW",
-    "url": "http://clbtw.net/live/jugatha2603/2251855Nux/103526.ts"
+    "description": "S Sport Plus (RTMP) — FUTUFCTV (listag.json)",
+    "url": "https://rtmp.baku.tv/hls/bakutv.m3u8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35529",
+    "type": "tv",
+    "name": "Plous TV (1080p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Plous TV (1080p) — FUTUFCTV (listag.m3u)",
+    "url": "https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Prime Video 1",
-      "url": "https://tvpi.travny.workers.dev/tvpdokument.m3u",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Band PR",
+      "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/357636.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_6667",
+    "type": "tv",
+    "name": "Setanta Sports+ (M3U)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Setanta_Sports_logo.svg/600px-Setanta_Sports_logo.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Setanta Sports+ (M3U) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "https://fs.uplink.kz/qazsport_hd/mono.m3u8?token=onlinetv2"
+  }
+}

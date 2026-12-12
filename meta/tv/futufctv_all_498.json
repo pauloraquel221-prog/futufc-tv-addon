@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_498",
+    "type": "tv",
+    "name": "TV CAMARA SD",
+    "poster": "https://img.onetv.plus/icones_channels/TV_CAMARA.png",
+    "background": "https://img.onetv.plus/icones_channels/TV_CAMARA.png",
+    "logo": "https://img.onetv.plus/icones_channels/TV_CAMARA.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "TV CAMARA SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1774525.ts"
+  }
+}

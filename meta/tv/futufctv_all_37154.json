@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37154",
+    "type": "tv",
+    "name": "CGTN French",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "CGTN French — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8"
+  }
+}

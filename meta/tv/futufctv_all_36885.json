@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36885",
+    "type": "tv",
+    "name": "Terra (576p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Terra (576p) — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "http://stream.mcquack.net/402/index.m3u8"
+  }
+}

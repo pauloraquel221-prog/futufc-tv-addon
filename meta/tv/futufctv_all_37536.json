@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37536",
+    "type": "tv",
+    "name": "FUTV",
+    "poster": "https://i.imgur.com/f8BkLql.png",
+    "background": "https://i.imgur.com/f8BkLql.png",
+    "logo": "https://i.imgur.com/f8BkLql.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FUTV — FUTUFCTV (sports.m3u)",
+    "url": "http://190.61.90.17:40000/play/a03v/index.m3u8"
+  }
+}

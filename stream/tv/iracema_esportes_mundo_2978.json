@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Globo NSC TV Blumenau SD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/131192.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Viasat Sport Premium (HLS)",
+      "url": "http://cdnua06.hls.tv/476/hls/061df9d47a31d5ffeeee40bbf3333deb/322/stream.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

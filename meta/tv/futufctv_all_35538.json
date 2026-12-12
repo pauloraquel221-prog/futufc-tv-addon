@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35538",
+    "type": "tv",
+    "name": "Gia Lai TV (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Gia Lai TV (720p) — FUTUFCTV (listag.m3u)",
+    "url": "http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8"
+  }
+}

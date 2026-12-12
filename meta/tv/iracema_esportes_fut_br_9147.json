@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "iracema_esportes_fut_br_9147",
+    "type": "tv",
+    "name": "M-Net Sport (720p)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Futebol Brasil",
+      "FUTUFCTV"
+    ],
+    "description": "M-Net Sport (720p) — FUTUFCTV (esportes_unificado.m3u)",
+    "url": "http://ares.mnet.mk/hls/mnet-sport.m3u8"
+  }
+}

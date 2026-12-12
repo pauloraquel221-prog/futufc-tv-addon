@@ -1,9 +1,9 @@
 {
   "streams": [
     {
-      "name": "FUTUFC • Ao Vivo",
-      "title": "Canal Goat FHD",
-      "url": "http://clbtw.net/live/jugatha2603/2251855Nux/218845.ts",
+      "name": "FUTUFCTV • Ao Vivo",
+      "title": "Sport 1 (RTMP)",
+      "url": "http://hlsstr02.svc.iptv.rt.ru/hls/CH_CN/variant.m3u8",
       "behaviorHints": {
         "notWebReady": false,
         "proxyHeaders": {

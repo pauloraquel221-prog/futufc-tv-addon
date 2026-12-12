@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_fut_br_456",
     "type": "tv",
-    "name": "Record News 4K",
-    "poster": "https://img.faz-o-eli.online/record.png",
-    "background": "https://img.faz-o-eli.online/record.png",
-    "logo": "https://img.faz-o-eli.online/record.png",
+    "name": "TNT Sports 1 (M3U8)",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/TNT_Sports_logo.svg/600px-TNT_Sports_logo.svg.png",
     "posterShape": "landscape",
     "genres": [
       "Futebol Brasil",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "Record News 4K — meu_futebol.json",
-    "url": "http://oneplayfastpro.xyz:80/live/11234bth/mrx38574/356692.m3u8"
+    "description": "TNT Sports 1 (M3U8) — FUTUFCTV (ufc_lista.m3u)",
+    "url": "http://cdn.balelbrus.com/bigteisti20/08946942/index.m3u8?token=eG1lbnRzMnx8V0RnNU1EZ3hNek16TURZMWVBPT0="
   }
 }

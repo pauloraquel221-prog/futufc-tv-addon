@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36490",
+    "type": "tv",
+    "name": "Fast&FunBox",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Fast&FunBox — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37247",
+    "type": "tv",
+    "name": "COM Brasil (1080p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "COM Brasil (1080p) [Not 24/7] — FUTUFCTV (ativo_br.m3u)",
+    "url": "https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8"
+  }
+}

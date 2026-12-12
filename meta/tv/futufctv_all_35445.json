@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35445",
+    "type": "tv",
+    "name": "Mission TV (720p) [Not 24/7]",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Mission TV (720p) [Not 24/7] — FUTUFCTV (listag.m3u)",
+    "url": "http://stream.missiontv.com:1935/live/missiontv_720p/playlist.m3u8"
+  }
+}

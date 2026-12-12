@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_35935",
+    "type": "tv",
+    "name": "RedeTV! Parana",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "RedeTV! Parana — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
+  }
+}

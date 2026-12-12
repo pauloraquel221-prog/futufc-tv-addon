@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_esp_5709",
+    "type": "tv",
+    "name": "Win sports",
+    "poster": "https://images.seeklogo.com/logo-png/64/1/win-sports-logo-png_seeklogo-644046.png",
+    "background": "https://images.seeklogo.com/logo-png/64/1/win-sports-logo-png_seeklogo-644046.png",
+    "logo": "https://images.seeklogo.com/logo-png/64/1/win-sports-logo-png_seeklogo-644046.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Esportes & Futebol",
+      "FUTUFCTV"
+    ],
+    "description": "Win sports — FUTUFCTV (lista_argentina.m3u8)",
+    "url": "https://streamtp.sbs/global1.php?stream=winsports"
+  }
+}

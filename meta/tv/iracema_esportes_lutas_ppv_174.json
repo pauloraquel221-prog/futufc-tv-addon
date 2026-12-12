@@ -2,16 +2,16 @@
   "meta": {
     "id": "iracema_esportes_lutas_ppv_174",
     "type": "tv",
-    "name": "[USA] PPV 09",
-    "poster": "http://lgfp.one/WHA1",
-    "background": "http://lgfp.one/WHA1",
-    "logo": "http://lgfp.one/WHA1",
+    "name": "Polsat Sport Fight (HLS)",
+    "poster": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/2563/2563223.png",
     "posterShape": "landscape",
     "genres": [
       "UFC, MMA & Lutas",
-      "Ao Vivo"
+      "FUTUFCTV"
     ],
-    "description": "[USA] PPV 09 — iracema_esportes_tv_combate_ppv.json",
-    "url": ""
+    "description": "Polsat Sport Fight (HLS) — FUTUFCTV (listag.json)",
+    "url": "https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8"
   }
 }

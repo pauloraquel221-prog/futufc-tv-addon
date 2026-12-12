@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_1020",
+    "type": "tv",
+    "name": "FISH TV SD",
+    "poster": "https://bravi.tv/wp-content/uploads/2019/09/Logo-Fish-TV-versao-mono-principal-1-1.png",
+    "background": "https://bravi.tv/wp-content/uploads/2019/09/Logo-Fish-TV-versao-mono-principal-1-1.png",
+    "logo": "https://bravi.tv/wp-content/uploads/2019/09/Logo-Fish-TV-versao-mono-principal-1-1.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "FISH TV SD — FUTUFCTV (Novo Mundo)",
+    "url": "http://novomundo.live:80/live/41625496/52949419/1338664.ts"
+  }
+}

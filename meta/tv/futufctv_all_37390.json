@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37390",
+    "type": "tv",
+    "name": "5Stars (1080p)",
+    "poster": "https://i.imgur.com/IQtAKIa.png",
+    "background": "https://i.imgur.com/IQtAKIa.png",
+    "logo": "https://i.imgur.com/IQtAKIa.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "5Stars (1080p) — FUTUFCTV (sports.m3u)",
+    "url": "http://89.33.29.115:8080/IL_5Stars/index.m3u8"
+  }
+}

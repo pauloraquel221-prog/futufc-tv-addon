@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_36577",
+    "type": "tv",
+    "name": "Canal Pro",
+    "poster": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "background": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "logo": "https://cdn-icons-png.flaticon.com/512/857/857455.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Canal Pro — FUTUFCTV (m3u_totalmente_consolidada.m3u)",
+    "url": "https://www.desde-paraguay.com/pro.m3u8"
+  }
+}

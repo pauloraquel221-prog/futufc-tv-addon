@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37565",
+    "type": "tv",
+    "name": "Match! Planeta (576p)",
+    "poster": "https://i.imgur.com/vhyMb9D.png",
+    "background": "https://i.imgur.com/vhyMb9D.png",
+    "logo": "https://i.imgur.com/vhyMb9D.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "Match! Planeta (576p) — FUTUFCTV (sports.m3u)",
+    "url": "https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "futufctv_all_37584",
+    "type": "tv",
+    "name": "NBA TV (720p)",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",
+    "background": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",
+    "posterShape": "landscape",
+    "genres": [
+      "Ao Vivo Global",
+      "FUTUFCTV"
+    ],
+    "description": "NBA TV (720p) — FUTUFCTV (sports.m3u)",
+    "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8"
+  }
+}
