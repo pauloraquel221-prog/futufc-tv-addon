@@ -33,12 +33,24 @@
     {
       "id": "meu_futebol",
       "type": "tv",
-      "name": "Futebol Brasil & Ao Vivo"
+      "name": "Futebol Brasil & Ao Vivo",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": true
+        }
+      ]
     },
     {
       "type": "tv",
       "id": "iracema_esportes_tv",
-      "name": "Esportes Mundo & Ligas"
+      "name": "Esportes Mundo & Ligas",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": true
+        }
+      ]
     },
     {
       "type": "tv",
